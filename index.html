@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="uz" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="SPORTZONE — Real-time football scores, match schedules, league standings, news, teams, and statistics." />
+  <title>SPORTZONE — Live Football Scores, Standings &amp; News</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg?v=3" />
+  <link rel="shortcut icon" href="favicon.svg?v=3" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script>
+    (function () {
+      try {
+        var theme = localStorage.getItem('sportzone_theme');
+        if (theme === 'light') document.documentElement.classList.remove('dark');
+        else document.documentElement.classList.add('dark');
+        var lang = localStorage.getItem('sportzone_lang');
+        if (lang === 'uz' || lang === 'ru' || lang === 'en') document.documentElement.lang = lang;
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Navigation Bar -->
+    <header class="navbar" id="navbar">
+      <div class="container navbar-inner">
+        <a href="#home" class="brand-link" aria-label="SPORTZONE Home">
+          <svg class="brand-logo logo-intro" width="34" height="34" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <defs>
+              <linearGradient id="szNavBg" x1="4" y1="2" x2="44" y2="46" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#111d27" />
+                <stop offset="55%" stop-color="#0a1319" />
+                <stop offset="100%" stop-color="#061b15" />
+              </linearGradient>
+              <radialGradient id="szNavGlow" cx="0.82" cy="0.18" r="0.72">
+                <stop offset="0%" stop-color="#10b981" stop-opacity="0.34" />
+                <stop offset="100%" stop-color="#10b981" stop-opacity="0" />
+              </radialGradient>
+              <linearGradient id="szNavBorder" x1="4" y1="4" x2="44" y2="44" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#34d399" stop-opacity="0.75" />
+                <stop offset="50%" stop-color="#10b981" stop-opacity="0.35" />
+                <stop offset="100%" stop-color="#059669" stop-opacity="0.6" />
+              </linearGradient>
+              <linearGradient id="szNavZ" x1="25" y1="13" x2="39" y2="35" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#34d399" />
+                <stop offset="100%" stop-color="#059669" />
+              </linearGradient>
+            </defs>
+            <rect x="2" y="2" width="44" height="44" rx="12" fill="url(#szNavBg)" />
+            <rect x="2" y="2" width="44" height="44" rx="12" fill="url(#szNavGlow)" />
+            <rect x="2.75" y="2.75" width="42.5" height="42.5" rx="11.25" stroke="url(#szNavBorder)" stroke-width="1.5" />
+            <path d="M24.2 13H13.4L10.6 15.8L9.5 22.8L11.8 25.6H18.6L18 30.6H9.4L8.6 35H19.6L22.4 32.2L23.6 24.4L21.3 21.6H14.4L15 17.4H23.5L24.2 13Z" fill="#ffffff" />
+            <path d="M26.8 13H39.6L38.9 17.2L30.2 30.6H38.2L37.4 35H24.2L24.9 30.8L33.6 17.4H26L26.8 13Z" fill="url(#szNavZ)" />
+          </svg>
+          <span class="brand-text">SPORT<span class="accent">ZONE</span></span>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="nav-links" id="desktopNav" aria-label="Primary"></nav>
+
+        <!-- Right Controls -->
+        <div class="nav-actions">
+          <button type="button" class="icon-btn search-trigger desktop-nav-control" id="openSearchBtn" aria-label="Search">
+            <svg class="ui-icon nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="7"></circle>
+              <path d="m20 20-3.5-3.5"></path>
+            </svg>
+            <span class="search-trigger-label" data-i18n="nav.searchShort">Qidirish</span>
+            <kbd class="kbd-hint">Ctrl K</kbd>
+          </button>
+
+          <!-- Timezone Dropdown -->
+          <div class="dropdown-wrap hide-xs desktop-nav-control" id="tzDropdownWrap">
+            <button type="button" class="icon-btn" id="tzToggleBtn" aria-haspopup="true" aria-expanded="false">
+              <svg class="ui-icon nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="9"></circle>
+                <path d="M12 7v5l3 2"></path>
+              </svg>
+              <span id="tzLabelShort" class="hide-sm">UZT +5</span>
+              <svg class="ui-icon caret-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m6 9 6 6 6-6"></path>
+              </svg>
+            </button>
+            <div class="dropdown-menu" id="tzMenu" role="menu"></div>
+          </div>
+
+          <!-- Notifications Dropdown -->
+          <div class="dropdown-wrap desktop-nav-control" id="notifDropdownWrap">
+            <button type="button" class="icon-btn icon-only-btn notif-btn" id="notifToggleBtn" aria-label="Notifications" aria-haspopup="true" aria-expanded="false">
+              <svg class="ui-icon nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"></path>
+                <path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"></path>
+              </svg>
+              <span class="badge-count hidden" id="notifBadge">0</span>
+            </button>
+            <div class="dropdown-menu dropdown-menu-wide" id="notifMenu" role="menu"></div>
+          </div>
+
+          <!-- Language Selector -->
+          <div class="dropdown-wrap desktop-nav-control" id="langDropdownWrap">
+            <button type="button" class="icon-btn" id="langToggleBtn" aria-haspopup="true" aria-expanded="false">
+              <span id="langFlag" class="flag-slot" aria-hidden="true"></span>
+              <span id="langCode">UZ</span>
+              <svg class="ui-icon caret-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m6 9 6 6 6-6"></path>
+              </svg>
+            </button>
+            <div class="dropdown-menu dropdown-menu-sm" id="langMenu" role="menu">
+              <button type="button" class="dropdown-item" data-lang="uz">
+                <span class="lang-option-label"><svg class="flag-svg" viewBox="0 0 24 16" aria-hidden="true"><rect width="24" height="5.33" fill="#0099B5"/><rect y="5.33" width="24" height="5.34" fill="#FFFFFF"/><rect y="10.67" width="24" height="5.33" fill="#1EB53A"/><rect y="5.1" width="24" height="0.7" fill="#CE1126"/><rect y="10.2" width="24" height="0.7" fill="#CE1126"/><circle cx="4.2" cy="2.7" r="1.4" fill="#FFFFFF"/><circle cx="4.8" cy="2.7" r="1.15" fill="#0099B5"/></svg> O'zbek</span>
+                <span class="muted">UZ</span>
+              </button>
+              <button type="button" class="dropdown-item" data-lang="ru">
+                <span class="lang-option-label"><svg class="flag-svg" viewBox="0 0 24 16" aria-hidden="true"><rect width="24" height="5.33" fill="#FFFFFF"/><rect y="5.33" width="24" height="5.34" fill="#0039A6"/><rect y="10.67" width="24" height="5.33" fill="#D52B1E"/></svg> Русский</span>
+                <span class="muted">RU</span>
+              </button>
+              <button type="button" class="dropdown-item" data-lang="en">
+                <span class="lang-option-label"><svg class="flag-svg" viewBox="0 0 24 16" aria-hidden="true"><rect width="24" height="16" fill="#012169"/><path d="M0 0L24 16M24 0L0 16" stroke="#FFFFFF" stroke-width="3"/><path d="M0 0L24 16M24 0L0 16" stroke="#C8102E" stroke-width="1.4"/><path d="M12 0V16M0 8H24" stroke="#FFFFFF" stroke-width="4.8"/><path d="M12 0V16M0 8H24" stroke="#C8102E" stroke-width="2.6"/></svg> English</span>
+                <span class="muted">EN</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Theme Switch -->
+          <button type="button" class="icon-btn icon-only-btn theme-btn desktop-nav-control" id="themeToggleBtn" aria-label="Toggle theme">
+            <span id="themeIcon" class="icon-slot" aria-hidden="true"></span>
+          </button>
+
+          <!-- Account / Auth -->
+          <div class="dropdown-wrap desktop-nav-control" id="authDropdownWrap">
+            <button type="button" class="icon-btn auth-trigger-btn" id="authTriggerBtn" aria-haspopup="true" aria-expanded="false">
+              <span id="authTriggerInner" class="inline-icon-wrap"></span>
+            </button>
+            <div class="dropdown-menu dropdown-menu-wide" id="authMenu" role="menu"></div>
+          </div>
+
+          <!-- Mobile Hamburger -->
+          <button type="button" class="icon-btn mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu" aria-expanded="false" aria-controls="mobileDrawer">
+            <span class="burger-lines" id="mobileMenuIcon" aria-hidden="true">
+              <span></span>
+              <span></span>
+              <span></span>
+            </span>
+            <span class="badge-count hidden" id="mobileNotifDot">0</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div class="mobile-drawer" id="mobileDrawer">
+        <div class="container mobile-drawer-inner" id="mobileNavLinks"></div>
+      </div>
+    </header>
+
+    <!-- Main Dynamic View -->
+    <main class="main-content" id="appMain"></main>
+
+    <!-- Professional Footer -->
+    <footer class="footer" id="appFooter"></footer>
+  </div>
+
+  <!-- Global Search Modal -->
+  <div class="modal-backdrop hidden" id="searchModal" role="dialog" aria-modal="true" aria-label="Global Search">
+    <div class="modal-card modal-lg">
+      <div class="search-modal-head">
+        <svg class="ui-icon accent" style="width:18px;height:18px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="7"></circle>
+          <path d="m20 20-3.5-3.5"></path>
+        </svg>
+        <input type="text" id="globalSearchInput" autocomplete="off" />
+        <span class="spinner hidden" id="searchSpinner"></span>
+        <button type="button" class="close-btn" id="closeSearchBtn" aria-label="Close">
+          <svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6 6 18"></path>
+            <path d="m6 6 12 12"></path>
+          </svg>
+        </button>
+      </div>
+      <div class="modal-body search-results-body" id="searchResultsBody"></div>
+    </div>
+  </div>
+
+  <!-- Article / Player / Info / Auth Modal -->
+  <div class="modal-backdrop hidden" id="genericModal" role="dialog" aria-modal="true">
+    <div class="modal-card modal-md" id="genericModalCard"></div>
+  </div>
+
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
+  <script src="firebase-config.js"></script>
+  <script src="translations.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
+
