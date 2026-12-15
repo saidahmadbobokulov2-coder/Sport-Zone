@@ -52,8 +52,19 @@ function saveState(state) {
   fs.writeFileSync(STATE_FILE, JSON.stringify(trimmed, null, 2) + '\n', 'utf8');
 }
 
-function escHtml(str) {
+function decodeEntities(str) {
   return String(str || '')
+    .replace(/&quot;/gi, '"')
+    .replace(/&apos;|&#39;|&#x27;/gi, "'")
+    .replace(/&lt;/gi, '<')
+    .replace(/&gt;/gi, '>')
+    .replace(/&nbsp;/gi, ' ')
+    .replace(/&#(\d+);/g, (_, n) => String.fromCharCode(Number(n)))
+    .replace(/&amp;/gi, '&');
+}
+
+function escHtml(str) {
+  return decodeEntities(str)
     .replace(/&/g, '&amp;')
     .replace(/</g, '&lt;')
     .replace(/>/g, '&gt;');
@@ -140,13 +151,13 @@ async function postScheduleIfDue(state, tashkent) {
 }
 
 const NEWS_CATEGORY_UZ = {
-  breaking: 'Tezkor xabar',
+  breaking: 'Tezkor_xabar',
   transfers: 'Transferlar',
-  'match-reports': "O'yin sharhi",
-  'champions-league': 'Chempionlar Ligasi',
-  'premier-league': 'Premier Liga',
-  'la-liga': 'La Liga',
-  international: 'Xalqaro futbol'
+  'match-reports': 'Oyin_sharhi',
+  'champions-league': 'Chempionlar_Ligasi',
+  'premier-league': 'Premier_Liga',
+  'la-liga': 'La_Liga',
+  international: 'Xalqaro_futbol'
 };
 
 async function postLatestNews(state) {
@@ -155,11 +166,11 @@ async function postLatestNews(state) {
   let count = 0;
 
   for (const art of fresh) {
-    const cat = NEWS_CATEGORY_UZ[art.category] || 'Futbol yangiliklari';
+    const cat = NEWS_CATEGORY_UZ[art.category] || 'Futbol_yangiliklari';
     const desc = art.description ? `\n\n${escHtml(art.description.slice(0, 420))}` : '';
     const text = [
       `📰 <b>${escHtml(art.headline)}</b>`,
-      `#${cat.replace(/\s+/g, '_')}${desc}`,
+      `#${cat}${desc}`,
       '',
       `📲 Batafsil saytda: <a href="${SITE_URL}/#news">SPORTZONE.UZ</a>`
     ].join('\n');
