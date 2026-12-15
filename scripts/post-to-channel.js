@@ -150,14 +150,15 @@ async function postScheduleIfDue(state, tashkent) {
   return true;
 }
 
-const NEWS_CATEGORY_UZ = {
-  breaking: 'Tezkor_xabar',
-  transfers: 'Transferlar',
-  'match-reports': 'Oyin_sharhi',
-  'champions-league': 'Chempionlar_Ligasi',
-  'premier-league': 'Premier_Liga',
-  'la-liga': 'La_Liga',
-  international: 'Xalqaro_futbol'
+const CHANNEL_LINK = 'https://t.me/+HQRPzMACrHA0YzRi';
+const NEWS_CATEGORY_ICON = {
+  breaking: '⚡️',
+  transfers: '🔄',
+  'match-reports': '⚽️',
+  'champions-league': '🏆',
+  'premier-league': '🏴󠁧󠁢󠁥󠁮󠁧󠁿',
+  'la-liga': '🇪🇸',
+  international: '🌍'
 };
 
 async function postLatestNews(state) {
@@ -166,13 +167,14 @@ async function postLatestNews(state) {
   let count = 0;
 
   for (const art of fresh) {
-    const cat = NEWS_CATEGORY_UZ[art.category] || 'Futbol_yangiliklari';
-    const desc = art.description ? `\n\n${escHtml(art.description.slice(0, 420))}` : '';
+    const icon = NEWS_CATEGORY_ICON[art.category] || '⚽️';
+    const cleanHeadline = escHtml(art.headline);
+    const cleanDesc = art.description ? escHtml(art.description.slice(0, 460)) : '';
     const text = [
-      `📰 <b>${escHtml(art.headline)}</b>`,
-      `#${cat}${desc}`,
+      `${icon} <b>${cleanHeadline}</b>`,
+      ...(cleanDesc ? ['', cleanDesc] : []),
       '',
-      `📲 Batafsil saytda: <a href="${SITE_URL}/#news">SPORTZONE.UZ</a>`
+      `📲 <a href="${CHANNEL_LINK}">SPORTZONE | Futbol</a> • <a href="${SITE_URL}/#news">Sayt</a>`
     ].join('\n');
 
     if (art.image && text.length <= 980) {
