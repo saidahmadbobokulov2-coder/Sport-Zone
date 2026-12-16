@@ -28,6 +28,8 @@ try {
 
 const BOT_TOKEN = process.env.TELEGRAM_BOT_TOKEN;
 const CHANNEL_ID = process.env.TELEGRAM_CHANNEL_ID || '-1005721269092';
+const GEMINI_API_KEY = process.env.GEMINI_API_KEY || '';
+const OPENAI_API_KEY = process.env.OPENAI_API_KEY || '';
 const DRY_RUN = process.argv.includes('--dry-run');
 
 function loadState() {
@@ -562,6 +564,85 @@ function scoreUsefulNews(art) {
   return score;
 }
 
+async function callAiJson(prompt) {
+  if (GEMINI_API_KEY) {
+    try {
+      const res = await fetch(
+        `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${encodeURIComponent(GEMINI_API_KEY)}`,
+        {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            contents: [{ parts: [{ text: prompt }] }],
+            generationConfig: { responseMimeType: 'application/json', temperature: 0.3 }
+          })
+        }
+      );
+      if (res.ok) {
+        const data = await res.json();
+        const raw = data?.candidates?.[0]?.content?.parts?.[0]?.text || '';
+        if (raw) return JSON.parse(raw);
+      }
+    } catch {}
+  }
+
+  if (OPENAI_API_KEY) {
+    try {
+      const res = await fetch('https://api.openai.com/v1/chat/completions', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          Authorization: `Bearer ${OPENAI_API_KEY}`
+        },
+        body: JSON.stringify({
+          model: 'gpt-4o-mini',
+          temperature: 0.3,
+          response_format: { type: 'json_object' },
+          messages: [{ role: 'user', content: prompt }]
+        })
+      });
+      if (res.ok) {
+        const data = await res.json();
+        const raw = data?.choices?.[0]?.message?.content || '';
+        if (raw) return JSON.parse(raw);
+      }
+    } catch {}
+  }
+
+  return null;
+}
+
+async function curateNewsWithAI(rawArt) {
+  if (!GEMINI_API_KEY && !OPENAI_API_KEY) return null;
+  const prompt = [
+    "Siz O'zbekistondagi mashhur SPORTZONE futbol Telegram kanali muharririsiz.",
+    'Quyidagi futbol yangiligini tekshiring va faqat JSON qaytaring:',
+    '{"keep": true/false, "headline": "qisqa, qiziqarli o\'zbekcha sarlavha (maks 85 belgi)", "description": "1-2 jumlali tabiiy, chiroyli o\'zbekcha matn (maks 300 belgi)"}',
+    "Qoidalar:",
+    "- Agar xabar zerikarli, ahamiyatsiz, podkast/reyting/reklama/mish-mishsiz bo'lsa keep: false qiling.",
+    "- So'zma-so'z g'alati tarjima qilmang, haqiqiy o'zbek futbol kanallari uslubida yozing (masalan: \"Real Madrid\", \"Barselona\", \"MYu\", Chempionlar Ligasi).",
+    '',
+    `Sarlavha: ${rawArt.headline}`,
+    `Tavsif: ${rawArt.description || ''}`
+  ].join('\n');
+
+  const parsed = await callAiJson(prompt);
+  if (!parsed || typeof parsed.keep !== 'boolean') return null;
+  return parsed;
+}
+
+async function rewriteVideoTitleWithAI(title, channelName) {
+  if (!GEMINI_API_KEY && !OPENAI_API_KEY) return null;
+  const prompt = [
+    `Quyidagi "${channelName}" futbol animatsiya videosining nomini o'zbek tiliga tabiiy, qiziqarli qilib tarjima qiling.`,
+    'Faqat JSON qaytaring: {"title": "..."}',
+    "So'zma-so'z g'alati tarjima qilmang, qisqa va tushunarli bo'lsin.",
+    `Original: ${title}`
+  ].join('\n');
+  const parsed = await callAiJson(prompt);
+  return parsed?.title ? String(parsed.title).trim() : null;
+}
+
 async function postLatestNews(state) {
   const { articles } = await getNews({ lang: 'uz', limit: 20 });
   const candidates = (articles || [])
@@ -575,8 +656,13 @@ async function postLatestNews(state) {
   let count = 0;
 
   for (const rawArt of fresh) {
-    const uzHeadline = looksEnglish(rawArt.headline) ? await translateTextUz(rawArt.headline) : rawArt.headline;
-    const uzDescRaw = looksEnglish(rawArt.description) ? await translateTextUz(rawArt.description) : rawArt.description;
+    const aiResult = await curateNewsWithAI(rawArt);
+    if (aiResult && aiResult.keep === false) {
+      state.postedNewsIds.push(rawArt.id);
+      continue;
+    }
+    const uzHeadline = aiResult?.headline || (looksEnglish(rawArt.headline) ? await translateTextUz(rawArt.headline) : rawArt.headline);
+    const uzDescRaw = aiResult?.description || (looksEnglish(rawArt.description) ? await translateTextUz(rawArt.description) : rawArt.description);
     const art = { ...rawArt, headline: uzHeadline, description: uzDescRaw };
     const icon = NEWS_CATEGORY_ICON[art.category] || '⚽️';
     const cleanHeadline = escHtml(art.headline);
@@ -799,7 +885,7 @@ async function postAnimationVideos(state) {
   let count = 0;
 
   for (const vid of fresh) {
-    const uzTitle = await translateTextUz(vid.title);
+    const uzTitle = (await rewriteVideoTitleWithAI(vid.title, vid.channelName)) || (await translateTextUz(vid.title));
     const caption = [
       `🎬 <b>${escHtml(uzTitle)}</b>`,
       '',
