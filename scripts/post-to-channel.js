@@ -250,14 +250,13 @@ async function buildBrandedNewsCard(art) {
   <rect y="220" width="1200" height="530" fill="url(#bottomFade)"/>
 
   <!-- Top-left Brand Pill -->
-  <rect x="48" y="40" width="290" height="54" rx="14" fill="#0b1118" fill-opacity="0.85" stroke="#10b981" stroke-opacity="0.55" stroke-width="1.5"/>
+  <rect x="48" y="40" width="218" height="54" rx="14" fill="#0b1118" fill-opacity="0.85" stroke="#10b981" stroke-opacity="0.55" stroke-width="1.5"/>
   <g transform="translate(59, 49) scale(0.75)">
     <rect x="2" y="2" width="44" height="44" rx="12" fill="#0d171f" stroke="#34d399" stroke-opacity="0.65" stroke-width="1.8"/>
     <path d="M24.2 13H13.4L10.6 15.8L9.5 22.8L11.8 25.6H18.6L18 30.6H9.4L8.6 35H19.6L22.4 32.2L23.6 24.4L21.3 21.6H14.4L15 17.4H23.5L24.2 13Z" fill="#ffffff"/>
     <path d="M26.8 13H39.6L38.9 17.2L30.2 30.6H38.2L37.4 35H24.2L24.9 30.8L33.6 17.4H26L26.8 13Z" fill="url(#brandZ)"/>
   </g>
   <text x="108" y="75" fill="#ffffff" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="22" font-weight="800" letter-spacing="0.4">SPORT<tspan fill="#10b981">ZONE</tspan></text>
-  <text x="242" y="74" fill="#94a3b8" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="17" font-weight="700">| FUTBOL</text>
 
   <!-- Top-right Category Pill -->
   <rect x="${badgeX}" y="42" width="${badgeW}" height="48" rx="24" fill="#10b981"/>
