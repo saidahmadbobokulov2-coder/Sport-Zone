@@ -2068,7 +2068,7 @@
             '</ul>' +
             '<h4 style="margin-top:18px;">' + esc(t('footer.social')) + '</h4>' +
             '<div class="chip-list">' +
-              '<a href="https://t.me/+HQRPzMACrHA0YzRi" target="_blank" rel="noreferrer" class="mini-pill">' + svgIcon('telegram', 'ui-icon-sm') + '<span>Telegram</span></a>' +
+              '<a href="https://t.me/sportzone_futbol" target="_blank" rel="noreferrer" class="mini-pill">' + svgIcon('telegram', 'ui-icon-sm') + '<span>Telegram</span></a>' +
               '<a href="https://x.com" target="_blank" rel="noreferrer" class="mini-pill">' + svgIcon('xBrand', 'ui-icon-sm') + '<span>X</span></a>' +
               '<a href="https://instagram.com" target="_blank" rel="noreferrer" class="mini-pill">' + svgIcon('instagram', 'ui-icon-sm') + '<span>Instagram</span></a>' +
             '</div>' +

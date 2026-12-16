@@ -8,7 +8,7 @@ const __dirname = path.dirname(__filename);
 const ROOT_DIR = path.resolve(__dirname, '..');
 const STATE_FILE = path.join(ROOT_DIR, '.channel-state.json');
 const SITE_URL = 'https://sportzone-uz.vercel.app';
-const CHANNEL_LINK = 'https://t.me/+HQRPzMACrHA0YzRi';
+const CHANNEL_LINK = 'https://t.me/sportzone_futbol';
 
 // Load local .env if present
 try {
