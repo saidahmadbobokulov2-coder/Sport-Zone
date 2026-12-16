@@ -2291,6 +2291,25 @@
   }
 
   function openArticleModal(article) {
+    var clubLinks = Array.isArray(article.clubs) ? article.clubs.filter(function (c) { return c && c.website; }) : [];
+    var primaryClub = clubLinks[0] || null;
+    var clubPillsHtml = clubLinks.length
+      ? '<div class="chip-list" style="margin-top:14px;">' +
+          clubLinks.map(function (c) {
+            return '<a href="' + esc(c.website) + '" target="_blank" rel="noreferrer" class="mini-pill">' +
+              svgIcon('globe', 'ui-icon-sm accent') + '<span>' + esc(c.name) + '</span>' + svgIcon('external', 'ui-icon-sm muted') +
+            '</a>';
+          }).join('') +
+        '</div>'
+      : '';
+
+    var actionBtnHtml = primaryClub
+      ? '<div style="display:flex;flex-wrap:wrap;gap:8px;">' +
+          (article.url ? '<a href="' + esc(article.url) + '" target="_blank" rel="noreferrer" class="btn btn-outline btn-sm">' + esc(t('common.openSource')) + ' ' + svgIcon('external', 'ui-icon-sm') + '</a>' : '') +
+          '<a href="' + esc(primaryClub.website) + '" target="_blank" rel="noreferrer" class="btn btn-primary btn-sm">' + esc(primaryClub.name + ' — ' + t('common.officialWebsite')) + ' ' + svgIcon('external', 'ui-icon-sm') + '</a>' +
+        '</div>'
+      : (article.url ? '<a href="' + esc(article.url) + '" target="_blank" rel="noreferrer" class="btn btn-primary btn-sm">' + esc(t('common.openSource')) + ' ' + svgIcon('external', 'ui-icon-sm') + '</a>' : '');
+
     openGenericModal(
       (article.image ? '<div style="position:relative;height:240px;background:#0f172a;"><img src="' + esc(article.image) + '" alt="" style="width:100%;height:100%;object-fit:cover;" /><button type="button" class="close-btn" data-close-modal style="position:absolute;top:12px;right:12px;background:rgba(0,0,0,0.65);color:#fff;">' + svgIcon('close') + '</button></div>' : '') +
       '<div class="modal-body">' +
@@ -2301,9 +2320,10 @@
         '<h2 style="margin:0 0 10px;font-size:1.35rem;line-height:1.3;">' + esc(article.headline) + '</h2>' +
         (article.byline ? '<p style="font-size:12px;color:var(--text-muted);margin:0 0 14px;">' + esc(article.byline + ' • ' + article.source) + '</p>' : '') +
         '<p style="font-size:0.95rem;line-height:1.65;color:var(--text-secondary);">' + esc(article.description) + '</p>' +
-        '<div style="display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:20px;padding-top:14px;border-top:1px solid var(--border);">' +
+        clubPillsHtml +
+        '<div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;margin-top:20px;padding-top:14px;border-top:1px solid var(--border);">' +
           '<button type="button" class="btn btn-outline btn-sm" data-close-modal>' + esc(t('common.close')) + '</button>' +
-          (article.url ? '<a href="' + esc(article.url) + '" target="_blank" rel="noreferrer" class="btn btn-primary btn-sm">' + esc(t('common.openSource')) + ' ' + svgIcon('external', 'ui-icon-sm') + '</a>' : '') +
+          actionBtnHtml +
         '</div>' +
       '</div>'
     );
@@ -3063,10 +3083,13 @@
                 '<div>' +
                   '<div class="accent" style="font-size:12px;font-weight:800;">' + esc(tm.league.name + (tm.league.country ? ' • ' + tm.league.country : '')) + '</div>' +
                   '<h1 style="margin:4px 0;font-size:clamp(1.5rem,3vw,2.2rem);">' + esc(tm.name) + '</h1>' +
-                  '<div class="muted">' + esc([tm.standingSummary, tm.record].filter(Boolean).join(' • ')) + '</div>' +
+                  '<div class="muted">' + esc([tm.standingSummary, tm.record, tm.stadium, tm.foundedYear].filter(Boolean).join(' • ')) + '</div>' +
                 '</div>' +
               '</div>' +
-              '<button type="button" class="btn btn-outline btn-sm" id="teamDetailFavBtn">' + svgIcon(fav ? 'starFilled' : 'star', 'ui-icon-sm') + ' ' + esc(fav ? t('common.removeFavorite') : t('common.saveFavorite')) + '</button>' +
+              '<div class="toolbar-meta">' +
+                (tm.website ? '<a href="' + esc(tm.website) + '" target="_blank" rel="noreferrer" class="btn btn-primary btn-sm">' + svgIcon('globe', 'ui-icon-sm') + '<span>' + esc(t('common.officialWebsite')) + '</span>' + svgIcon('external', 'ui-icon-sm') + '</a>' : '') +
+                '<button type="button" class="btn btn-outline btn-sm" id="teamDetailFavBtn">' + svgIcon(fav ? 'starFilled' : 'star', 'ui-icon-sm') + ' ' + esc(fav ? t('common.removeFavorite') : t('common.saveFavorite')) + '</button>' +
+              '</div>' +
             '</div>' +
             '<div class="grid-2" style="margin-bottom:26px;">' +
               (tm.upcoming.length ? '<div><h3 class="section-title" style="margin-bottom:12px;font-size:1.1rem;">' + esc(t('teams.upcomingFixtures')) + '</h3>' + tm.upcoming.slice(0, 3).map(function (m) { return buildMatchCardHtml(m, true); }).join('') + '</div>' : '') +
