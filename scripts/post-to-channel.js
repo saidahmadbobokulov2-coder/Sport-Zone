@@ -162,17 +162,20 @@ const NEWS_CATEGORY_ICON = {
 };
 
 async function postLatestNews(state) {
-  const { articles } = await getNews({ lang: 'uz', limit: 10 });
-  const fresh = (articles || []).filter((a) => !state.postedNewsIds.includes(a.id)).slice(0, 2);
+  const { articles } = await getNews({ lang: 'uz', limit: 15 });
+  const priorityCats = new Set(['transfers', 'champions-league', 'match-reports', 'premier-league', 'la-liga']);
+  const candidates = (articles || []).filter((a) => !state.postedNewsIds.includes(a.id) && a.image);
+  candidates.sort((a, b) => Number(priorityCats.has(b.category)) - Number(priorityCats.has(a.category)));
+  const fresh = candidates.slice(0, 2);
   let count = 0;
 
   for (const art of fresh) {
     const icon = NEWS_CATEGORY_ICON[art.category] || '⚽️';
     const cleanHeadline = escHtml(art.headline);
-    const cleanDesc = art.description ? escHtml(art.description.slice(0, 460)) : '';
+    const cleanDesc = art.description ? escHtml(art.description.slice(0, 440)) : '';
     const text = [
       `${icon} <b>${cleanHeadline}</b>`,
-      ...(cleanDesc ? ['', cleanDesc] : []),
+      ...(cleanDesc ? ['', `📝 ${cleanDesc}`] : []),
       '',
       `📲 <a href="${CHANNEL_LINK}">SPORTZONE | Futbol</a> • <a href="${SITE_URL}/#news">Sayt</a>`
     ].join('\n');
