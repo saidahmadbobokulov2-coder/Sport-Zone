@@ -574,7 +574,10 @@ async function postLatestNews(state) {
   const fresh = (urgent.length >= 2 ? urgent : candidates).slice(0, urgent.length >= 3 ? 4 : 2);
   let count = 0;
 
-  for (const art of fresh) {
+  for (const rawArt of fresh) {
+    const uzHeadline = looksEnglish(rawArt.headline) ? await translateTextUz(rawArt.headline) : rawArt.headline;
+    const uzDescRaw = looksEnglish(rawArt.description) ? await translateTextUz(rawArt.description) : rawArt.description;
+    const art = { ...rawArt, headline: uzHeadline, description: uzDescRaw };
     const icon = NEWS_CATEGORY_ICON[art.category] || '⚽️';
     const cleanHeadline = escHtml(art.headline);
     const cleanDesc = art.description ? escHtml(art.description.slice(0, 440)) : '';
@@ -720,16 +723,34 @@ const ANIMATION_CHANNELS = [
   { id: 'UClvow1RFSyeh5CRwRB_m5sA', name: 'B/R Football' }
 ];
 
+function looksEnglish(text) {
+  const s = String(text || '');
+  if (!s) return false;
+  const enHits = (s.match(/\b(the|and|for|with|after|from|that|this|have|has|was|were|into|will|but|not|about|says|admitted|deserved|issues|need|against|win|loss|before|after)\b/gi) || []).length;
+  return enHits >= 2;
+}
+
 async function translateTextUz(text) {
   const clean = decodeEntities(text || '').trim();
   if (!clean) return '';
   try {
     const url = `https://translate.googleapis.com/translate_a/single?client=gtx&sl=auto&tl=uz&dt=t&q=${encodeURIComponent(clean)}`;
     const res = await fetch(url);
-    if (!res.ok) return clean;
-    const data = await res.json();
-    if (Array.isArray(data?.[0])) {
-      return decodeEntities(data[0].map((s) => s?.[0] || '').join('')).trim() || clean;
+    if (res.ok) {
+      const data = await res.json();
+      if (Array.isArray(data?.[0])) {
+        const out = decodeEntities(data[0].map((s) => s?.[0] || '').join('')).trim();
+        if (out && out.toLowerCase() !== clean.toLowerCase()) return out;
+      }
+    }
+  } catch {}
+  try {
+    const mmUrl = `https://api.mymemory.translated.net/get?q=${encodeURIComponent(clean.slice(0, 450))}&langpair=en|uz`;
+    const mmRes = await fetch(mmUrl);
+    if (mmRes.ok) {
+      const mmData = await mmRes.json();
+      const mmOut = decodeEntities(mmData?.responseData?.translatedText || '').trim();
+      if (mmOut && mmOut.toLowerCase() !== clean.toLowerCase()) return mmOut;
     }
   } catch {}
   return clean;
