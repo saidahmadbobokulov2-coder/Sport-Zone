@@ -567,7 +567,8 @@ async function postLatestNews(state) {
     .filter((x) => x.score >= 2)
     .sort((a, b) => b.score - a.score)
     .map((x) => x.art);
-  const fresh = candidates.slice(0, 2);
+  const urgent = candidates.filter((a) => scoreUsefulNews(a) >= 7);
+  const fresh = (urgent.length >= 2 ? urgent : candidates).slice(0, urgent.length >= 3 ? 4 : 2);
   let count = 0;
 
   for (const art of fresh) {
