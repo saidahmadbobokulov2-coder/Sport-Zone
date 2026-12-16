@@ -756,6 +756,8 @@ async function translateTextUz(text) {
   return clean;
 }
 
+const NOISE_VIDEO_RE = /\b(easter eggs?|references|breakdown|explained|reaction|podcast|tier list|q&a|behind the scenes|making of|live stream|trailer|teaser)\b/i;
+
 async function fetchYoutubeRssVideos(channel) {
   try {
     const res = await fetch(`https://www.youtube.com/feeds/videos.xml?channel_id=${encodeURIComponent(channel.id)}`);
@@ -763,15 +765,18 @@ async function fetchYoutubeRssVideos(channel) {
     const xml = await res.text();
     const entries = xml.match(/<entry>[\s\S]*?<\/entry>/g) || [];
     const out = [];
-    for (const entry of entries.slice(0, 6)) {
+    for (const entry of entries.slice(0, 8)) {
       const videoId = entry.match(/<yt:videoId>([^<]+)<\/yt:videoId>/)?.[1]?.trim();
-      const title = entry.match(/<title>([\s\S]*?)<\/title>/)?.[1]?.trim();
+      const rawTitle = entry.match(/<title>([\s\S]*?)<\/title>/)?.[1]?.trim();
       const published = entry.match(/<published>([^<]+)<\/published>/)?.[1]?.trim() || '';
-      if (!videoId || !title) continue;
+      if (!videoId || !rawTitle) continue;
+      const title = decodeEntities(rawTitle);
+      if (NOISE_VIDEO_RE.test(title)) continue;
+      if (channel.name === 'B/R Football' && !/\b(the champions|champions:\s*season)\b/i.test(title)) continue;
       out.push({
         id: videoId,
         channelName: channel.name,
-        title: decodeEntities(title),
+        title,
         published,
         url: `https://www.youtube.com/watch?v=${videoId}`,
         image: `https://i.ytimg.com/vi/${videoId}/hqdefault.jpg`
