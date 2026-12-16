@@ -893,7 +893,7 @@ async function fetchYoutubeRssVideos(channel) {
       if (!videoId || !rawTitle) continue;
       const title = decodeEntities(rawTitle);
       if (NOISE_VIDEO_RE.test(title)) continue;
-      if (channel.name === 'B/R Football' && !/\b(the champions|champions:\s*season)\b/i.test(title)) continue;
+      if (channel.name === 'B/R Football' && !/\b(the champions(?!\s+league)|champions:\s*season)\b/i.test(title)) continue;
       out.push({
         id: videoId,
         channelName: channel.name,
