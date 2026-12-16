@@ -20,6 +20,7 @@
     "react-router-dom": "^7.2.0"
   },
   "devDependencies": {
+    "@resvg/resvg-js": "^2.6.2",
     "@tailwindcss/vite": "^4.0.9",
     "@vitejs/plugin-react": "^4.3.4",
     "concurrently": "^9.1.2",

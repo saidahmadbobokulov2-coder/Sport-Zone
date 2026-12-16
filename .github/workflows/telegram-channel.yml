@@ -20,6 +20,9 @@ jobs:
         with:
           node-version: '20'
 
+      - name: Install card renderer
+        run: npm install --no-save --no-audit --no-fund @resvg/resvg-js
+
       - name: Run Telegram channel poster
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}

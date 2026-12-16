@@ -8,6 +8,7 @@ const __dirname = path.dirname(__filename);
 const ROOT_DIR = path.resolve(__dirname, '..');
 const STATE_FILE = path.join(ROOT_DIR, '.channel-state.json');
 const SITE_URL = 'https://sportzone-web.netlify.app';
+const CHANNEL_LINK = 'https://t.me/+HQRPzMACrHA0YzRi';
 
 // Load local .env if present
 try {
@@ -70,6 +71,15 @@ function escHtml(str) {
     .replace(/>/g, '&gt;');
 }
 
+function escXml(str) {
+  return decodeEntities(str)
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&apos;');
+}
+
 function getTashkentInfo() {
   const now = new Date();
   const ymd = new Intl.DateTimeFormat('en-CA', {
@@ -115,6 +125,158 @@ async function tgCall(method, payload) {
   return data;
 }
 
+async function tgSendPhotoBuffer(pngBuffer, caption) {
+  if (DRY_RUN) {
+    console.log(`[DRY RUN] sendPhotoBuffer (${pngBuffer.length} bytes):`, caption.slice(0, 120));
+    return { ok: true };
+  }
+  if (!BOT_TOKEN) throw new Error('TELEGRAM_BOT_TOKEN is missing');
+  const form = new FormData();
+  form.append('chat_id', CHANNEL_ID);
+  form.append('caption', caption);
+  form.append('parse_mode', 'HTML');
+  form.append('photo', new Blob([pngBuffer], { type: 'image/png' }), 'sportzone-news.png');
+
+  const res = await fetch(`https://api.telegram.org/bot${BOT_TOKEN}/sendPhoto`, {
+    method: 'POST',
+    body: form
+  });
+  const data = await res.json();
+  if (!data.ok) {
+    throw new Error(`Telegram sendPhoto (buffer) failed: ${data.description || res.status}`);
+  }
+  return data;
+}
+
+function wrapLines(text, maxChars = 34, maxLines = 3) {
+  const words = decodeEntities(text).trim().split(/\s+/).filter(Boolean);
+  const lines = [];
+  let cur = '';
+  for (const w of words) {
+    if (!cur) {
+      cur = w;
+    } else if ((cur + ' ' + w).length <= maxChars) {
+      cur += ' ' + w;
+    } else {
+      lines.push(cur);
+      cur = w;
+      if (lines.length === maxLines - 1) break;
+    }
+  }
+  if (cur && lines.length < maxLines) {
+    const usedCount = lines.join(' ').split(/\s+/).filter(Boolean).length + cur.split(/\s+/).filter(Boolean).length;
+    if (usedCount < words.length) {
+      cur = cur.replace(/[.,;:!?-]*$/, '') + '...';
+    }
+    lines.push(cur);
+  }
+  return lines;
+}
+
+async function fetchImageAsDataUri(url) {
+  if (!url) return '';
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), 8000);
+  try {
+    const res = await fetch(url, { signal: controller.signal });
+    if (!res.ok) return '';
+    const contentType = res.headers.get('content-type') || 'image/jpeg';
+    const buf = Buffer.from(await res.arrayBuffer());
+    return `data:${contentType.split(';')[0]};base64,${buf.toString('base64')}`;
+  } catch {
+    return '';
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
+const NEWS_CATEGORY_BADGE = {
+  breaking: 'TEZKOR XABAR',
+  transfers: 'TRANSFERLAR',
+  'match-reports': "O'YIN SHARHI",
+  'champions-league': 'CHEMPIONLAR LIGASI',
+  'premier-league': 'PREMIER LIGA',
+  'la-liga': 'LA LIGA',
+  international: 'XALQARO FUTBOL'
+};
+
+async function buildBrandedNewsCard(art) {
+  let Resvg;
+  try {
+    ({ Resvg } = await import('@resvg/resvg-js'));
+  } catch {
+    return null;
+  }
+
+  const imgDataUri = await fetchImageAsDataUri(art.image);
+  if (!imgDataUri) return null;
+
+  const badgeText = NEWS_CATEGORY_BADGE[art.category] || 'FUTBOL YANGILIGI';
+  const badgeW = Math.max(180, badgeText.length * 13 + 48);
+  const badgeX = 1152 - badgeW;
+
+  const lines = wrapLines(art.headline, 34, 3);
+  const lineHeight = 58;
+  const baseBottomY = 678;
+  const startY = baseBottomY - (lines.length - 1) * lineHeight;
+  const barTop = startY - 40;
+  const barHeight = lines.length * lineHeight + 12;
+
+  const tspans = lines
+    .map((ln, idx) => `<tspan x="84" dy="${idx === 0 ? 0 : lineHeight}">${escXml(ln)}</tspan>`)
+    .join('');
+
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750">
+  <defs>
+    <linearGradient id="topFade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#070a0f" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#070a0f" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="bottomFade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#070a0f" stop-opacity="0"/>
+      <stop offset="38%" stop-color="#070a0f" stop-opacity="0.38"/>
+      <stop offset="72%" stop-color="#070a0f" stop-opacity="0.86"/>
+      <stop offset="100%" stop-color="#070a0f" stop-opacity="0.97"/>
+    </linearGradient>
+    <linearGradient id="brandZ" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="750" fill="#070a0f"/>
+  <image href="${imgDataUri}" x="0" y="0" width="1200" height="750" preserveAspectRatio="xMidYMid slice"/>
+  <rect width="1200" height="200" fill="url(#topFade)"/>
+  <rect y="220" width="1200" height="530" fill="url(#bottomFade)"/>
+
+  <!-- Top-left Brand Pill -->
+  <rect x="48" y="40" width="290" height="54" rx="14" fill="#0b1118" fill-opacity="0.85" stroke="#10b981" stroke-opacity="0.55" stroke-width="1.5"/>
+  <g transform="translate(59, 49) scale(0.75)">
+    <rect x="2" y="2" width="44" height="44" rx="12" fill="#0d171f" stroke="#34d399" stroke-opacity="0.65" stroke-width="1.8"/>
+    <path d="M24.2 13H13.4L10.6 15.8L9.5 22.8L11.8 25.6H18.6L18 30.6H9.4L8.6 35H19.6L22.4 32.2L23.6 24.4L21.3 21.6H14.4L15 17.4H23.5L24.2 13Z" fill="#ffffff"/>
+    <path d="M26.8 13H39.6L38.9 17.2L30.2 30.6H38.2L37.4 35H24.2L24.9 30.8L33.6 17.4H26L26.8 13Z" fill="url(#brandZ)"/>
+  </g>
+  <text x="108" y="75" fill="#ffffff" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="22" font-weight="800" letter-spacing="0.4">SPORT<tspan fill="#10b981">ZONE</tspan></text>
+  <text x="242" y="74" fill="#94a3b8" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="17" font-weight="700">| FUTBOL</text>
+
+  <!-- Top-right Category Pill -->
+  <rect x="${badgeX}" y="42" width="${badgeW}" height="48" rx="24" fill="#10b981"/>
+  <text x="${badgeX + badgeW / 2}" y="73" text-anchor="middle" fill="#ffffff" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="18" font-weight="800" letter-spacing="0.8">${escXml(badgeText)}</text>
+
+  <!-- Bottom Headline + Accent Bar -->
+  <rect x="52" y="${barTop}" width="8" height="${barHeight}" rx="4" fill="#10b981"/>
+  <text x="84" y="${startY}" fill="#ffffff" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="44" font-weight="800">${tspans}</text>
+
+  <!-- Bottom Footer Watermark -->
+  <text x="84" y="720" fill="#34d399" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="17" font-weight="700" letter-spacing="1">SPORTZONE.UZ • JONLI NATIJALAR VA YANGILIKLAR</text>
+</svg>`;
+
+  const resvg = new Resvg(svg, {
+    fitTo: { mode: 'width', value: 1200 }
+  });
+  return resvg.render().asPng();
+}
+
 async function postScheduleIfDue(state, tashkent) {
   if (state.lastScheduleDate === tashkent.ymd) return false;
   if (tashkent.hour < 7) return false;
@@ -150,7 +312,6 @@ async function postScheduleIfDue(state, tashkent) {
   return true;
 }
 
-const CHANNEL_LINK = 'https://t.me/+HQRPzMACrHA0YzRi';
 const NEWS_CATEGORY_ICON = {
   breaking: '⚡️',
   transfers: '🔄',
@@ -180,7 +341,18 @@ async function postLatestNews(state) {
       `📲 <a href="${CHANNEL_LINK}">SPORTZONE | Futbol</a> • <a href="${SITE_URL}/#news">Sayt</a>`
     ].join('\n');
 
-    if (art.image && text.length <= 980) {
+    let sent = false;
+    try {
+      const cardPng = await buildBrandedNewsCard(art);
+      if (cardPng) {
+        await tgSendPhotoBuffer(cardPng, text);
+        sent = true;
+      }
+    } catch {
+      sent = false;
+    }
+
+    if (!sent && art.image && text.length <= 980) {
       try {
         await tgCall('sendPhoto', {
           chat_id: CHANNEL_ID,
@@ -188,15 +360,13 @@ async function postLatestNews(state) {
           caption: text,
           parse_mode: 'HTML'
         });
+        sent = true;
       } catch {
-        await tgCall('sendMessage', {
-          chat_id: CHANNEL_ID,
-          text,
-          parse_mode: 'HTML',
-          disable_web_page_preview: true
-        });
+        sent = false;
       }
-    } else {
+    }
+
+    if (!sent) {
       await tgCall('sendMessage', {
         chat_id: CHANNEL_ID,
         text,
