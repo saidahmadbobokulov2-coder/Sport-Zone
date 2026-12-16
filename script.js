@@ -150,6 +150,18 @@
   };
 
   // --- Helpers ---
+  function decodeHtmlEntities(str) {
+    if (str === null || str === undefined) return '';
+    return String(str)
+      .replace(/&quot;/gi, '"')
+      .replace(/&apos;|&#39;|&#x27;/gi, "'")
+      .replace(/&lt;/gi, '<')
+      .replace(/&gt;/gi, '>')
+      .replace(/&nbsp;/gi, ' ')
+      .replace(/&#(\d+);/g, function (_, n) { return String.fromCharCode(Number(n)); })
+      .replace(/&amp;/gi, '&');
+  }
+
   function esc(str) {
     if (str === null || str === undefined) return '';
     return String(str)
@@ -210,7 +222,7 @@
   var localBackendUnavailable = false;
   var clientTeamsCache = {};
   var clientTransCache = {};
-  var TRANS_STORAGE_KEY = 'sportzone_news_trans_v1';
+  var TRANS_STORAGE_KEY = 'sportzone_news_trans_v2';
 
   (function loadClientTransCache() {
     try {
@@ -245,7 +257,7 @@
       return r.json();
     }).then(function (data) {
       if (!data || !Array.isArray(data[0])) throw new Error('Bad translate response');
-      return data[0].map(function (seg) { return Array.isArray(seg) ? (seg[0] || '') : ''; }).join('');
+      return decodeHtmlEntities(data[0].map(function (seg) { return Array.isArray(seg) ? (seg[0] || '') : ''; }).join(''));
     });
   }
 
@@ -258,7 +270,7 @@
     }).then(function (data) {
       var out = (data && data.responseData && data.responseData.translatedText) || '';
       if (!out || /MYMEMORY WARNING/i.test(out)) throw new Error('MyMemory unavailable');
-      return out;
+      return decodeHtmlEntities(out);
     });
   }
 
@@ -2266,8 +2278,8 @@
       '</div>' +
       '<div class="news-body">' +
         '<div>' +
-          '<h3 class="news-title">' + esc(a.headline) + '</h3>' +
-          (a.description ? '<p class="news-desc">' + esc(a.description) + '</p>' : '') +
+          '<h3 class="news-title">' + esc(decodeHtmlEntities(a.headline)) + '</h3>' +
+          (a.description ? '<p class="news-desc">' + esc(decodeHtmlEntities(a.description)) + '</p>' : '') +
         '</div>' +
         '<div class="news-foot">' +
           '<span class="inline-icon-wrap">' + svgIcon('calendar', 'ui-icon-sm') + esc(formatDateTime(a.published)) + '</span>' +
@@ -2391,9 +2403,9 @@
           '<span class="status-pill live">' + esc(t('news.categories.' + article.category)) + '</span>' +
           '<span>' + esc(formatDateTime(article.published)) + '</span>' +
         '</div>' +
-        '<h2 style="margin:0 0 10px;font-size:1.35rem;line-height:1.3;">' + esc(article.headline) + '</h2>' +
+        '<h2 style="margin:0 0 10px;font-size:1.35rem;line-height:1.3;">' + esc(decodeHtmlEntities(article.headline)) + '</h2>' +
         (article.byline ? '<p style="font-size:12px;color:var(--text-muted);margin:0 0 14px;">' + esc(article.byline + ' • ' + article.source) + '</p>' : '') +
-        '<p style="font-size:0.95rem;line-height:1.65;color:var(--text-secondary);">' + esc(article.description) + '</p>' +
+        '<p style="font-size:0.95rem;line-height:1.65;color:var(--text-secondary);">' + esc(decodeHtmlEntities(article.description)) + '</p>' +
         clubPillsHtml +
         '<div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;margin-top:20px;padding-top:14px;border-top:1px solid var(--border);">' +
           '<button type="button" class="btn btn-outline btn-sm" data-close-modal>' + esc(t('common.close')) + '</button>' +
