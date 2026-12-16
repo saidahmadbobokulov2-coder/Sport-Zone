@@ -1,7 +1,12 @@
 import fs from 'node:fs';
+import os from 'node:os';
 import path from 'node:path';
+import { execFile } from 'node:child_process';
+import { promisify } from 'node:util';
 import { fileURLToPath } from 'node:url';
 import { getMatches, getMatchDetail, getNews } from '../lib/sport-api.js';
+
+const execFileAsync = promisify(execFile);
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -40,11 +45,12 @@ function loadState() {
         lastScheduleDate: parsed.lastScheduleDate || '',
         postedNewsIds: Array.isArray(parsed.postedNewsIds) ? parsed.postedNewsIds : [],
         postedMatchResults: Array.isArray(parsed.postedMatchResults) ? parsed.postedMatchResults : [],
-        postedVideoIds: Array.isArray(parsed.postedVideoIds) ? parsed.postedVideoIds : []
+        postedVideoIds: Array.isArray(parsed.postedVideoIds) ? parsed.postedVideoIds : [],
+        postedVideoTitles: Array.isArray(parsed.postedVideoTitles) ? parsed.postedVideoTitles : []
       };
     }
   } catch {}
-  return { lastScheduleDate: '', postedNewsIds: [], postedMatchResults: [], postedVideoIds: [] };
+  return { lastScheduleDate: '', postedNewsIds: [], postedMatchResults: [], postedVideoIds: [], postedVideoTitles: [] };
 }
 
 function saveState(state) {
@@ -52,7 +58,8 @@ function saveState(state) {
     lastScheduleDate: state.lastScheduleDate,
     postedNewsIds: state.postedNewsIds.slice(-150),
     postedMatchResults: state.postedMatchResults.slice(-150),
-    postedVideoIds: state.postedVideoIds.slice(-150)
+    postedVideoIds: state.postedVideoIds.slice(-150),
+    postedVideoTitles: state.postedVideoTitles.slice(-150)
   };
   fs.writeFileSync(STATE_FILE, JSON.stringify(trimmed, null, 2) + '\n', 'utf8');
 }
@@ -152,6 +159,34 @@ async function tgSendPhotoBuffer(pngBuffer, caption) {
   return data;
 }
 
+async function tgSendVideoBuffer(mp4Buffer, caption) {
+  if (DRY_RUN) {
+    console.log(`[DRY RUN] sendVideoBuffer (${mp4Buffer.length} bytes):`, caption.slice(0, 120));
+    return { ok: true };
+  }
+  if (!BOT_TOKEN) throw new Error('TELEGRAM_BOT_TOKEN is missing');
+  const form = new FormData();
+  form.append('chat_id', CHANNEL_ID);
+  form.append('caption', caption);
+  form.append('parse_mode', 'HTML');
+  form.append('supports_streaming', 'true');
+  form.append('video', new Blob([mp4Buffer], { type: 'video/mp4' }), 'sportzone-video.mp4');
+
+  const res = await fetch(`https://api.telegram.org/bot${BOT_TOKEN}/sendVideo`, {
+    method: 'POST',
+    body: form
+  });
+  const data = await res.json();
+  if (!data.ok) {
+    throw new Error(`Telegram sendVideo (buffer) failed: ${data.description || res.status}`);
+  }
+  return data;
+}
+
+function stripUnsupportedEmojis(str) {
+  return String(str || '').replace(/[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}\u{FE0F}]/gu, '').replace(/\s{2,}/g, ' ').trim();
+}
+
 function wrapLines(text, maxChars = 34, maxLines = 3) {
   const words = decodeEntities(text).trim().split(/\s+/).filter(Boolean);
   const lines = [];
@@ -220,7 +255,7 @@ async function buildBrandedNewsCard(art) {
   const badgeW = Math.max(180, badgeText.length * 13 + 48);
   const badgeX = 1152 - badgeW;
 
-  const lines = wrapLines(art.headline, 34, 3);
+  const lines = wrapLines(stripUnsupportedEmojis(art.headline), 34, 3);
   const lineHeight = 58;
   const baseBottomY = 678;
   const startY = baseBottomY - (lines.length - 1) * lineHeight;
@@ -874,11 +909,53 @@ async function fetchYoutubeRssVideos(channel) {
   }
 }
 
+function normalizeVideoKey(title) {
+  return stripUnsupportedEmojis(title || '')
+    .toLowerCase()
+    .replace(/[^a-z0-9\u0400-\u04ff]+/gi, ' ')
+    .trim();
+}
+
+async function tryDownloadMp4(videoUrl) {
+  const outPath = path.join(os.tmpdir(), `sz-vid-${Date.now()}.mp4`);
+  try {
+    await execFileAsync(
+      'yt-dlp',
+      [
+        '--no-playlist',
+        '--max-filesize',
+        '45M',
+        '-f',
+        'mp4[filesize<45M]/best[ext=mp4][filesize<45M]/best[ext=mp4]/best',
+        '--merge-output-format',
+        'mp4',
+        '-o',
+        outPath,
+        videoUrl
+      ],
+      { timeout: 45000 }
+    );
+    if (fs.existsSync(outPath)) {
+      const stat = fs.statSync(outPath);
+      if (stat.size > 10000 && stat.size <= 48 * 1024 * 1024) {
+        return fs.readFileSync(outPath);
+      }
+    }
+  } catch {
+    // yt-dlp unavailable or blocked; fallback to inline YouTube player message
+  } finally {
+    try {
+      if (fs.existsSync(outPath)) fs.unlinkSync(outPath);
+    } catch {}
+  }
+  return null;
+}
+
 async function postAnimationVideos(state) {
   const lists = await Promise.all(ANIMATION_CHANNELS.map((ch) => fetchYoutubeRssVideos(ch)));
   const all = lists
     .flat()
-    .filter((v) => !state.postedVideoIds.includes(v.id))
+    .filter((v) => !state.postedVideoIds.includes(v.id) && !state.postedVideoTitles.includes(normalizeVideoKey(v.title)))
     .sort((a, b) => new Date(b.published).getTime() - new Date(a.published).getTime());
 
   const fresh = all.slice(0, 1);
@@ -890,36 +967,40 @@ async function postAnimationVideos(state) {
       `🎬 <b>${escHtml(uzTitle)}</b>`,
       '',
       `🎨 Manba: <b>${escHtml(vid.channelName)}</b> • Futbol animatsiya`,
-      `▶️ <a href="${vid.url}">Videoni tomosha qilish (YouTube)</a>`,
       '',
       `📲 <a href="${CHANNEL_LINK}">SPORTZONE | Futbol</a> • <a href="${SITE_URL}">Sayt</a>`
     ].join('\n');
 
     let sent = false;
-    try {
-      const png = await buildBrandedNewsCard({
-        headline: uzTitle,
-        image: vid.image,
-        category: 'animation'
-      });
-      if (png) {
-        await tgSendPhotoBuffer(png, caption);
+    const mp4Buf = DRY_RUN ? null : await tryDownloadMp4(vid.url);
+    if (mp4Buf) {
+      try {
+        await tgSendVideoBuffer(mp4Buf, caption);
         sent = true;
+      } catch {
+        sent = false;
       }
-    } catch {
-      sent = false;
     }
 
     if (!sent) {
+      const inlineCaption = [
+        `🎬 <b>${escHtml(uzTitle)}</b>`,
+        '',
+        `🎨 Manba: <b>${escHtml(vid.channelName)}</b> • Futbol animatsiya`,
+        `▶️ <a href="${vid.url}">Videoni tomosha qilish</a>`,
+        '',
+        `📲 <a href="${CHANNEL_LINK}">SPORTZONE | Futbol</a> • <a href="${SITE_URL}">Sayt</a>`
+      ].join('\n');
       await tgCall('sendMessage', {
         chat_id: CHANNEL_ID,
-        text: caption,
+        text: inlineCaption,
         parse_mode: 'HTML',
         disable_web_page_preview: false
       });
     }
 
     state.postedVideoIds.push(vid.id);
+    state.postedVideoTitles.push(normalizeVideoKey(vid.title));
     count++;
     await new Promise((r) => setTimeout(r, 800));
   }
