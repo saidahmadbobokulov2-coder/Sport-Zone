@@ -987,7 +987,7 @@ async function postAnimationVideos(state) {
         `🎬 <b>${escHtml(uzTitle)}</b>`,
         '',
         `🎨 Manba: <b>${escHtml(vid.channelName)}</b> • Futbol animatsiya`,
-        `▶️ <a href="${vid.url}">Videoni tomosha qilish</a>`,
+        `▶️ <a href="${vid.url}">Telegramda tomosha qilish</a>`,
         '',
         `📲 <a href="${CHANNEL_LINK}">SPORTZONE | Futbol</a> • <a href="${SITE_URL}">Sayt</a>`
       ].join('\n');
@@ -995,7 +995,12 @@ async function postAnimationVideos(state) {
         chat_id: CHANNEL_ID,
         text: inlineCaption,
         parse_mode: 'HTML',
-        disable_web_page_preview: false
+        link_preview_options: {
+          is_disabled: false,
+          url: vid.url,
+          prefer_large_media: true,
+          show_above_text: true
+        }
       });
     }
 
