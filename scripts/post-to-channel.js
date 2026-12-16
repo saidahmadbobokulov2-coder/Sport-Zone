@@ -37,18 +37,20 @@ function loadState() {
       return {
         lastScheduleDate: parsed.lastScheduleDate || '',
         postedNewsIds: Array.isArray(parsed.postedNewsIds) ? parsed.postedNewsIds : [],
-        postedMatchResults: Array.isArray(parsed.postedMatchResults) ? parsed.postedMatchResults : []
+        postedMatchResults: Array.isArray(parsed.postedMatchResults) ? parsed.postedMatchResults : [],
+        postedVideoIds: Array.isArray(parsed.postedVideoIds) ? parsed.postedVideoIds : []
       };
     }
   } catch {}
-  return { lastScheduleDate: '', postedNewsIds: [], postedMatchResults: [] };
+  return { lastScheduleDate: '', postedNewsIds: [], postedMatchResults: [], postedVideoIds: [] };
 }
 
 function saveState(state) {
   const trimmed = {
     lastScheduleDate: state.lastScheduleDate,
     postedNewsIds: state.postedNewsIds.slice(-150),
-    postedMatchResults: state.postedMatchResults.slice(-150)
+    postedMatchResults: state.postedMatchResults.slice(-150),
+    postedVideoIds: state.postedVideoIds.slice(-150)
   };
   fs.writeFileSync(STATE_FILE, JSON.stringify(trimmed, null, 2) + '\n', 'utf8');
 }
@@ -197,7 +199,8 @@ const NEWS_CATEGORY_BADGE = {
   'champions-league': 'CHEMPIONLAR LIGASI',
   'premier-league': 'PREMIER LIGA',
   'la-liga': 'LA LIGA',
-  international: 'XALQARO FUTBOL'
+  international: 'XALQARO FUTBOL',
+  animation: 'ANIMATSIYA'
 };
 
 async function buildBrandedNewsCard(art) {
@@ -711,6 +714,107 @@ async function postFinishedResults(state) {
   return posted;
 }
 
+const ANIMATION_CHANNELS = [
+  { id: 'UC3Ad7MMhJ1NHAkYbtgbVJ1Q', name: 'Hamid Sahari' },
+  { id: 'UC4SUUloEcrgjsxbmy_rQQXA', name: '442oons' },
+  { id: 'UClvow1RFSyeh5CRwRB_m5sA', name: 'B/R Football' }
+];
+
+async function translateTextUz(text) {
+  const clean = decodeEntities(text || '').trim();
+  if (!clean) return '';
+  try {
+    const url = `https://translate.googleapis.com/translate_a/single?client=gtx&sl=auto&tl=uz&dt=t&q=${encodeURIComponent(clean)}`;
+    const res = await fetch(url);
+    if (!res.ok) return clean;
+    const data = await res.json();
+    if (Array.isArray(data?.[0])) {
+      return decodeEntities(data[0].map((s) => s?.[0] || '').join('')).trim() || clean;
+    }
+  } catch {}
+  return clean;
+}
+
+async function fetchYoutubeRssVideos(channel) {
+  try {
+    const res = await fetch(`https://www.youtube.com/feeds/videos.xml?channel_id=${encodeURIComponent(channel.id)}`);
+    if (!res.ok) return [];
+    const xml = await res.text();
+    const entries = xml.match(/<entry>[\s\S]*?<\/entry>/g) || [];
+    const out = [];
+    for (const entry of entries.slice(0, 6)) {
+      const videoId = entry.match(/<yt:videoId>([^<]+)<\/yt:videoId>/)?.[1]?.trim();
+      const title = entry.match(/<title>([\s\S]*?)<\/title>/)?.[1]?.trim();
+      const published = entry.match(/<published>([^<]+)<\/published>/)?.[1]?.trim() || '';
+      if (!videoId || !title) continue;
+      out.push({
+        id: videoId,
+        channelName: channel.name,
+        title: decodeEntities(title),
+        published,
+        url: `https://www.youtube.com/watch?v=${videoId}`,
+        image: `https://i.ytimg.com/vi/${videoId}/hqdefault.jpg`
+      });
+    }
+    return out;
+  } catch {
+    return [];
+  }
+}
+
+async function postAnimationVideos(state) {
+  const lists = await Promise.all(ANIMATION_CHANNELS.map((ch) => fetchYoutubeRssVideos(ch)));
+  const all = lists
+    .flat()
+    .filter((v) => !state.postedVideoIds.includes(v.id))
+    .sort((a, b) => new Date(b.published).getTime() - new Date(a.published).getTime());
+
+  const fresh = all.slice(0, 1);
+  let count = 0;
+
+  for (const vid of fresh) {
+    const uzTitle = await translateTextUz(vid.title);
+    const caption = [
+      `🎬 <b>${escHtml(uzTitle)}</b>`,
+      '',
+      `🎨 Manba: <b>${escHtml(vid.channelName)}</b> • Futbol animatsiya`,
+      `▶️ <a href="${vid.url}">Videoni tomosha qilish (YouTube)</a>`,
+      '',
+      `📲 <a href="${CHANNEL_LINK}">SPORTZONE | Futbol</a> • <a href="${SITE_URL}">Sayt</a>`
+    ].join('\n');
+
+    let sent = false;
+    try {
+      const png = await buildBrandedNewsCard({
+        headline: uzTitle,
+        image: vid.image,
+        category: 'animation'
+      });
+      if (png) {
+        await tgSendPhotoBuffer(png, caption);
+        sent = true;
+      }
+    } catch {
+      sent = false;
+    }
+
+    if (!sent) {
+      await tgCall('sendMessage', {
+        chat_id: CHANNEL_ID,
+        text: caption,
+        parse_mode: 'HTML',
+        disable_web_page_preview: false
+      });
+    }
+
+    state.postedVideoIds.push(vid.id);
+    count++;
+    await new Promise((r) => setTimeout(r, 800));
+  }
+
+  return count;
+}
+
 async function main() {
   const state = loadState();
   const tashkent = getTashkentInfo();
@@ -718,6 +822,7 @@ async function main() {
   const postedSchedule = await postScheduleIfDue(state, tashkent);
   const postedNews = await postLatestNews(state);
   const postedResults = await postFinishedResults(state);
+  const postedVideos = await postAnimationVideos(state);
 
   if (!DRY_RUN) {
     saveState(state);
@@ -727,7 +832,8 @@ async function main() {
     date: tashkent.ymd,
     postedSchedule,
     postedNews,
-    postedResults
+    postedResults,
+    postedVideos
   });
 }
 
