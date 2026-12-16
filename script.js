@@ -765,6 +765,7 @@
               description: a.description || '',
               image: (a.images && a.images[0] && a.images[0].url) || '',
               category: classifyCat(a, slug),
+              clubs: extractClientArticleClubs(a),
               published: a.published || new Date().toISOString(),
               byline: a.byline || '',
               source: 'ESPN',
@@ -2290,8 +2291,81 @@
     document.getElementById('genericModal').classList.add('hidden');
   }
 
+  var CLIENT_CLUB_WEBSITES = [
+    ['Real Madrid', 'https://www.realmadrid.com', ['real madrid', 'real madrid', 'madridning']],
+    ['Barcelona', 'https://www.fcbarcelona.com', ['barcelona', 'barselona', 'barca']],
+    ['Manchester City', 'https://www.mancity.com', ['manchester city', 'man city', 'man siti', 'siti']],
+    ['Manchester United', 'https://www.manutd.com', ['manchester united', 'man united', 'manchester yunayted', 'myu']],
+    ['Arsenal', 'https://www.arsenal.com', ['arsenal']],
+    ['Liverpool', 'https://www.liverpoolfc.com', ['liverpool', 'liverpul']],
+    ['Chelsea', 'https://www.chelseafc.com', ['chelsea', 'chelsi']],
+    ['Tottenham Hotspur', 'https://www.tottenhamhotspur.com', ['tottenham', 'totenhem']],
+    ['Newcastle United', 'https://www.newcastleunited.com', ['newcastle', 'nyukasl']],
+    ['Aston Villa', 'https://www.avfc.co.uk', ['aston villa']],
+    ['Atletico Madrid', 'https://www.atleticodemadrid.com', ['atletico', 'atletiko']],
+    ['Bayern Munich', 'https://fcbayern.com', ['bayern', 'bavariya']],
+    ['Borussia Dortmund', 'https://www.bvb.de', ['dortmund', 'borussia']],
+    ['Bayer Leverkusen', 'https://www.bayer04.de', ['leverkusen', 'leverkuzen']],
+    ['Inter Milan', 'https://www.inter.it', ['inter milan', 'internazionale']],
+    ['AC Milan', 'https://www.acmilan.com', ['ac milan', 'milan']],
+    ['Juventus', 'https://www.juventus.com', ['juventus', 'yuventus']],
+    ['AS Roma', 'https://www.asroma.com', ['as roma', 'roma']],
+    ['Lazio', 'https://www.sslazio.it', ['lazio', 'latsio']],
+    ['Napoli', 'https://sscnapoli.it', ['napoli']],
+    ['Paris Saint-Germain', 'https://www.psg.fr', ['paris saint-germain', 'psg', 'psj']],
+    ['Celta Vigo', 'https://rccelta.es', ['celta vigo', 'selta vigo']],
+    ['Espanyol', 'https://www.rcdespanyol.com', ['espanyol']],
+    ['Villarreal', 'https://villarrealcf.es', ['villarreal']],
+    ['Benfica', 'https://www.slbenfica.pt', ['benfica', 'benfika']],
+    ['Al Nassr', 'https://alnassr.sa', ['al nassr', 'al-nasr']],
+    ['Inter Miami', 'https://www.intermiamicf.com', ['inter miami']]
+  ];
+
+  function getClientClubWebsiteByName(name) {
+    var low = String(name || '').toLowerCase();
+    for (var i = 0; i < CLIENT_CLUB_WEBSITES.length; i++) {
+      var entry = CLIENT_CLUB_WEBSITES[i];
+      if (low.indexOf(entry[0].toLowerCase()) !== -1) return entry[1];
+      for (var j = 0; j < entry[2].length; j++) {
+        if (low.indexOf(entry[2][j]) !== -1) return entry[1];
+      }
+    }
+    return '';
+  }
+
+  function extractClientArticleClubs(art) {
+    var cats = Array.isArray(art && art.categories) ? art.categories : [];
+    var seen = {};
+    var out = [];
+    cats.forEach(function (c) {
+      if (!c || c.type !== 'team' || !c.description) return;
+      var name = String(c.description).trim();
+      var k = name.toLowerCase();
+      if (!name || seen[k]) return;
+      seen[k] = true;
+      var site = getClientClubWebsiteByName(name);
+      if (site) out.push({ id: String(c.teamId || ''), name: name, website: site });
+    });
+    if (!out.length) {
+      var txt = ((art && art.headline) || '') + ' ' + ((art && art.description) || '');
+      var low = txt.toLowerCase();
+      for (var i = 0; i < CLIENT_CLUB_WEBSITES.length; i++) {
+        var entry = CLIENT_CLUB_WEBSITES[i];
+        var matched = entry[2].some(function (kw) { return low.indexOf(kw) !== -1; });
+        if (matched) {
+          out.push({ id: '', name: entry[0], website: entry[1] });
+          if (out.length >= 3) break;
+        }
+      }
+    }
+    return out.slice(0, 3);
+  }
+
   function openArticleModal(article) {
     var clubLinks = Array.isArray(article.clubs) ? article.clubs.filter(function (c) { return c && c.website; }) : [];
+    if (!clubLinks.length) {
+      clubLinks = extractClientArticleClubs(article);
+    }
     var primaryClub = clubLinks[0] || null;
     var clubPillsHtml = clubLinks.length
       ? '<div class="chip-list" style="margin-top:14px;">' +
