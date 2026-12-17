@@ -547,7 +547,7 @@ async function postScheduleIfDue(state, tashkent) {
     '',
     ...lines,
     '',
-    `📲 <a href="${CHANNEL_LINK}">SPORTZONE | Futbol</a> • <a href="${SITE_URL}">Sayt</a>`
+    `🌐 <a href="${SITE_URL}">SPORTZONE | Futbol</a> • <a href="${CHANNEL_LINK}">Kanal</a>`
   ].join('\n');
 
   let sent = false;
@@ -706,7 +706,7 @@ async function postLatestNews(state) {
       `${icon} <b>${cleanHeadline}</b>`,
       ...(cleanDesc ? ['', `📝 ${cleanDesc}`] : []),
       '',
-      `📲 <a href="${CHANNEL_LINK}">SPORTZONE | Futbol</a> • <a href="${SITE_URL}/#news">Sayt</a>`
+      `🌐 <a href="${SITE_URL}/#news">SPORTZONE | Futbol</a> • <a href="${CHANNEL_LINK}">Kanal</a>`
     ].join('\n');
 
     let sent = false;
@@ -808,7 +808,7 @@ async function postFinishedResults(state) {
       `🏟 "${escHtml(m.homeTeam.shortName)}" ${hs}:${as} "${escHtml(m.awayTeam.shortName)}"`,
       ...(allScorers.length ? ['', scorersBlock] : []),
       '',
-      `📲 <a href="${CHANNEL_LINK}">SPORTZONE | Futbol</a> • <a href="${SITE_URL}/#standings">Sayt</a>`
+      `🌐 <a href="${SITE_URL}/#standings">SPORTZONE | Futbol</a> • <a href="${CHANNEL_LINK}">Kanal</a>`
     ].join('\n');
 
     let sent = false;
@@ -968,7 +968,7 @@ async function postAnimationVideos(state) {
       '',
       `🎨 Manba: <b>${escHtml(vid.channelName)}</b> • Futbol animatsiya`,
       '',
-      `📲 <a href="${CHANNEL_LINK}">SPORTZONE | Futbol</a> • <a href="${SITE_URL}">Sayt</a>`
+      `🌐 <a href="${SITE_URL}">SPORTZONE | Futbol</a> • <a href="${CHANNEL_LINK}">Kanal</a>`
     ].join('\n');
 
     let sent = false;
@@ -989,7 +989,7 @@ async function postAnimationVideos(state) {
         `🎨 Manba: <b>${escHtml(vid.channelName)}</b> • Futbol animatsiya`,
         `▶️ <a href="${vid.url}">Telegramda tomosha qilish</a>`,
         '',
-        `📲 <a href="${CHANNEL_LINK}">SPORTZONE | Futbol</a> • <a href="${SITE_URL}">Sayt</a>`
+        `🌐 <a href="${SITE_URL}">SPORTZONE | Futbol</a> • <a href="${CHANNEL_LINK}">Kanal</a>`
       ].join('\n');
       await tgCall('sendMessage', {
         chat_id: CHANNEL_ID,
