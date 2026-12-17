@@ -44,6 +44,7 @@ function loadState() {
       return {
         lastScheduleDate: parsed.lastScheduleDate || '',
         lastHourlySyncKey: parsed.lastHourlySyncKey || '',
+        lastNewsBucketKey: parsed.lastNewsBucketKey || '',
         postedNewsIds: Array.isArray(parsed.postedNewsIds) ? parsed.postedNewsIds : [],
         postedMatchResults: Array.isArray(parsed.postedMatchResults) ? parsed.postedMatchResults : [],
         postedVideoIds: Array.isArray(parsed.postedVideoIds) ? parsed.postedVideoIds : [],
@@ -55,6 +56,7 @@ function loadState() {
   return {
     lastScheduleDate: '',
     lastHourlySyncKey: '',
+    lastNewsBucketKey: '',
     postedNewsIds: [],
     postedMatchResults: [],
     postedVideoIds: [],
@@ -70,6 +72,7 @@ function saveState(state) {
   const trimmed = {
     lastScheduleDate: state.lastScheduleDate,
     lastHourlySyncKey: state.lastHourlySyncKey,
+    lastNewsBucketKey: state.lastNewsBucketKey,
     postedNewsIds: state.postedNewsIds.slice(-150),
     postedMatchResults: state.postedMatchResults.slice(-150),
     postedVideoIds: state.postedVideoIds.slice(-150),
@@ -121,7 +124,13 @@ function getTashkentInfo() {
       hour12: false
     }).format(now)
   );
-  return { ymd, hour };
+  const minute = Number(
+    new Intl.DateTimeFormat('en-GB', {
+      timeZone: 'Asia/Tashkent',
+      minute: '2-digit'
+    }).format(now)
+  );
+  return { ymd, hour, minute };
 }
 
 function formatTashkentTime(iso) {
@@ -782,15 +791,15 @@ async function rewriteVideoTitleWithAI(title, channelName) {
 }
 
 async function postLatestNews(state) {
-  const { articles } = await getNews({ lang: 'uz', limit: 20 });
+  const { articles } = await getNews({ lang: 'uz', limit: 30 });
   const candidates = (articles || [])
     .filter((a) => !state.postedNewsIds.includes(a.id) && a.image)
     .map((a) => ({ art: a, score: scoreUsefulNews(a) }))
-    .filter((x) => x.score >= 2)
+    .filter((x) => x.score >= 1)
     .sort((a, b) => b.score - a.score)
     .map((x) => x.art);
   const urgent = candidates.filter((a) => scoreUsefulNews(a) >= 7);
-  const fresh = (urgent.length >= 2 ? urgent : candidates).slice(0, urgent.length >= 3 ? 4 : 2);
+  const fresh = (urgent.length >= 2 ? urgent : candidates).slice(0, urgent.length >= 3 ? 4 : 3);
   let count = 0;
 
   for (const rawArt of fresh) {
@@ -1347,16 +1356,21 @@ async function main() {
   const state = loadState();
   const tashkent = getTashkentInfo();
   const hourlyKey = `${tashkent.ymd}-${tashkent.hour}`;
+  const newsBucketKey = `${tashkent.ymd}-${tashkent.hour}-${Math.floor(tashkent.minute / 15)}`;
   const runHourly = state.lastHourlySyncKey !== hourlyKey;
+  const runNews = state.lastNewsBucketKey !== newsBucketKey;
 
   const postedSchedule = await postScheduleIfDue(state, tashkent);
   const liveStats = await postLiveUpdates(state);
   const postedResults = await postFinishedResults(state);
-  const postedNews = runHourly ? await postLatestNews(state) : 0;
+  const postedNews = runNews ? await postLatestNews(state) : 0;
   const postedVideos = runHourly ? await postAnimationVideos(state) : 0;
 
   if (runHourly) {
     state.lastHourlySyncKey = hourlyKey;
+  }
+  if (runNews && postedNews > 0) {
+    state.lastNewsBucketKey = newsBucketKey;
   }
 
   if (!DRY_RUN) {
