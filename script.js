@@ -22,6 +22,17 @@
     { slug: 'usa.1', name: 'MLS', shortName: 'MLS', country: 'USA', logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/19.png' }
   ];
 
+  var CUP_COMPETITIONS = [
+    { slug: 'uefa.europa.conf', name: 'UEFA Conference League', shortName: 'UECL', country: 'Europe', logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png' },
+    { slug: 'esp.copa_del_rey', name: 'Copa del Rey', shortName: 'CDR', country: 'Spain', logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/80.png' },
+    { slug: 'eng.league_cup', name: 'Carabao Cup', shortName: 'EFL', country: 'England', logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/41.png' },
+    { slug: 'eng.fa', name: 'FA Cup', shortName: 'FAC', country: 'England', logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/40.png' },
+    { slug: 'ita.coppa_italia', name: 'Coppa Italia', shortName: 'COP', country: 'Italy', logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/2192.png' },
+    { slug: 'ger.dfb_pokal', name: 'DFB Pokal', shortName: 'DFB', country: 'Germany', logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/2061.png' },
+    { slug: 'fra.coupe_de_france', name: 'Coupe de France', shortName: 'CDF', country: 'France', logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/182.png' }
+  ];
+  var ALL_MATCH_COMPETITIONS = DEFAULT_LEAGUES.concat(CUP_COMPETITIONS);
+
   var STORAGE = {
     lang: 'sportzone_lang',
     theme: 'sportzone_theme',
@@ -413,7 +424,7 @@
     }
 
     function leagueMeta(slug, fallbackName) {
-      return DEFAULT_LEAGUES.find(function (l) { return l.slug === slug; }) || {
+      return ALL_MATCH_COMPETITIONS.find(function (l) { return l.slug === slug; }) || {
         slug: slug, name: fallbackName || slug, shortName: slug.toUpperCase(), country: '', logo: ''
       };
     }
@@ -501,7 +512,7 @@
     if (path === '/matches') {
       var p = params || {};
       var dates = buildDatesParam(p);
-      var slugs = (!p.league || p.league === 'all') ? DEFAULT_LEAGUES.map(function (l) { return l.slug; }) : [p.league];
+      var slugs = (!p.league || p.league === 'all') ? ALL_MATCH_COMPETITIONS.map(function (l) { return l.slug; }) : [p.league];
 
       function runMatchQueries(dateQueries) {
         var tasks = [];
@@ -568,8 +579,8 @@
       var matchId = decodeURIComponent(matchDetailMatch[1]);
       var hint = (params && params.league) || '';
       var trySlugs = hint
-        ? [hint].concat(DEFAULT_LEAGUES.map(function (l) { return l.slug; }).filter(function (s) { return s !== hint; }))
-        : DEFAULT_LEAGUES.map(function (l) { return l.slug; });
+        ? [hint].concat(ALL_MATCH_COMPETITIONS.map(function (l) { return l.slug; }).filter(function (s) { return s !== hint; }))
+        : ALL_MATCH_COMPETITIONS.map(function (l) { return l.slug; });
 
       var idx = 0;
       function tryNextMatch() {

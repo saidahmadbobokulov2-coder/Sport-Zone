@@ -324,6 +324,13 @@ const LEAGUE_UZ_NAME = {
   'fra.1': 'Liga 1',
   'uefa.champions': 'Chempionlar Ligasi',
   'uefa.europa': 'Yevropa Ligasi',
+  'uefa.europa.conf': 'Konferensiyalar Ligasi',
+  'esp.copa_del_rey': 'Ispaniya Kubogi',
+  'eng.league_cup': 'Angliya Liga Kubogi',
+  'eng.fa': 'Angliya Kubogi',
+  'ita.coppa_italia': 'Italiya Kubogi',
+  'ger.dfb_pokal': 'Germaniya Kubogi',
+  'fra.coupe_de_france': 'Fransiya Kubogi',
   'por.1': 'Primeira Liga',
   'ksa.1': 'Saudiya Pro Ligasi',
   'usa.1': 'MLS'
@@ -544,7 +551,7 @@ async function buildMatchResultCard(match, homeGoals, awayGoals) {
 }
 
 async function postScheduleIfDue(state, tashkent) {
-  const scheduleKey = `${tashkent.ymd}-v3`;
+  const scheduleKey = `${tashkent.ymd}-v4`;
   if (state.lastScheduleDate === scheduleKey) return false;
   if (tashkent.hour < 4) return false;
 
@@ -795,7 +802,22 @@ async function postLatestNews(state) {
   return count;
 }
 
-const TOP_RESULT_LEAGUES = new Set(['eng.1', 'esp.1', 'ita.1', 'ger.1', 'fra.1', 'uefa.champions', 'uefa.europa']);
+const TOP_RESULT_LEAGUES = new Set([
+  'eng.1',
+  'esp.1',
+  'ita.1',
+  'ger.1',
+  'fra.1',
+  'uefa.champions',
+  'uefa.europa',
+  'uefa.europa.conf',
+  'esp.copa_del_rey',
+  'eng.league_cup',
+  'eng.fa',
+  'ita.coppa_italia',
+  'ger.dfb_pokal',
+  'fra.coupe_de_france'
+]);
 
 function buildResultHeadline(m) {
   const hs = Number(m.homeTeam.score ?? 0);
