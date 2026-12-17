@@ -1,6 +1,6 @@
 {
   "lastScheduleDate": "2026-12-17-v5",
-  "lastHourlySyncKey": "2026-12-18-0",
+  "lastHourlySyncKey": "2026-12-18-1",
   "lastNewsBucketKey": "2026-12-17-23-3",
   "postedNewsIds": [
     "8195657ba4fa1",
@@ -78,7 +78,16 @@
     "401915614",
     "401915615",
     "401915625",
-    "401915730"
+    "401915730",
+    "401915729",
+    "401915624",
+    "401915621",
+    "401915618",
+    "401915620",
+    "401915617",
+    "401915616",
+    "401915622",
+    "401915613"
   ],
   "postedSquads": [],
   "postedGoalVideos": [],
@@ -121,14 +130,45 @@
     "one piece of good news and one piece of bad news"
   ],
   "liveMatchSnapshots": {
-    "401938068": {
-      "hs": 1,
+    "401915619": {
+      "hs": 0,
       "as": 0,
+      "halftimePosted": false,
+      "postedGoalKeys": [],
+      "updatedAt": 1797538093345
+    },
+    "401915731": {
+      "hs": 0,
+      "as": 0,
+      "halftimePosted": false,
+      "postedGoalKeys": [],
+      "updatedAt": 1797538093345
+    },
+    "401932186": {
+      "hs": 0,
+      "as": 0,
+      "halftimePosted": false,
+      "postedGoalKeys": [],
+      "updatedAt": 1797538093345
+    },
+    "401938068": {
+      "hs": 2,
+      "as": 2,
       "halftimePosted": true,
       "postedGoalKeys": [
-        "3842:10':García Pascual"
+        "3842:10':García Pascual",
+        "3842:91':Antonio Cordero",
+        "3788:97':César Gelabert",
+        "3788:84':Aimar Duñabeitia"
       ],
-      "updatedAt": 1797536228019
+      "updatedAt": 1797538097484
+    },
+    "401938070": {
+      "hs": 0,
+      "as": 0,
+      "halftimePosted": false,
+      "postedGoalKeys": [],
+      "updatedAt": 1797538091462
     },
     "401938073": {
       "hs": 1,
@@ -138,7 +178,16 @@
         "20179:10':Julian Rijkhoff",
         "245:51':Christian Gomis"
       ],
-      "updatedAt": 1797536234223
+      "updatedAt": 1797538097484
+    },
+    "401938083": {
+      "hs": 0,
+      "as": 1,
+      "halftimePosted": false,
+      "postedGoalKeys": [
+        "86:5':Denzel Dumfries"
+      ],
+      "updatedAt": 1797538093345
     }
   }
 }
