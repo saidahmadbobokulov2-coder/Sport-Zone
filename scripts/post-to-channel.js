@@ -546,7 +546,7 @@ async function buildMatchResultCard(match, homeGoals, awayGoals) {
 async function postScheduleIfDue(state, tashkent) {
   const scheduleKey = `${tashkent.ymd}-v3`;
   if (state.lastScheduleDate === scheduleKey) return false;
-  if (tashkent.hour < 7) return false;
+  if (tashkent.hour < 4) return false;
 
   const [todayRes, upcomingRes] = await Promise.all([
     getMatches({ league: 'all', range: 'today', tz: 'Asia/Tashkent' }),
@@ -592,7 +592,7 @@ async function postScheduleIfDue(state, tashkent) {
     ...sections,
     '',
     `<i>Toshkent vaqti (UZT +5)</i>`,
-    `🌐 <a href="${SITE_URL}">SPORTZONE | Futbol</a> • <a href="${CHANNEL_LINK}">Kanal</a>`
+    `📲 <a href="${SITE_URL}">SPORTZONE | Futbol</a> • <a href="${SITE_URL}">Sayt</a>`
   ].join('\n');
 
   let sent = false;
@@ -751,7 +751,7 @@ async function postLatestNews(state) {
       `${icon} <b>${cleanHeadline}</b>`,
       ...(cleanDesc ? ['', `📝 ${cleanDesc}`] : []),
       '',
-      `🌐 <a href="${SITE_URL}/#news">SPORTZONE | Futbol</a> • <a href="${CHANNEL_LINK}">Kanal</a>`
+      `📲 <a href="${SITE_URL}/#news">SPORTZONE | Futbol</a> • <a href="${SITE_URL}/#news">Sayt</a>`
     ].join('\n');
 
     let sent = false;
@@ -853,7 +853,7 @@ async function postFinishedResults(state) {
       `🏟 "${escHtml(m.homeTeam.shortName)}" ${hs}:${as} "${escHtml(m.awayTeam.shortName)}"`,
       ...(allScorers.length ? ['', scorersBlock] : []),
       '',
-      `🌐 <a href="${SITE_URL}/#standings">SPORTZONE | Futbol</a> • <a href="${CHANNEL_LINK}">Kanal</a>`
+      `📲 <a href="${SITE_URL}/#standings">SPORTZONE | Futbol</a> • <a href="${SITE_URL}/#standings">Sayt</a>`
     ].join('\n');
 
     let sent = false;
@@ -922,7 +922,7 @@ async function translateTextUz(text) {
   return clean;
 }
 
-const NOISE_VIDEO_RE = /\b(easter eggs?|references|breakdown|explained|reaction|podcast|tier list|q&a|behind the scenes|making of|live stream|trailer|teaser)\b/i;
+const NOISE_VIDEO_RE = /\b(easter eggs?|references|breakdown|explained|reaction|podcast|tier list|q&a|behind the scenes|making of|live stream|trailer|teaser|christmas|12 days|holiday)\b/i;
 
 async function fetchYoutubeRssVideos(channel) {
   try {
@@ -1012,40 +1012,32 @@ async function postAnimationVideos(state) {
       `🎬 <b>${escHtml(uzTitle)}</b>`,
       '',
       `🎨 Manba: <b>${escHtml(vid.channelName)}</b> • Futbol animatsiya`,
+      `▶️ <a href="${vid.url}">Videoni tomosha qilish (YouTube)</a>`,
       '',
-      `🌐 <a href="${SITE_URL}">SPORTZONE | Futbol</a> • <a href="${CHANNEL_LINK}">Kanal</a>`
+      `📲 <a href="${SITE_URL}">SPORTZONE | Futbol</a> • <a href="${SITE_URL}">Sayt</a>`
     ].join('\n');
 
     let sent = false;
-    const mp4Buf = DRY_RUN ? null : await tryDownloadMp4(vid.url);
-    if (mp4Buf) {
-      try {
-        await tgSendVideoBuffer(mp4Buf, caption);
+    try {
+      const png = await buildBrandedNewsCard({
+        headline: uzTitle,
+        image: vid.image,
+        category: 'animation'
+      });
+      if (png) {
+        await tgSendPhotoBuffer(png, caption);
         sent = true;
-      } catch {
-        sent = false;
       }
+    } catch {
+      sent = false;
     }
 
     if (!sent) {
-      const inlineCaption = [
-        `🎬 <b>${escHtml(uzTitle)}</b>`,
-        '',
-        `🎨 Manba: <b>${escHtml(vid.channelName)}</b> • Futbol animatsiya`,
-        `▶️ <a href="${vid.url}">Telegramda tomosha qilish</a>`,
-        '',
-        `🌐 <a href="${SITE_URL}">SPORTZONE | Futbol</a> • <a href="${CHANNEL_LINK}">Kanal</a>`
-      ].join('\n');
       await tgCall('sendMessage', {
         chat_id: CHANNEL_ID,
-        text: inlineCaption,
+        text: caption,
         parse_mode: 'HTML',
-        link_preview_options: {
-          is_disabled: false,
-          url: vid.url,
-          prefer_large_media: true,
-          show_above_text: true
-        }
+        disable_web_page_preview: false
       });
     }
 
@@ -1065,6 +1057,7 @@ async function main() {
   const postedSchedule = await postScheduleIfDue(state, tashkent);
   const postedNews = await postLatestNews(state);
   const postedResults = await postFinishedResults(state);
+  const postedVideos = await postAnimationVideos(state);
 
   if (!DRY_RUN) {
     saveState(state);
@@ -1074,7 +1067,8 @@ async function main() {
     date: tashkent.ymd,
     postedSchedule,
     postedNews,
-    postedResults
+    postedResults,
+    postedVideos
   });
 }
 
