@@ -62,7 +62,8 @@
     "401900848",
     "401900850",
     "401938068",
-    "401938073"
+    "401938073",
+    "401932186"
   ],
   "postedLineups": [
     "401900848",
@@ -137,48 +138,44 @@
       "as": 0,
       "halftimePosted": false,
       "postedGoalKeys": [],
-      "updatedAt": 1797542225983
+      "updatedAt": 1797544288491
     },
     "401915731": {
       "hs": 1,
-      "as": 0,
+      "as": 2,
       "halftimePosted": false,
       "postedGoalKeys": [
-        "139:21':Aaron Bouwman"
+        "139:21':Aaron Bouwman",
+        "2922:83':Alberto Risco",
+        "2922:87':Zaid Romero"
       ],
-      "updatedAt": 1797542225983
-    },
-    "401932186": {
-      "hs": 0,
-      "as": 3,
-      "halftimePosted": false,
-      "postedGoalKeys": [
-        "368:26':James Tarkowski",
-        "368:49':Thierno Barry",
-        "368:55':Thierno Barry"
-      ],
-      "updatedAt": 1797542225983
+      "updatedAt": 1797544288491
     },
     "401938070": {
       "hs": 0,
-      "as": 4,
+      "as": 6,
       "halftimePosted": false,
       "postedGoalKeys": [
         "93:28':Robert Navarro",
         "93:33':Nico Williams",
         "93:8':Beñat Gerenabarrena",
-        "93:50':Jesús Areso"
+        "93:50':Jesús Areso",
+        "93:57':Robert Navarro",
+        "93:86':Maroan Sannadi"
       ],
-      "updatedAt": 1797542222754
+      "updatedAt": 1797544277586
     },
     "401938083": {
-      "hs": 0,
-      "as": 1,
+      "hs": 1,
+      "as": 3,
       "halftimePosted": false,
       "postedGoalKeys": [
-        "86:5':Denzel Dumfries"
+        "86:5':Denzel Dumfries",
+        "86:74':Vinícius Júnior",
+        "22439:90'+1':Andriy Lunin",
+        "86:63':Carlos Espí"
       ],
-      "updatedAt": 1797542222754
+      "updatedAt": 1797544285310
     }
   }
 }
