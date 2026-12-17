@@ -1,6 +1,6 @@
 {
   "lastScheduleDate": "2026-12-17-v5",
-  "lastHourlySyncKey": "2026-12-17-23",
+  "lastHourlySyncKey": "2026-12-18-0",
   "lastNewsBucketKey": "2026-12-17-23-3",
   "postedNewsIds": [
     "8195657ba4fa1",
@@ -66,7 +66,19 @@
     "401900848",
     "401900850",
     "401938068",
-    "401938073"
+    "401938073",
+    "401938070",
+    "401938083",
+    "401932186",
+    "401915731",
+    "401915619",
+    "401915627",
+    "401915626",
+    "401915623",
+    "401915614",
+    "401915615",
+    "401915625",
+    "401915730"
   ],
   "postedSquads": [],
   "postedGoalVideos": [],
@@ -116,16 +128,17 @@
       "postedGoalKeys": [
         "3842:10':García Pascual"
       ],
-      "updatedAt": 1797533991876
+      "updatedAt": 1797536228019
     },
     "401938073": {
       "hs": 1,
-      "as": 0,
+      "as": 1,
       "halftimePosted": true,
       "postedGoalKeys": [
-        "20179:10':Julian Rijkhoff"
+        "20179:10':Julian Rijkhoff",
+        "245:51':Christian Gomis"
       ],
-      "updatedAt": 1797533993287
+      "updatedAt": 1797536234223
     }
   }
 }
