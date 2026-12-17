@@ -1,6 +1,6 @@
 {
   "lastScheduleDate": "2026-12-17-v5",
-  "lastHourlySyncKey": "2026-12-17-22",
+  "lastHourlySyncKey": "2026-12-17-23",
   "lastNewsBucketKey": "2026-12-17-22-1",
   "postedNewsIds": [
     "8195657ba4fa1",
@@ -58,7 +58,8 @@
     "401938084",
     "401938067",
     "401938069",
-    "401900848"
+    "401900848",
+    "401900850"
   ],
   "postedLineups": [
     "401900848",
@@ -107,12 +108,23 @@
     "one piece of good news and one piece of bad news"
   ],
   "liveMatchSnapshots": {
-    "401900850": {
-      "hs": 0,
+    "401938068": {
+      "hs": 1,
       "as": 0,
       "halftimePosted": false,
-      "postedGoalKeys": [],
-      "updatedAt": 1797529713284
+      "postedGoalKeys": [
+        "3842:10':García Pascual"
+      ],
+      "updatedAt": 1797531450580
+    },
+    "401938073": {
+      "hs": 1,
+      "as": 0,
+      "halftimePosted": false,
+      "postedGoalKeys": [
+        "20179:10':Julian Rijkhoff"
+      ],
+      "updatedAt": 1797531452810
     }
   }
 }
