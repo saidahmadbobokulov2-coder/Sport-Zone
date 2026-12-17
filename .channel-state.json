@@ -60,7 +60,8 @@
     "401938067",
     "401938069",
     "401900848",
-    "401900850"
+    "401900850",
+    "401938068"
   ],
   "postedLineups": [
     "401900848",
@@ -135,40 +136,36 @@
       "as": 0,
       "halftimePosted": false,
       "postedGoalKeys": [],
-      "updatedAt": 1797538093345
+      "updatedAt": 1797540142922
     },
     "401915731": {
-      "hs": 0,
+      "hs": 1,
       "as": 0,
       "halftimePosted": false,
-      "postedGoalKeys": [],
-      "updatedAt": 1797538093345
+      "postedGoalKeys": [
+        "139:21':Aaron Bouwman"
+      ],
+      "updatedAt": 1797540142922
     },
     "401932186": {
       "hs": 0,
-      "as": 0,
+      "as": 1,
       "halftimePosted": false,
-      "postedGoalKeys": [],
-      "updatedAt": 1797538093345
-    },
-    "401938068": {
-      "hs": 2,
-      "as": 2,
-      "halftimePosted": true,
       "postedGoalKeys": [
-        "3842:10':García Pascual",
-        "3842:91':Antonio Cordero",
-        "3788:97':César Gelabert",
-        "3788:84':Aimar Duñabeitia"
+        "368:26':James Tarkowski"
       ],
-      "updatedAt": 1797538097484
+      "updatedAt": 1797540141412
     },
     "401938070": {
       "hs": 0,
-      "as": 0,
+      "as": 3,
       "halftimePosted": false,
-      "postedGoalKeys": [],
-      "updatedAt": 1797538091462
+      "postedGoalKeys": [
+        "93:28':Robert Navarro",
+        "93:33':Nico Williams",
+        "93:8':Beñat Gerenabarrena"
+      ],
+      "updatedAt": 1797540139953
     },
     "401938073": {
       "hs": 1,
@@ -178,7 +175,7 @@
         "20179:10':Julian Rijkhoff",
         "245:51':Christian Gomis"
       ],
-      "updatedAt": 1797538097484
+      "updatedAt": 1797540142922
     },
     "401938083": {
       "hs": 0,
@@ -187,7 +184,7 @@
       "postedGoalKeys": [
         "86:5':Denzel Dumfries"
       ],
-      "updatedAt": 1797538093345
+      "updatedAt": 1797540139953
     }
   }
 }
