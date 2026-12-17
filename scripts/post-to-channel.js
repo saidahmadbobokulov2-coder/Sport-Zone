@@ -43,23 +43,38 @@ function loadState() {
       const parsed = JSON.parse(fs.readFileSync(STATE_FILE, 'utf8'));
       return {
         lastScheduleDate: parsed.lastScheduleDate || '',
+        lastHourlySyncKey: parsed.lastHourlySyncKey || '',
         postedNewsIds: Array.isArray(parsed.postedNewsIds) ? parsed.postedNewsIds : [],
         postedMatchResults: Array.isArray(parsed.postedMatchResults) ? parsed.postedMatchResults : [],
         postedVideoIds: Array.isArray(parsed.postedVideoIds) ? parsed.postedVideoIds : [],
-        postedVideoTitles: Array.isArray(parsed.postedVideoTitles) ? parsed.postedVideoTitles : []
+        postedVideoTitles: Array.isArray(parsed.postedVideoTitles) ? parsed.postedVideoTitles : [],
+        liveMatchSnapshots: parsed.liveMatchSnapshots && typeof parsed.liveMatchSnapshots === 'object' ? parsed.liveMatchSnapshots : {}
       };
     }
   } catch {}
-  return { lastScheduleDate: '', postedNewsIds: [], postedMatchResults: [], postedVideoIds: [], postedVideoTitles: [] };
+  return {
+    lastScheduleDate: '',
+    lastHourlySyncKey: '',
+    postedNewsIds: [],
+    postedMatchResults: [],
+    postedVideoIds: [],
+    postedVideoTitles: [],
+    liveMatchSnapshots: {}
+  };
 }
 
 function saveState(state) {
+  const snapEntries = Object.entries(state.liveMatchSnapshots || {})
+    .sort((a, b) => (b[1]?.updatedAt || 0) - (a[1]?.updatedAt || 0))
+    .slice(0, 40);
   const trimmed = {
     lastScheduleDate: state.lastScheduleDate,
+    lastHourlySyncKey: state.lastHourlySyncKey,
     postedNewsIds: state.postedNewsIds.slice(-150),
     postedMatchResults: state.postedMatchResults.slice(-150),
     postedVideoIds: state.postedVideoIds.slice(-150),
-    postedVideoTitles: state.postedVideoTitles.slice(-150)
+    postedVideoTitles: state.postedVideoTitles.slice(-150),
+    liveMatchSnapshots: Object.fromEntries(snapEntries)
   };
   fs.writeFileSync(STATE_FILE, JSON.stringify(trimmed, null, 2) + '\n', 'utf8');
 }
@@ -127,7 +142,8 @@ async function tgCall(method, payload) {
   const res = await fetch(`https://api.telegram.org/bot${BOT_TOKEN}/${method}`, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify(payload)
+    body: JSON.stringify(payload),
+    signal: AbortSignal.timeout(15000)
   });
   const data = await res.json();
   if (!data.ok) {
@@ -150,7 +166,8 @@ async function tgSendPhotoBuffer(pngBuffer, caption) {
 
   const res = await fetch(`https://api.telegram.org/bot${BOT_TOKEN}/sendPhoto`, {
     method: 'POST',
-    body: form
+    body: form,
+    signal: AbortSignal.timeout(20000)
   });
   const data = await res.json();
   if (!data.ok) {
@@ -174,7 +191,8 @@ async function tgSendVideoBuffer(mp4Buffer, caption) {
 
   const res = await fetch(`https://api.telegram.org/bot${BOT_TOKEN}/sendVideo`, {
     method: 'POST',
-    body: form
+    body: form,
+    signal: AbortSignal.timeout(45000)
   });
   const data = await res.json();
   if (!data.ok) {
@@ -384,7 +402,7 @@ async function buildScheduleCard(upcoming, ymd) {
     return null;
   }
 
-  const list = upcoming.slice(0, 8);
+  const list = upcoming.slice(0, 14);
   const logoUris = await Promise.all(
     list.flatMap((m) => [fetchImageAsDataUri(m.homeTeam.logo), fetchImageAsDataUri(m.awayTeam.logo)])
   );
@@ -464,7 +482,7 @@ async function buildScheduleCard(upcoming, ymd) {
   return resvg.render().asPng();
 }
 
-async function buildMatchResultCard(match, homeGoals, awayGoals) {
+async function buildMatchResultCard(match, homeGoals, awayGoals, statusLabel = "O'YIN YAKUNLANDI", accentColor = '#10b981') {
   let Resvg;
   try {
     ({ Resvg } = await import('@resvg/resvg-js'));
@@ -522,9 +540,9 @@ async function buildMatchResultCard(match, homeGoals, awayGoals) {
   <rect x="${badgeX}" y="42" width="${badgeW}" height="48" rx="24" fill="#10b981"/>
   <text x="${badgeX + badgeW / 2}" y="73" text-anchor="middle" fill="#ffffff" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="18" font-weight="800">${escXml(badgeText)}</text>
 
-  <!-- Final Status Pill -->
-  <rect x="505" y="162" width="190" height="38" rx="19" fill="#10b981" fill-opacity="0.16" stroke="#10b981" stroke-opacity="0.55" stroke-width="1.2"/>
-  <text x="600" y="187" text-anchor="middle" fill="#34d399" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="16" font-weight="800" letter-spacing="1">O'YIN YAKUNLANDI</text>
+  <!-- Status Pill -->
+  <rect x="440" y="162" width="320" height="38" rx="19" fill="${accentColor}" fill-opacity="0.16" stroke="${accentColor}" stroke-opacity="0.55" stroke-width="1.2"/>
+  <text x="600" y="187" text-anchor="middle" fill="${accentColor}" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="16" font-weight="800" letter-spacing="1">${escXml(statusLabel)}</text>
 
   <!-- Home Team -->
   ${homeLogo ? `<image href="${homeLogo}" x="190" y="218" width="170" height="170" preserveAspectRatio="xMidYMid meet"/>` : ''}
@@ -550,8 +568,22 @@ async function buildMatchResultCard(match, homeGoals, awayGoals) {
   return resvg.render().asPng();
 }
 
+const BIG_CLUB_RE = /\b(real madrid|barcelona|atletico|athletic|man city|manchester city|arsenal|liverpool|manchester united|man utd|chelsea|tottenham|everton|newcastle|aston villa|bayern|dortmund|leverkusen|psg|paris|inter|milan|juventus|napoli|roma|lazio|al hilal|al-hilal|al nassr|al-nassr|al ittihad|al-ittihad|inter miami|ajax|porto|benfica|sporting cp|sporting lisbon)\b/i;
+
+function matchPriorityScore(m) {
+  const names = `${m.homeTeam?.name || ''} ${m.homeTeam?.shortName || ''} ${m.awayTeam?.name || ''} ${m.awayTeam?.shortName || ''}`;
+  let score = 0;
+  if (BIG_CLUB_RE.test(names)) score += 25;
+  const slug = m.league?.slug || '';
+  if (slug === 'uefa.champions' || slug === 'eng.1' || slug === 'esp.1') score += 10;
+  else if (['esp.copa_del_rey', 'eng.league_cup', 'eng.fa', 'ita.1', 'ger.1', 'fra.1', 'uefa.europa'].includes(slug)) score += 7;
+  else if (['uefa.europa.conf', 'ita.coppa_italia', 'ger.dfb_pokal', 'fra.coupe_de_france'].includes(slug)) score += 5;
+  else if (slug === 'ksa.1') score += 2;
+  return score;
+}
+
 async function postScheduleIfDue(state, tashkent) {
-  const scheduleKey = `${tashkent.ymd}-v4`;
+  const scheduleKey = `${tashkent.ymd}-v5`;
   if (state.lastScheduleDate === scheduleKey) return false;
   if (tashkent.hour < 4) return false;
 
@@ -560,15 +592,24 @@ async function postScheduleIfDue(state, tashkent) {
     getMatches({ league: 'all', range: 'upcoming', tz: 'Asia/Tashkent' })
   ]);
 
-  const todayAll = (todayRes.matches || []).filter((m) => m.status?.isScheduled || m.status?.isLive);
-  const todayTop = todayAll.filter((m) => TOP_RESULT_LEAGUES.has(m.league?.slug));
-  const todayOther = todayAll.filter((m) => !TOP_RESULT_LEAGUES.has(m.league?.slug));
-  const todayPick = [...todayTop, ...todayOther].slice(0, 4);
+  const sortMatches = (arr) =>
+    arr.slice().sort((a, b) => {
+      const diff = matchPriorityScore(b) - matchPriorityScore(a);
+      if (diff !== 0) return diff;
+      return new Date(a.date).getTime() - new Date(b.date).getTime();
+    });
+
+  const todayAll = sortMatches(
+    (todayRes.matches || []).filter((m) => m.status?.isScheduled || m.status?.isLive)
+  );
+  const todayPick = todayAll.slice(0, 12);
   const usedIds = new Set(todayPick.map((m) => m.id));
 
-  const nextTop = (upcomingRes.matches || [])
-    .filter((m) => (m.status?.isScheduled || m.status?.isLive) && TOP_RESULT_LEAGUES.has(m.league?.slug) && !usedIds.has(m.id))
-    .slice(0, 8 - todayPick.length);
+  const nextTop = sortMatches(
+    (upcomingRes.matches || []).filter(
+      (m) => (m.status?.isScheduled || m.status?.isLive) && TOP_RESULT_LEAGUES.has(m.league?.slug) && !usedIds.has(m.id)
+    )
+  ).slice(0, Math.max(0, 14 - todayPick.length));
 
   const combined = [...todayPick, ...nextTop];
   if (!combined.length) {
@@ -586,21 +627,29 @@ async function postScheduleIfDue(state, tashkent) {
     return `• <b>${escHtml(m.homeTeam.shortName)} — ${escHtml(m.awayTeam.shortName)}</b> | ${escHtml(when)} <i>(${escHtml(leagueUz(m.league))})</i>`;
   };
 
-  const sections = [];
-  if (todayPick.length) {
-    sections.push(`📅 <b>BUGUNGI O'YINLAR (${tashkent.ymd})</b>`, ...todayPick.map(formatLine));
-  }
-  if (nextTop.length) {
-    if (sections.length) sections.push('');
-    sections.push(`🔥 <b>YAQINLASHAYOTGAN TOP O'YINLAR</b>`, ...nextTop.map(formatLine));
+  function buildCaption(maxToday, maxNext) {
+    const sections = [];
+    if (todayPick.length) {
+      sections.push(`📅 <b>BUGUNGI ASOSIY O'YINLAR (${tashkent.ymd})</b>`, ...todayPick.slice(0, maxToday).map(formatLine));
+      if (todayAll.length > maxToday) {
+        sections.push(`<i>...va yana ${todayAll.length - maxToday} ta o'yin saytda</i>`);
+      }
+    }
+    if (nextTop.length && maxNext > 0) {
+      if (sections.length) sections.push('');
+      sections.push(`🔥 <b>YAQINLASHAYOTGAN TOP O'YINLAR</b>`, ...nextTop.slice(0, maxNext).map(formatLine));
+    }
+    return [
+      ...sections,
+      '',
+      `<i>Toshkent vaqti (UZT +5)</i>`,
+      `📲 <a href="${SITE_URL}">SPORTZONE | Futbol</a> • <a href="${SITE_URL}">Sayt</a>`
+    ].join('\n');
   }
 
-  const text = [
-    ...sections,
-    '',
-    `<i>Toshkent vaqti (UZT +5)</i>`,
-    `📲 <a href="${SITE_URL}">SPORTZONE | Futbol</a> • <a href="${SITE_URL}">Sayt</a>`
-  ].join('\n');
+  let text = buildCaption(8, 3);
+  if (text.length > 980) text = buildCaption(6, 2);
+  if (text.length > 980) text = buildCaption(5, 0);
 
   let sent = false;
   try {
@@ -662,7 +711,8 @@ async function callAiJson(prompt) {
           body: JSON.stringify({
             contents: [{ parts: [{ text: prompt }] }],
             generationConfig: { responseMimeType: 'application/json', temperature: 0.3 }
-          })
+          }),
+          signal: AbortSignal.timeout(15000)
         }
       );
       if (res.ok) {
@@ -686,7 +736,8 @@ async function callAiJson(prompt) {
           temperature: 0.3,
           response_format: { type: 'json_object' },
           messages: [{ role: 'user', content: prompt }]
-        })
+        }),
+        signal: AbortSignal.timeout(15000)
       });
       if (res.ok) {
         const data = await res.json();
@@ -838,11 +889,226 @@ function buildResultHeadline(m) {
     : `✅ "${away}" safardan muhim g'alaba bilan qaytdi`;
 }
 
+function isImportantChannelMatch(m) {
+  const names = `${m.homeTeam?.name || ''} ${m.homeTeam?.shortName || ''} ${m.awayTeam?.name || ''} ${m.awayTeam?.shortName || ''}`;
+  if (BIG_CLUB_RE.test(names)) return true;
+  if (m.league?.slug === 'uefa.europa.conf' || m.league?.slug === 'ksa.1') return false;
+  return TOP_RESULT_LEAGUES.has(m.league?.slug);
+}
+
+async function postLiveUpdates(state) {
+  const [todayRes, yestRes] = await Promise.all([
+    getMatches({ league: 'all', range: 'today', tz: 'Asia/Tashkent' }),
+    getMatches({ league: 'all', range: 'yesterday', tz: 'Asia/Tashkent' })
+  ]);
+
+  const seen = new Set();
+  const liveMatches = [...(todayRes.matches || []), ...(yestRes.matches || [])]
+    .filter((m) => {
+      if (seen.has(m.id)) return false;
+      seen.add(m.id);
+      return Boolean(m.status?.isLive) && isImportantChannelMatch(m);
+    })
+    .sort((a, b) => matchPriorityScore(b) - matchPriorityScore(a));
+
+  if (!liveMatches.length) return { goalsPosted: 0, halftimesPosted: 0 };
+
+  let goalsPosted = 0;
+  let halftimesPosted = 0;
+  let totalAlerts = 0;
+
+  for (const m of liveMatches) {
+    const hs = Number(m.homeTeam.score ?? 0);
+    const as = Number(m.awayTeam.score ?? 0);
+    const prev = state.liveMatchSnapshots[m.id] || {
+      hs: 0,
+      as: 0,
+      halftimePosted: false,
+      postedGoalKeys: [],
+      updatedAt: Date.now()
+    };
+
+    const scoreIncreased = hs + as > prev.hs + prev.as;
+    const shouldCheckHalftime = Boolean(m.status?.isHalftime) && !prev.halftimePosted;
+
+    if (!scoreIncreased && !shouldCheckHalftime) {
+      state.liveMatchSnapshots[m.id] = {
+        ...prev,
+        hs,
+        as,
+        updatedAt: Date.now()
+      };
+      continue;
+    }
+
+    if (totalAlerts >= 8) continue;
+
+    let homeGoals = [];
+    let awayGoals = [];
+    let goalEvents = [];
+    try {
+      const detail = await getMatchDetail(m.id, m.league?.slug);
+      goalEvents = (detail?.events || []).filter((e) => e.category === 'goal');
+      homeGoals = groupGoalTexts(goalEvents.filter((g) => String(g.teamId) === String(m.homeTeam.id)));
+      awayGoals = groupGoalTexts(goalEvents.filter((g) => String(g.teamId) === String(m.awayTeam.id)));
+    } catch {}
+
+    const postedKeys = new Set(prev.postedGoalKeys || []);
+
+    if (scoreIncreased) {
+      const newGoals = goalEvents
+        .map((g) => ({
+          g,
+          key: `${g.teamId || ''}:${g.clock || ''}:${g.player || ''}`
+        }))
+        .filter((x) => !postedKeys.has(x.key));
+
+      const goalsToAnnounce = newGoals.slice(-2);
+      if (goalsToAnnounce.length) {
+        for (const { g, key } of goalsToAnnounce) {
+          const scorer = decodeEntities(g.player || 'Gol').trim();
+          const clock = g.clock ? `${g.clock}` : m.status?.displayClock || 'JONLI';
+          const tag = g.isPenalty ? ' (penalti)' : g.isOwnGoal ? ' (avtogol)' : '';
+          const assistLine = g.assist ? `\n🎯 Pas: ${escHtml(decodeEntities(g.assist))}` : '';
+          const caption = [
+            `⚽️ <b>GOOOL! ${escHtml(scorer)}${tag} (${escHtml(clock)})</b>`,
+            '',
+            `🏆 ${escHtml(leagueUz(m.league))}`,
+            `🏟 "${escHtml(m.homeTeam.shortName)}" <b>${hs} : ${as}</b> "${escHtml(m.awayTeam.shortName)}"${assistLine}`,
+            '',
+            `📲 <a href="${SITE_URL}">SPORTZONE | Futbol</a> • <a href="${SITE_URL}">Sayt</a>`
+          ].join('\n');
+
+          let sent = false;
+          try {
+            const png = await buildMatchResultCard(
+              m,
+              homeGoals,
+              awayGoals,
+              `GOOOL! ${clock.toUpperCase()}`,
+              '#10b981'
+            );
+            if (png) {
+              await tgSendPhotoBuffer(png, caption);
+              sent = true;
+            }
+          } catch {
+            sent = false;
+          }
+          if (!sent) {
+            await tgCall('sendMessage', {
+              chat_id: CHANNEL_ID,
+              text: caption,
+              parse_mode: 'HTML',
+              disable_web_page_preview: true
+            });
+          }
+          postedKeys.add(key);
+          goalsPosted++;
+          totalAlerts++;
+          await new Promise((r) => setTimeout(r, 800));
+        }
+      } else {
+        const caption = [
+          `⚽️ <b>GOOOL! Hisob o'zgardi (${escHtml(m.status?.displayClock || 'JONLI')})</b>`,
+          '',
+          `🏆 ${escHtml(leagueUz(m.league))}`,
+          `🏟 "${escHtml(m.homeTeam.shortName)}" <b>${hs} : ${as}</b> "${escHtml(m.awayTeam.shortName)}"`,
+          '',
+          `📲 <a href="${SITE_URL}">SPORTZONE | Futbol</a> • <a href="${SITE_URL}">Sayt</a>`
+        ].join('\n');
+        await tgCall('sendMessage', {
+          chat_id: CHANNEL_ID,
+          text: caption,
+          parse_mode: 'HTML',
+          disable_web_page_preview: true
+        });
+        goalsPosted++;
+        totalAlerts++;
+        await new Promise((r) => setTimeout(r, 800));
+      }
+
+      for (const g of goalEvents) {
+        postedKeys.add(`${g.teamId || ''}:${g.clock || ''}:${g.player || ''}`);
+      }
+    }
+
+    if (shouldCheckHalftime && totalAlerts < 10) {
+      const scorersBlock =
+        homeGoals.length || awayGoals.length
+          ? `⚽ Gollar: ${escHtml(homeGoals.join(', ') || '—')} — ${escHtml(awayGoals.join(', ') || '—')}`
+          : '';
+      const caption = [
+        `⏱ <b>1-TAYM YAKUNLANDI (Tanaffus)</b>`,
+        '',
+        `🏆 ${escHtml(leagueUz(m.league))}`,
+        `🏟 "${escHtml(m.homeTeam.shortName)}" <b>${hs} : ${as}</b> "${escHtml(m.awayTeam.shortName)}"`,
+        ...(scorersBlock ? ['', scorersBlock] : []),
+        '',
+        `📲 <a href="${SITE_URL}">SPORTZONE | Futbol</a> • <a href="${SITE_URL}">Sayt</a>`
+      ].join('\n');
+
+      let sent = false;
+      try {
+        const png = await buildMatchResultCard(
+          m,
+          homeGoals,
+          awayGoals,
+          '1-TAYM YAKUNLANDI',
+          '#f59e0b'
+        );
+        if (png) {
+          await tgSendPhotoBuffer(png, caption);
+          sent = true;
+        }
+      } catch {
+        sent = false;
+      }
+      if (!sent) {
+        await tgCall('sendMessage', {
+          chat_id: CHANNEL_ID,
+          text: caption,
+          parse_mode: 'HTML',
+          disable_web_page_preview: true
+        });
+      }
+      prev.halftimePosted = true;
+      halftimesPosted++;
+      totalAlerts++;
+      await new Promise((r) => setTimeout(r, 800));
+    }
+
+    state.liveMatchSnapshots[m.id] = {
+      hs,
+      as,
+      halftimePosted: Boolean(prev.halftimePosted),
+      postedGoalKeys: Array.from(postedKeys).slice(-20),
+      updatedAt: Date.now()
+    };
+  }
+
+  return { goalsPosted, halftimesPosted };
+}
+
 async function postFinishedResults(state) {
-  const { matches } = await getMatches({ league: 'all', range: 'today', status: 'finished', tz: 'Asia/Tashkent' });
-  const fresh = (matches || [])
-    .filter((m) => m.status?.isCompleted && TOP_RESULT_LEAGUES.has(m.league?.slug) && !state.postedMatchResults.includes(m.id))
-    .slice(0, 4);
+  const [todayRes, yestRes] = await Promise.all([
+    getMatches({ league: 'all', range: 'today', status: 'finished', tz: 'Asia/Tashkent' }),
+    getMatches({ league: 'all', range: 'yesterday', status: 'finished', tz: 'Asia/Tashkent' })
+  ]);
+
+  const nowMs = Date.now();
+  const seen = new Set();
+  const fresh = [...(todayRes.matches || []), ...(yestRes.matches || [])]
+    .filter((m) => {
+      if (seen.has(m.id)) return false;
+      seen.add(m.id);
+      if (!m.status?.isCompleted || state.postedMatchResults.includes(m.id)) return false;
+      const ageMs = nowMs - new Date(m.date).getTime();
+      if (ageMs > 22 * 3600 * 1000) return false;
+      return TOP_RESULT_LEAGUES.has(m.league?.slug) || BIG_CLUB_RE.test(`${m.homeTeam?.name || ''} ${m.awayTeam?.name || ''}`);
+    })
+    .sort((a, b) => matchPriorityScore(b) - matchPriorityScore(a))
+    .slice(0, 10);
 
   if (!fresh.length) return 0;
 
@@ -899,6 +1165,9 @@ async function postFinishedResults(state) {
     }
 
     state.postedMatchResults.push(m.id);
+    if (state.liveMatchSnapshots[m.id]) {
+      delete state.liveMatchSnapshots[m.id];
+    }
     posted++;
     await new Promise((r) => setTimeout(r, 800));
   }
@@ -923,7 +1192,7 @@ async function translateTextUz(text) {
   if (!clean) return '';
   try {
     const url = `https://translate.googleapis.com/translate_a/single?client=gtx&sl=auto&tl=uz&dt=t&q=${encodeURIComponent(clean)}`;
-    const res = await fetch(url);
+    const res = await fetch(url, { signal: AbortSignal.timeout(10000) });
     if (res.ok) {
       const data = await res.json();
       if (Array.isArray(data?.[0])) {
@@ -934,7 +1203,7 @@ async function translateTextUz(text) {
   } catch {}
   try {
     const mmUrl = `https://api.mymemory.translated.net/get?q=${encodeURIComponent(clean.slice(0, 450))}&langpair=en|uz`;
-    const mmRes = await fetch(mmUrl);
+    const mmRes = await fetch(mmUrl, { signal: AbortSignal.timeout(10000) });
     if (mmRes.ok) {
       const mmData = await mmRes.json();
       const mmOut = decodeEntities(mmData?.responseData?.translatedText || '').trim();
@@ -948,7 +1217,9 @@ const NOISE_VIDEO_RE = /\b(easter eggs?|references|breakdown|explained|reaction|
 
 async function fetchYoutubeRssVideos(channel) {
   try {
-    const res = await fetch(`https://www.youtube.com/feeds/videos.xml?channel_id=${encodeURIComponent(channel.id)}`);
+    const res = await fetch(`https://www.youtube.com/feeds/videos.xml?channel_id=${encodeURIComponent(channel.id)}`, {
+      signal: AbortSignal.timeout(10000)
+    });
     if (!res.ok) return [];
     const xml = await res.text();
     const entries = xml.match(/<entry>[\s\S]*?<\/entry>/g) || [];
@@ -1075,11 +1346,18 @@ async function postAnimationVideos(state) {
 async function main() {
   const state = loadState();
   const tashkent = getTashkentInfo();
+  const hourlyKey = `${tashkent.ymd}-${tashkent.hour}`;
+  const runHourly = state.lastHourlySyncKey !== hourlyKey;
 
   const postedSchedule = await postScheduleIfDue(state, tashkent);
-  const postedNews = await postLatestNews(state);
+  const liveStats = await postLiveUpdates(state);
   const postedResults = await postFinishedResults(state);
-  const postedVideos = await postAnimationVideos(state);
+  const postedNews = runHourly ? await postLatestNews(state) : 0;
+  const postedVideos = runHourly ? await postAnimationVideos(state) : 0;
+
+  if (runHourly) {
+    state.lastHourlySyncKey = hourlyKey;
+  }
 
   if (!DRY_RUN) {
     saveState(state);
@@ -1088,8 +1366,9 @@ async function main() {
   console.log('Channel sync complete:', {
     date: tashkent.ymd,
     postedSchedule,
-    postedNews,
+    ...liveStats,
     postedResults,
+    postedNews,
     postedVideos
   });
 }
