@@ -63,7 +63,8 @@
   "postedLineups": [
     "401900848",
     "401900850",
-    "401938068"
+    "401938068",
+    "401938073"
   ],
   "postedSquads": [],
   "postedGoalVideos": [],
@@ -111,7 +112,7 @@
       "as": 0,
       "halftimePosted": false,
       "postedGoalKeys": [],
-      "updatedAt": 1797527805613
+      "updatedAt": 1797529713284
     }
   }
 }
