@@ -1,6 +1,6 @@
 {
   "lastScheduleDate": "2026-12-17-v5",
-  "lastHourlySyncKey": "2026-12-18-1",
+  "lastHourlySyncKey": "2026-12-18-2",
   "lastNewsBucketKey": "2026-12-17-23-3",
   "postedNewsIds": [
     "8195657ba4fa1",
@@ -61,7 +61,8 @@
     "401938069",
     "401900848",
     "401900850",
-    "401938068"
+    "401938068",
+    "401938073"
   ],
   "postedLineups": [
     "401900848",
@@ -136,7 +137,7 @@
       "as": 0,
       "halftimePosted": false,
       "postedGoalKeys": [],
-      "updatedAt": 1797540142922
+      "updatedAt": 1797542225983
     },
     "401915731": {
       "hs": 1,
@@ -145,37 +146,30 @@
       "postedGoalKeys": [
         "139:21':Aaron Bouwman"
       ],
-      "updatedAt": 1797540142922
+      "updatedAt": 1797542225983
     },
     "401932186": {
-      "hs": 0,
-      "as": 1,
-      "halftimePosted": false,
-      "postedGoalKeys": [
-        "368:26':James Tarkowski"
-      ],
-      "updatedAt": 1797540141412
-    },
-    "401938070": {
       "hs": 0,
       "as": 3,
       "halftimePosted": false,
       "postedGoalKeys": [
+        "368:26':James Tarkowski",
+        "368:49':Thierno Barry",
+        "368:55':Thierno Barry"
+      ],
+      "updatedAt": 1797542225983
+    },
+    "401938070": {
+      "hs": 0,
+      "as": 4,
+      "halftimePosted": false,
+      "postedGoalKeys": [
         "93:28':Robert Navarro",
         "93:33':Nico Williams",
-        "93:8':Beñat Gerenabarrena"
+        "93:8':Beñat Gerenabarrena",
+        "93:50':Jesús Areso"
       ],
-      "updatedAt": 1797540139953
-    },
-    "401938073": {
-      "hs": 1,
-      "as": 1,
-      "halftimePosted": true,
-      "postedGoalKeys": [
-        "20179:10':Julian Rijkhoff",
-        "245:51':Christian Gomis"
-      ],
-      "updatedAt": 1797540142922
+      "updatedAt": 1797542222754
     },
     "401938083": {
       "hs": 0,
@@ -184,7 +178,7 @@
       "postedGoalKeys": [
         "86:5':Denzel Dumfries"
       ],
-      "updatedAt": 1797540139953
+      "updatedAt": 1797542222754
     }
   }
 }
