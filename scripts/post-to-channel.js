@@ -48,6 +48,7 @@ function loadState() {
         postedNewsIds: Array.isArray(parsed.postedNewsIds) ? parsed.postedNewsIds : [],
         postedMatchResults: Array.isArray(parsed.postedMatchResults) ? parsed.postedMatchResults : [],
         postedLineups: Array.isArray(parsed.postedLineups) ? parsed.postedLineups : [],
+        postedSquads: Array.isArray(parsed.postedSquads) ? parsed.postedSquads : [],
         postedVideoIds: Array.isArray(parsed.postedVideoIds) ? parsed.postedVideoIds : [],
         postedVideoTitles: Array.isArray(parsed.postedVideoTitles) ? parsed.postedVideoTitles : [],
         liveMatchSnapshots: parsed.liveMatchSnapshots && typeof parsed.liveMatchSnapshots === 'object' ? parsed.liveMatchSnapshots : {}
@@ -61,6 +62,7 @@ function loadState() {
     postedNewsIds: [],
     postedMatchResults: [],
     postedLineups: [],
+    postedSquads: [],
     postedVideoIds: [],
     postedVideoTitles: [],
     liveMatchSnapshots: {}
@@ -78,6 +80,7 @@ function saveState(state) {
     postedNewsIds: state.postedNewsIds.slice(-150),
     postedMatchResults: state.postedMatchResults.slice(-150),
     postedLineups: state.postedLineups.slice(-150),
+    postedSquads: state.postedSquads.slice(-150),
     postedVideoIds: state.postedVideoIds.slice(-150),
     postedVideoTitles: state.postedVideoTitles.slice(-150),
     liveMatchSnapshots: Object.fromEntries(snapEntries)
@@ -1116,11 +1119,10 @@ async function postFinishedResults(state) {
       seen.add(m.id);
       if (!m.status?.isCompleted || state.postedMatchResults.includes(m.id)) return false;
       const ageMs = nowMs - new Date(m.date).getTime();
-      if (ageMs > 22 * 3600 * 1000) return false;
-      return TOP_RESULT_LEAGUES.has(m.league?.slug) || BIG_CLUB_RE.test(`${m.homeTeam?.name || ''} ${m.awayTeam?.name || ''}`);
+      return ageMs <= 22 * 3600 * 1000;
     })
     .sort((a, b) => matchPriorityScore(b) - matchPriorityScore(a))
-    .slice(0, 10);
+    .slice(0, 12);
 
   if (!fresh.length) return 0;
 
@@ -1181,7 +1183,7 @@ async function postFinishedResults(state) {
       delete state.liveMatchSnapshots[m.id];
     }
     posted++;
-    await new Promise((r) => setTimeout(r, 800));
+    await new Promise((r) => setTimeout(r, 1500));
   }
   return posted;
 }
@@ -1460,12 +1462,12 @@ async function postMatchLineups(state) {
       if (seen.has(m.id)) return false;
       seen.add(m.id);
       if (state.postedLineups.includes(m.id)) return false;
-      if (m.status?.isCompleted || !isImportantChannelMatch(m)) return false;
+      if (m.status?.isCompleted) return false;
       const diffMs = new Date(m.date).getTime() - nowMs;
-      return m.status?.isLive || (diffMs <= 90 * 60 * 1000 && diffMs >= -20 * 60 * 1000);
+      return m.status?.isLive || (diffMs <= 6 * 3600 * 1000 && diffMs >= -20 * 60 * 1000);
     })
     .sort((a, b) => matchPriorityScore(b) - matchPriorityScore(a))
-    .slice(0, 6);
+    .slice(0, 12);
 
   if (!targets.length) return 0;
 
@@ -1479,21 +1481,14 @@ async function postMatchLineups(state) {
       lineups = [];
     }
 
-    const withStarters = lineups.filter((l) => Array.isArray(l.starters) && l.starters.length >= 7);
-    if (!withStarters.length) continue;
-
     const matchTeam = (lu, tm) => {
       const a = String(lu?.teamName || '').toLowerCase();
       const b = String(tm?.name || '').toLowerCase();
       const c = String(tm?.shortName || '').toLowerCase();
       return Boolean(a && ((b && (a.includes(b) || b.includes(a))) || (c && (a.includes(c) || c.includes(a)))));
     };
-    const homeLu = withStarters.find((l) => matchTeam(l, m.homeTeam)) || withStarters[0];
-    const awayLu = withStarters.find((l) => l !== homeLu && matchTeam(l, m.awayTeam)) || withStarters.find((l) => l !== homeLu) || null;
-
-    const fmtNames = (lu) =>
-      (lu?.starters || [])
-        .slice(0, 11)
+    const fmtNames = (arr) =>
+      (arr || [])
         .map((p) => {
           const parts = decodeEntities(p.name || '').trim().split(/\s+/);
           return parts.length > 1 ? parts[parts.length - 1] : parts[0];
@@ -1502,54 +1497,107 @@ async function postMatchLineups(state) {
         .join(', ');
 
     const when = m.status?.isLive ? '🔴 JONLI' : `🕒 ${formatTashkentTime(m.date)}`;
-    let caption = [
-      `📋 <b>RASMIY TARKIBLAR!</b>`,
-      '',
-      `🏆 ${escHtml(leagueUz(m.league))}`,
-      `🏟 "${escHtml(m.homeTeam.shortName)}" — "${escHtml(m.awayTeam.shortName)}" | ${escHtml(when)}`,
-      '',
-      `🔹 <b>${escHtml(m.homeTeam.shortName)}</b>${homeLu?.formation ? ` (${escHtml(homeLu.formation)})` : ''}: ${escHtml(fmtNames(homeLu))}`,
-      ...(awayLu ? ['', `🔸 <b>${escHtml(m.awayTeam.shortName)}</b>${awayLu?.formation ? ` (${escHtml(awayLu.formation)})` : ''}: ${escHtml(fmtNames(awayLu))}`] : []),
-      '',
-      `📲 <a href="${SITE_URL}">SPORTZONE | Futbol</a> • <a href="${SITE_URL}">Sayt</a>`
-    ].join('\n');
+    const withStarters = lineups.filter((l) => Array.isArray(l.starters) && l.starters.length >= 7);
 
-    if (caption.length > 980) {
-      caption = [
-        `📋 <b>RASMIY TARKIBLAR!</b>`,
+    if (withStarters.length) {
+      const homeLu = withStarters.find((l) => matchTeam(l, m.homeTeam)) || withStarters[0];
+      const awayLu = withStarters.find((l) => l !== homeLu && matchTeam(l, m.awayTeam)) || withStarters.find((l) => l !== homeLu) || null;
+      const homeSubs = fmtNames((homeLu?.substitutes || []).slice(0, 10));
+      const awaySubs = fmtNames((awayLu?.substitutes || []).slice(0, 10));
+
+      let caption = [
+        `📋 <b>RASMIY TARKIB VA ZAXIRA!</b>`,
         '',
         `🏆 ${escHtml(leagueUz(m.league))}`,
         `🏟 "${escHtml(m.homeTeam.shortName)}" — "${escHtml(m.awayTeam.shortName)}" | ${escHtml(when)}`,
         '',
-        `🖼 <i>To'liq 11 talik tarkiblar yuqoridagi rasmda</i>`,
+        `🔹 <b>${escHtml(m.homeTeam.shortName)}</b>${homeLu?.formation ? ` (${escHtml(homeLu.formation)})` : ''}: ${escHtml(fmtNames((homeLu?.starters || []).slice(0, 11)))}`,
+        ...(homeSubs ? [`💺 <i>Zaxira: ${escHtml(homeSubs)}</i>`] : []),
+        ...(awayLu ? ['', `🔸 <b>${escHtml(m.awayTeam.shortName)}</b>${awayLu?.formation ? ` (${escHtml(awayLu.formation)})` : ''}: ${escHtml(fmtNames((awayLu?.starters || []).slice(0, 11)))}`, ...(awaySubs ? [`💺 <i>Zaxira: ${escHtml(awaySubs)}</i>`] : [])] : []),
         '',
         `📲 <a href="${SITE_URL}">SPORTZONE | Futbol</a> • <a href="${SITE_URL}">Sayt</a>`
       ].join('\n');
-    }
 
-    let sent = false;
-    try {
-      const png = await buildLineupCard(m, homeLu, awayLu);
-      if (png) {
-        await tgSendPhotoBuffer(png, caption);
-        sent = true;
+      if (caption.length > 980) {
+        caption = [
+          `📋 <b>RASMIY TARKIB VA ZAXIRA!</b>`,
+          '',
+          `🏆 ${escHtml(leagueUz(m.league))}`,
+          `🏟 "${escHtml(m.homeTeam.shortName)}" — "${escHtml(m.awayTeam.shortName)}" | ${escHtml(when)}`,
+          '',
+          ...(homeSubs ? [`🔹 <b>${escHtml(m.homeTeam.shortName)} zaxira:</b> ${escHtml(homeSubs)}`] : []),
+          ...(awaySubs ? [`🔸 <b>${escHtml(m.awayTeam.shortName)} zaxira:</b> ${escHtml(awaySubs)}`] : []),
+          `🖼 <i>Asosiy 11 talik tarkiblar yuqoridagi rasmda</i>`,
+          '',
+          `📲 <a href="${SITE_URL}">SPORTZONE | Futbol</a> • <a href="${SITE_URL}">Sayt</a>`
+        ].join('\n');
       }
-    } catch {
-      sent = false;
+
+      if (caption.length > 980) {
+        caption = [
+          `📋 <b>RASMIY TARKIBLAR!</b>`,
+          '',
+          `🏆 ${escHtml(leagueUz(m.league))}`,
+          `🏟 "${escHtml(m.homeTeam.shortName)}" — "${escHtml(m.awayTeam.shortName)}" | ${escHtml(when)}`,
+          '',
+          `🖼 <i>To'liq 11 talik tarkiblar yuqoridagi rasmda</i>`,
+          '',
+          `📲 <a href="${SITE_URL}">SPORTZONE | Futbol</a> • <a href="${SITE_URL}">Sayt</a>`
+        ].join('\n');
+      }
+
+      let sent = false;
+      try {
+        const png = await buildLineupCard(m, homeLu, awayLu);
+        if (png) {
+          await tgSendPhotoBuffer(png, caption);
+          sent = true;
+        }
+      } catch {
+        sent = false;
+      }
+
+      if (!sent) {
+        await tgCall('sendMessage', {
+          chat_id: CHANNEL_ID,
+          text: caption,
+          parse_mode: 'HTML',
+          disable_web_page_preview: true
+        });
+      }
+
+      state.postedLineups.push(m.id);
+      posted++;
+      await new Promise((r) => setTimeout(r, 1500));
+      continue;
     }
 
-    if (!sent) {
+    const withSquad = lineups.filter((l) => Array.isArray(l.substitutes) && l.substitutes.length >= 11);
+    if (withSquad.length && !state.postedSquads.includes(m.id)) {
+      const homeSq = withSquad.find((l) => matchTeam(l, m.homeTeam)) || withSquad[0];
+      const awaySq = withSquad.find((l) => l !== homeSq && matchTeam(l, m.awayTeam)) || withSquad.find((l) => l !== homeSq) || null;
+      const squadMsg = [
+        `📝 <b>O'YIN QAYDNOMASI!</b>`,
+        '',
+        `🏆 ${escHtml(leagueUz(m.league))}`,
+        `🏟 "${escHtml(m.homeTeam.shortName)}" — "${escHtml(m.awayTeam.shortName)}" | ${escHtml(when)}`,
+        '',
+        `🔹 <b>${escHtml(m.homeTeam.shortName)}:</b> ${escHtml(fmtNames((homeSq?.substitutes || []).slice(0, 23)))}`,
+        ...(awaySq ? ['', `🔸 <b>${escHtml(m.awayTeam.shortName)}:</b> ${escHtml(fmtNames((awaySq?.substitutes || []).slice(0, 23)))}`] : []),
+        '',
+        `📲 <a href="${SITE_URL}">SPORTZONE | Futbol</a> • <a href="${SITE_URL}">Sayt</a>`
+      ].join('\n');
+
       await tgCall('sendMessage', {
         chat_id: CHANNEL_ID,
-        text: caption,
+        text: squadMsg,
         parse_mode: 'HTML',
         disable_web_page_preview: true
       });
+      state.postedSquads.push(m.id);
+      posted++;
+      await new Promise((r) => setTimeout(r, 1500));
     }
-
-    state.postedLineups.push(m.id);
-    posted++;
-    await new Promise((r) => setTimeout(r, 800));
   }
   return posted;
 }
