@@ -720,25 +720,30 @@ function scoreUsefulNews(art) {
 
 async function callAiJson(prompt) {
   if (GEMINI_API_KEY) {
-    try {
-      const res = await fetch(
-        `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${encodeURIComponent(GEMINI_API_KEY)}`,
-        {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({
-            contents: [{ parts: [{ text: prompt }] }],
-            generationConfig: { responseMimeType: 'application/json', temperature: 0.3 }
-          }),
-          signal: AbortSignal.timeout(15000)
+    for (const model of ['gemini-2.5-flash', 'gemini-2.0-flash']) {
+      try {
+        const res = await fetch(
+          `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${encodeURIComponent(GEMINI_API_KEY)}`,
+          {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+              contents: [{ parts: [{ text: prompt }] }],
+              generationConfig: { responseMimeType: 'application/json', temperature: 0.3 }
+            }),
+            signal: AbortSignal.timeout(15000)
+          }
+        );
+        if (res.ok) {
+          const data = await res.json();
+          const raw = (data?.candidates?.[0]?.content?.parts?.[0]?.text || '')
+            .replace(/^```json\s*/i, '')
+            .replace(/```\s*$/i, '')
+            .trim();
+          if (raw) return JSON.parse(raw);
         }
-      );
-      if (res.ok) {
-        const data = await res.json();
-        const raw = data?.candidates?.[0]?.content?.parts?.[0]?.text || '';
-        if (raw) return JSON.parse(raw);
-      }
-    } catch {}
+      } catch {}
+    }
   }
 
   if (OPENAI_API_KEY) {
@@ -817,8 +822,17 @@ async function postLatestNews(state) {
       state.postedNewsIds.push(rawArt.id);
       continue;
     }
-    const uzHeadline = aiResult?.headline || (looksEnglish(rawArt.headline) ? await translateTextUz(rawArt.headline) : rawArt.headline);
-    const uzDescRaw = aiResult?.description || (looksEnglish(rawArt.description) ? await translateTextUz(rawArt.description) : rawArt.description);
+    let uzHeadline = aiResult?.headline || (looksEnglish(rawArt.headline) ? await translateTextUz(rawArt.headline) : rawArt.headline);
+    let uzDescRaw = aiResult?.description || (looksEnglish(rawArt.description) ? await translateTextUz(rawArt.description) : rawArt.description);
+    if (looksEnglish(uzHeadline)) {
+      uzHeadline = await translateTextUz(uzHeadline);
+    }
+    if (looksEnglish(uzDescRaw)) {
+      uzDescRaw = await translateTextUz(uzDescRaw);
+    }
+    if (looksEnglish(uzHeadline)) {
+      continue;
+    }
     const art = { ...rawArt, headline: uzHeadline, description: uzDescRaw };
     const icon = NEWS_CATEGORY_ICON[art.category] || '⚽️';
     const cleanHeadline = escHtml(art.headline);
@@ -1261,10 +1275,12 @@ const ANIMATION_CHANNELS = [
 ];
 
 function looksEnglish(text) {
-  const s = String(text || '');
+  const s = String(text || '').trim();
   if (!s) return false;
-  const enHits = (s.match(/\b(the|and|for|with|after|from|that|this|have|has|was|were|into|will|but|not|about|says|admitted|deserved|issues|need|against|win|loss|before|after)\b/gi) || []).length;
-  return enHits >= 2;
+  if (/(o['’`]|g['’`]|['’`]ning|['’`]ga|['’`]da|['’`]dan|['’`]ni|['’`]lar|\b(va|uchun|bilan|haqida|qarshi|bo['’]?ldi|qildi|etdi|jamoa|g['’]?alaba|o['’]?yin|kubogi|murabbiyi|shartnoma)\b)/i.test(s)) {
+    return false;
+  }
+  return /\b(the|to|in|of|a|an|is|are|was|were|has|have|had|with|for|from|after|before|over|into|that|this|his|her|their|will|would|could|said|says|backs|wins|win|go|points|clear|derby|league|champions|straight|row|third|first|second|impact|capable|former|against|hails|hailed|missing|insisted|starring|rout|admitted|deserved|issues|need|loss)\b/i.test(s);
 }
 
 async function translateTextUz(text) {
