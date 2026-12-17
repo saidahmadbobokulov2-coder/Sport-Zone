@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-17-v5",
   "lastHourlySyncKey": "2026-12-17-23",
-  "lastNewsBucketKey": "2026-12-17-22-1",
+  "lastNewsBucketKey": "2026-12-17-23-3",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -45,7 +45,8 @@
     "3eb7ed0942cf0",
     "493fdfc70c2fd",
     "c651c5137eb6d",
-    "d4bbd704a9ba4"
+    "d4bbd704a9ba4",
+    "1f1709d232a35"
   ],
   "postedMatchResults": [
     "401932187",
@@ -111,20 +112,20 @@
     "401938068": {
       "hs": 1,
       "as": 0,
-      "halftimePosted": false,
+      "halftimePosted": true,
       "postedGoalKeys": [
         "3842:10':García Pascual"
       ],
-      "updatedAt": 1797531450580
+      "updatedAt": 1797533991876
     },
     "401938073": {
       "hs": 1,
       "as": 0,
-      "halftimePosted": false,
+      "halftimePosted": true,
       "postedGoalKeys": [
         "20179:10':Julian Rijkhoff"
       ],
-      "updatedAt": 1797531452810
+      "updatedAt": 1797533993287
     }
   }
 }
