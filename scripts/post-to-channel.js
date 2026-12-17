@@ -47,6 +47,7 @@ function loadState() {
         lastNewsBucketKey: parsed.lastNewsBucketKey || '',
         postedNewsIds: Array.isArray(parsed.postedNewsIds) ? parsed.postedNewsIds : [],
         postedMatchResults: Array.isArray(parsed.postedMatchResults) ? parsed.postedMatchResults : [],
+        postedLineups: Array.isArray(parsed.postedLineups) ? parsed.postedLineups : [],
         postedVideoIds: Array.isArray(parsed.postedVideoIds) ? parsed.postedVideoIds : [],
         postedVideoTitles: Array.isArray(parsed.postedVideoTitles) ? parsed.postedVideoTitles : [],
         liveMatchSnapshots: parsed.liveMatchSnapshots && typeof parsed.liveMatchSnapshots === 'object' ? parsed.liveMatchSnapshots : {}
@@ -59,6 +60,7 @@ function loadState() {
     lastNewsBucketKey: '',
     postedNewsIds: [],
     postedMatchResults: [],
+    postedLineups: [],
     postedVideoIds: [],
     postedVideoTitles: [],
     liveMatchSnapshots: {}
@@ -75,6 +77,7 @@ function saveState(state) {
     lastNewsBucketKey: state.lastNewsBucketKey,
     postedNewsIds: state.postedNewsIds.slice(-150),
     postedMatchResults: state.postedMatchResults.slice(-150),
+    postedLineups: state.postedLineups.slice(-150),
     postedVideoIds: state.postedVideoIds.slice(-150),
     postedVideoTitles: state.postedVideoTitles.slice(-150),
     liveMatchSnapshots: Object.fromEntries(snapEntries)
@@ -1352,6 +1355,205 @@ async function postAnimationVideos(state) {
   return count;
 }
 
+async function buildLineupCard(match, homeLineup, awayLineup) {
+  let Resvg;
+  try {
+    ({ Resvg } = await import('@resvg/resvg-js'));
+  } catch {
+    return null;
+  }
+
+  const [homeLogo, awayLogo] = await Promise.all([
+    fetchImageAsDataUri(match.homeTeam.logo),
+    fetchImageAsDataUri(match.awayTeam.logo)
+  ]);
+
+  const badgeText = leagueUz(match.league).toUpperCase();
+  const badgeW = Math.max(190, badgeText.length * 13 + 48);
+  const badgeX = 1152 - badgeW;
+
+  const homeName = escXml((match.homeTeam.shortName || match.homeTeam.name || '').slice(0, 18));
+  const awayName = escXml((match.awayTeam.shortName || match.awayTeam.name || '').slice(0, 18));
+  const homeForm = homeLineup?.formation ? `(${escXml(homeLineup.formation)})` : '';
+  const awayForm = awayLineup?.formation ? `(${escXml(awayLineup.formation)})` : '';
+  const kickoff = match.status?.isLive ? 'JONLI' : formatTashkentTime(match.date);
+
+  const renderPlayers = (starters, xBase) =>
+    (starters || []).slice(0, 11).map((p, i) => {
+      const y = 290 + i * 44;
+      const jersey = escXml(String(p.jersey || '–').slice(0, 3));
+      const pName = escXml(decodeEntities(p.name || '').slice(0, 22));
+      const pos = escXml(String(p.position || '').slice(0, 4));
+      return `
+  <rect x="${xBase}" y="${y}" width="510" height="36" rx="9" fill="#111a26" stroke="#1e293b" stroke-width="1"/>
+  <rect x="${xBase + 8}" y="${y + 5}" width="40" height="26" rx="7" fill="#10b981" fill-opacity="0.18"/>
+  <text x="${xBase + 28}" y="${y + 23}" text-anchor="middle" fill="#34d399" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="15" font-weight="800">${jersey}</text>
+  <text x="${xBase + 60}" y="${y + 24}" fill="#f8fafc" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="18" font-weight="700">${pName}</text>
+  ${pos ? `<text x="${xBase + 494}" y="${y + 23}" text-anchor="end" fill="#64748b" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="14" font-weight="700">${pos}</text>` : ''}`;
+    }).join('\n');
+
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="840" viewBox="0 0 1200 840">
+  <defs>
+    <radialGradient id="glowTop" cx="50%" cy="0%" r="75%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#070a0f" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="brandZ" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="840" fill="#070a0f"/>
+  <rect width="1200" height="840" fill="url(#glowTop)"/>
+
+  <!-- Top-left Brand Pill -->
+  <rect x="48" y="34" width="218" height="54" rx="14" fill="#0b1118" stroke="#10b981" stroke-opacity="0.55" stroke-width="1.5"/>
+  <g transform="translate(59, 43) scale(0.75)">
+    <rect x="2" y="2" width="44" height="44" rx="12" fill="#0d171f" stroke="#34d399" stroke-opacity="0.65" stroke-width="1.8"/>
+    <path d="M24.2 13H13.4L10.6 15.8L9.5 22.8L11.8 25.6H18.6L18 30.6H9.4L8.6 35H19.6L22.4 32.2L23.6 24.4L21.3 21.6H14.4L15 17.4H23.5L24.2 13Z" fill="#ffffff"/>
+    <path d="M26.8 13H39.6L38.9 17.2L30.2 30.6H38.2L37.4 35H24.2L24.9 30.8L33.6 17.4H26L26.8 13Z" fill="url(#brandZ)"/>
+  </g>
+  <text x="108" y="69" fill="#ffffff" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="22" font-weight="800">SPORT<tspan fill="#10b981">ZONE</tspan></text>
+
+  <!-- Top-right League Pill -->
+  <rect x="${badgeX}" y="36" width="${badgeW}" height="48" rx="24" fill="#10b981"/>
+  <text x="${badgeX + badgeW / 2}" y="67" text-anchor="middle" fill="#ffffff" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="18" font-weight="800">${escXml(badgeText)}</text>
+
+  <!-- Match Header Bar -->
+  <rect x="48" y="110" width="1104" height="145" rx="20" fill="#0c131d" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="485" y="122" width="230" height="32" rx="16" fill="#10b981" fill-opacity="0.16" stroke="#10b981" stroke-opacity="0.5" stroke-width="1"/>
+  <text x="600" y="143" text-anchor="middle" fill="#34d399" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="15" font-weight="800" letter-spacing="1">ASOSIY TARKIBLAR</text>
+
+  ${homeLogo ? `<image href="${homeLogo}" x="80" y="152" width="84" height="84" preserveAspectRatio="xMidYMid meet"/>` : ''}
+  <text x="182" y="192" fill="#ffffff" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="28" font-weight="800">${homeName}</text>
+  <text x="182" y="224" fill="#34d399" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="18" font-weight="700">${homeForm}</text>
+
+  <rect x="542" y="172" width="116" height="44" rx="12" fill="#070a0f" stroke="#10b981" stroke-opacity="0.45" stroke-width="1.5"/>
+  <text x="600" y="201" text-anchor="middle" fill="#ffffff" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="22" font-weight="800">${escXml(kickoff)}</text>
+
+  ${awayLogo ? `<image href="${awayLogo}" x="1036" y="152" width="84" height="84" preserveAspectRatio="xMidYMid meet"/>` : ''}
+  <text x="1018" y="192" text-anchor="end" fill="#ffffff" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="28" font-weight="800">${awayName}</text>
+  <text x="1018" y="224" text-anchor="end" fill="#34d399" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="18" font-weight="700">${awayForm}</text>
+
+  <!-- Two Columns of Starters -->
+  ${renderPlayers(homeLineup?.starters, 56)}
+  ${renderPlayers(awayLineup?.starters, 634)}
+
+  <text x="600" y="810" text-anchor="middle" fill="#34d399" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="17" font-weight="700" letter-spacing="1">SPORTZONE.UZ • ASOSIY TARKIBLAR VA JONLI NATIJALAR</text>
+</svg>`;
+
+  const resvg = new Resvg(svg, { fitTo: { mode: 'width', value: 1200 } });
+  return resvg.render().asPng();
+}
+
+async function postMatchLineups(state) {
+  const [todayRes, yestRes] = await Promise.all([
+    getMatches({ league: 'all', range: 'today', tz: 'Asia/Tashkent' }),
+    getMatches({ league: 'all', range: 'yesterday', tz: 'Asia/Tashkent' })
+  ]);
+
+  const nowMs = Date.now();
+  const seen = new Set();
+  const targets = [...(todayRes.matches || []), ...(yestRes.matches || [])]
+    .filter((m) => {
+      if (seen.has(m.id)) return false;
+      seen.add(m.id);
+      if (state.postedLineups.includes(m.id)) return false;
+      if (m.status?.isCompleted || !isImportantChannelMatch(m)) return false;
+      const diffMs = new Date(m.date).getTime() - nowMs;
+      return m.status?.isLive || (diffMs <= 90 * 60 * 1000 && diffMs >= -20 * 60 * 1000);
+    })
+    .sort((a, b) => matchPriorityScore(b) - matchPriorityScore(a))
+    .slice(0, 6);
+
+  if (!targets.length) return 0;
+
+  let posted = 0;
+  for (const m of targets) {
+    let lineups = [];
+    try {
+      const detail = await getMatchDetail(m.id, m.league?.slug);
+      lineups = Array.isArray(detail?.lineups) ? detail.lineups : [];
+    } catch {
+      lineups = [];
+    }
+
+    const withStarters = lineups.filter((l) => Array.isArray(l.starters) && l.starters.length >= 7);
+    if (!withStarters.length) continue;
+
+    const matchTeam = (lu, tm) => {
+      const a = String(lu?.teamName || '').toLowerCase();
+      const b = String(tm?.name || '').toLowerCase();
+      const c = String(tm?.shortName || '').toLowerCase();
+      return Boolean(a && ((b && (a.includes(b) || b.includes(a))) || (c && (a.includes(c) || c.includes(a)))));
+    };
+    const homeLu = withStarters.find((l) => matchTeam(l, m.homeTeam)) || withStarters[0];
+    const awayLu = withStarters.find((l) => l !== homeLu && matchTeam(l, m.awayTeam)) || withStarters.find((l) => l !== homeLu) || null;
+
+    const fmtNames = (lu) =>
+      (lu?.starters || [])
+        .slice(0, 11)
+        .map((p) => {
+          const parts = decodeEntities(p.name || '').trim().split(/\s+/);
+          return parts.length > 1 ? parts[parts.length - 1] : parts[0];
+        })
+        .filter(Boolean)
+        .join(', ');
+
+    const when = m.status?.isLive ? '🔴 JONLI' : `🕒 ${formatTashkentTime(m.date)}`;
+    let caption = [
+      `📋 <b>RASMIY TARKIBLAR!</b>`,
+      '',
+      `🏆 ${escHtml(leagueUz(m.league))}`,
+      `🏟 "${escHtml(m.homeTeam.shortName)}" — "${escHtml(m.awayTeam.shortName)}" | ${escHtml(when)}`,
+      '',
+      `🔹 <b>${escHtml(m.homeTeam.shortName)}</b>${homeLu?.formation ? ` (${escHtml(homeLu.formation)})` : ''}: ${escHtml(fmtNames(homeLu))}`,
+      ...(awayLu ? ['', `🔸 <b>${escHtml(m.awayTeam.shortName)}</b>${awayLu?.formation ? ` (${escHtml(awayLu.formation)})` : ''}: ${escHtml(fmtNames(awayLu))}`] : []),
+      '',
+      `📲 <a href="${SITE_URL}">SPORTZONE | Futbol</a> • <a href="${SITE_URL}">Sayt</a>`
+    ].join('\n');
+
+    if (caption.length > 980) {
+      caption = [
+        `📋 <b>RASMIY TARKIBLAR!</b>`,
+        '',
+        `🏆 ${escHtml(leagueUz(m.league))}`,
+        `🏟 "${escHtml(m.homeTeam.shortName)}" — "${escHtml(m.awayTeam.shortName)}" | ${escHtml(when)}`,
+        '',
+        `🖼 <i>To'liq 11 talik tarkiblar yuqoridagi rasmda</i>`,
+        '',
+        `📲 <a href="${SITE_URL}">SPORTZONE | Futbol</a> • <a href="${SITE_URL}">Sayt</a>`
+      ].join('\n');
+    }
+
+    let sent = false;
+    try {
+      const png = await buildLineupCard(m, homeLu, awayLu);
+      if (png) {
+        await tgSendPhotoBuffer(png, caption);
+        sent = true;
+      }
+    } catch {
+      sent = false;
+    }
+
+    if (!sent) {
+      await tgCall('sendMessage', {
+        chat_id: CHANNEL_ID,
+        text: caption,
+        parse_mode: 'HTML',
+        disable_web_page_preview: true
+      });
+    }
+
+    state.postedLineups.push(m.id);
+    posted++;
+    await new Promise((r) => setTimeout(r, 800));
+  }
+  return posted;
+}
+
 async function main() {
   const state = loadState();
   const tashkent = getTashkentInfo();
@@ -1361,6 +1563,7 @@ async function main() {
   const runNews = state.lastNewsBucketKey !== newsBucketKey;
 
   const postedSchedule = await postScheduleIfDue(state, tashkent);
+  const postedLineups = await postMatchLineups(state);
   const liveStats = await postLiveUpdates(state);
   const postedResults = await postFinishedResults(state);
   const postedNews = runNews ? await postLatestNews(state) : 0;
@@ -1380,6 +1583,7 @@ async function main() {
   console.log('Channel sync complete:', {
     date: tashkent.ymd,
     postedSchedule,
+    postedLineups,
     ...liveStats,
     postedResults,
     postedNews,
