@@ -1020,7 +1020,6 @@ async function main() {
   const postedSchedule = await postScheduleIfDue(state, tashkent);
   const postedNews = await postLatestNews(state);
   const postedResults = await postFinishedResults(state);
-  const postedVideos = await postAnimationVideos(state);
 
   if (!DRY_RUN) {
     saveState(state);
@@ -1030,8 +1029,7 @@ async function main() {
     date: tashkent.ymd,
     postedSchedule,
     postedNews,
-    postedResults,
-    postedVideos
+    postedResults
   });
 }
 

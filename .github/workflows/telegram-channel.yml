@@ -27,12 +27,6 @@ jobs:
       - name: Install card renderer
         run: npm install --no-save --no-audit --no-fund @resvg/resvg-js
 
-      - name: Install yt-dlp for Telegram native videos
-        continue-on-error: true
-        run: |
-          sudo curl -L https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp -o /usr/local/bin/yt-dlp
-          sudo chmod a+rx /usr/local/bin/yt-dlp
-
       - name: Run Telegram channel poster
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
