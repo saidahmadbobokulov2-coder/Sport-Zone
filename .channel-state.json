@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-17-v5",
   "lastHourlySyncKey": "2026-12-17-20",
-  "lastNewsBucketKey": "2026-12-17-20-0",
+  "lastNewsBucketKey": "2026-12-17-20-1",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -38,7 +38,11 @@
     "533e52b4f124e",
     "c907c21929a1e",
     "c2567f588f3ac",
-    "08611bb6b2fa5"
+    "08611bb6b2fa5",
+    "6907c0f8cc91b",
+    "f9bf7504c1eb4",
+    "fcf56f91f6868",
+    "3eb7ed0942cf0"
   ],
   "postedMatchResults": [
     "401932187",
@@ -52,6 +56,8 @@
     "401938067",
     "401938069"
   ],
+  "postedLineups": [],
+  "postedSquads": [],
   "postedVideoIds": [
     "zVzHa2FpJAs",
     "KuvoFFouNRA",
@@ -93,10 +99,10 @@
   "liveMatchSnapshots": {
     "401900848": {
       "hs": 0,
-      "as": 1,
+      "as": 2,
       "halftimePosted": false,
       "postedGoalKeys": [],
-      "updatedAt": 1797519626568
+      "updatedAt": 1797521265244
     }
   }
 }
