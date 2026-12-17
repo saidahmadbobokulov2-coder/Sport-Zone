@@ -352,6 +352,23 @@ function groupGoalTexts(goals) {
   return out;
 }
 
+function formatTashkentDateShort(iso) {
+  return new Intl.DateTimeFormat('en-GB', {
+    timeZone: 'Asia/Tashkent',
+    day: '2-digit',
+    month: '2-digit'
+  }).format(new Date(iso)).replace('/', '.');
+}
+
+function getTashkentYmd(iso) {
+  return new Intl.DateTimeFormat('en-CA', {
+    timeZone: 'Asia/Tashkent',
+    year: 'numeric',
+    month: '2-digit',
+    day: '2-digit'
+  }).format(new Date(iso));
+}
+
 async function buildScheduleCard(upcoming, ymd) {
   let Resvg;
   try {
@@ -375,22 +392,28 @@ async function buildScheduleCard(upcoming, ymd) {
       const y = headerH + idx * rowH;
       const homeUri = logoUris[idx * 2];
       const awayUri = logoUris[idx * 2 + 1];
-      const timeText = m.status?.isLive ? 'JONLI' : formatTashkentTime(m.date);
-      const timeFill = m.status?.isLive ? '#ef4444' : '#10b981';
+      const isToday = getTashkentYmd(m.date) === ymd;
+      const timeText = m.status?.isLive
+        ? 'JONLI'
+        : isToday
+          ? formatTashkentTime(m.date)
+          : `${formatTashkentDateShort(m.date)} ${formatTashkentTime(m.date)}`;
+      const timeFill = m.status?.isLive ? '#ef4444' : isToday ? '#10b981' : '#38bdf8';
+      const timeFontSize = isToday ? 19 : 16;
       const lgLabel = leagueUz(m.league);
 
-      const homeName = escXml((m.homeTeam.shortName || m.homeTeam.name || '').slice(0, 18));
-      const awayName = escXml((m.awayTeam.shortName || m.awayTeam.name || '').slice(0, 18));
+      const homeName = escXml((m.homeTeam.shortName || m.homeTeam.name || '').slice(0, 17));
+      const awayName = escXml((m.awayTeam.shortName || m.awayTeam.name || '').slice(0, 17));
 
       return `
   <rect x="48" y="${y}" width="1104" height="68" rx="14" fill="#0f1722" fill-opacity="0.92" stroke="#1e293b" stroke-width="1.2"/>
   <text x="72" y="${y + 40}" fill="#64748b" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="14" font-weight="700">${escXml(lgLabel.slice(0, 14))}</text>
-  ${homeUri ? `<image href="${homeUri}" x="225" y="${y + 13}" width="42" height="42" preserveAspectRatio="xMidYMid meet"/>` : ''}
-  <text x="280" y="${y + 42}" fill="#f8fafc" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="22" font-weight="700">${homeName}</text>
-  <rect x="545" y="${y + 16}" width="110" height="36" rx="10" fill="${timeFill}" fill-opacity="0.18" stroke="${timeFill}" stroke-opacity="0.6" stroke-width="1.2"/>
-  <text x="600" y="${y + 41}" text-anchor="middle" fill="${timeFill}" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="20" font-weight="800">${escXml(timeText)}</text>
-  <text x="920" y="${y + 42}" text-anchor="end" fill="#f8fafc" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="22" font-weight="700">${awayName}</text>
-  ${awayUri ? `<image href="${awayUri}" x="935" y="${y + 13}" width="42" height="42" preserveAspectRatio="xMidYMid meet"/>` : ''}`;
+  ${homeUri ? `<image href="${homeUri}" x="220" y="${y + 13}" width="42" height="42" preserveAspectRatio="xMidYMid meet"/>` : ''}
+  <text x="274" y="${y + 42}" fill="#f8fafc" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="22" font-weight="700">${homeName}</text>
+  <rect x="530" y="${y + 16}" width="140" height="36" rx="10" fill="${timeFill}" fill-opacity="0.18" stroke="${timeFill}" stroke-opacity="0.6" stroke-width="1.2"/>
+  <text x="600" y="${y + 40}" text-anchor="middle" fill="${timeFill}" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="${timeFontSize}" font-weight="800">${escXml(timeText)}</text>
+  <text x="926" y="${y + 42}" text-anchor="end" fill="#f8fafc" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="22" font-weight="700">${awayName}</text>
+  ${awayUri ? `<image href="${awayUri}" x="940" y="${y + 13}" width="42" height="42" preserveAspectRatio="xMidYMid meet"/>` : ''}`;
     })
     .join('\n');
 
@@ -521,38 +544,60 @@ async function buildMatchResultCard(match, homeGoals, awayGoals) {
 }
 
 async function postScheduleIfDue(state, tashkent) {
-  const scheduleKey = `${tashkent.ymd}-v2`;
+  const scheduleKey = `${tashkent.ymd}-v3`;
   if (state.lastScheduleDate === scheduleKey) return false;
   if (tashkent.hour < 7) return false;
 
-  const { matches } = await getMatches({ league: 'all', range: 'today', tz: 'Asia/Tashkent' });
-  const priorityMatches = (matches || [])
-    .filter((m) => (m.status?.isScheduled || m.status?.isLive) && TOP_RESULT_LEAGUES.has(m.league?.slug));
-  const fallbackMatches = (matches || []).filter((m) => m.status?.isScheduled || m.status?.isLive);
-  const upcoming = (priorityMatches.length ? priorityMatches : fallbackMatches).slice(0, 10);
+  const [todayRes, upcomingRes] = await Promise.all([
+    getMatches({ league: 'all', range: 'today', tz: 'Asia/Tashkent' }),
+    getMatches({ league: 'all', range: 'upcoming', tz: 'Asia/Tashkent' })
+  ]);
 
-  if (!upcoming.length) {
+  const todayAll = (todayRes.matches || []).filter((m) => m.status?.isScheduled || m.status?.isLive);
+  const todayTop = todayAll.filter((m) => TOP_RESULT_LEAGUES.has(m.league?.slug));
+  const todayOther = todayAll.filter((m) => !TOP_RESULT_LEAGUES.has(m.league?.slug));
+  const todayPick = [...todayTop, ...todayOther].slice(0, 4);
+  const usedIds = new Set(todayPick.map((m) => m.id));
+
+  const nextTop = (upcomingRes.matches || [])
+    .filter((m) => (m.status?.isScheduled || m.status?.isLive) && TOP_RESULT_LEAGUES.has(m.league?.slug) && !usedIds.has(m.id))
+    .slice(0, 8 - todayPick.length);
+
+  const combined = [...todayPick, ...nextTop];
+  if (!combined.length) {
     state.lastScheduleDate = scheduleKey;
     return false;
   }
 
-  const lines = upcoming.map((m) => {
-    const time = m.status?.isLive ? '🔴 JONLI' : `🕒 ${formatTashkentTime(m.date)}`;
-    return `• <b>${escHtml(m.homeTeam.shortName)} — ${escHtml(m.awayTeam.shortName)}</b> | ${escHtml(time)} <i>(${escHtml(leagueUz(m.league))})</i>`;
-  });
+  const formatLine = (m) => {
+    const isToday = getTashkentYmd(m.date) === tashkent.ymd;
+    const when = m.status?.isLive
+      ? '🔴 JONLI'
+      : isToday
+        ? `🕒 ${formatTashkentTime(m.date)}`
+        : `📆 ${formatTashkentDateShort(m.date)} • ${formatTashkentTime(m.date)}`;
+    return `• <b>${escHtml(m.homeTeam.shortName)} — ${escHtml(m.awayTeam.shortName)}</b> | ${escHtml(when)} <i>(${escHtml(leagueUz(m.league))})</i>`;
+  };
+
+  const sections = [];
+  if (todayPick.length) {
+    sections.push(`📅 <b>BUGUNGI O'YINLAR (${tashkent.ymd})</b>`, ...todayPick.map(formatLine));
+  }
+  if (nextTop.length) {
+    if (sections.length) sections.push('');
+    sections.push(`🔥 <b>YAQINLASHAYOTGAN TOP O'YINLAR</b>`, ...nextTop.map(formatLine));
+  }
 
   const text = [
-    `📅 <b>BUGUNGI ASOSIY O'YINLAR (${tashkent.ymd})</b>`,
+    ...sections,
+    '',
     `<i>Toshkent vaqti (UZT +5)</i>`,
-    '',
-    ...lines,
-    '',
     `🌐 <a href="${SITE_URL}">SPORTZONE | Futbol</a> • <a href="${CHANNEL_LINK}">Kanal</a>`
   ].join('\n');
 
   let sent = false;
   try {
-    const png = await buildScheduleCard(upcoming, tashkent.ymd);
+    const png = await buildScheduleCard(combined, tashkent.ymd);
     if (png) {
       await tgSendPhotoBuffer(png, text);
       sent = true;
