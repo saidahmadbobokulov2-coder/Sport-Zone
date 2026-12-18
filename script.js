@@ -1831,13 +1831,24 @@
           fbAuth.signInWithEmailAndPassword(email, password)
             .then(function (cred) {
               if (cred && cred.user && !cred.user.emailVerified) {
-                return cred.user.sendEmailVerification().catch(function () {}).then(function () {
-                  return fbAuth.signOut();
-                }).then(function () {
-                  submitBtn.disabled = false;
-                  submitBtn.textContent = t('auth.submitLogin');
-                  alertSlot.innerHTML = '<div class="feedback-alert error">' + esc(t('auth.errNotVerified', { email: email })) + '</div>';
-                });
+                var verifyErr = null;
+                return cred.user.sendEmailVerification()
+                  .catch(function (err) { verifyErr = err; })
+                  .then(function () {
+                    return fbAuth.signOut().catch(function () {});
+                  })
+                  .then(function () {
+                    submitBtn.disabled = false;
+                    submitBtn.textContent = t('auth.submitLogin');
+                    if (verifyErr) {
+                      var errMsg = verifyErr.code === 'auth/too-many-requests'
+                        ? t('auth.errVerifyTooMany', { email: email })
+                        : formatAuthError(verifyErr);
+                      alertSlot.innerHTML = '<div class="feedback-alert error">' + esc(errMsg) + '</div>';
+                    } else {
+                      alertSlot.innerHTML = '<div class="feedback-alert error">' + esc(t('auth.errNotVerified', { email: email })) + '</div>';
+                    }
+                  });
               }
               closeGenericModal();
             })

@@ -297,8 +297,9 @@ window.SPORTZONE_TRANSLATIONS = {
       errEmailInUse: "Bu email bilan hisob allaqachon ochilgan. Kirish bo'limidan kiring.",
       errTooMany: "Juda ko'p urinish bo'ldi. Biroz kutib qayta urinib ko'ring.",
       errGeneric: "Xatolik yuz berdi. Qayta urinib ko'ring.",
-      verifySent: "📩 {{email}} manziliga tasdiqlash xati yuborildi! Kirishdan oldin pochtangizni (yoki Spam bo'limini) ochib havolani bosing.",
-      errNotVerified: "📩 Emailingiz hali tasdiqlanmagan! Tasdiqlash xati {{email}} manziliga yuborildi — pochtangizni ochib tasdiqlang va qayta kiring."
+      verifySent: "📩 {{email}} manziliga tasdiqlash xati yuborildi! Kirishdan oldin pochtangizni (Asosiy va Spam bo'limlarini) ochib havolani bosing.",
+      errNotVerified: "📩 Emailingiz hali tasdiqlanmagan! Tasdiqlash xati {{email}} manziliga yuborildi — pochtangizni (Spam bo'limini ham) tekshirib havolani bosing va qayta kiring.",
+      errVerifyTooMany: "📩 Emailingiz hali tasdiqlanmagan. Tasdiqlash xati {{email}} manziliga avvalroq yuborilgan (Firebase qayta yuborishni vaqtincha chekladi) — Spam bo'limini tekshiring yoki biroz kutib qayta kiring."
     }
   },
   ru: {
@@ -599,8 +600,9 @@ window.SPORTZONE_TRANSLATIONS = {
       errEmailInUse: 'Этот email уже зарегистрирован. Войдите через вкладку «Войти».',
       errTooMany: 'Слишком много попыток. Подождите немного и попробуйте снова.',
       errGeneric: 'Произошла ошибка. Попробуйте снова.',
-      verifySent: '📩 Письмо с подтверждением отправлено на {{email}}! Откройте почту (или папку Спам) и перейдите по ссылке перед входом.',
-      errNotVerified: '📩 Ваш email ещё не подтверждён! Ссылка отправлена на {{email}} — подтвердите почту и войдите снова.'
+      verifySent: '📩 Письмо с подтверждением отправлено на {{email}}! Откройте почту (проверьте и папку Спам) и перейдите по ссылке перед входом.',
+      errNotVerified: '📩 Ваш email ещё не подтверждён! Ссылка отправлена на {{email}} — проверьте почту (включая папку Спам), подтвердите адрес и войдите снова.',
+      errVerifyTooMany: '📩 Ваш email ещё не подтверждён. Письмо уже было отправлено на {{email}} (Firebase временно ограничил повторную отправку) — проверьте папку Спам или подождите минуту.'
     }
   },
   en: {
@@ -901,8 +903,9 @@ window.SPORTZONE_TRANSLATIONS = {
       errEmailInUse: 'This email is already registered. Please sign in instead.',
       errTooMany: 'Too many attempts. Please wait a moment and try again.',
       errGeneric: 'Authentication failed. Please try again.',
-      verifySent: '📩 Verification link sent to {{email}}! Please check your inbox (or Spam folder) and verify before signing in.',
-      errNotVerified: '📩 Your email is not verified yet! We sent a verification link to {{email}} — please verify and try again.'
+      verifySent: '📩 Verification link sent to {{email}}! Please check your inbox (including Spam) and click the link before signing in.',
+      errNotVerified: '📩 Your email is not verified yet! We sent a verification link to {{email}} — please check your inbox and Spam folder, verify, and try again.',
+      errVerifyTooMany: '📩 Your email is not verified yet. A verification link was already sent to {{email}} (Firebase temporarily rate-limited resending) — please check your Spam folder or wait a minute.'
     }
   }
 };
