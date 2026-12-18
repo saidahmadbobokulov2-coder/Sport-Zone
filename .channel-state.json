@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-18-v5",
-  "lastHourlySyncKey": "2026-12-18-21",
-  "lastNewsBucketKey": "2026-12-18-21-5",
+  "lastHourlySyncKey": "2026-12-18-22",
+  "lastNewsBucketKey": "2026-12-18-22-2",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -60,13 +60,19 @@
     "bbc_https://www.bbc.co.uk/sport/football/videos/crn800443g1yo?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cj3vgvk9g54zo?at_medium=RSS&amp;at_campaign=rss",
     "sky_https://www.skysports.com/football/news/11095/13625325/martin-odegaard-contract-arsenal-in-talks-with-captain-over-new-deal-with-kroenkes-to-decide-on-signing-left-winger-in-january",
-    "sky_https://www.skysports.com/football/news/11095/13625264/mauricio-pochettino-says-manchester-united-still-more-attractive-for-new-players-than-90-per-cent-of-clubs-in-the-world"
+    "sky_https://www.skysports.com/football/news/11095/13625264/mauricio-pochettino-says-manchester-united-still-more-attractive-for-new-players-than-90-per-cent-of-clubs-in-the-world",
+    "sky_https://www.skysports.com/football/news/11095/13625263/arsenal-women-appoint-nick-cushing-as-head-coach-after-paying-denver-summit-release-fee",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cm70221j90ypo?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
     "arteta odegaard bilan muzokaralarni tasdiqladi va kronkes yangi vinger borasida qaror qabul qilishini aytdi",
     "arteta odegaard bilan muzokaralarni tasdiqladi va kronkes yangi vinger borasida qaror qabul qilishini aytdi",
     "poch myu hali ham klublarning 90 foizidan ko ra jozibadorroq",
-    "poch myu hali ham klublarning 90 foizidan ko ra jozibadorroq"
+    "poch myu hali ham klublarning 90 foizidan ko ra jozibadorroq",
+    "arsenal ayollari kushingni tayinlaydi",
+    "arsenal ayollari kushingni tayinlaydi",
+    "nyoni liverpul ni boyligini saqlab qolgan o smir yarim himoyachi",
+    "nyoni liverpul ni boyligini saqlab qolgan o smir yarim himoyachi"
   ],
   "postedMatchResults": [
     "401932187",
@@ -142,7 +148,10 @@
   ],
   "postedSquads": [],
   "postedKickoffs": [
-    "401900846"
+    "401900846",
+    "401937565",
+    "401937562",
+    "401937597"
   ],
   "postedGoalVideos": [],
   "postedVideoIds": [
@@ -185,5 +194,51 @@
     "one piece of good news and one piece of bad news",
     "four years ago on this very night"
   ],
-  "liveMatchSnapshots": {}
+  "liveMatchSnapshots": {
+    "401937562": {
+      "hs": 1,
+      "as": 0,
+      "halftimePosted": false,
+      "postedGoalKeys": [],
+      "streamLinks": {
+        "youtube": {
+          "url": "https://www.youtube.com/watch?v=D8sf6KiolGE",
+          "title": "Nimes - Cannes: LIVE score and stats of French Cup - Coupe de France",
+          "channelName": "tab BRasileirão"
+        },
+        "telegram": null
+      },
+      "updatedAt": 1797614572587
+    },
+    "401937565": {
+      "hs": 0,
+      "as": 0,
+      "halftimePosted": false,
+      "postedGoalKeys": [],
+      "streamLinks": {
+        "youtube": {
+          "url": "https://www.youtube.com/watch?v=eu72W1zl1N4",
+          "title": "Nice vs Toulouse LIVE | Coupe de France | Live Match Commentary & Score",
+          "channelName": "The Daily Guardian"
+        },
+        "telegram": null
+      },
+      "updatedAt": 1797614572587
+    },
+    "401937597": {
+      "hs": 0,
+      "as": 1,
+      "halftimePosted": false,
+      "postedGoalKeys": [],
+      "streamLinks": {
+        "youtube": {
+          "url": "https://www.youtube.com/watch?v=LdQwg8EWUWs",
+          "title": "✅ LIVE | REIMS VS ROUEN | COUPE DE FRANCE | LIVE SCORE",
+          "channelName": "Fry Irish"
+        },
+        "telegram": null
+      },
+      "updatedAt": 1797614572587
+    }
+  }
 }
