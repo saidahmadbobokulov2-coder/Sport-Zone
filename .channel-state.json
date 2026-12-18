@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-18-v5",
   "lastHourlySyncKey": "2026-12-18-22",
-  "lastNewsBucketKey": "2026-12-18-22-2",
+  "lastNewsBucketKey": "2026-12-18-22-5",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -62,7 +62,9 @@
     "sky_https://www.skysports.com/football/news/11095/13625325/martin-odegaard-contract-arsenal-in-talks-with-captain-over-new-deal-with-kroenkes-to-decide-on-signing-left-winger-in-january",
     "sky_https://www.skysports.com/football/news/11095/13625264/mauricio-pochettino-says-manchester-united-still-more-attractive-for-new-players-than-90-per-cent-of-clubs-in-the-world",
     "sky_https://www.skysports.com/football/news/11095/13625263/arsenal-women-appoint-nick-cushing-as-head-coach-after-paying-denver-summit-release-fee",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/cm70221j90ypo?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cm70221j90ypo?at_medium=RSS&amp;at_campaign=rss",
+    "b7ee59be4cf5b",
+    "bbc_https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
     "arteta odegaard bilan muzokaralarni tasdiqladi va kronkes yangi vinger borasida qaror qabul qilishini aytdi",
@@ -72,7 +74,11 @@
     "arsenal ayollari kushingni tayinlaydi",
     "arsenal ayollari kushingni tayinlaydi",
     "nyoni liverpul ni boyligini saqlab qolgan o smir yarim himoyachi",
-    "nyoni liverpul ni boyligini saqlab qolgan o smir yarim himoyachi"
+    "nyoni liverpul ni boyligini saqlab qolgan o smir yarim himoyachi",
+    "trey nyoni liverpul ning eng yangi mavsumida vaqtdan oldindaman",
+    "trey nyoni liverpul ning eng yangi mavsumida vaqtdan oldindaman",
+    "nima uchun arsenal kushingni bosh murabbiy qilish uchun 850 ming funt sarfladi",
+    "nima uchun arsenal kushingni bosh murabbiy qilish uchun 850 ming funt sarfladi"
   ],
   "postedMatchResults": [
     "401932187",
@@ -151,7 +157,8 @@
     "401900846",
     "401937565",
     "401937562",
-    "401937597"
+    "401937597",
+    "401875016"
   ],
   "postedGoalVideos": [],
   "postedVideoIds": [
@@ -195,50 +202,43 @@
     "four years ago on this very night"
   ],
   "liveMatchSnapshots": {
-    "401937562": {
-      "hs": 1,
-      "as": 0,
-      "halftimePosted": false,
-      "postedGoalKeys": [],
-      "streamLinks": {
-        "youtube": {
-          "url": "https://www.youtube.com/watch?v=D8sf6KiolGE",
-          "title": "Nimes - Cannes: LIVE score and stats of French Cup - Coupe de France",
-          "channelName": "tab BRasileirão"
-        },
-        "telegram": null
-      },
-      "updatedAt": 1797614572587
-    },
-    "401937565": {
+    "401875016": {
       "hs": 0,
       "as": 0,
       "halftimePosted": false,
       "postedGoalKeys": [],
       "streamLinks": {
         "youtube": {
-          "url": "https://www.youtube.com/watch?v=eu72W1zl1N4",
-          "title": "Nice vs Toulouse LIVE | Coupe de France | Live Match Commentary & Score",
-          "channelName": "The Daily Guardian"
+          "url": "https://www.youtube.com/watch?v=ECmwbZkVgdc",
+          "title": "🔴Live FROSINONE-LAZIO - SERIE A🔴",
+          "channelName": "Il bar del calcio"
         },
         "telegram": null
       },
-      "updatedAt": 1797614572587
+      "updatedAt": 1797616300743
+    },
+    "401937562": {
+      "hs": 1,
+      "as": 0,
+      "halftimePosted": true,
+      "postedGoalKeys": [],
+      "updatedAt": 1797616305431
+    },
+    "401937565": {
+      "hs": 1,
+      "as": 0,
+      "halftimePosted": true,
+      "postedGoalKeys": [
+        "2502:41':Sofiane Diop"
+      ],
+      "updatedAt": 1797616304036
     },
     "401937597": {
       "hs": 0,
       "as": 1,
-      "halftimePosted": false,
+      "halftimePosted": true,
       "postedGoalKeys": [],
-      "streamLinks": {
-        "youtube": {
-          "url": "https://www.youtube.com/watch?v=LdQwg8EWUWs",
-          "title": "✅ LIVE | REIMS VS ROUEN | COUPE DE FRANCE | LIVE SCORE",
-          "channelName": "Fry Irish"
-        },
-        "telegram": null
-      },
-      "updatedAt": 1797614572587
+      "updatedAt": 1797616306865
     }
   }
 }
