@@ -1,7 +1,7 @@
 {
-  "lastScheduleDate": "2026-12-18-v5",
-  "lastHourlySyncKey": "2026-12-19-3",
-  "lastNewsBucketKey": "2026-12-19-3-1",
+  "lastScheduleDate": "2026-12-19-v5",
+  "lastHourlySyncKey": "2026-12-19-4",
+  "lastNewsBucketKey": "2026-12-19-4-1",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -80,7 +80,9 @@
     "bbc_https://www.bbc.co.uk/sport/football/videos/cr4gngwy0l24o?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/c98r7r5pdrejo?at_medium=RSS&amp;at_campaign=rss",
     "64a32650655fa",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/cm79p57xg881o?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cm79p57xg881o?at_medium=RSS&amp;at_campaign=rss",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/c64gnn74r9y3o?at_medium=RSS&amp;at_campaign=rss",
+    "6c8c5ec4ebfe6"
   ],
   "postedNewsTitles": [
     "arteta odegaard bilan muzokaralarni tasdiqladi va kronkes yangi vinger borasida qaror qabul qilishini aytdi",
@@ -126,7 +128,11 @@
     "d az helps bayern get back on track with in over bremen",
     "diasning goli bavariya ga bremen ustidan g alaba qozonishga yordam berdi",
     "bring on relegation why some man utd fans want the drop",
-    "quyi ligaga tushib ketish nima uchun ba zi manchester yunayted muxlislari tushishni xohlashadi"
+    "quyi ligaga tushib ketish nima uchun ba zi manchester yunayted muxlislari tushishni xohlashadi",
+    "brazil striker endrick wants to leave real madrid",
+    "braziliyalik hujumchi endrick real ni tark etmoqchi",
+    "rating soccer s ugliest christmas sweaters arsenal liverpool man united more",
+    "futbolning eng xunuk rojdestvo sviterlari reytingi arsenal liverpul manchester yunayted va boshqalar"
   ],
   "postedMatchResults": [
     "401932187",
