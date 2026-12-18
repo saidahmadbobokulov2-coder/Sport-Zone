@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-18-v5",
-  "lastHourlySyncKey": "2026-12-18-16",
-  "lastNewsBucketKey": "2026-12-18-16-2",
+  "lastHourlySyncKey": "2026-12-18-17",
+  "lastNewsBucketKey": "2026-12-18-17-0",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -51,7 +51,8 @@
     "83667bffa3d7f",
     "dcea4536efc3b",
     "14db1b91a7650",
-    "842d034e21840"
+    "842d034e21840",
+    "048f52e78c41d"
   ],
   "postedMatchResults": [
     "401932187",
@@ -115,7 +116,8 @@
     "401915617",
     "401915616",
     "401915622",
-    "401915613"
+    "401915613",
+    "401900849"
   ],
   "postedSquads": [],
   "postedGoalVideos": [],
