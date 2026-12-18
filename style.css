@@ -2405,6 +2405,38 @@ html.dark .navbar {
   color: #fff;
 }
 
+.btn-google-auth {
+  width: 100%;
+  background: #ffffff;
+  color: #0f172a;
+  border: 1px solid var(--border-strong);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  font-weight: 700;
+}
+
+.btn-google-auth:hover {
+  background: #f8fafc;
+  border-color: var(--accent);
+}
+
+.auth-divider {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 14px 0;
+  color: var(--text-muted);
+  font-size: 0.76rem;
+  font-weight: 600;
+}
+
+.auth-divider::before,
+.auth-divider::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--border);
+}
+
 .auth-name-row {
   display: grid;
   grid-template-columns: 1fr;

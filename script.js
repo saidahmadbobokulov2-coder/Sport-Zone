@@ -1482,7 +1482,7 @@
       fbEnabled = true;
 
       fbAuth.onAuthStateChanged(function (fbUser) {
-        if (fbUser && fbUser.emailVerified) {
+        if (fbUser) {
           var pending = pendingRegistrationProfile;
           var fullName = String(fbUser.displayName || (pending && pending.displayName) || '').trim();
           var parts = fullName.split(/\s+/).filter(Boolean);
@@ -1678,6 +1678,9 @@
     if (code === 'auth/weak-password') return t('auth.errPassword');
     if (code === 'auth/invalid-email') return t('auth.errEmail');
     if (code === 'auth/too-many-requests') return t('auth.errTooMany');
+    if (code === 'auth/popup-closed-by-user' || code === 'auth/cancelled-popup-request') return t('auth.errPopupClosed');
+    if (code === 'auth/popup-blocked') return t('auth.errPopupBlocked');
+    if (code === 'auth/operation-not-allowed') return t('auth.errGoogleDisabled');
     return (err && err.message) || t('auth.errGeneric');
   }
 
@@ -1687,7 +1690,12 @@
     var parts = email.split('@');
     if (parts[0].charAt(0) === '.' || parts[0].charAt(parts[0].length - 1) === '.') return false;
     var domain = parts[1].toLowerCase();
-    var badDomains = ['gmai.com', 'gmial.com', 'gmil.com', 'gmail.co', 'yaho.com', 'mail.r', 'test.com', 'example.com', 'fake.com', 'asd.asd', 'qwe.qwe'];
+    var badDomains = [
+      'gmai.com', 'gmial.com', 'gmil.com', 'gmail.co', 'gmail.uz',
+      'yaho.com', 'mail.r', 'test.com', 'example.com', 'fake.com',
+      'asd.asd', 'qwe.qwe', 'mailinator.com', 'tempmail.com',
+      '10minutemail.com', 'yopmail.com'
+    ];
     if (badDomains.indexOf(domain) !== -1) return false;
     return true;
   }
@@ -1700,6 +1708,13 @@
       var notReadyHtml = !fbEnabled
         ? '<div class="feedback-alert error" style="margin-bottom:14px;">' + esc(t('auth.notConfigured')) + '</div>'
         : '';
+      var googleIconSvg =
+        '<svg width="18" height="18" viewBox="0 0 48 48" aria-hidden="true">' +
+          '<path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/>' +
+          '<path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/>' +
+          '<path fill="#FBBC05" d="M10.53 28.59a14.5 14.5 0 0 1 0-9.18l-7.98-6.19a24.01 24.01 0 0 0 0 21.56l7.98-6.19z"/>' +
+          '<path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/>' +
+        '</svg>';
 
       openGenericModal(
         '<div class="modal-body">' +
@@ -1713,6 +1728,11 @@
           '</div>' +
           notReadyHtml +
           '<p style="font-size:0.8rem;color:var(--text-muted);margin:0 0 14px;line-height:1.5;">' + esc(t('auth.syncDesc')) + '</p>' +
+          '<button type="button" class="btn btn-google-auth" id="authGoogleBtn">' +
+            googleIconSvg +
+            '<span>' + esc(t('auth.googleBtn')) + '</span>' +
+          '</button>' +
+          '<div class="auth-divider"><span>' + esc(t('auth.orDivider')) + '</span></div>' +
           '<form class="feedback-form" id="authForm" novalidate>' +
             (isReg
               ? '<div class="auth-name-row">' +
@@ -1749,6 +1769,29 @@
           renderModalContent();
         });
       });
+
+      var googleBtn = document.getElementById('authGoogleBtn');
+      if (googleBtn) {
+        googleBtn.addEventListener('click', function () {
+          var alertSlot = document.getElementById('authAlertSlot');
+          if (!fbEnabled || !fbAuth || typeof firebase === 'undefined' || !firebase.auth || !firebase.auth.GoogleAuthProvider) {
+            if (alertSlot) alertSlot.innerHTML = '<div class="feedback-alert error">' + esc(t('auth.notConfigured')) + '</div>';
+            return;
+          }
+          if (alertSlot) alertSlot.innerHTML = '';
+          googleBtn.disabled = true;
+          var provider = new firebase.auth.GoogleAuthProvider();
+          provider.setCustomParameters({ prompt: 'select_account' });
+          fbAuth.signInWithPopup(provider)
+            .then(function () {
+              closeGenericModal();
+            })
+            .catch(function (err) {
+              googleBtn.disabled = false;
+              if (alertSlot) alertSlot.innerHTML = '<div class="feedback-alert error">' + esc(formatAuthError(err)) + '</div>';
+            });
+        });
+      }
 
       var form = document.getElementById('authForm');
       form.addEventListener('submit', function (e) {
@@ -1804,22 +1847,14 @@
                   notifications: state.notifications,
                   updatedAt: new Date().toISOString()
                 };
-                var savePromise = fbDb
+                return fbDb
                   ? fbDb.collection('users').doc(cred.user.uid).set(snapshot, { merge: true }).catch(function () {})
                   : Promise.resolve();
-                return savePromise.then(function () {
-                  return cred.user.sendEmailVerification();
-                });
               });
             })
             .then(function () {
-              return fbAuth.signOut();
-            })
-            .then(function () {
               pendingRegistrationProfile = null;
-              submitBtn.disabled = false;
-              submitBtn.textContent = t('auth.submitRegister');
-              alertSlot.innerHTML = '<div class="feedback-alert success">' + esc(t('auth.verifySent', { email: email })) + '</div>';
+              closeGenericModal();
             })
             .catch(function (err) {
               pendingRegistrationProfile = null;
@@ -1829,27 +1864,7 @@
             });
         } else {
           fbAuth.signInWithEmailAndPassword(email, password)
-            .then(function (cred) {
-              if (cred && cred.user && !cred.user.emailVerified) {
-                var verifyErr = null;
-                return cred.user.sendEmailVerification()
-                  .catch(function (err) { verifyErr = err; })
-                  .then(function () {
-                    return fbAuth.signOut().catch(function () {});
-                  })
-                  .then(function () {
-                    submitBtn.disabled = false;
-                    submitBtn.textContent = t('auth.submitLogin');
-                    if (verifyErr) {
-                      var errMsg = verifyErr.code === 'auth/too-many-requests'
-                        ? t('auth.errVerifyTooMany', { email: email })
-                        : formatAuthError(verifyErr);
-                      alertSlot.innerHTML = '<div class="feedback-alert error">' + esc(errMsg) + '</div>';
-                    } else {
-                      alertSlot.innerHTML = '<div class="feedback-alert error">' + esc(t('auth.errNotVerified', { email: email })) + '</div>';
-                    }
-                  });
-              }
+            .then(function () {
               closeGenericModal();
             })
             .catch(function (err) {
