@@ -119,11 +119,12 @@
   window.__SZ_TEAM_FALLBACK = FALLBACK_TEAM_LOGO_URI;
 
   function buildTeamLogoImg(logoUrl, cls, styleAttr) {
-    var src = logoUrl || FALLBACK_TEAM_LOGO_URI;
+    var bad = !logoUrl || /default[-_]?team|default\.png|no[-_]?logo|placeholder|blank/i.test(String(logoUrl));
+    var src = bad ? FALLBACK_TEAM_LOGO_URI : logoUrl;
     return '<img' +
       (cls ? ' class="' + cls + '"' : '') +
       (styleAttr ? ' style="' + styleAttr + '"' : '') +
-      ' src="' + esc(src) + '" alt="" loading="lazy" onerror="this.onerror=null;this.src=window.__SZ_TEAM_FALLBACK;" />';
+      ' src="' + esc(src) + '" alt="" loading="lazy" onload="if(this.naturalWidth&&this.naturalWidth<=2){this.onload=null;this.src=window.__SZ_TEAM_FALLBACK;}" onerror="this.onerror=null;this.src=window.__SZ_TEAM_FALLBACK;" />';
   }
 
   var LANG_META = {
@@ -3513,7 +3514,7 @@
     var formHtml = (m.recentForm && m.recentForm.length)
       ? '<div class="grid-2" style="margin-bottom:20px;">' + m.recentForm.map(function (rf) {
           return '<div class="card"><h3 class="card-title">' +
-            (rf.teamLogo ? '<img src="' + esc(rf.teamLogo) + '" alt="" style="width:22px;height:22px;object-fit:contain;" />' : '') +
+            buildTeamLogoImg(rf.teamLogo, '', 'width:22px;height:22px;object-fit:contain;') +
             esc(rf.teamName + ' — ' + t('matchDetail.recentForm')) + '</h3>' +
             rf.events.map(function (ev) {
               var bg = ev.result === 'W' ? '#10b981' : ev.result === 'D' ? '#f59e0b' : '#f43f5e';
@@ -3593,7 +3594,7 @@
             html += '<div class="search-section-title">' + svgIcon('shield', 'ui-icon-sm accent') + ' ' + esc(t('search.teams')) + '</div>' +
               res.teams.map(function (tm) {
                 return '<a href="#team/' + esc(tm.id) + '?league=' + encodeURIComponent(tm.league.slug) + '" class="search-item" data-search-nav>' +
-                  '<span style="display:flex;align-items:center;gap:8px;">' + (tm.logo ? '<img src="' + esc(tm.logo) + '" alt="" />' : '') + esc(tm.name) + '</span><span class="muted">' + esc(tm.league.name) + '</span></a>';
+                  '<span style="display:flex;align-items:center;gap:8px;">' + buildTeamLogoImg(tm.logo) + esc(tm.name) + '</span><span class="muted">' + esc(tm.league.name) + '</span></a>';
               }).join('');
           }
           if (res.players.length) {

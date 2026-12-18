@@ -266,7 +266,7 @@ function wrapLines(text, maxChars = 34, maxLines = 3) {
 }
 
 async function fetchImageAsDataUri(url) {
-  if (!url) return '';
+  if (!url || /default[-_]?team|default\.png|no[-_]?logo|placeholder|blank/i.test(String(url))) return '';
   const candidates = [url];
   if (/ichef\.bbci\.co\.uk/i.test(url) && /\/1024/i.test(url)) {
     candidates.push(url.replace(/\/1024/i, '/976'));
