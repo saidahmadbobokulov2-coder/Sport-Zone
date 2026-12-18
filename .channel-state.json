@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-18-v5",
-  "lastHourlySyncKey": "2026-12-19-1",
-  "lastNewsBucketKey": "2026-12-19-1-5",
+  "lastHourlySyncKey": "2026-12-19-2",
+  "lastNewsBucketKey": "2026-12-19-2-2",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -74,7 +74,9 @@
     "2c61b63015dac",
     "bbc_https://www.bbc.co.uk/sport/articles/ck7822nvnxq8o?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/ck3wgwpjpypjo?at_medium=RSS&amp;at_campaign=rss",
-    "bbc_https://www.bbc.co.uk/sport/football/videos/c6pqrrevpzw1o?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/football/videos/c6pqrrevpzw1o?at_medium=RSS&amp;at_campaign=rss",
+    "1a3c296595437",
+    "8791fc488d062"
   ],
   "postedNewsTitles": [
     "arteta odegaard bilan muzokaralarni tasdiqladi va kronkes yangi vinger borasida qaror qabul qilishini aytdi",
@@ -108,7 +110,11 @@
     "chiesa seeking liverpool exit saturday s gossip",
     "kyeza liverpul dan ketishni istamoqda shanba kuni e lon qilingan mish mishlar",
     "man city put three past austria vienna but miss out on top four",
-    "man siti avstriya darvozasiga uchta gol urdi ammo kuchli to rtlikka kira olmadi"
+    "man siti avstriya darvozasiga uchta gol urdi ammo kuchli to rtlikka kira olmadi",
+    "jos mourinho real madrid able to exploit the arsenal dna",
+    "joze mourino real madrid arsenal dnksidan foydalanishga qodir",
+    "irritated thomas frank brings receipts to rant about palace fixture congestion",
+    "g azablangan tomas frank palace o yinlarining tiqilib qolishi haqida shikoyat qilish uchun kvitansiyalarni keltirdi"
   ],
   "postedMatchResults": [
     "401932187",
@@ -248,30 +254,27 @@
   ],
   "liveMatchSnapshots": {
     "401874996": {
-      "hs": 0,
-      "as": 3,
+      "hs": 1,
+      "as": 4,
       "halftimePosted": false,
       "postedGoalKeys": [
         "110:15':Pio Esposito",
         "110:17':Nicolò Barella",
-        "110:43':Nicolò Barella"
+        "110:43':Nicolò Barella",
+        "113:55':Willem Geubbels",
+        "110:64':Marcus Thuram"
       ],
-      "updatedAt": 1797627283556
+      "updatedAt": 1797628853241
     },
     "401884700": {
-      "hs": 1,
+      "hs": 2,
       "as": 0,
       "halftimePosted": false,
-      "postedGoalKeys": [],
-      "streamLinks": {
-        "youtube": {
-          "url": "https://www.youtube.com/watch?v=VNVDM0cUhwE",
-          "title": "Bayern VS Werder Bremen LIve",
-          "channelName": "AKAZO"
-        },
-        "telegram": null
-      },
-      "updatedAt": 1797627281214
+      "postedGoalKeys": [
+        "132:13':Luis Díaz",
+        "132:66':Dayot Upamecano"
+      ],
+      "updatedAt": 1797628850429
     },
     "401937563": {
       "hs": 0,
@@ -280,33 +283,29 @@
       "postedGoalKeys": [
         "178:45':Ben Old"
       ],
-      "updatedAt": 1797627293958
+      "updatedAt": 1797628860306
     },
     "401937569": {
-      "hs": 0,
+      "hs": 1,
       "as": 0,
       "halftimePosted": false,
-      "postedGoalKeys": [],
-      "streamLinks": {
-        "youtube": {
-          "url": "https://www.youtube.com/watch?v=8srbUvAWc1M",
-          "title": "✅ LIVE | BAYONNE VS ANGERS LIVE SCORE | COUPE DE FRANCE LIVE SCOREBOARD",
-          "channelName": "ScoreBuzz Extra"
-        },
-        "telegram": null
-      },
-      "updatedAt": 1797627283556
+      "postedGoalKeys": [
+        "7733:50':Mario Fortunato"
+      ],
+      "updatedAt": 1797628854656
     },
     "401937571": {
-      "hs": 3,
-      "as": 0,
+      "hs": 4,
+      "as": 1,
       "halftimePosted": false,
       "postedGoalKeys": [
         "3171:45'+1':Abdellah Baallal",
         "3171:48':Ibrahim Coulibaly",
-        "3171:2':Rominigue Kouamé"
+        "3171:2':Rominigue Kouamé",
+        "3171:55':Abdellah Baallal",
+        "11884:70':Kévin Cabral"
       ],
-      "updatedAt": 1797627286426
+      "updatedAt": 1797628857478
     },
     "401937579": {
       "hs": 0,
@@ -321,15 +320,18 @@
     },
     "401937581": {
       "hs": 0,
-      "as": 4,
+      "as": 7,
       "halftimePosted": false,
       "postedGoalKeys": [
         "180:23':Martial Godo",
         "180:29':Jacobo Ortega Conde",
         "180:19':Sebastian Nanasi",
-        "180:36':Sebastian Nanasi"
+        "180:36':Sebastian Nanasi",
+        "180:60':Jacobo Ortega Conde",
+        "180:67':Jacobo Ortega Conde",
+        "180:55':Jacobo Ortega Conde"
       ],
-      "updatedAt": 1797627288043
+      "updatedAt": 1797628860306
     },
     "401937593": {
       "hs": 2,
