@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-18-v5",
-  "lastHourlySyncKey": "2026-12-18-20",
-  "lastNewsBucketKey": "2026-12-18-20-4",
+  "lastHourlySyncKey": "2026-12-18-21",
+  "lastNewsBucketKey": "2026-12-18-21-2",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -55,7 +55,10 @@
     "048f52e78c41d",
     "bbc_https://www.bbc.co.uk/sport/football/articles/ck1wrrvxx89eo?at_medium=RSS&amp;at_campaign=rss",
     "56dc2a9b0e90d",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/c804www9gqpwo?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/football/articles/c804www9gqpwo?at_medium=RSS&amp;at_campaign=rss",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cmewvvdgnk5ko?at_medium=RSS&amp;at_campaign=rss",
+    "bbc_https://www.bbc.co.uk/sport/football/videos/crn800443g1yo?at_medium=RSS&amp;at_campaign=rss",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cj3vgvk9g54zo?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedMatchResults": [
     "401932187",
@@ -122,7 +125,9 @@
     "401915622",
     "401915613",
     "401900849",
-    "401900846"
+    "401900846",
+    "401937562",
+    "401937597"
   ],
   "postedSquads": [],
   "postedKickoffs": [
@@ -149,7 +154,8 @@
     "M6DtUpi9aLI",
     "2p9sRzjx6JE",
     "OOl6ByOSw3Q",
-    "kRzuqsRBAYk"
+    "kRzuqsRBAYk",
+    "R5j7M6kX_lo"
   ],
   "postedVideoTitles": [
     "maguire headbutts heaven episode 4 the mockumentary crystal palace 2 1 manchester united",
@@ -165,7 +171,8 @@
     "trent s next club city liverpool barcelona bayern tranmere",
     "man utd bus fan protest episode 3 the mockumentary manchester united 3 1 coventry highlights",
     "12 days of football christmas 2026",
-    "one piece of good news and one piece of bad news"
+    "one piece of good news and one piece of bad news",
+    "four years ago on this very night"
   ],
   "liveMatchSnapshots": {
     "401900846": {
