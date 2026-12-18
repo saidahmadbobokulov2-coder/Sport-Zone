@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-18-v5",
   "lastHourlySyncKey": "2026-12-19-0",
-  "lastNewsBucketKey": "2026-12-19-0-1",
+  "lastNewsBucketKey": "2026-12-19-0-4",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -68,7 +68,9 @@
     "bdc99bc4e1bb6",
     "sky_https://www.skysports.com/football/news/11095/13625225/arsenal-chelsea-and-man-city-discover-womens-champions-league-knockout-round-opponents",
     "7343ad264333e",
-    "e16f00c4b910a"
+    "e16f00c4b910a",
+    "47ff952871a5d",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cm4gnnn93nzgo?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
     "arteta odegaard bilan muzokaralarni tasdiqladi va kronkes yangi vinger borasida qaror qabul qilishini aytdi",
@@ -90,7 +92,11 @@
     "mikel arteta very dangerous man united will avoid premier league relegation",
     "mikel arteta juda xavfli manchester yunayted premer ligadan tushib ketishdan qochadi",
     "arteta manchester united won t be relegated from the premier league",
-    "arteta manchester yunayted premer ligadan tushib ketmaydi"
+    "arteta manchester yunayted premer ligadan tushib ketmaydi",
+    "marcus rashford talks to mauricio pochettino about rules after night out",
+    "markus rashford tungi dam olishdan keyin maurisio pochettino bilan qoidalar haqida gapiradi",
+    "man utd boss pochettino happy with rashford talks",
+    "myu bosh murabbiyi pochettino rashfordning muzokaralaridan mamnun"
   ],
   "postedMatchResults": [
     "401932187",
@@ -131,7 +137,9 @@
     "401900849",
     "401900846",
     "401937565",
-    "401937597"
+    "401937597",
+    "401875016",
+    "401937562"
   ],
   "postedLineups": [
     "401900848",
@@ -166,7 +174,8 @@
     "401875016",
     "401937565",
     "401884700",
-    "401874996"
+    "401874996",
+    "401937569"
   ],
   "postedSquads": [],
   "postedKickoffs": [
@@ -174,7 +183,14 @@
     "401937565",
     "401937562",
     "401937597",
-    "401875016"
+    "401875016",
+    "401884700",
+    "401874996",
+    "401937569",
+    "401937571",
+    "401937581",
+    "401937579",
+    "401937593"
   ],
   "postedGoalVideos": [],
   "postedVideoIds": [
@@ -218,29 +234,102 @@
     "four years ago on this very night"
   ],
   "liveMatchSnapshots": {
-    "401875016": {
+    "401874996": {
       "hs": 0,
-      "as": 6,
-      "halftimePosted": true,
-      "postedGoalKeys": [
-        "112:29':Fisayo Dele-Bashiru",
-        "112:44':Gustav Isaksen",
-        "112:63':Mattia Zaccagni",
-        "112:64':Davide Frattesi",
-        "112:46':Nicolò Rovella",
-        "112:55':Nicolò Rovella"
-      ],
-      "updatedAt": 1797621045069
+      "as": 0,
+      "halftimePosted": false,
+      "postedGoalKeys": [],
+      "streamLinks": {
+        "youtube": {
+          "url": "https://www.youtube.com/watch?v=SaDg1opjBn0",
+          "title": "Lecce vs Inter Milan | Italian Serie A | Match Preview & Live Updates",
+          "channelName": "The Sunday Guardian"
+        },
+        "telegram": null
+      },
+      "updatedAt": 1797623375674
     },
-    "401937562": {
+    "401884700": {
       "hs": 1,
-      "as": 1,
-      "halftimePosted": true,
-      "postedGoalKeys": [
-        "7730:1':Charif Benhamza",
-        "21306:56':Raphael Gerbeaud"
-      ],
-      "updatedAt": 1797621045069
+      "as": 0,
+      "halftimePosted": false,
+      "postedGoalKeys": [],
+      "streamLinks": {
+        "youtube": {
+          "url": "https://www.youtube.com/watch?v=VNVDM0cUhwE",
+          "title": "Bayern VS Werder Bremen LIve",
+          "channelName": "AKAZO"
+        },
+        "telegram": null
+      },
+      "updatedAt": 1797623375674
+    },
+    "401937569": {
+      "hs": 0,
+      "as": 0,
+      "halftimePosted": false,
+      "postedGoalKeys": [],
+      "streamLinks": {
+        "youtube": {
+          "url": "https://www.youtube.com/watch?v=8srbUvAWc1M",
+          "title": "✅ LIVE | BAYONNE VS ANGERS LIVE SCORE | COUPE DE FRANCE LIVE SCOREBOARD",
+          "channelName": "ScoreBuzz Extra"
+        },
+        "telegram": null
+      },
+      "updatedAt": 1797623375674
+    },
+    "401937571": {
+      "hs": 1,
+      "as": 0,
+      "halftimePosted": false,
+      "postedGoalKeys": [],
+      "streamLinks": {
+        "youtube": {
+          "url": "https://www.youtube.com/watch?v=pjgSsPC_D2E",
+          "title": "✅ LIVE | CLERMONT FOOT VS RED STAR FC LIVE SCORE | COUPE DE FRANCE LIVE SCOREBOARD",
+          "channelName": "ScoreBuzz Extra"
+        },
+        "telegram": null
+      },
+      "updatedAt": 1797623375674
+    },
+    "401937579": {
+      "hs": 0,
+      "as": 0,
+      "halftimePosted": false,
+      "postedGoalKeys": [],
+      "updatedAt": 1797623375674
+    },
+    "401937581": {
+      "hs": 0,
+      "as": 0,
+      "halftimePosted": false,
+      "postedGoalKeys": [],
+      "streamLinks": {
+        "youtube": {
+          "url": "https://www.youtube.com/watch?v=a2K0uxDyi5g",
+          "title": "✅ LIVE | US OBERLAUTERBACH/EBERBACH VS STRASBOURG | COUPE DE FRANCE | LIVE SCORE",
+          "channelName": "Fry Irish"
+        },
+        "telegram": null
+      },
+      "updatedAt": 1797623375674
+    },
+    "401937593": {
+      "hs": 0,
+      "as": 0,
+      "halftimePosted": false,
+      "postedGoalKeys": [],
+      "streamLinks": {
+        "youtube": {
+          "url": "https://www.youtube.com/watch?v=eMCoKt7v_e4",
+          "title": "🔴 VERSAILLES - FC NANTES EN DIRECT | Attention au piège ! | Coupe de France",
+          "channelName": "Nantes Fan TV"
+        },
+        "telegram": null
+      },
+      "updatedAt": 1797623375674
     }
   }
 }
