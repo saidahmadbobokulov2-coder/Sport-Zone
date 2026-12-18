@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-18-v5",
   "lastHourlySyncKey": "2026-12-19-1",
-  "lastNewsBucketKey": "2026-12-19-1-1",
+  "lastNewsBucketKey": "2026-12-19-1-5",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -72,7 +72,9 @@
     "47ff952871a5d",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cm4gnnn93nzgo?at_medium=RSS&amp;at_campaign=rss",
     "2c61b63015dac",
-    "bbc_https://www.bbc.co.uk/sport/articles/ck7822nvnxq8o?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/articles/ck7822nvnxq8o?at_medium=RSS&amp;at_campaign=rss",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/ck3wgwpjpypjo?at_medium=RSS&amp;at_campaign=rss",
+    "bbc_https://www.bbc.co.uk/sport/football/videos/c6pqrrevpzw1o?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
     "arteta odegaard bilan muzokaralarni tasdiqladi va kronkes yangi vinger borasida qaror qabul qilishini aytdi",
@@ -102,7 +104,11 @@
     "are man united right to target simakan in january",
     "manchester yunayted yanvar oyida simakanni nishonga olishi to g rimi",
     "russo scores hat trick as arsenal thrash inter",
-    "russo xet trik qayd etdi arsenal esa inter ni mag lub etdi"
+    "russo xet trik qayd etdi arsenal esa inter ni mag lub etdi",
+    "chiesa seeking liverpool exit saturday s gossip",
+    "kyeza liverpul dan ketishni istamoqda shanba kuni e lon qilingan mish mishlar",
+    "man city put three past austria vienna but miss out on top four",
+    "man siti avstriya darvozasiga uchta gol urdi ammo kuchli to rtlikka kira olmadi"
   ],
   "postedMatchResults": [
     "401932187",
@@ -243,13 +249,14 @@
   "liveMatchSnapshots": {
     "401874996": {
       "hs": 0,
-      "as": 2,
+      "as": 3,
       "halftimePosted": false,
       "postedGoalKeys": [
         "110:15':Pio Esposito",
-        "110:17':Nicolò Barella"
+        "110:17':Nicolò Barella",
+        "110:43':Nicolò Barella"
       ],
-      "updatedAt": 1797625175214
+      "updatedAt": 1797627283556
     },
     "401884700": {
       "hs": 1,
@@ -264,14 +271,16 @@
         },
         "telegram": null
       },
-      "updatedAt": 1797625172339
+      "updatedAt": 1797627281214
     },
     "401937563": {
       "hs": 0,
-      "as": 0,
-      "halftimePosted": false,
-      "postedGoalKeys": [],
-      "updatedAt": 1797625182430
+      "as": 1,
+      "halftimePosted": true,
+      "postedGoalKeys": [
+        "178:45':Ben Old"
+      ],
+      "updatedAt": 1797627293958
     },
     "401937569": {
       "hs": 0,
@@ -286,52 +295,51 @@
         },
         "telegram": null
       },
-      "updatedAt": 1797625175214
+      "updatedAt": 1797627283556
     },
     "401937571": {
-      "hs": 1,
+      "hs": 3,
       "as": 0,
       "halftimePosted": false,
-      "postedGoalKeys": [],
-      "streamLinks": {
-        "youtube": {
-          "url": "https://www.youtube.com/watch?v=pjgSsPC_D2E",
-          "title": "✅ LIVE | CLERMONT FOOT VS RED STAR FC LIVE SCORE | COUPE DE FRANCE LIVE SCOREBOARD",
-          "channelName": "ScoreBuzz Extra"
-        },
-        "telegram": null
-      },
-      "updatedAt": 1797625175214
+      "postedGoalKeys": [
+        "3171:45'+1':Abdellah Baallal",
+        "3171:48':Ibrahim Coulibaly",
+        "3171:2':Rominigue Kouamé"
+      ],
+      "updatedAt": 1797627286426
     },
     "401937579": {
-      "hs": 0,
-      "as": 2,
-      "halftimePosted": false,
-      "postedGoalKeys": [
-        "273:22':Isak Jensen",
-        "273:30':Mamadou Koné"
-      ],
-      "updatedAt": 1797625180843
-    },
-    "401937581": {
       "hs": 0,
       "as": 3,
       "halftimePosted": false,
       "postedGoalKeys": [
+        "273:22':Isak Jensen",
+        "273:30':Mamadou Koné",
+        "273:42':Mamadou Koné"
+      ],
+      "updatedAt": 1797627289512
+    },
+    "401937581": {
+      "hs": 0,
+      "as": 4,
+      "halftimePosted": false,
+      "postedGoalKeys": [
         "180:23':Martial Godo",
         "180:29':Jacobo Ortega Conde",
-        "180:19':Sebastian Nanasi"
+        "180:19':Sebastian Nanasi",
+        "180:36':Sebastian Nanasi"
       ],
-      "updatedAt": 1797625178169
+      "updatedAt": 1797627288043
     },
     "401937593": {
-      "hs": 1,
+      "hs": 2,
       "as": 0,
       "halftimePosted": false,
       "postedGoalKeys": [
-        "10675:11':Cedric Odzoumo"
+        "10675:11':Cedric Odzoumo",
+        "10675:41':Shelton Guillaume"
       ],
-      "updatedAt": 1797625182430
+      "updatedAt": 1797627290985
     }
   }
 }
