@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-18-v5",
-  "lastHourlySyncKey": "2026-12-19-0",
-  "lastNewsBucketKey": "2026-12-19-0-4",
+  "lastHourlySyncKey": "2026-12-19-1",
+  "lastNewsBucketKey": "2026-12-19-1-1",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -70,7 +70,9 @@
     "7343ad264333e",
     "e16f00c4b910a",
     "47ff952871a5d",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/cm4gnnn93nzgo?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cm4gnnn93nzgo?at_medium=RSS&amp;at_campaign=rss",
+    "2c61b63015dac",
+    "bbc_https://www.bbc.co.uk/sport/articles/ck7822nvnxq8o?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
     "arteta odegaard bilan muzokaralarni tasdiqladi va kronkes yangi vinger borasida qaror qabul qilishini aytdi",
@@ -96,7 +98,11 @@
     "marcus rashford talks to mauricio pochettino about rules after night out",
     "markus rashford tungi dam olishdan keyin maurisio pochettino bilan qoidalar haqida gapiradi",
     "man utd boss pochettino happy with rashford talks",
-    "myu bosh murabbiyi pochettino rashfordning muzokaralaridan mamnun"
+    "myu bosh murabbiyi pochettino rashfordning muzokaralaridan mamnun",
+    "are man united right to target simakan in january",
+    "manchester yunayted yanvar oyida simakanni nishonga olishi to g rimi",
+    "russo scores hat trick as arsenal thrash inter",
+    "russo xet trik qayd etdi arsenal esa inter ni mag lub etdi"
   ],
   "postedMatchResults": [
     "401932187",
@@ -190,7 +196,8 @@
     "401937571",
     "401937581",
     "401937579",
-    "401937593"
+    "401937593",
+    "401937563"
   ],
   "postedGoalVideos": [],
   "postedVideoIds": [
@@ -236,18 +243,13 @@
   "liveMatchSnapshots": {
     "401874996": {
       "hs": 0,
-      "as": 0,
+      "as": 2,
       "halftimePosted": false,
-      "postedGoalKeys": [],
-      "streamLinks": {
-        "youtube": {
-          "url": "https://www.youtube.com/watch?v=SaDg1opjBn0",
-          "title": "Lecce vs Inter Milan | Italian Serie A | Match Preview & Live Updates",
-          "channelName": "The Sunday Guardian"
-        },
-        "telegram": null
-      },
-      "updatedAt": 1797623375674
+      "postedGoalKeys": [
+        "110:15':Pio Esposito",
+        "110:17':Nicolò Barella"
+      ],
+      "updatedAt": 1797625175214
     },
     "401884700": {
       "hs": 1,
@@ -262,7 +264,14 @@
         },
         "telegram": null
       },
-      "updatedAt": 1797623375674
+      "updatedAt": 1797625172339
+    },
+    "401937563": {
+      "hs": 0,
+      "as": 0,
+      "halftimePosted": false,
+      "postedGoalKeys": [],
+      "updatedAt": 1797625182430
     },
     "401937569": {
       "hs": 0,
@@ -277,7 +286,7 @@
         },
         "telegram": null
       },
-      "updatedAt": 1797623375674
+      "updatedAt": 1797625175214
     },
     "401937571": {
       "hs": 1,
@@ -292,44 +301,37 @@
         },
         "telegram": null
       },
-      "updatedAt": 1797623375674
+      "updatedAt": 1797625175214
     },
     "401937579": {
       "hs": 0,
-      "as": 0,
+      "as": 2,
       "halftimePosted": false,
-      "postedGoalKeys": [],
-      "updatedAt": 1797623375674
+      "postedGoalKeys": [
+        "273:22':Isak Jensen",
+        "273:30':Mamadou Koné"
+      ],
+      "updatedAt": 1797625180843
     },
     "401937581": {
       "hs": 0,
-      "as": 0,
+      "as": 3,
       "halftimePosted": false,
-      "postedGoalKeys": [],
-      "streamLinks": {
-        "youtube": {
-          "url": "https://www.youtube.com/watch?v=a2K0uxDyi5g",
-          "title": "✅ LIVE | US OBERLAUTERBACH/EBERBACH VS STRASBOURG | COUPE DE FRANCE | LIVE SCORE",
-          "channelName": "Fry Irish"
-        },
-        "telegram": null
-      },
-      "updatedAt": 1797623375674
+      "postedGoalKeys": [
+        "180:23':Martial Godo",
+        "180:29':Jacobo Ortega Conde",
+        "180:19':Sebastian Nanasi"
+      ],
+      "updatedAt": 1797625178169
     },
     "401937593": {
-      "hs": 0,
+      "hs": 1,
       "as": 0,
       "halftimePosted": false,
-      "postedGoalKeys": [],
-      "streamLinks": {
-        "youtube": {
-          "url": "https://www.youtube.com/watch?v=eMCoKt7v_e4",
-          "title": "🔴 VERSAILLES - FC NANTES EN DIRECT | Attention au piège ! | Coupe de France",
-          "channelName": "Nantes Fan TV"
-        },
-        "telegram": null
-      },
-      "updatedAt": 1797623375674
+      "postedGoalKeys": [
+        "10675:11':Cedric Odzoumo"
+      ],
+      "updatedAt": 1797625182430
     }
   }
 }
