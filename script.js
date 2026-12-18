@@ -1678,57 +1678,17 @@
     if (code === 'auth/weak-password') return t('auth.errPassword');
     if (code === 'auth/invalid-email') return t('auth.errEmail');
     if (code === 'auth/too-many-requests') return t('auth.errTooMany');
-    if (code === 'auth/popup-closed-by-user' || code === 'auth/cancelled-popup-request') return t('auth.errPopupClosed');
-    if (code === 'auth/popup-blocked') return t('auth.errPopupBlocked');
-    if (code === 'auth/operation-not-allowed') return t('auth.errGoogleDisabled');
     return (err && err.message) || t('auth.errGeneric');
-  }
-
-  function isValidEmailAddress(email) {
-    if (!/^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/.test(email)) return false;
-    if (email.indexOf('..') !== -1) return false;
-    var parts = email.split('@');
-    if (parts[0].charAt(0) === '.' || parts[0].charAt(parts[0].length - 1) === '.') return false;
-    var domain = parts[1].toLowerCase();
-    var badDomains = [
-      'gmai.com', 'gmial.com', 'gmil.com', 'gmail.co', 'gmail.uz',
-      'yaho.com', 'mail.r', 'test.com', 'example.com', 'fake.com',
-      'asd.asd', 'qwe.qwe', 'mailinator.com', 'tempmail.com',
-      '10minutemail.com', 'yopmail.com'
-    ];
-    if (badDomains.indexOf(domain) !== -1) return false;
-    return true;
   }
 
   function openAuthModal(initialMode) {
     var mode = initialMode === 'register' ? 'register' : 'login';
-    var otpState = {
-      challengeToken: '',
-      email: '',
-      cooldownTimer: null,
-      cooldownSec: 0
-    };
-
-    function clearOtpTimer() {
-      if (otpState.cooldownTimer) {
-        clearInterval(otpState.cooldownTimer);
-        otpState.cooldownTimer = null;
-      }
-    }
 
     function renderModalContent() {
-      clearOtpTimer();
       var isReg = mode === 'register';
       var notReadyHtml = !fbEnabled
         ? '<div class="feedback-alert error" style="margin-bottom:14px;">' + esc(t('auth.notConfigured')) + '</div>'
         : '';
-      var googleIconSvg =
-        '<svg width="18" height="18" viewBox="0 0 48 48" aria-hidden="true">' +
-          '<path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/>' +
-          '<path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/>' +
-          '<path fill="#FBBC05" d="M10.53 28.59a14.5 14.5 0 0 1 0-9.18l-7.98-6.19a24.01 24.01 0 0 0 0 21.56l7.98-6.19z"/>' +
-          '<path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/>' +
-        '</svg>';
 
       openGenericModal(
         '<div class="modal-body">' +
@@ -1757,194 +1717,35 @@
               : '') +
             '<div class="form-field">' +
               '<label class="form-label" for="authEmail">' + esc(t('auth.email')) + ' *</label>' +
-              (isReg
-                ? '<div class="auth-email-row">' +
-                    '<input type="email" id="authEmail" class="input-control" placeholder="' + esc(t('auth.emailPlaceholder')) + '" required />' +
-                    '<button type="button" class="btn btn-outline auth-send-code-btn" id="authSendCodeBtn">' + esc(t('auth.sendCode')) + '</button>' +
-                  '</div>'
-                : '<input type="email" id="authEmail" class="input-control" placeholder="' + esc(t('auth.emailPlaceholder')) + '" required />') +
+              '<input type="email" id="authEmail" class="input-control" placeholder="' + esc(t('auth.emailPlaceholder')) + '" required />' +
             '</div>' +
-            (isReg
-              ? '<div id="authOtpStep" class="auth-otp-step hidden">' +
-                  '<div class="form-field">' +
-                    '<label class="form-label" for="authCode">' + esc(t('auth.codeLabel')) + ' *</label>' +
-                    '<input type="text" inputmode="numeric" maxlength="6" autocomplete="one-time-code" id="authCode" class="input-control auth-code-input" placeholder="' + esc(t('auth.codePlaceholder')) + '" />' +
-                  '</div>' +
-                  '<div class="form-field">' +
-                    '<label class="form-label" for="authPassword">' + esc(t('auth.createPasswordLabel')) + ' *</label>' +
-                    '<input type="password" id="authPassword" class="input-control" placeholder="' + esc(t('auth.passwordPlaceholder')) + '" />' +
-                  '</div>' +
-                '</div>'
-              : '<div class="form-field">' +
-                  '<label class="form-label" for="authPassword">' + esc(t('auth.password')) + ' *</label>' +
-                  '<input type="password" id="authPassword" class="input-control" placeholder="' + esc(t('auth.passwordPlaceholder')) + '" required />' +
-                '</div>') +
+            '<div class="form-field">' +
+              '<label class="form-label" for="authPassword">' + esc(t('auth.password')) + ' *</label>' +
+              '<input type="password" id="authPassword" class="input-control" placeholder="' + esc(t('auth.passwordPlaceholder')) + '" required />' +
+            '</div>' +
             '<div id="authAlertSlot"></div>' +
             '<button type="submit" class="btn btn-primary" id="authSubmitBtn">' +
-              esc(isReg ? t('auth.sendCode') : t('auth.submitLogin')) +
+              esc(isReg ? t('auth.submitRegister') : t('auth.submitLogin')) +
             '</button>' +
           '</form>' +
-          (!isReg
-            ? '<div class="auth-divider"><span>' + esc(t('auth.orDivider')) + '</span></div>' +
-              '<button type="button" class="btn btn-google-auth" id="authGoogleBtn">' +
-                googleIconSvg +
-                '<span>' + esc(t('auth.googleBtn')) + '</span>' +
-              '</button>'
-            : '') +
         '</div>'
       );
 
       var card = document.getElementById('genericModalCard');
       card.querySelectorAll('[data-auth-mode]').forEach(function (tab) {
         tab.addEventListener('click', function () {
-          otpState.challengeToken = '';
-          otpState.email = '';
           mode = tab.getAttribute('data-auth-mode');
           renderModalContent();
         });
       });
 
-      var googleBtn = document.getElementById('authGoogleBtn');
-      if (googleBtn) {
-        googleBtn.addEventListener('click', function () {
-          var alertSlot = document.getElementById('authAlertSlot');
-          if (!fbEnabled || !fbAuth || typeof firebase === 'undefined' || !firebase.auth || !firebase.auth.GoogleAuthProvider) {
-            if (alertSlot) alertSlot.innerHTML = '<div class="feedback-alert error">' + esc(t('auth.notConfigured')) + '</div>';
-            return;
-          }
-          if (alertSlot) alertSlot.innerHTML = '';
-          googleBtn.disabled = true;
-          var provider = new firebase.auth.GoogleAuthProvider();
-          provider.setCustomParameters({ prompt: 'select_account' });
-          fbAuth.signInWithPopup(provider)
-            .then(function () {
-              closeGenericModal();
-            })
-            .catch(function (err) {
-              googleBtn.disabled = false;
-              if (alertSlot) alertSlot.innerHTML = '<div class="feedback-alert error">' + esc(formatAuthError(err)) + '</div>';
-            });
-        });
-      }
-
-      var emailEl = document.getElementById('authEmail');
-      var sendCodeBtn = document.getElementById('authSendCodeBtn');
-      var otpStepEl = document.getElementById('authOtpStep');
-      var submitBtn = document.getElementById('authSubmitBtn');
-      var alertSlot = document.getElementById('authAlertSlot');
-
-      function updateCooldownUi() {
-        if (!sendCodeBtn) return;
-        if (otpState.cooldownSec > 0) {
-          sendCodeBtn.disabled = true;
-          sendCodeBtn.textContent = t('auth.resendCode', { sec: otpState.cooldownSec });
-        } else {
-          sendCodeBtn.disabled = false;
-          sendCodeBtn.textContent = otpState.challengeToken ? t('auth.resendNow') : t('auth.sendCode');
-        }
-      }
-
-      function requestOtpCode() {
-        var email = emailEl ? emailEl.value.trim().toLowerCase() : '';
-        if (!isValidEmailAddress(email)) {
-          alertSlot.innerHTML = '<div class="feedback-alert error">' + esc(t('auth.errEmail')) + '</div>';
-          return;
-        }
-        alertSlot.innerHTML = '';
-        if (sendCodeBtn) {
-          sendCodeBtn.disabled = true;
-          sendCodeBtn.textContent = t('auth.sendingCode');
-        }
-        if (submitBtn && !otpState.challengeToken) {
-          submitBtn.disabled = true;
-          submitBtn.innerHTML = '<span class="spinner"></span><span>' + esc(t('auth.sendingCode')) + '</span>';
-        }
-
-        fetch('/api/auth/send-code', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ email: email, lang: state.lang })
-        })
-          .then(function (r) {
-            return r.json().then(function (data) {
-              return { ok: r.ok, status: r.status, data: data };
-            });
-          })
-          .then(function (res) {
-            if (!res.ok || !res.data || !res.data.challengeToken) {
-              var code = (res.data && res.data.error) || '';
-              var errText = code === 'INVALID_EMAIL_DOMAIN'
-                ? t('auth.errInvalidDomain')
-                : code === 'EMAIL_SERVICE_NOT_CONFIGURED'
-                  ? t('auth.errEmailServiceMissing')
-                  : (code || t('auth.errGeneric'));
-              throw new Error(errText);
-            }
-            otpState.challengeToken = res.data.challengeToken;
-            otpState.email = email;
-            if (otpStepEl) otpStepEl.classList.remove('hidden');
-            if (submitBtn) {
-              submitBtn.disabled = false;
-              submitBtn.textContent = t('auth.submitRegister');
-            }
-            alertSlot.innerHTML = '<div class="feedback-alert success">' + esc(t('auth.codeSentSuccess', { email: email })) + '</div>';
-            var codeInput = document.getElementById('authCode');
-            if (codeInput) codeInput.focus();
-
-            clearOtpTimer();
-            otpState.cooldownSec = 60;
-            updateCooldownUi();
-            otpState.cooldownTimer = setInterval(function () {
-              if (!sendCodeBtn || !document.body.contains(sendCodeBtn)) {
-                clearOtpTimer();
-                return;
-              }
-              otpState.cooldownSec -= 1;
-              if (otpState.cooldownSec <= 0) {
-                otpState.cooldownSec = 0;
-                clearOtpTimer();
-              }
-              updateCooldownUi();
-            }, 1000);
-          })
-          .catch(function (err) {
-            if (sendCodeBtn) {
-              sendCodeBtn.disabled = false;
-              sendCodeBtn.textContent = otpState.challengeToken ? t('auth.resendNow') : t('auth.sendCode');
-            }
-            if (submitBtn) {
-              submitBtn.disabled = false;
-              submitBtn.textContent = otpState.challengeToken ? t('auth.submitRegister') : t('auth.sendCode');
-            }
-            alertSlot.innerHTML = '<div class="feedback-alert error">' + esc((err && err.message) || t('auth.errGeneric')) + '</div>';
-          });
-      }
-
-      if (isReg && sendCodeBtn) {
-        sendCodeBtn.addEventListener('click', requestOtpCode);
-      }
-
-      if (isReg && emailEl) {
-        emailEl.addEventListener('input', function () {
-          var current = emailEl.value.trim().toLowerCase();
-          if (otpState.challengeToken && current !== otpState.email) {
-            otpState.challengeToken = '';
-            otpState.email = '';
-            clearOtpTimer();
-            otpState.cooldownSec = 0;
-            if (otpStepEl) otpStepEl.classList.add('hidden');
-            if (submitBtn) submitBtn.textContent = t('auth.sendCode');
-            updateCooldownUi();
-          }
-        });
-      }
-
       var form = document.getElementById('authForm');
       form.addEventListener('submit', function (e) {
         e.preventDefault();
-        var email = emailEl ? emailEl.value.trim().toLowerCase() : '';
-        var passwordEl = document.getElementById('authPassword');
-        var password = passwordEl ? passwordEl.value : '';
+        var alertSlot = document.getElementById('authAlertSlot');
+        var submitBtn = document.getElementById('authSubmitBtn');
+        var email = document.getElementById('authEmail').value.trim();
+        var password = document.getElementById('authPassword').value;
         var firstName = isReg ? document.getElementById('authFirstName').value.trim() : '';
         var lastName = isReg ? document.getElementById('authLastName').value.trim() : '';
 
@@ -1952,22 +1753,10 @@
           alertSlot.innerHTML = '<div class="feedback-alert error">' + esc(t('auth.errName')) + '</div>';
           return;
         }
-        if (!isValidEmailAddress(email)) {
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
           alertSlot.innerHTML = '<div class="feedback-alert error">' + esc(t('auth.errEmail')) + '</div>';
           return;
         }
-
-        if (isReg && !otpState.challengeToken) {
-          requestOtpCode();
-          return;
-        }
-
-        var codeVal = isReg ? String((document.getElementById('authCode') || {}).value || '').replace(/\s+/g, '') : '';
-        if (isReg && !/^\d{6}$/.test(codeVal)) {
-          alertSlot.innerHTML = '<div class="feedback-alert error">' + esc(t('auth.errCodeInvalid')) + '</div>';
-          return;
-        }
-
         if (password.length < 6) {
           alertSlot.innerHTML = '<div class="feedback-alert error">' + esc(t('auth.errPassword')) + '</div>';
           return;
@@ -1983,32 +1772,12 @@
 
         if (isReg) {
           var fullName = firstName + ' ' + lastName;
-          fetch('/api/auth/verify-code', {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({
-              email: email,
-              code: codeVal,
-              challengeToken: otpState.challengeToken
-            })
-          })
-            .then(function (r) {
-              return r.json().then(function (data) {
-                return { ok: r.ok, data: data };
-              });
-            })
-            .then(function (vRes) {
-              if (!vRes.ok || !vRes.data || !vRes.data.verified) {
-                var reason = (vRes.data && vRes.data.error) || '';
-                throw new Error(reason === 'CODE_EXPIRED' ? t('auth.errCodeExpired') : t('auth.errCodeInvalid'));
-              }
-              pendingRegistrationProfile = {
-                firstName: firstName,
-                lastName: lastName,
-                displayName: fullName
-              };
-              return fbAuth.createUserWithEmailAndPassword(email, password);
-            })
+          pendingRegistrationProfile = {
+            firstName: firstName,
+            lastName: lastName,
+            displayName: fullName
+          };
+          fbAuth.createUserWithEmailAndPassword(email, password)
             .then(function (cred) {
               return cred.user.updateProfile({ displayName: fullName }).then(function () {
                 var snapshot = {
@@ -2030,7 +1799,6 @@
               });
             })
             .then(function () {
-              clearOtpTimer();
               pendingRegistrationProfile = null;
               closeGenericModal();
             })
@@ -2038,8 +1806,7 @@
               pendingRegistrationProfile = null;
               submitBtn.disabled = false;
               submitBtn.textContent = t('auth.submitRegister');
-              var msg = err && err.code ? formatAuthError(err) : ((err && err.message) || t('auth.errGeneric'));
-              alertSlot.innerHTML = '<div class="feedback-alert error">' + esc(msg) + '</div>';
+              alertSlot.innerHTML = '<div class="feedback-alert error">' + esc(formatAuthError(err)) + '</div>';
             });
         } else {
           fbAuth.signInWithEmailAndPassword(email, password)
