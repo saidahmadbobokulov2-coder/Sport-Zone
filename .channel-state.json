@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-18-v5",
-  "lastHourlySyncKey": "2026-12-19-2",
-  "lastNewsBucketKey": "2026-12-19-2-5",
+  "lastHourlySyncKey": "2026-12-19-3",
+  "lastNewsBucketKey": "2026-12-19-3-1",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -78,7 +78,9 @@
     "1a3c296595437",
     "8791fc488d062",
     "bbc_https://www.bbc.co.uk/sport/football/videos/cr4gngwy0l24o?at_medium=RSS&amp;at_campaign=rss",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/c98r7r5pdrejo?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/football/articles/c98r7r5pdrejo?at_medium=RSS&amp;at_campaign=rss",
+    "64a32650655fa",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cm79p57xg881o?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
     "arteta odegaard bilan muzokaralarni tasdiqladi va kronkes yangi vinger borasida qaror qabul qilishini aytdi",
@@ -120,7 +122,11 @@
     "diaz and upamecano earn bayern win over werder bremen",
     "diaz va upamekano bavariya ga verder ustidan g alaba keltirdi",
     "plymouth boss cleverley on brink of leaving for rosenborg",
-    "plimut bosh murabbiyi kleverli rozenborg ga o tish arafasida"
+    "plimut bosh murabbiyi kleverli rozenborg ga o tish arafasida",
+    "d az helps bayern get back on track with in over bremen",
+    "diasning goli bavariya ga bremen ustidan g alaba qozonishga yordam berdi",
+    "bring on relegation why some man utd fans want the drop",
+    "quyi ligaga tushib ketish nima uchun ba zi manchester yunayted muxlislari tushishni xohlashadi"
   ],
   "postedMatchResults": [
     "401932187",
@@ -170,7 +176,8 @@
     "401937571",
     "401937581",
     "401937579",
-    "401937593"
+    "401937593",
+    "401937563"
   ],
   "postedLineups": [
     "401900848",
@@ -265,17 +272,5 @@
     "one piece of good news and one piece of bad news",
     "four years ago on this very night"
   ],
-  "liveMatchSnapshots": {
-    "401937563": {
-      "hs": 1,
-      "as": 2,
-      "halftimePosted": true,
-      "postedGoalKeys": [
-        "178:45':Ben Old",
-        "14439:84':Valentin Helfer-Lebert",
-        "178:85':Ben Old"
-      ],
-      "updatedAt": 1797630834796
-    }
-  }
+  "liveMatchSnapshots": {}
 }
