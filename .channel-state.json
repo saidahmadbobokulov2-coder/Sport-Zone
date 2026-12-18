@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-18-v5",
   "lastHourlySyncKey": "2026-12-19-2",
-  "lastNewsBucketKey": "2026-12-19-2-2",
+  "lastNewsBucketKey": "2026-12-19-2-5",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -76,7 +76,9 @@
     "bbc_https://www.bbc.co.uk/sport/football/articles/ck3wgwpjpypjo?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/videos/c6pqrrevpzw1o?at_medium=RSS&amp;at_campaign=rss",
     "1a3c296595437",
-    "8791fc488d062"
+    "8791fc488d062",
+    "bbc_https://www.bbc.co.uk/sport/football/videos/cr4gngwy0l24o?at_medium=RSS&amp;at_campaign=rss",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/c98r7r5pdrejo?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
     "arteta odegaard bilan muzokaralarni tasdiqladi va kronkes yangi vinger borasida qaror qabul qilishini aytdi",
@@ -114,7 +116,11 @@
     "jos mourinho real madrid able to exploit the arsenal dna",
     "joze mourino real madrid arsenal dnksidan foydalanishga qodir",
     "irritated thomas frank brings receipts to rant about palace fixture congestion",
-    "g azablangan tomas frank palace o yinlarining tiqilib qolishi haqida shikoyat qilish uchun kvitansiyalarni keltirdi"
+    "g azablangan tomas frank palace o yinlarining tiqilib qolishi haqida shikoyat qilish uchun kvitansiyalarni keltirdi",
+    "diaz and upamecano earn bayern win over werder bremen",
+    "diaz va upamekano bavariya ga verder ustidan g alaba keltirdi",
+    "plymouth boss cleverley on brink of leaving for rosenborg",
+    "plimut bosh murabbiyi kleverli rozenborg ga o tish arafasida"
   ],
   "postedMatchResults": [
     "401932187",
@@ -157,7 +163,14 @@
     "401937565",
     "401937597",
     "401875016",
-    "401937562"
+    "401937562",
+    "401884700",
+    "401874996",
+    "401937569",
+    "401937571",
+    "401937581",
+    "401937579",
+    "401937593"
   ],
   "postedLineups": [
     "401900848",
@@ -253,95 +266,16 @@
     "four years ago on this very night"
   ],
   "liveMatchSnapshots": {
-    "401874996": {
-      "hs": 1,
-      "as": 4,
-      "halftimePosted": false,
-      "postedGoalKeys": [
-        "110:15':Pio Esposito",
-        "110:17':Nicolò Barella",
-        "110:43':Nicolò Barella",
-        "113:55':Willem Geubbels",
-        "110:64':Marcus Thuram"
-      ],
-      "updatedAt": 1797628853241
-    },
-    "401884700": {
-      "hs": 2,
-      "as": 0,
-      "halftimePosted": false,
-      "postedGoalKeys": [
-        "132:13':Luis Díaz",
-        "132:66':Dayot Upamecano"
-      ],
-      "updatedAt": 1797628850429
-    },
     "401937563": {
-      "hs": 0,
-      "as": 1,
+      "hs": 1,
+      "as": 2,
       "halftimePosted": true,
       "postedGoalKeys": [
-        "178:45':Ben Old"
+        "178:45':Ben Old",
+        "14439:84':Valentin Helfer-Lebert",
+        "178:85':Ben Old"
       ],
-      "updatedAt": 1797628860306
-    },
-    "401937569": {
-      "hs": 1,
-      "as": 0,
-      "halftimePosted": false,
-      "postedGoalKeys": [
-        "7733:50':Mario Fortunato"
-      ],
-      "updatedAt": 1797628854656
-    },
-    "401937571": {
-      "hs": 4,
-      "as": 1,
-      "halftimePosted": false,
-      "postedGoalKeys": [
-        "3171:45'+1':Abdellah Baallal",
-        "3171:48':Ibrahim Coulibaly",
-        "3171:2':Rominigue Kouamé",
-        "3171:55':Abdellah Baallal",
-        "11884:70':Kévin Cabral"
-      ],
-      "updatedAt": 1797628857478
-    },
-    "401937579": {
-      "hs": 0,
-      "as": 3,
-      "halftimePosted": false,
-      "postedGoalKeys": [
-        "273:22':Isak Jensen",
-        "273:30':Mamadou Koné",
-        "273:42':Mamadou Koné"
-      ],
-      "updatedAt": 1797627289512
-    },
-    "401937581": {
-      "hs": 0,
-      "as": 7,
-      "halftimePosted": false,
-      "postedGoalKeys": [
-        "180:23':Martial Godo",
-        "180:29':Jacobo Ortega Conde",
-        "180:19':Sebastian Nanasi",
-        "180:36':Sebastian Nanasi",
-        "180:60':Jacobo Ortega Conde",
-        "180:67':Jacobo Ortega Conde",
-        "180:55':Jacobo Ortega Conde"
-      ],
-      "updatedAt": 1797628860306
-    },
-    "401937593": {
-      "hs": 2,
-      "as": 0,
-      "halftimePosted": false,
-      "postedGoalKeys": [
-        "10675:11':Cedric Odzoumo",
-        "10675:41':Shelton Guillaume"
-      ],
-      "updatedAt": 1797627290985
+      "updatedAt": 1797630834796
     }
   }
 }
