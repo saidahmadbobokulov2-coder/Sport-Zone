@@ -92,8 +92,8 @@ function saveState(state) {
     lastScheduleDate: state.lastScheduleDate,
     lastHourlySyncKey: state.lastHourlySyncKey,
     lastNewsBucketKey: state.lastNewsBucketKey,
-    postedNewsIds: state.postedNewsIds.slice(-300),
-    postedNewsTitles: state.postedNewsTitles.slice(-300),
+    postedNewsIds: state.postedNewsIds.slice(-500),
+    postedNewsTitles: state.postedNewsTitles.slice(-500),
     postedMatchResults: state.postedMatchResults.slice(-150),
     postedLineups: state.postedLineups.slice(-150),
     postedSquads: state.postedSquads.slice(-150),
@@ -830,8 +830,8 @@ async function rewriteVideoTitleWithAI(title, channelName) {
   return parsed?.title ? String(parsed.title).trim() : null;
 }
 
-async function postLatestNews(state, forceUrgentOnly = false) {
-  const { articles } = await getNews({ lang: 'uz', limit: 80, sortBy: 'latest' });
+async function postLatestNews(state) {
+  const { articles } = await getNews({ lang: 'uz', limit: 120, sortBy: 'latest' });
   const nowMs = Date.now();
   const candidates = (articles || [])
     .filter((a) => {
@@ -850,10 +850,7 @@ async function postLatestNews(state, forceUrgentOnly = false) {
     .filter((x) => x.baseScore >= 0)
     .sort((a, b) => b.rank - a.rank);
 
-  const pool = forceUrgentOnly
-    ? candidates.filter((x) => x.baseScore >= 5)
-    : candidates;
-  const fresh = pool.map((x) => x.art).slice(0, forceUrgentOnly ? 2 : 3);
+  const fresh = candidates.map((x) => x.art).slice(0, 2);
   let count = 0;
 
   for (const rawArt of fresh) {
@@ -2065,13 +2062,13 @@ async function main() {
   const postedKickoffs = await postMatchKickoffs(state);
   const liveStats = await postLiveUpdates(state);
   const postedResults = await postFinishedResults(state);
-  const postedNews = await postLatestNews(state, !runNewsBucket);
+  const postedNews = await postLatestNews(state);
   const postedVideos = runHourly ? await postAnimationVideos(state) : 0;
 
   if (runHourly) {
     state.lastHourlySyncKey = hourlyKey;
   }
-  if (runNewsBucket && postedNews > 0) {
+  if (postedNews > 0) {
     state.lastNewsBucketKey = newsBucketKey;
   }
 
