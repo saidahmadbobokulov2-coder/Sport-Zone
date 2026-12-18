@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-18-v5",
   "lastHourlySyncKey": "2026-12-18-16",
-  "lastNewsBucketKey": "2026-12-18-16-0",
+  "lastNewsBucketKey": "2026-12-18-16-2",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -49,7 +49,9 @@
     "1f1709d232a35",
     "215d341681c63",
     "83667bffa3d7f",
-    "dcea4536efc3b"
+    "dcea4536efc3b",
+    "14db1b91a7650",
+    "842d034e21840"
   ],
   "postedMatchResults": [
     "401932187",
