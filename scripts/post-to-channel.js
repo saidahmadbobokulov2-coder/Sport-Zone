@@ -36,6 +36,15 @@ const CHANNEL_ID = process.env.TELEGRAM_CHANNEL_ID || '-1005721269092';
 const GEMINI_API_KEY = process.env.GEMINI_API_KEY || '';
 const OPENAI_API_KEY = process.env.OPENAI_API_KEY || '';
 const DRY_RUN = process.argv.includes('--dry-run');
+const DEFAULT_TG_LIVE_SOURCES = ['uzsport_tv', 'sport2_tv', 'ZORTV_KANAL', 'setanta_uzb'];
+
+function getTelegramLiveSources() {
+  const extra = String(process.env.TELEGRAM_LIVE_SOURCES || '')
+    .split(',')
+    .map((s) => s.trim().replace(/^@/, '').replace(/^https?:\/\/t\.me\//i, ''))
+    .filter(Boolean);
+  return Array.from(new Set([...extra, ...DEFAULT_TG_LIVE_SOURCES]));
+}
 
 function loadState() {
   try {
@@ -49,6 +58,7 @@ function loadState() {
         postedMatchResults: Array.isArray(parsed.postedMatchResults) ? parsed.postedMatchResults : [],
         postedLineups: Array.isArray(parsed.postedLineups) ? parsed.postedLineups : [],
         postedSquads: Array.isArray(parsed.postedSquads) ? parsed.postedSquads : [],
+        postedKickoffs: Array.isArray(parsed.postedKickoffs) ? parsed.postedKickoffs : [],
         postedGoalVideos: Array.isArray(parsed.postedGoalVideos) ? parsed.postedGoalVideos : [],
         postedVideoIds: Array.isArray(parsed.postedVideoIds) ? parsed.postedVideoIds : [],
         postedVideoTitles: Array.isArray(parsed.postedVideoTitles) ? parsed.postedVideoTitles : [],
@@ -64,6 +74,7 @@ function loadState() {
     postedMatchResults: [],
     postedLineups: [],
     postedSquads: [],
+    postedKickoffs: [],
     postedGoalVideos: [],
     postedVideoIds: [],
     postedVideoTitles: [],
@@ -83,6 +94,7 @@ function saveState(state) {
     postedMatchResults: state.postedMatchResults.slice(-150),
     postedLineups: state.postedLineups.slice(-150),
     postedSquads: state.postedSquads.slice(-150),
+    postedKickoffs: state.postedKickoffs.slice(-150),
     postedGoalVideos: state.postedGoalVideos.slice(-150),
     postedVideoIds: state.postedVideoIds.slice(-150),
     postedVideoTitles: state.postedVideoTitles.slice(-150),
@@ -921,11 +933,295 @@ function buildResultHeadline(m) {
     : `✅ "${away}" safardan muhim g'alaba bilan qaytdi`;
 }
 
+const TEAM_STOP_WORDS = new Set([
+  'fc', 'cf', 'ac', 'as', 'sc', 'cd', 'ud', 'rc', 'ss', 'us', 'club',
+  'de', 'la', 'el', 'al', 'the', 'and', 'united', 'city', 'sporting',
+  'athletic', 'atletico', 'real', 'inter', 'borussia', 'olympique',
+  'stade', 'racing', 'saint', 'san'
+]);
+
+const FAKE_LIVE_STREAM_RE = /\b(efootball|pes\s*20|fifa\s*2|fc\s*2[456]|ea\s*fc|ps5|xbox|gameplay|simulation|watchalong|watch\s*along|reaction|podcast|radio|highlights|predict|betting|1xbet|mostbet|melbet|linebet|casino)\b/i;
+
+function teamMatchTokens(team) {
+  const raw = `${team?.name || ''} ${team?.shortName || ''}`.toLowerCase();
+  const tokens = raw
+    .replace(/[^a-z0-9\s-]/g, ' ')
+    .split(/[\s-]+/)
+    .filter((w) => w.length >= 4 && !TEAM_STOP_WORDS.has(w));
+  const out = new Set(tokens);
+  const fullShort = (team?.shortName || '').toLowerCase().trim();
+  const fullName = (team?.name || '').toLowerCase().trim();
+  if (fullShort.length >= 3) out.add(fullShort);
+  if (fullName.length >= 4) out.add(fullName);
+  if (/barcelona/.test(raw)) out.add('barselona');
+  if (/bayern/.test(raw)) out.add('bavariya');
+  if (/manchester united|man utd/.test(raw)) {
+    out.add('man utd');
+    out.add('myu');
+    out.add('manchester');
+  }
+  if (/manchester city|man city/.test(raw)) {
+    out.add('man city');
+    out.add('manchester');
+  }
+  if (/paris saint-germain|psg/.test(raw)) {
+    out.add('psg');
+    out.add('parij');
+  }
+  if (/real madrid/.test(raw)) out.add('real madrid');
+  return Array.from(out);
+}
+
+function textMatchesBothTeams(text, homeTeam, awayTeam) {
+  const lower = String(text || '').toLowerCase();
+  if (!lower) return false;
+  const homeTokens = teamMatchTokens(homeTeam);
+  const awayTokens = teamMatchTokens(awayTeam);
+  if (!homeTokens.length || !awayTokens.length) return false;
+  return homeTokens.some((t) => lower.includes(t)) && awayTokens.some((t) => lower.includes(t));
+}
+
+function collectVideoRenderers(node, out = []) {
+  if (!node || typeof node !== 'object') return out;
+  if (node.videoRenderer && node.videoRenderer.videoId) {
+    out.push(node.videoRenderer);
+    return out;
+  }
+  if (Array.isArray(node)) {
+    for (const item of node) collectVideoRenderers(item, out);
+  } else {
+    for (const val of Object.values(node)) collectVideoRenderers(val, out);
+  }
+  return out;
+}
+
+async function findYoutubeLiveStream(match) {
+  const homeQ = match.homeTeam?.shortName || match.homeTeam?.name || '';
+  const awayQ = match.awayTeam?.shortName || match.awayTeam?.name || '';
+  if (!homeQ || !awayQ) return null;
+  const q = encodeURIComponent(`${homeQ} ${awayQ} live`);
+  try {
+    const res = await fetch(`https://www.youtube.com/results?search_query=${q}&sp=EgJAAQ%3D%3D`, {
+      headers: {
+        'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36',
+        'Accept-Language': 'en-US,en;q=0.9'
+      },
+      signal: AbortSignal.timeout(8000)
+    });
+    if (!res.ok) return null;
+    const html = await res.text();
+    const jsonMatch = html.match(/var ytInitialData\s*=\s*(\{.+?\});\s*<\/script>/s);
+    if (!jsonMatch) return null;
+    const data = JSON.parse(jsonMatch[1]);
+    const renderers = collectVideoRenderers(data);
+
+    for (const v of renderers.slice(0, 15)) {
+      const videoId = v.videoId;
+      const title = (v.title?.runs || []).map((r) => r.text).join('').trim();
+      const channelName = (v.ownerText?.runs || []).map((r) => r.text).join('').trim();
+      if (!videoId || !title) continue;
+
+      const isLiveBadge =
+        (v.badges || []).some((b) => /LIVE|JONLI|ПРЯМОЙ/i.test(b?.metadataBadgeRenderer?.label || b?.metadataBadgeRenderer?.style || '')) ||
+        (v.thumbnailOverlays || []).some((o) => o?.thumbnailOverlayTimeStatusRenderer?.style === 'LIVE');
+      if (!isLiveBadge) continue;
+      if (FAKE_LIVE_STREAM_RE.test(`${title} ${channelName}`)) continue;
+      if (!textMatchesBothTeams(title, match.homeTeam, match.awayTeam)) continue;
+
+      return {
+        url: `https://www.youtube.com/watch?v=${videoId}`,
+        title,
+        channelName: channelName || 'YouTube Live'
+      };
+    }
+  } catch {}
+  return null;
+}
+
+const tgChannelCache = new Map();
+
+async function fetchTelegramChannelPosts(username) {
+  if (tgChannelCache.has(username)) return tgChannelCache.get(username);
+  const posts = [];
+  try {
+    const res = await fetch(`https://t.me/s/${encodeURIComponent(username)}`, {
+      headers: {
+        'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36'
+      },
+      signal: AbortSignal.timeout(6000)
+    });
+    if (res.ok) {
+      const html = await res.text();
+      const blocks = html.split('<div class="tgme_widget_message_wrap');
+      for (const blk of blocks.slice(-16)) {
+        const postIdMatch = blk.match(/data-post="([^"]+)"/);
+        const timeMatch = blk.match(/<time[^>]+datetime="([^"]+)"/);
+        const textMatch = blk.match(/<div class="tgme_widget_message_text[^"]*"[^>]*>([\s\S]*?)<\/div>/);
+        if (!postIdMatch || !textMatch) continue;
+        const cleanText = decodeEntities(textMatch[1].replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim());
+        const linkMatch = blk.match(/href="(https:\/\/(?:www\.)?(?:youtube\.com\/watch\?v=|youtu\.be\/|t\.me\/)[^"]+)"/i);
+        const postMs = timeMatch ? new Date(timeMatch[1]).getTime() : 0;
+        posts.push({
+          postPath: postIdMatch[1],
+          url: `https://t.me/${postIdMatch[1]}`,
+          channelLabel: `@${username}`,
+          text: cleanText,
+          embeddedUrl: linkMatch ? linkMatch[1] : '',
+          timeMs: Number.isFinite(postMs) ? postMs : 0
+        });
+      }
+    }
+  } catch {}
+  tgChannelCache.set(username, posts);
+  return posts;
+}
+
+async function findTelegramLivePost(match) {
+  const sources = getTelegramLiveSources();
+  if (!sources.length) return null;
+  const nowMs = Date.now();
+  const liveWordRe = /(jonli|efir|translyatsiya|tv|ko['’]?rsat|tomosha|live|stream|прямой|эфир|youtube|t\.me)/i;
+  const results = await Promise.all(sources.map((u) => fetchTelegramChannelPosts(u)));
+  for (const posts of results) {
+    for (let i = posts.length - 1; i >= 0; i--) {
+      const p = posts[i];
+      if (p.timeMs && nowMs - p.timeMs > 4 * 3600 * 1000) continue;
+      if (!textMatchesBothTeams(p.text, match.homeTeam, match.awayTeam)) continue;
+      if (!liveWordRe.test(p.text)) continue;
+      return {
+        url: p.url,
+        label: p.channelLabel,
+        embeddedUrl: p.embeddedUrl
+      };
+    }
+  }
+  return null;
+}
+
+async function findLiveBroadcastLinks(match) {
+  const [yt, tg] = await Promise.all([
+    findYoutubeLiveStream(match),
+    findTelegramLivePost(match)
+  ]);
+  if (!yt && !tg) return null;
+  return { youtube: yt, telegram: tg };
+}
+
+function formatStreamLinksBlock(streams) {
+  if (!streams || (!streams.youtube && !streams.telegram)) return '';
+  const lines = [`📺 <b>Jonli efir:</b>`];
+  if (streams.youtube) {
+    lines.push(`▶️ <a href="${escHtml(streams.youtube.url)}">YouTube — ${escHtml(streams.youtube.channelName)}</a>`);
+  }
+  if (streams.telegram) {
+    lines.push(`📣 <a href="${escHtml(streams.telegram.url)}">Telegram — ${escHtml(streams.telegram.label)}</a>`);
+    if (streams.telegram.embeddedUrl && !streams.youtube && /youtu/i.test(streams.telegram.embeddedUrl)) {
+      lines.push(`▶️ <a href="${escHtml(streams.telegram.embeddedUrl)}">YouTube efir havolasi</a>`);
+    }
+  }
+  return lines.join('\n');
+}
+
 function isImportantChannelMatch(m) {
   const names = `${m.homeTeam?.name || ''} ${m.homeTeam?.shortName || ''} ${m.awayTeam?.name || ''} ${m.awayTeam?.shortName || ''}`;
   if (BIG_CLUB_RE.test(names)) return true;
   if (m.league?.slug === 'uefa.europa.conf' || m.league?.slug === 'ksa.1') return false;
   return TOP_RESULT_LEAGUES.has(m.league?.slug);
+}
+
+async function postMatchKickoffs(state) {
+  const [todayRes, yestRes] = await Promise.all([
+    getMatches({ league: 'all', range: 'today', tz: 'Asia/Tashkent' }),
+    getMatches({ league: 'all', range: 'yesterday', tz: 'Asia/Tashkent' })
+  ]);
+
+  const nowMs = Date.now();
+  const seen = new Set();
+  const freshKickoffs = [...(todayRes.matches || []), ...(yestRes.matches || [])]
+    .filter((m) => {
+      if (seen.has(m.id)) return false;
+      seen.add(m.id);
+      if (!m.status?.isLive || m.status?.isCompleted) return false;
+      if (state.postedKickoffs.includes(m.id)) return false;
+      const ageMs = nowMs - new Date(m.date).getTime();
+      return ageMs >= -10 * 60 * 1000 && ageMs <= 30 * 60 * 1000;
+    })
+    .sort((a, b) => matchPriorityScore(b) - matchPriorityScore(a))
+    .slice(0, 10);
+
+  if (!freshKickoffs.length) return 0;
+
+  let posted = 0;
+  for (const m of freshKickoffs) {
+    let venueLine = '';
+    try {
+      const detail = await getMatchDetail(m.id, m.league?.slug);
+      const vName = detail?.match?.venue?.name || '';
+      const vCity = detail?.match?.venue?.city || '';
+      if (vName) {
+        venueLine = `📍 Stadion: ${escHtml(vName)}${vCity ? `, ${escHtml(vCity)}` : ''}`;
+      }
+    } catch {}
+
+    const streams = await findLiveBroadcastLinks(m);
+    const streamBlock = formatStreamLinksBlock(streams);
+    const clockLabel = m.status?.displayClock || 'JONLI';
+
+    const caption = [
+      `🟢 <b>O'YIN BOSHLANDI! (${escHtml(clockLabel)})</b>`,
+      '',
+      `🏆 ${escHtml(leagueUz(m.league))}`,
+      `🏟 "${escHtml(m.homeTeam.shortName)}" — "${escHtml(m.awayTeam.shortName)}"`,
+      ...(venueLine ? [venueLine] : []),
+      ...(streamBlock ? ['', streamBlock] : []),
+      '',
+      `📲 <a href="${CHANNEL_LINK}">SPORTZONE | Futbol</a> • <a href="${SITE_URL}/#live">Sayt</a>`
+    ].join('\n');
+
+    let sent = false;
+    try {
+      const png = await buildMatchResultCard(
+        m,
+        [],
+        [],
+        "O'YIN BOSHLANDI • JONLI",
+        '#10b981'
+      );
+      if (png) {
+        await tgSendPhotoBuffer(png, caption);
+        sent = true;
+      }
+    } catch {
+      sent = false;
+    }
+
+    if (!sent) {
+      await tgCall('sendMessage', {
+        chat_id: CHANNEL_ID,
+        text: caption,
+        parse_mode: 'HTML',
+        disable_web_page_preview: true
+      });
+    }
+
+    state.postedKickoffs.push(m.id);
+    if (streams) {
+      const prevSnap = state.liveMatchSnapshots[m.id] || {
+        hs: Number(m.homeTeam.score ?? 0),
+        as: Number(m.awayTeam.score ?? 0),
+        halftimePosted: false,
+        postedGoalKeys: []
+      };
+      state.liveMatchSnapshots[m.id] = {
+        ...prevSnap,
+        streamLinks: streams,
+        updatedAt: Date.now()
+      };
+    }
+    posted++;
+    await new Promise((r) => setTimeout(r, 900));
+  }
+  return posted;
 }
 
 async function postLiveUpdates(state) {
@@ -1532,24 +1828,25 @@ async function buildLineupCard(match, homeLineup, awayLineup) {
 }
 
 async function postMatchLineups(state) {
-  const [todayRes, yestRes] = await Promise.all([
+  const [todayRes, upcomingRes, yestRes] = await Promise.all([
     getMatches({ league: 'all', range: 'today', tz: 'Asia/Tashkent' }),
+    getMatches({ league: 'all', range: 'upcoming', tz: 'Asia/Tashkent' }),
     getMatches({ league: 'all', range: 'yesterday', tz: 'Asia/Tashkent' })
   ]);
 
   const nowMs = Date.now();
   const seen = new Set();
-  const targets = [...(todayRes.matches || []), ...(yestRes.matches || [])]
+  const targets = [...(todayRes.matches || []), ...(upcomingRes.matches || []), ...(yestRes.matches || [])]
     .filter((m) => {
       if (seen.has(m.id)) return false;
       seen.add(m.id);
       if (state.postedLineups.includes(m.id)) return false;
       if (m.status?.isCompleted) return false;
       const diffMs = new Date(m.date).getTime() - nowMs;
-      return m.status?.isLive || (diffMs <= 6 * 3600 * 1000 && diffMs >= -20 * 60 * 1000);
+      return m.status?.isLive || (diffMs <= 24 * 3600 * 1000 && diffMs >= -25 * 60 * 1000);
     })
     .sort((a, b) => matchPriorityScore(b) - matchPriorityScore(a))
-    .slice(0, 12);
+    .slice(0, 28);
 
   if (!targets.length) return 0;
 
@@ -1654,7 +1951,8 @@ async function postMatchLineups(state) {
       continue;
     }
 
-    const withSquad = lineups.filter((l) => Array.isArray(l.substitutes) && l.substitutes.length >= 11);
+    const allRosterPlayers = (l) => [...(l?.starters || []), ...(l?.substitutes || [])];
+    const withSquad = lineups.filter((l) => allRosterPlayers(l).length >= 10);
     if (withSquad.length && !state.postedSquads.includes(m.id)) {
       const homeSq = withSquad.find((l) => matchTeam(l, m.homeTeam)) || withSquad[0];
       const awaySq = withSquad.find((l) => l !== homeSq && matchTeam(l, m.awayTeam)) || withSquad.find((l) => l !== homeSq) || null;
@@ -1664,8 +1962,8 @@ async function postMatchLineups(state) {
         `🏆 ${escHtml(leagueUz(m.league))}`,
         `🏟 "${escHtml(m.homeTeam.shortName)}" — "${escHtml(m.awayTeam.shortName)}" | ${escHtml(when)}`,
         '',
-        `🔹 <b>${escHtml(m.homeTeam.shortName)}:</b> ${escHtml(fmtNames((homeSq?.substitutes || []).slice(0, 23)))}`,
-        ...(awaySq ? ['', `🔸 <b>${escHtml(m.awayTeam.shortName)}:</b> ${escHtml(fmtNames((awaySq?.substitutes || []).slice(0, 23)))}`] : []),
+        `🔹 <b>${escHtml(m.homeTeam.shortName)}:</b> ${escHtml(fmtNames(allRosterPlayers(homeSq).slice(0, 26)))}`,
+        ...(awaySq ? ['', `🔸 <b>${escHtml(m.awayTeam.shortName)}:</b> ${escHtml(fmtNames(allRosterPlayers(awaySq).slice(0, 26)))}`] : []),
         '',
         `📲 <a href="${CHANNEL_LINK}">SPORTZONE | Futbol</a> • <a href="${SITE_URL}">Sayt</a>`
       ].join('\n');
@@ -1694,6 +1992,7 @@ async function main() {
 
   const postedSchedule = await postScheduleIfDue(state, tashkent);
   const postedLineups = await postMatchLineups(state);
+  const postedKickoffs = await postMatchKickoffs(state);
   const liveStats = await postLiveUpdates(state);
   const postedResults = await postFinishedResults(state);
   const postedNews = runNews ? await postLatestNews(state) : 0;
@@ -1714,6 +2013,7 @@ async function main() {
     date: tashkent.ymd,
     postedSchedule,
     postedLineups,
+    postedKickoffs,
     ...liveStats,
     postedResults,
     postedNews,
