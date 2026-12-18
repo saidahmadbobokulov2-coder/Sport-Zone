@@ -1854,6 +1854,7 @@
       { id: 'standings', href: '#standings', label: t('nav.standings') },
       { id: 'news', href: '#news', label: t('nav.news') },
       { id: 'teams', href: '#teams', label: t('nav.teams') },
+      { id: 'contact', href: '#contact', label: t('nav.contact') },
       { id: 'feedback', href: '#feedback', label: t('nav.feedback') }
     ];
 
@@ -2066,6 +2067,7 @@
               '<li><a href="#standings">' + esc(t('nav.standings')) + '</a></li>' +
               '<li><a href="#news">' + esc(t('nav.news')) + '</a></li>' +
               '<li><a href="#teams">' + esc(t('nav.teams')) + '</a></li>' +
+              '<li><a href="#contact">' + esc(t('nav.contact')) + '</a></li>' +
               '<li><a href="#feedback">' + esc(t('nav.feedback')) + '</a></li>' +
             '</ul>' +
           '</div>' +
@@ -2073,15 +2075,15 @@
             '<h4>' + esc(t('footer.company')) + '</h4>' +
             '<ul class="footer-list">' +
               '<li><button type="button" class="footer-link-btn" data-info="about">' + esc(t('footer.aboutUs')) + '</button></li>' +
-              '<li><button type="button" class="footer-link-btn" data-info="contact">' + esc(t('footer.contact')) + '</button></li>' +
+              '<li><a href="#contact" class="footer-link-btn">' + esc(t('footer.contact')) + '</a></li>' +
               '<li><button type="button" class="footer-link-btn" data-info="privacy">' + esc(t('footer.privacy')) + '</button></li>' +
               '<li><button type="button" class="footer-link-btn" data-info="terms">' + esc(t('footer.terms')) + '</button></li>' +
             '</ul>' +
             '<h4 style="margin-top:18px;">' + esc(t('footer.social')) + '</h4>' +
             '<div class="chip-list">' +
               '<a href="https://t.me/sportzone_futbol" target="_blank" rel="noreferrer" class="mini-pill">' + svgIcon('telegram', 'ui-icon-sm') + '<span>Telegram</span></a>' +
-              '<a href="https://x.com" target="_blank" rel="noreferrer" class="mini-pill">' + svgIcon('xBrand', 'ui-icon-sm') + '<span>X</span></a>' +
-              '<a href="https://instagram.com" target="_blank" rel="noreferrer" class="mini-pill">' + svgIcon('instagram', 'ui-icon-sm') + '<span>Instagram</span></a>' +
+              '<a href="https://x.com/SportZone_X" target="_blank" rel="noreferrer" class="mini-pill">' + svgIcon('xBrand', 'ui-icon-sm') + '<span>X</span></a>' +
+              '<a href="https://www.instagram.com/sportzone_ins/" target="_blank" rel="noreferrer" class="mini-pill">' + svgIcon('instagram', 'ui-icon-sm') + '<span>Instagram</span></a>' +
             '</div>' +
           '</div>' +
         '</div>' +
@@ -3834,6 +3836,71 @@
       });
   }
 
+  function renderContactPage() {
+    var main = document.getElementById('mainContent');
+    var channels = [
+      {
+        title: t('contactPage.telegramTitle'),
+        handle: t('contactPage.telegramHandle'),
+        desc: t('contactPage.telegramDesc'),
+        url: 'https://t.me/sportzone_futbol',
+        icon: 'telegram',
+        color: '#229ED9'
+      },
+      {
+        title: t('contactPage.xTitle'),
+        handle: t('contactPage.xHandle'),
+        desc: t('contactPage.xDesc'),
+        url: 'https://x.com/SportZone_X',
+        icon: 'xBrand',
+        color: '#94a3b8'
+      },
+      {
+        title: t('contactPage.instagramTitle'),
+        handle: t('contactPage.instagramHandle'),
+        desc: t('contactPage.instagramDesc'),
+        url: 'https://www.instagram.com/sportzone_ins/',
+        icon: 'instagram',
+        color: '#E1306C'
+      }
+    ];
+
+    main.innerHTML =
+      '<div class="container page-wrap">' +
+        '<div style="margin-bottom:24px;">' +
+          '<h1 class="page-title">' + svgIcon('globe', 'ui-icon-lg accent') + ' ' + esc(t('contactPage.title')) + '</h1>' +
+          '<p class="page-subtitle">' + esc(t('contactPage.subtitle')) + '</p>' +
+        '</div>' +
+        '<div class="grid-3">' +
+          channels.map(function (ch) {
+            return '<a href="' + esc(ch.url) + '" target="_blank" rel="noreferrer" class="card" style="padding:22px;display:flex;flex-direction:column;justify-content:space-between;gap:16px;text-decoration:none;transition:transform 180ms ease,border-color 180ms ease;">' +
+              '<div>' +
+                '<div style="display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px;">' +
+                  '<div style="width:48px;height:48px;border-radius:14px;display:flex;align-items:center;justify-content:center;background:var(--bg-subtle);border:1px solid var(--border);color:' + ch.color + ';">' +
+                    svgIcon(ch.icon, 'ui-icon-lg') +
+                  '</div>' +
+                  '<span class="status-pill">' + esc(ch.handle) + '</span>' +
+                '</div>' +
+                '<h3 style="margin:0 0 8px;font-size:1.15rem;">' + esc(ch.title) + '</h3>' +
+                '<p style="margin:0;font-size:0.86rem;line-height:1.6;color:var(--text-muted);">' + esc(ch.desc) + '</p>' +
+              '</div>' +
+              '<div style="display:flex;align-items:center;justify-content:space-between;padding-top:12px;border-top:1px solid var(--border);font-size:0.84rem;font-weight:700;color:var(--accent);">' +
+                '<span>' + esc(t('contactPage.openBtn')) + '</span>' +
+                svgIcon('external', 'ui-icon-sm') +
+              '</div>' +
+            '</a>';
+          }).join('') +
+        '</div>' +
+        '<div class="card" style="padding:22px;margin-top:22px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;">' +
+          '<div>' +
+            '<h3 style="margin:0 0 4px;font-size:1.05rem;">' + esc(t('contactPage.feedbackTitle')) + '</h3>' +
+            '<p style="margin:0;font-size:0.86rem;color:var(--text-muted);">' + esc(t('contactPage.feedbackDesc')) + '</p>' +
+          '</div>' +
+          '<a href="#feedback" class="btn btn-primary btn-sm">' + svgIcon('message', 'ui-icon-sm') + ' <span>' + esc(t('contactPage.feedbackBtn')) + '</span></a>' +
+        '</div>' +
+      '</div>';
+  }
+
   // --- Router ---
   function renderRoute() {
     clearPoll();
@@ -3852,6 +3919,7 @@
       case 'teams': renderTeamsPage(route); break;
       case 'team': renderTeamDetailPage(route); break;
       case 'match': renderMatchDetailPage(route); break;
+      case 'contact': renderContactPage(); break;
       case 'feedback': renderFeedbackPage(); break;
       default: renderHomePage(); break;
     }

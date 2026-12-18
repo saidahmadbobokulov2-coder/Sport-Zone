@@ -661,7 +661,7 @@ async function postScheduleIfDue(state, tashkent) {
       ...sections,
       '',
       `<i>Toshkent vaqti (UZT +5)</i>`,
-      `📲 <a href="${SITE_URL}">SPORTZONE | Futbol</a> • <a href="${SITE_URL}">Sayt</a>`
+      `📲 <a href="${CHANNEL_LINK}">SPORTZONE | Futbol</a> • <a href="${SITE_URL}">Sayt</a>`
     ].join('\n');
   }
 
@@ -841,7 +841,7 @@ async function postLatestNews(state) {
       `${icon} <b>${cleanHeadline}</b>`,
       ...(cleanDesc ? ['', `📝 ${cleanDesc}`] : []),
       '',
-      `📲 <a href="${SITE_URL}/#news">SPORTZONE | Futbol</a> • <a href="${SITE_URL}/#news">Sayt</a>`
+      `📲 <a href="${CHANNEL_LINK}">SPORTZONE | Futbol</a> • <a href="${SITE_URL}/#news">Sayt</a>`
     ].join('\n');
 
     let sent = false;
@@ -1017,7 +1017,7 @@ async function postLiveUpdates(state) {
             `🏆 ${escHtml(leagueUz(m.league))}`,
             `🏟 "${escHtml(m.homeTeam.shortName)}" <b>${hs} : ${as}</b> "${escHtml(m.awayTeam.shortName)}"${assistLine}`,
             '',
-            `📲 <a href="${SITE_URL}">SPORTZONE | Futbol</a> • <a href="${SITE_URL}">Sayt</a>`
+            `📲 <a href="${CHANNEL_LINK}">SPORTZONE | Futbol</a> • <a href="${SITE_URL}">Sayt</a>`
           ].join('\n');
 
           let sent = false;
@@ -1075,7 +1075,7 @@ async function postLiveUpdates(state) {
           `🏆 ${escHtml(leagueUz(m.league))}`,
           `🏟 "${escHtml(m.homeTeam.shortName)}" <b>${hs} : ${as}</b> "${escHtml(m.awayTeam.shortName)}"`,
           '',
-          `📲 <a href="${SITE_URL}">SPORTZONE | Futbol</a> • <a href="${SITE_URL}">Sayt</a>`
+          `📲 <a href="${CHANNEL_LINK}">SPORTZONE | Futbol</a> • <a href="${SITE_URL}">Sayt</a>`
         ].join('\n');
         let sent = false;
         try {
@@ -1123,7 +1123,7 @@ async function postLiveUpdates(state) {
         `🏟 "${escHtml(m.homeTeam.shortName)}" <b>${hs} : ${as}</b> "${escHtml(m.awayTeam.shortName)}"`,
         ...(scorersBlock ? ['', scorersBlock] : []),
         '',
-        `📲 <a href="${SITE_URL}">SPORTZONE | Futbol</a> • <a href="${SITE_URL}">Sayt</a>`
+        `📲 <a href="${CHANNEL_LINK}">SPORTZONE | Futbol</a> • <a href="${SITE_URL}">Sayt</a>`
       ].join('\n');
 
       let sent = false;
@@ -1222,7 +1222,7 @@ async function postFinishedResults(state) {
       `🏟 "${escHtml(m.homeTeam.shortName)}" ${hs}:${as} "${escHtml(m.awayTeam.shortName)}"`,
       ...(allScorers.length ? ['', scorersBlock] : []),
       '',
-      `📲 <a href="${SITE_URL}/#standings">SPORTZONE | Futbol</a> • <a href="${SITE_URL}/#standings">Sayt</a>`
+      `📲 <a href="${CHANNEL_LINK}">SPORTZONE | Futbol</a> • <a href="${SITE_URL}/#standings">Sayt</a>`
     ].join('\n');
 
     let sent = false;
@@ -1403,7 +1403,7 @@ async function postAnimationVideos(state) {
       `🎨 Manba: <b>${escHtml(vid.channelName)}</b> • Futbol animatsiya`,
       `▶️ <a href="${vid.url}">Videoni tomosha qilish (YouTube)</a>`,
       '',
-      `📲 <a href="${SITE_URL}">SPORTZONE | Futbol</a> • <a href="${SITE_URL}">Sayt</a>`
+      `📲 <a href="${CHANNEL_LINK}">SPORTZONE | Futbol</a> • <a href="${SITE_URL}">Sayt</a>`
     ].join('\n');
 
     let sent = false;
@@ -1597,7 +1597,7 @@ async function postMatchLineups(state) {
         ...(homeSubs ? [`💺 <i>Zaxira: ${escHtml(homeSubs)}</i>`] : []),
         ...(awayLu ? ['', `🔸 <b>${escHtml(m.awayTeam.shortName)}</b>${awayLu?.formation ? ` (${escHtml(awayLu.formation)})` : ''}: ${escHtml(fmtNames((awayLu?.starters || []).slice(0, 11)))}`, ...(awaySubs ? [`💺 <i>Zaxira: ${escHtml(awaySubs)}</i>`] : [])] : []),
         '',
-        `📲 <a href="${SITE_URL}">SPORTZONE | Futbol</a> • <a href="${SITE_URL}">Sayt</a>`
+        `📲 <a href="${CHANNEL_LINK}">SPORTZONE | Futbol</a> • <a href="${SITE_URL}">Sayt</a>`
       ].join('\n');
 
       if (caption.length > 980) {
@@ -1611,7 +1611,7 @@ async function postMatchLineups(state) {
           ...(awaySubs ? [`🔸 <b>${escHtml(m.awayTeam.shortName)} zaxira:</b> ${escHtml(awaySubs)}`] : []),
           `🖼 <i>Asosiy 11 talik tarkiblar yuqoridagi rasmda</i>`,
           '',
-          `📲 <a href="${SITE_URL}">SPORTZONE | Futbol</a> • <a href="${SITE_URL}">Sayt</a>`
+          `📲 <a href="${CHANNEL_LINK}">SPORTZONE | Futbol</a> • <a href="${SITE_URL}">Sayt</a>`
         ].join('\n');
       }
 
@@ -1624,7 +1624,7 @@ async function postMatchLineups(state) {
           '',
           `🖼 <i>To'liq 11 talik tarkiblar yuqoridagi rasmda</i>`,
           '',
-          `📲 <a href="${SITE_URL}">SPORTZONE | Futbol</a> • <a href="${SITE_URL}">Sayt</a>`
+          `📲 <a href="${CHANNEL_LINK}">SPORTZONE | Futbol</a> • <a href="${SITE_URL}">Sayt</a>`
         ].join('\n');
       }
 
@@ -1667,7 +1667,7 @@ async function postMatchLineups(state) {
         `🔹 <b>${escHtml(m.homeTeam.shortName)}:</b> ${escHtml(fmtNames((homeSq?.substitutes || []).slice(0, 23)))}`,
         ...(awaySq ? ['', `🔸 <b>${escHtml(m.awayTeam.shortName)}:</b> ${escHtml(fmtNames((awaySq?.substitutes || []).slice(0, 23)))}`] : []),
         '',
-        `📲 <a href="${SITE_URL}">SPORTZONE | Futbol</a> • <a href="${SITE_URL}">Sayt</a>`
+        `📲 <a href="${CHANNEL_LINK}">SPORTZONE | Futbol</a> • <a href="${SITE_URL}">Sayt</a>`
       ].join('\n');
 
       await tgCall('sendMessage', {
