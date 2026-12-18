@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-18-v5",
   "lastHourlySyncKey": "2026-12-18-20",
-  "lastNewsBucketKey": "2026-12-18-17-0",
+  "lastNewsBucketKey": "2026-12-18-20-4",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -52,7 +52,10 @@
     "dcea4536efc3b",
     "14db1b91a7650",
     "842d034e21840",
-    "048f52e78c41d"
+    "048f52e78c41d",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/ck1wrrvxx89eo?at_medium=RSS&amp;at_campaign=rss",
+    "56dc2a9b0e90d",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/c804www9gqpwo?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedMatchResults": [
     "401932187",
