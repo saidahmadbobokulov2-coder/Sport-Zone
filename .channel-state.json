@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-18-v5",
   "lastHourlySyncKey": "2026-12-18-21",
-  "lastNewsBucketKey": "2026-12-18-21-2",
+  "lastNewsBucketKey": "2026-12-18-21-5",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -58,7 +58,15 @@
     "bbc_https://www.bbc.co.uk/sport/football/articles/c804www9gqpwo?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cmewvvdgnk5ko?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/videos/crn800443g1yo?at_medium=RSS&amp;at_campaign=rss",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/cj3vgvk9g54zo?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cj3vgvk9g54zo?at_medium=RSS&amp;at_campaign=rss",
+    "sky_https://www.skysports.com/football/news/11095/13625325/martin-odegaard-contract-arsenal-in-talks-with-captain-over-new-deal-with-kroenkes-to-decide-on-signing-left-winger-in-january",
+    "sky_https://www.skysports.com/football/news/11095/13625264/mauricio-pochettino-says-manchester-united-still-more-attractive-for-new-players-than-90-per-cent-of-clubs-in-the-world"
+  ],
+  "postedNewsTitles": [
+    "arteta odegaard bilan muzokaralarni tasdiqladi va kronkes yangi vinger borasida qaror qabul qilishini aytdi",
+    "arteta odegaard bilan muzokaralarni tasdiqladi va kronkes yangi vinger borasida qaror qabul qilishini aytdi",
+    "poch myu hali ham klublarning 90 foizidan ko ra jozibadorroq",
+    "poch myu hali ham klublarning 90 foizidan ko ra jozibadorroq"
   ],
   "postedMatchResults": [
     "401932187",
@@ -96,7 +104,8 @@
     "401915616",
     "401915622",
     "401915613",
-    "401900849"
+    "401900849",
+    "401900846"
   ],
   "postedLineups": [
     "401900848",
@@ -127,7 +136,9 @@
     "401900849",
     "401900846",
     "401937562",
-    "401937597"
+    "401937597",
+    "401875016",
+    "401937565"
   ],
   "postedSquads": [],
   "postedKickoffs": [
@@ -174,21 +185,5 @@
     "one piece of good news and one piece of bad news",
     "four years ago on this very night"
   ],
-  "liveMatchSnapshots": {
-    "401900846": {
-      "hs": 0,
-      "as": 0,
-      "halftimePosted": false,
-      "postedGoalKeys": [],
-      "streamLinks": {
-        "youtube": {
-          "url": "https://www.youtube.com/watch?v=gwIZwBNkvB0",
-          "title": "✅ LIVE | AL-TAAWOUN VS AL-FAISALY | SAUDI PRO LEAGUE | LIVE SCORE",
-          "channelName": "Fry Irish"
-        },
-        "telegram": null
-      },
-      "updatedAt": 1797606866719
-    }
-  }
+  "liveMatchSnapshots": {}
 }
