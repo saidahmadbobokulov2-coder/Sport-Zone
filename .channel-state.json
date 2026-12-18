@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-18-v5",
-  "lastHourlySyncKey": "2026-12-18-23",
-  "lastNewsBucketKey": "2026-12-18-23-2",
+  "lastHourlySyncKey": "2026-12-19-0",
+  "lastNewsBucketKey": "2026-12-19-0-1",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -66,7 +66,9 @@
     "b7ee59be4cf5b",
     "bbc_https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o?at_medium=RSS&amp;at_campaign=rss",
     "bdc99bc4e1bb6",
-    "sky_https://www.skysports.com/football/news/11095/13625225/arsenal-chelsea-and-man-city-discover-womens-champions-league-knockout-round-opponents"
+    "sky_https://www.skysports.com/football/news/11095/13625225/arsenal-chelsea-and-man-city-discover-womens-champions-league-knockout-round-opponents",
+    "7343ad264333e",
+    "e16f00c4b910a"
   ],
   "postedNewsTitles": [
     "arteta odegaard bilan muzokaralarni tasdiqladi va kronkes yangi vinger borasida qaror qabul qilishini aytdi",
@@ -84,7 +86,11 @@
     "amorim really happy at ac milan after difficult time in career at man united",
     "amorim really happy at ac milan after difficult time in career at man united",
     "arsenal chelsea and man city discover wcl knockout opponents",
-    "arsenal chelsea and man city discover wcl knockout opponents"
+    "arsenal chelsea and man city discover wcl knockout opponents",
+    "mikel arteta very dangerous man united will avoid premier league relegation",
+    "mikel arteta juda xavfli manchester yunayted premer ligadan tushib ketishdan qochadi",
+    "arteta manchester united won t be relegated from the premier league",
+    "arteta manchester yunayted premer ligadan tushib ketmaydi"
   ],
   "postedMatchResults": [
     "401932187",
@@ -123,7 +129,9 @@
     "401915622",
     "401915613",
     "401900849",
-    "401900846"
+    "401900846",
+    "401937565",
+    "401937597"
   ],
   "postedLineups": [
     "401900848",
@@ -156,7 +164,9 @@
     "401937562",
     "401937597",
     "401875016",
-    "401937565"
+    "401937565",
+    "401884700",
+    "401874996"
   ],
   "postedSquads": [],
   "postedKickoffs": [
@@ -210,13 +220,17 @@
   "liveMatchSnapshots": {
     "401875016": {
       "hs": 0,
-      "as": 2,
+      "as": 6,
       "halftimePosted": true,
       "postedGoalKeys": [
         "112:29':Fisayo Dele-Bashiru",
-        "112:44':Gustav Isaksen"
+        "112:44':Gustav Isaksen",
+        "112:63':Mattia Zaccagni",
+        "112:64':Davide Frattesi",
+        "112:46':Nicolò Rovella",
+        "112:55':Nicolò Rovella"
       ],
-      "updatedAt": 1797618072612
+      "updatedAt": 1797621045069
     },
     "401937562": {
       "hs": 1,
@@ -226,26 +240,7 @@
         "7730:1':Charif Benhamza",
         "21306:56':Raphael Gerbeaud"
       ],
-      "updatedAt": 1797618075371
-    },
-    "401937565": {
-      "hs": 1,
-      "as": 0,
-      "halftimePosted": true,
-      "postedGoalKeys": [
-        "2502:41':Sofiane Diop"
-      ],
-      "updatedAt": 1797618072612
-    },
-    "401937597": {
-      "hs": 1,
-      "as": 1,
-      "halftimePosted": true,
-      "postedGoalKeys": [
-        "9009:5':Malik Tchokounte",
-        "3243:57':Ange Tia"
-      ],
-      "updatedAt": 1797618078023
+      "updatedAt": 1797621045069
     }
   }
 }
