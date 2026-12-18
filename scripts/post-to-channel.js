@@ -55,6 +55,7 @@ function loadState() {
         lastHourlySyncKey: parsed.lastHourlySyncKey || '',
         lastNewsBucketKey: parsed.lastNewsBucketKey || '',
         postedNewsIds: Array.isArray(parsed.postedNewsIds) ? parsed.postedNewsIds : [],
+        postedNewsTitles: Array.isArray(parsed.postedNewsTitles) ? parsed.postedNewsTitles : [],
         postedMatchResults: Array.isArray(parsed.postedMatchResults) ? parsed.postedMatchResults : [],
         postedLineups: Array.isArray(parsed.postedLineups) ? parsed.postedLineups : [],
         postedSquads: Array.isArray(parsed.postedSquads) ? parsed.postedSquads : [],
@@ -71,6 +72,7 @@ function loadState() {
     lastHourlySyncKey: '',
     lastNewsBucketKey: '',
     postedNewsIds: [],
+    postedNewsTitles: [],
     postedMatchResults: [],
     postedLineups: [],
     postedSquads: [],
@@ -91,6 +93,7 @@ function saveState(state) {
     lastHourlySyncKey: state.lastHourlySyncKey,
     lastNewsBucketKey: state.lastNewsBucketKey,
     postedNewsIds: state.postedNewsIds.slice(-300),
+    postedNewsTitles: state.postedNewsTitles.slice(-300),
     postedMatchResults: state.postedMatchResults.slice(-150),
     postedLineups: state.postedLineups.slice(-150),
     postedSquads: state.postedSquads.slice(-150),
@@ -197,11 +200,13 @@ async function tgSendPhotoBuffer(pngBuffer, caption) {
   const res = await fetch(`https://api.telegram.org/bot${BOT_TOKEN}/sendPhoto`, {
     method: 'POST',
     body: form,
-    signal: AbortSignal.timeout(20000)
+    signal: AbortSignal.timeout(45000)
   });
   const data = await res.json();
   if (!data.ok) {
-    throw new Error(`Telegram sendPhoto (buffer) failed: ${data.description || res.status}`);
+    const err = new Error(`Telegram sendPhoto (buffer) failed: ${data.description || res.status}`);
+    err.telegramRejected = res.status >= 400 && res.status < 500;
+    throw err;
   }
   return data;
 }
@@ -262,19 +267,28 @@ function wrapLines(text, maxChars = 34, maxLines = 3) {
 
 async function fetchImageAsDataUri(url) {
   if (!url) return '';
-  const controller = new AbortController();
-  const timer = setTimeout(() => controller.abort(), 8000);
-  try {
-    const res = await fetch(url, { signal: controller.signal });
-    if (!res.ok) return '';
-    const contentType = res.headers.get('content-type') || 'image/jpeg';
-    const buf = Buffer.from(await res.arrayBuffer());
-    return `data:${contentType.split(';')[0]};base64,${buf.toString('base64')}`;
-  } catch {
-    return '';
-  } finally {
-    clearTimeout(timer);
+  const candidates = [url];
+  if (/ichef\.bbci\.co\.uk/i.test(url) && /\/1024/i.test(url)) {
+    candidates.push(url.replace(/\/1024/i, '/976'));
+    candidates.push(url.replace(/\/1024/i, '/640'));
   }
+  for (const targetUrl of candidates) {
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 8000);
+    try {
+      const res = await fetch(targetUrl, { signal: controller.signal });
+      if (!res.ok) continue;
+      const contentType = res.headers.get('content-type') || 'image/jpeg';
+      const buf = Buffer.from(await res.arrayBuffer());
+      if (buf.length < 1500) continue;
+      return `data:${contentType.split(';')[0]};base64,${buf.toString('base64')}`;
+    } catch {
+      // try next fallback size
+    } finally {
+      clearTimeout(timer);
+    }
+  }
+  return '';
 }
 
 const NEWS_CATEGORY_BADGE = {
@@ -820,7 +834,13 @@ async function postLatestNews(state, forceUrgentOnly = false) {
   const { articles } = await getNews({ lang: 'uz', limit: 80, sortBy: 'latest' });
   const nowMs = Date.now();
   const candidates = (articles || [])
-    .filter((a) => !state.postedNewsIds.includes(a.id) && a.image)
+    .filter((a) => {
+      if (!a.image) return false;
+      if (state.postedNewsIds.includes(a.id)) return false;
+      const titleKey = normalizeVideoKey(a.headline);
+      if (titleKey && state.postedNewsTitles.includes(titleKey)) return false;
+      return true;
+    })
     .map((a) => {
       const ageHrs = Math.max(0, (nowMs - new Date(a.published).getTime()) / 3600000);
       const recencyBoost = ageHrs <= 3 ? 6 : ageHrs <= 8 ? 3 : 0;
@@ -837,9 +857,15 @@ async function postLatestNews(state, forceUrgentOnly = false) {
   let count = 0;
 
   for (const rawArt of fresh) {
+    const rawTitleKey = normalizeVideoKey(rawArt.headline);
+    if (rawTitleKey && state.postedNewsTitles.includes(rawTitleKey)) {
+      state.postedNewsIds.push(rawArt.id);
+      continue;
+    }
     const aiResult = await curateNewsWithAI(rawArt);
     if (aiResult && aiResult.keep === false) {
       state.postedNewsIds.push(rawArt.id);
+      if (rawTitleKey) state.postedNewsTitles.push(rawTitleKey);
       continue;
     }
     let uzHeadline = aiResult?.headline || (looksEnglish(rawArt.headline) ? await translateTextUz(rawArt.headline) : rawArt.headline);
@@ -854,6 +880,13 @@ async function postLatestNews(state, forceUrgentOnly = false) {
       state.postedNewsIds.push(rawArt.id);
       continue;
     }
+    const uzTitleKey = normalizeVideoKey(uzHeadline);
+    if (uzTitleKey && state.postedNewsTitles.includes(uzTitleKey)) {
+      state.postedNewsIds.push(rawArt.id);
+      if (rawTitleKey) state.postedNewsTitles.push(rawTitleKey);
+      continue;
+    }
+
     const art = { ...rawArt, headline: uzHeadline, description: uzDescRaw };
     const icon = NEWS_CATEGORY_ICON[art.category] || '⚽️';
     const cleanHeadline = escHtml(art.headline);
@@ -866,17 +899,23 @@ async function postLatestNews(state, forceUrgentOnly = false) {
     ].join('\n');
 
     let sent = false;
+    let builtCard = false;
+    let uploadTimedOut = false;
     try {
       const cardPng = await buildBrandedNewsCard(art);
       if (cardPng) {
+        builtCard = true;
         await tgSendPhotoBuffer(cardPng, text);
         sent = true;
       }
-    } catch {
+    } catch (err) {
+      if (builtCard && !err?.telegramRejected) {
+        uploadTimedOut = true;
+      }
       sent = false;
     }
 
-    if (!sent && art.image && text.length <= 980) {
+    if (!sent && !uploadTimedOut && art.image && text.length <= 980) {
       try {
         await tgCall('sendPhoto', {
           chat_id: CHANNEL_ID,
@@ -890,7 +929,7 @@ async function postLatestNews(state, forceUrgentOnly = false) {
       }
     }
 
-    if (!sent) {
+    if (!sent && !uploadTimedOut) {
       await tgCall('sendMessage', {
         chat_id: CHANNEL_ID,
         text,
@@ -900,6 +939,8 @@ async function postLatestNews(state, forceUrgentOnly = false) {
     }
 
     state.postedNewsIds.push(art.id);
+    if (rawTitleKey) state.postedNewsTitles.push(rawTitleKey);
+    if (uzTitleKey) state.postedNewsTitles.push(uzTitleKey);
     count++;
     await new Promise((r) => setTimeout(r, 800));
   }
@@ -1582,11 +1623,10 @@ const ANIMATION_CHANNELS = [
 function looksEnglish(text) {
   const s = String(text || '').trim();
   if (!s) return false;
-  if (/(o['’`]|g['’`]|['’`]ning|['’`]ga|['’`]da|['’`]dan|['’`]ni|['’`]lar|\b(va|uchun|bilan|haqida|qarshi|bo['’]?ldi|qildi|etdi|jamoa|g['’]?alaba|o['’]?yin|kubogi|murabbiyi|shartnoma)\b)/i.test(s)) {
+  if (/(o['’`]|g['’`]|['’`]ning|['’`]ga|['’`]da|['’`]dan|['’`]ni|['’`]lar|\b(va|uchun|bilan|haqida|qarshi|bo['’]?ldi|qildi|etdi|jamoa|g['’]?alaba|o['’]?yin|kubogi|murabbiyi|shartnoma|yil|kecha|bugun)\b)/i.test(s)) {
     return false;
   }
-  const matches = s.match(/\b(the|to|in|of|a|an|is|are|was|were|has|have|had|with|for|from|after|before|over|into|that|this|his|her|their|will|would|could|said|says|backs|wins|straight|former|against|hails|hailed|insisted|admitted|deserved|issues)\b/gi);
-  return Array.isArray(matches) && matches.length >= 2;
+  return /\b(the|to|in|on|at|of|a|an|is|are|was|were|has|have|had|with|for|from|after|before|over|into|that|this|these|those|very|ago|year|years|night|day|his|her|their|will|would|could|said|says|backs|wins|straight|former|against|hails|hailed|insisted|admitted|deserved|issues)\b/i.test(s);
 }
 
 async function translateTextUz(text) {
@@ -1640,7 +1680,8 @@ async function fetchYoutubeRssVideos(channel) {
         title,
         published,
         url: `https://www.youtube.com/watch?v=${videoId}`,
-        image: `https://i.ytimg.com/vi/${videoId}/hqdefault.jpg`
+        image: `https://i.ytimg.com/vi/${videoId}/maxresdefault.jpg`,
+        fallbackImage: `https://i.ytimg.com/vi/${videoId}/hqdefault.jpg`
       });
     }
     return out;
@@ -1702,7 +1743,13 @@ async function postAnimationVideos(state) {
   let count = 0;
 
   for (const vid of fresh) {
-    const uzTitle = (await rewriteVideoTitleWithAI(vid.title, vid.channelName)) || (await translateTextUz(vid.title));
+    let uzTitle = (await rewriteVideoTitleWithAI(vid.title, vid.channelName)) || (await translateTextUz(vid.title.replace(/:+$/, '')));
+    if (looksEnglish(uzTitle) || uzTitle.toLowerCase().trim() === vid.title.toLowerCase().trim()) {
+      uzTitle = await translateTextUz(vid.title.replace(/:+$/, ''));
+    }
+    if (looksEnglish(uzTitle) || uzTitle.toLowerCase().trim() === vid.title.toLowerCase().trim()) {
+      continue;
+    }
     const caption = [
       `🎬 <b>${escHtml(uzTitle)}</b>`,
       '',
@@ -1713,21 +1760,34 @@ async function postAnimationVideos(state) {
     ].join('\n');
 
     let sent = false;
+    let builtCard = false;
+    let uploadTimedOut = false;
     try {
-      const png = await buildBrandedNewsCard({
+      let png = await buildBrandedNewsCard({
         headline: uzTitle,
         image: vid.image,
         category: 'animation'
       });
+      if (!png && vid.fallbackImage) {
+        png = await buildBrandedNewsCard({
+          headline: uzTitle,
+          image: vid.fallbackImage,
+          category: 'animation'
+        });
+      }
       if (png) {
+        builtCard = true;
         await tgSendPhotoBuffer(png, caption);
         sent = true;
       }
-    } catch {
+    } catch (err) {
+      if (builtCard && !err?.telegramRejected) {
+        uploadTimedOut = true;
+      }
       sent = false;
     }
 
-    if (!sent) {
+    if (!sent && !uploadTimedOut) {
       await tgCall('sendMessage', {
         chat_id: CHANNEL_ID,
         text: caption,
