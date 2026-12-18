@@ -853,7 +853,7 @@ async function postLatestNews(state) {
       `${icon} <b>${cleanHeadline}</b>`,
       ...(cleanDesc ? ['', `📝 ${cleanDesc}`] : []),
       '',
-      `📲 <a href="${CHANNEL_LINK}">SPORTZONE | Futbol</a> • <a href="${SITE_URL}/#news">Sayt</a>`
+      `📲 <a href="${CHANNEL_LINK}">SPORTZONE | Futbol</a> • <a href="${SITE_URL}">Sayt</a>`
     ].join('\n');
 
     let sent = false;
@@ -1175,7 +1175,7 @@ async function postMatchKickoffs(state) {
       ...(venueLine ? [venueLine] : []),
       ...(streamBlock ? ['', streamBlock] : []),
       '',
-      `📲 <a href="${CHANNEL_LINK}">SPORTZONE | Futbol</a> • <a href="${SITE_URL}/#live">Sayt</a>`
+      `📲 <a href="${CHANNEL_LINK}">SPORTZONE | Futbol</a> • <a href="${SITE_URL}">Sayt</a>`
     ].join('\n');
 
     let sent = false;
@@ -1351,7 +1351,7 @@ async function postLiveUpdates(state) {
               await tgCall('sendVideo', {
                 chat_id: CHANNEL_ID,
                 video: matchingVideo.mp4,
-                caption: `🎥 <b>${escHtml(scorer)} goli videosi!</b>\n\n📲 <a href="${SITE_URL}">SPORTZONE | Futbol</a> • <a href="${SITE_URL}">Sayt</a>`,
+                caption: `🎥 <b>${escHtml(scorer)} goli videosi!</b>\n\n📲 <a href="${CHANNEL_LINK}">SPORTZONE | Futbol</a> • <a href="${SITE_URL}">Sayt</a>`,
                 parse_mode: 'HTML',
                 supports_streaming: true
               });
@@ -1518,7 +1518,7 @@ async function postFinishedResults(state) {
       `🏟 "${escHtml(m.homeTeam.shortName)}" ${hs}:${as} "${escHtml(m.awayTeam.shortName)}"`,
       ...(allScorers.length ? ['', scorersBlock] : []),
       '',
-      `📲 <a href="${CHANNEL_LINK}">SPORTZONE | Futbol</a> • <a href="${SITE_URL}/#standings">Sayt</a>`
+      `📲 <a href="${CHANNEL_LINK}">SPORTZONE | Futbol</a> • <a href="${SITE_URL}">Sayt</a>`
     ].join('\n');
 
     let sent = false;
@@ -1548,7 +1548,7 @@ async function postFinishedResults(state) {
         await tgCall('sendVideo', {
           chat_id: CHANNEL_ID,
           video: hlVid.mp4,
-          caption: `🎥 <b>"${escHtml(m.homeTeam.shortName)}" ${hs}:${as} "${escHtml(m.awayTeam.shortName)}" — Video sharh</b>\n\n📲 <a href="${SITE_URL}">SPORTZONE | Futbol</a> • <a href="${SITE_URL}">Sayt</a>`,
+          caption: `🎥 <b>"${escHtml(m.homeTeam.shortName)}" ${hs}:${as} "${escHtml(m.awayTeam.shortName)}" — Video sharh</b>\n\n📲 <a href="${CHANNEL_LINK}">SPORTZONE | Futbol</a> • <a href="${SITE_URL}">Sayt</a>`,
           parse_mode: 'HTML',
           supports_streaming: true
         });
