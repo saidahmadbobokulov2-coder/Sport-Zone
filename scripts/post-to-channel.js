@@ -1184,35 +1184,49 @@ async function postMatchKickoffs(state) {
 
   const nowMs = Date.now();
   const seen = new Set();
-  const freshKickoffs = [...(todayRes.matches || []), ...(yestRes.matches || [])]
+  const candidates = [...(todayRes.matches || []), ...(yestRes.matches || [])]
     .filter((m) => {
       if (seen.has(m.id)) return false;
       seen.add(m.id);
-      if (!m.status?.isLive || m.status?.isCompleted) return false;
+      if (m.status?.isCompleted) return false;
       if (state.postedKickoffs.includes(m.id)) return false;
       const ageMs = nowMs - new Date(m.date).getTime();
-      return ageMs >= -10 * 60 * 1000 && ageMs <= 30 * 60 * 1000;
+      if (m.status?.isLive) {
+        return ageMs >= -10 * 60 * 1000 && ageMs <= 30 * 60 * 1000;
+      }
+      // Also probe matches whose scheduled kickoff time just arrived (scoreboard sometimes lags summary by 1-3 min)
+      return ageMs >= -60 * 1000 && ageMs <= 12 * 60 * 1000;
     })
     .sort((a, b) => matchPriorityScore(b) - matchPriorityScore(a))
-    .slice(0, 10);
+    .slice(0, 12);
 
-  if (!freshKickoffs.length) return 0;
+  if (!candidates.length) return 0;
 
   let posted = 0;
-  for (const m of freshKickoffs) {
-    let venueLine = '';
+  for (const rawMatch of candidates) {
+    let m = rawMatch;
+    let detail = null;
     try {
-      const detail = await getMatchDetail(m.id, m.league?.slug);
-      const vName = detail?.match?.venue?.name || '';
-      const vCity = detail?.match?.venue?.city || '';
-      if (vName) {
-        venueLine = `📍 Stadion: ${escHtml(vName)}${vCity ? `, ${escHtml(vCity)}` : ''}`;
+      detail = await getMatchDetail(m.id, m.league?.slug);
+      if (detail?.match) {
+        m = {
+          ...m,
+          status: detail.match.status || m.status,
+          homeTeam: detail.match.homeTeam || m.homeTeam,
+          awayTeam: detail.match.awayTeam || m.awayTeam
+        };
       }
     } catch {}
 
+    if (!m.status?.isLive || m.status?.isCompleted) continue;
+
+    const vName = detail?.match?.venue?.name || '';
+    const vCity = detail?.match?.venue?.city || '';
+    const venueLine = vName ? `📍 Stadion: ${escHtml(vName)}${vCity ? `, ${escHtml(vCity)}` : ''}` : '';
+
     const streams = await findLiveBroadcastLinks(m);
     const streamBlock = formatStreamLinksBlock(streams);
-    const clockLabel = m.status?.displayClock || 'JONLI';
+    const clockLabel = m.status?.displayClock || "1'";
 
     const caption = [
       `🟢 <b>O'YIN BOSHLANDI! (${escHtml(clockLabel)})</b>`,
@@ -1266,7 +1280,8 @@ async function postMatchKickoffs(state) {
       };
     }
     posted++;
-    await new Promise((r) => setTimeout(r, 900));
+    if (posted >= 10) break;
+    await new Promise((r) => setTimeout(r, 700));
   }
   return posted;
 }
@@ -2057,10 +2072,10 @@ async function main() {
   const runHourly = state.lastHourlySyncKey !== hourlyKey;
   const runNewsBucket = state.lastNewsBucketKey !== newsBucketKey;
 
-  const postedSchedule = await postScheduleIfDue(state, tashkent);
-  const postedLineups = await postMatchLineups(state);
   const postedKickoffs = await postMatchKickoffs(state);
   const liveStats = await postLiveUpdates(state);
+  const postedSchedule = await postScheduleIfDue(state, tashkent);
+  const postedLineups = await postMatchLineups(state);
   const postedResults = await postFinishedResults(state);
   const postedNews = await postLatestNews(state);
   const postedVideos = runHourly ? await postAnimationVideos(state) : 0;
