@@ -438,6 +438,18 @@ function getTashkentYmd(iso) {
   }).format(new Date(iso));
 }
 
+function renderCardTeamLogo(uri, x, y, size) {
+  if (uri) {
+    return `<image href="${uri}" x="${x}" y="${y}" width="${size}" height="${size}" preserveAspectRatio="xMidYMid meet"/>`;
+  }
+  const scale = (size / 48).toFixed(3);
+  return `<g transform="translate(${x}, ${y}) scale(${scale})">
+    <rect x="3" y="3" width="42" height="42" rx="12" fill="#111d27" stroke="#10b981" stroke-opacity="0.45" stroke-width="2"/>
+    <path d="M24 10 12 14.8v8.4c0 7.4 5.1 13.1 12 14.8 6.9-1.7 12-7.4 12-14.8v-8.4L24 10Z" fill="#0d221c" stroke="#34d399" stroke-width="2.2" stroke-linejoin="round"/>
+    <circle cx="24" cy="23.5" r="4.5" fill="none" stroke="#34d399" stroke-width="2"/>
+  </g>`;
+}
+
 async function buildScheduleCard(upcoming, ymd) {
   let Resvg;
   try {
@@ -477,12 +489,12 @@ async function buildScheduleCard(upcoming, ymd) {
       return `
   <rect x="48" y="${y}" width="1104" height="68" rx="14" fill="#0f1722" fill-opacity="0.92" stroke="#1e293b" stroke-width="1.2"/>
   <text x="72" y="${y + 40}" fill="#64748b" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="14" font-weight="700">${escXml(lgLabel.slice(0, 14))}</text>
-  ${homeUri ? `<image href="${homeUri}" x="220" y="${y + 13}" width="42" height="42" preserveAspectRatio="xMidYMid meet"/>` : ''}
+  ${renderCardTeamLogo(homeUri, 220, y + 13, 42)}
   <text x="274" y="${y + 42}" fill="#f8fafc" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="22" font-weight="700">${homeName}</text>
   <rect x="530" y="${y + 16}" width="140" height="36" rx="10" fill="${timeFill}" fill-opacity="0.18" stroke="${timeFill}" stroke-opacity="0.6" stroke-width="1.2"/>
   <text x="600" y="${y + 40}" text-anchor="middle" fill="${timeFill}" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="${timeFontSize}" font-weight="800">${escXml(timeText)}</text>
   <text x="926" y="${y + 42}" text-anchor="end" fill="#f8fafc" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="22" font-weight="700">${awayName}</text>
-  ${awayUri ? `<image href="${awayUri}" x="940" y="${y + 13}" width="42" height="42" preserveAspectRatio="xMidYMid meet"/>` : ''}`;
+  ${renderCardTeamLogo(awayUri, 940, y + 13, 42)}`;
     })
     .join('\n');
 
@@ -589,7 +601,7 @@ async function buildMatchResultCard(match, homeGoals, awayGoals, statusLabel = "
   <text x="600" y="187" text-anchor="middle" fill="${accentColor}" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="16" font-weight="800" letter-spacing="1">${escXml(statusLabel)}</text>
 
   <!-- Home Team -->
-  ${homeLogo ? `<image href="${homeLogo}" x="190" y="218" width="170" height="170" preserveAspectRatio="xMidYMid meet"/>` : ''}
+  ${renderCardTeamLogo(homeLogo, 190, 218, 170)}
   <text x="275" y="445" text-anchor="middle" fill="#ffffff" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="32" font-weight="800">${homeName}</text>
 
   <!-- Score Box -->
@@ -597,7 +609,7 @@ async function buildMatchResultCard(match, homeGoals, awayGoals, statusLabel = "
   <text x="600" y="338" text-anchor="middle" fill="#ffffff" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="84" font-weight="800">${hs} : ${as}</text>
 
   <!-- Away Team -->
-  ${awayLogo ? `<image href="${awayLogo}" x="840" y="218" width="170" height="170" preserveAspectRatio="xMidYMid meet"/>` : ''}
+  ${renderCardTeamLogo(awayLogo, 840, 218, 170)}
   <text x="925" y="445" text-anchor="middle" fill="#ffffff" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="32" font-weight="800">${awayName}</text>
 
   <!-- Divider & Scorers -->
@@ -807,6 +819,7 @@ async function curateNewsWithAI(rawArt) {
     '{"keep": true/false, "headline": "qisqa, qiziqarli o\'zbekcha sarlavha (maks 85 belgi)", "description": "1-2 jumlali tabiiy, chiroyli o\'zbekcha matn (maks 300 belgi)"}',
     "Qoidalar:",
     "- Agar xabar zerikarli, ahamiyatsiz, podkast/reyting/reklama/mish-mishsiz bo'lsa keep: false qiling.",
+    "- Sarlavha ham, tavsif ham 100% sof o'zbek tilida (lotin yozuvida) bo'lsin — inglizcha fe'l yoki jumla aslo qoldirmang!",
     "- So'zma-so'z g'alati tarjima qilmang, haqiqiy o'zbek futbol kanallari uslubida yozing (masalan: \"Real Madrid\", \"Barselona\", \"MYu\", Chempionlar Ligasi).",
     '',
     `Sarlavha: ${rawArt.headline}`,
@@ -831,7 +844,7 @@ async function rewriteVideoTitleWithAI(title, channelName) {
 }
 
 async function postLatestNews(state) {
-  const { articles } = await getNews({ lang: 'uz', limit: 120, sortBy: 'latest' });
+  const { articles } = await getNews({ lang: 'en', limit: 120, sortBy: 'latest' });
   const nowMs = Date.now();
   const candidates = (articles || [])
     .filter((a) => {
@@ -865,17 +878,30 @@ async function postLatestNews(state) {
       if (rawTitleKey) state.postedNewsTitles.push(rawTitleKey);
       continue;
     }
-    let uzHeadline = aiResult?.headline || (looksEnglish(rawArt.headline) ? await translateTextUz(rawArt.headline) : rawArt.headline);
-    let uzDescRaw = aiResult?.description || (looksEnglish(rawArt.description) ? await translateTextUz(rawArt.description) : rawArt.description);
+    let uzHeadline = aiResult?.headline || '';
+    let uzDescRaw = aiResult?.description || '';
+    if (!uzHeadline || looksEnglish(uzHeadline) || uzHeadline.toLowerCase().trim() === rawArt.headline.toLowerCase().trim()) {
+      uzHeadline = await translateTextUz(rawArt.headline);
+    }
+    if (rawArt.description && (!uzDescRaw || looksEnglish(uzDescRaw) || uzDescRaw.toLowerCase().trim() === rawArt.description.toLowerCase().trim())) {
+      uzDescRaw = await translateTextUz(rawArt.description);
+    }
     if (looksEnglish(uzHeadline)) {
       uzHeadline = await translateTextUz(uzHeadline);
     }
-    if (looksEnglish(uzDescRaw)) {
+    if (uzDescRaw && looksEnglish(uzDescRaw)) {
       uzDescRaw = await translateTextUz(uzDescRaw);
     }
-    if (looksEnglish(uzHeadline) && !/[o'g'qzx]/i.test(uzHeadline)) {
-      state.postedNewsIds.push(rawArt.id);
+    if (
+      !uzHeadline ||
+      looksEnglish(uzHeadline) ||
+      uzHeadline.toLowerCase().trim() === rawArt.headline.toLowerCase().trim() ||
+      (!hasUzbekMarkers(uzHeadline) && !hasUzbekMarkers(uzDescRaw))
+    ) {
       continue;
+    }
+    if (uzDescRaw && (looksEnglish(uzDescRaw) || (rawArt.description && uzDescRaw.toLowerCase().trim() === rawArt.description.toLowerCase().trim()))) {
+      uzDescRaw = '';
     }
     const uzTitleKey = normalizeVideoKey(uzHeadline);
     if (uzTitleKey && state.postedNewsTitles.includes(uzTitleKey)) {
@@ -1632,20 +1658,27 @@ const ANIMATION_CHANNELS = [
   { id: 'UClvow1RFSyeh5CRwRB_m5sA', name: 'B/R Football' }
 ];
 
+function hasUzbekMarkers(text) {
+  const s = String(text || '').trim();
+  if (!s) return false;
+  return /(?:o['‘’`ʻ]|g['‘’`ʻ]|['‘’`ʻ](?:ning|ga|da|dan|ni|lar|li|lik|si|lari)\b|\b(?:va|uchun|bilan|haqida|qarshi|bo['‘’`ʻ]?ldi|qildi|etdi|jamoa|jamoasi|g['‘’`ʻ]?alaba|o['‘’`ʻ]?yin|kubogi|ligasi|bosqich|murabbiy|murabbiyi|shartnoma|transfer|gol|yutuq|mag['‘’`ʻ]?lub|durang|reyting|mavsum|yil|kecha|bugun|ertaga|uchrashuv|futbol|chempion|raqib|final|yarim|chorak|keyin|oldin|orqali|sifatida)\b)/i.test(s);
+}
+
 function looksEnglish(text) {
   const s = String(text || '').trim();
   if (!s) return false;
-  if (/(o['’`]|g['’`]|['’`]ning|['’`]ga|['’`]da|['’`]dan|['’`]ni|['’`]lar|\b(va|uchun|bilan|haqida|qarshi|bo['’]?ldi|qildi|etdi|jamoa|g['’]?alaba|o['’]?yin|kubogi|murabbiyi|shartnoma|yil|kecha|bugun)\b)/i.test(s)) {
-    return false;
-  }
-  return /\b(the|to|in|on|at|of|a|an|is|are|was|were|has|have|had|with|for|from|after|before|over|into|that|this|these|those|very|ago|year|years|night|day|his|her|their|will|would|could|said|says|backs|wins|straight|former|against|hails|hailed|insisted|admitted|deserved|issues)\b/i.test(s);
+  const engMatches = s.match(/\b(the|and|or|but|to|in|on|at|of|a|an|is|are|was|were|be|been|being|has|have|had|do|does|did|will|would|could|should|can|may|might|with|for|from|by|as|after|before|over|under|into|about|against|between|during|through|that|this|these|those|very|ago|year|years|night|day|time|period|career|manager|opponents|knockout|discover|relishing|following|happy|really|difficult|his|her|their|its|our|who|what|when|where|why|how|said|says|backs|win|wins|won|lose|lost|beat|beats|draw|clear|points|derby|straight|former|hails|hailed|insisted|admitted|deserved|issues|leaves|joins|signs|faces|sets|reveals)\b/gi);
+  const engCount = Array.isArray(engMatches) ? engMatches.length : 0;
+  if (engCount >= 2) return true;
+  if (hasUzbekMarkers(s)) return false;
+  return engCount >= 1;
 }
 
 async function translateTextUz(text) {
   const clean = decodeEntities(text || '').trim();
   if (!clean) return '';
   try {
-    const url = `https://translate.googleapis.com/translate_a/single?client=gtx&sl=auto&tl=uz&dt=t&q=${encodeURIComponent(clean)}`;
+    const url = `https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=uz&dt=t&q=${encodeURIComponent(clean)}`;
     const res = await fetch(url, { signal: AbortSignal.timeout(10000) });
     if (res.ok) {
       const data = await res.json();
@@ -1661,7 +1694,9 @@ async function translateTextUz(text) {
     if (mmRes.ok) {
       const mmData = await mmRes.json();
       const mmOut = decodeEntities(mmData?.responseData?.translatedText || '').trim();
-      if (mmOut && mmOut.toLowerCase() !== clean.toLowerCase()) return mmOut;
+      if (mmOut && !/MYMEMORY WARNING|QUERY LENGTH LIMIT/i.test(mmOut) && mmOut.toLowerCase() !== clean.toLowerCase()) {
+        return mmOut;
+      }
     }
   } catch {}
   return clean;
@@ -1887,14 +1922,14 @@ async function buildLineupCard(match, homeLineup, awayLineup) {
   <rect x="485" y="122" width="230" height="32" rx="16" fill="#10b981" fill-opacity="0.16" stroke="#10b981" stroke-opacity="0.5" stroke-width="1"/>
   <text x="600" y="143" text-anchor="middle" fill="#34d399" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="15" font-weight="800" letter-spacing="1">ASOSIY TARKIBLAR</text>
 
-  ${homeLogo ? `<image href="${homeLogo}" x="80" y="152" width="84" height="84" preserveAspectRatio="xMidYMid meet"/>` : ''}
+  ${renderCardTeamLogo(homeLogo, 80, 152, 84)}
   <text x="182" y="192" fill="#ffffff" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="28" font-weight="800">${homeName}</text>
   <text x="182" y="224" fill="#34d399" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="18" font-weight="700">${homeForm}</text>
 
   <rect x="542" y="172" width="116" height="44" rx="12" fill="#070a0f" stroke="#10b981" stroke-opacity="0.45" stroke-width="1.5"/>
   <text x="600" y="201" text-anchor="middle" fill="#ffffff" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="22" font-weight="800">${escXml(kickoff)}</text>
 
-  ${awayLogo ? `<image href="${awayLogo}" x="1036" y="152" width="84" height="84" preserveAspectRatio="xMidYMid meet"/>` : ''}
+  ${renderCardTeamLogo(awayLogo, 1036, 152, 84)}
   <text x="1018" y="192" text-anchor="end" fill="#ffffff" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="28" font-weight="800">${awayName}</text>
   <text x="1018" y="224" text-anchor="end" fill="#34d399" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="18" font-weight="700">${awayForm}</text>
 

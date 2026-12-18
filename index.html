@@ -15,10 +15,10 @@
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="SPORTZONE — Live Football Scores, Standings &amp; News" />
-  <meta name="twitter:description" content="SPORTZONE (sportzone.uz) — Real-time football scores, schedules, standings, and news." />
+  <meta name="twitter:title" content="SPORTZONE — Jonli futbol natijalari, jadvallar va yangiliklar" />
+  <meta name="twitter:description" content="SPORTZONE (sportzone.uz) — Real vaqtdagi futbol natijalari, o'yinlar taqvimi, turnir jadvallari va yangiliklar." />
   <meta name="twitter:image" content="https://sportzone.uz/og-image.png" />
-  <title>SPORTZONE — Live Football Scores, Standings &amp; News | sportzone.uz</title>
+  <title>SPORTZONE — Jonli futbol natijalari, jadvallar va yangiliklar | sportzone.uz</title>
   <script type="application/ld+json">
     [
       {
@@ -49,7 +49,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@600;700;800;900&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css?v=11" />
+  <link rel="stylesheet" href="style.css?v=12" />
   <script>
     (function () {
       try {
@@ -58,6 +58,8 @@
         else document.documentElement.classList.add('dark');
         var lang = localStorage.getItem('sportzone_lang');
         if (lang === 'uz' || lang === 'ru' || lang === 'en') document.documentElement.lang = lang;
+        if (lang === 'ru') document.title = 'SPORTZONE — Футбол в реальном времени, таблицы и новости | sportzone.uz';
+        else if (lang === 'en') document.title = 'SPORTZONE — Live Football Scores, Standings & News | sportzone.uz';
       } catch (e) {}
     })();
   </script>
@@ -235,8 +237,8 @@
   <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
   <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
   <script src="firebase-config.js?v=5"></script>
-  <script src="translations.js?v=13"></script>
-  <script src="script.js?v=13"></script>
+  <script src="translations.js?v=14"></script>
+  <script src="script.js?v=14"></script>
 </body>
 </html>
 

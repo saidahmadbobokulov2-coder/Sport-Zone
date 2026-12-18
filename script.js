@@ -109,6 +109,23 @@
     return '<svg class="' + cls + '" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + body + '</svg>';
   }
 
+  var FALLBACK_TEAM_LOGO_URI = 'data:image/svg+xml;utf8,' + encodeURIComponent(
+    '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">' +
+      '<rect x="3" y="3" width="42" height="42" rx="12" fill="#111d27" stroke="#10b981" stroke-opacity="0.45" stroke-width="2"/>' +
+      '<path d="M24 10 12 14.8v8.4c0 7.4 5.1 13.1 12 14.8 6.9-1.7 12-7.4 12-14.8v-8.4L24 10Z" fill="#0d221c" stroke="#34d399" stroke-width="2.2" stroke-linejoin="round"/>' +
+      '<circle cx="24" cy="23.5" r="4.5" fill="none" stroke="#34d399" stroke-width="2"/>' +
+    '</svg>'
+  );
+  window.__SZ_TEAM_FALLBACK = FALLBACK_TEAM_LOGO_URI;
+
+  function buildTeamLogoImg(logoUrl, cls, styleAttr) {
+    var src = logoUrl || FALLBACK_TEAM_LOGO_URI;
+    return '<img' +
+      (cls ? ' class="' + cls + '"' : '') +
+      (styleAttr ? ' style="' + styleAttr + '"' : '') +
+      ' src="' + esc(src) + '" alt="" loading="lazy" onerror="this.onerror=null;this.src=window.__SZ_TEAM_FALLBACK;" />';
+  }
+
   var LANG_META = {
     uz: { flag: FLAG_SVGS.uz, code: 'UZ' },
     ru: { flag: FLAG_SVGS.ru, code: 'RU' },
@@ -2253,14 +2270,14 @@
       '<div class="match-teams">' +
         '<div class="team-row">' +
           '<div class="team-info">' +
-            (m.homeTeam.logo ? '<img class="team-logo" src="' + esc(m.homeTeam.logo) + '" alt="" loading="lazy" />' : '<span class="team-logo" style="display:inline-flex;align-items:center;justify-content:center;color:var(--text-muted);">' + svgIcon('shield') + '</span>') +
+            buildTeamLogoImg(m.homeTeam.logo, 'team-logo') +
             '<span class="team-name ' + (m.homeTeam.winner ? 'winner' : '') + '">' + esc(m.homeTeam.name) + '</span>' +
           '</div>' +
           '<span class="team-score ' + (isLive ? 'live' : '') + '">' + (isSched ? '–' : esc(m.homeTeam.score !== null ? m.homeTeam.score : '-')) + '</span>' +
         '</div>' +
         '<div class="team-row">' +
           '<div class="team-info">' +
-            (m.awayTeam.logo ? '<img class="team-logo" src="' + esc(m.awayTeam.logo) + '" alt="" loading="lazy" />' : '<span class="team-logo" style="display:inline-flex;align-items:center;justify-content:center;color:var(--text-muted);">' + svgIcon('shield') + '</span>') +
+            buildTeamLogoImg(m.awayTeam.logo, 'team-logo') +
             '<span class="team-name ' + (m.awayTeam.winner ? 'winner' : '') + '">' + esc(m.awayTeam.name) + '</span>' +
           '</div>' +
           '<span class="team-score ' + (isLive ? 'live' : '') + '">' + (isSched ? '–' : esc(m.awayTeam.score !== null ? m.awayTeam.score : '-')) + '</span>' +
@@ -2336,7 +2353,7 @@
             '<td><div class="standings-team-cell">' +
               '<button type="button" class="star-btn ' + (fav ? 'active' : '') + '" data-fav-team="' + esc(r.team.id) + '" data-team-name="' + esc(r.team.name) + '" data-team-logo="' + esc(r.team.logo || '') + '" data-league="' + esc(leagueSlug) + '">' + svgIcon(fav ? 'starFilled' : 'star', 'ui-icon-sm') + '</button>' +
               '<a href="#team/' + esc(r.team.id) + '?league=' + encodeURIComponent(leagueSlug) + '" style="display:flex;align-items:center;gap:8px;min-width:0;">' +
-                (r.team.logo ? '<img src="' + esc(r.team.logo) + '" alt="" loading="lazy" />' : '') +
+                buildTeamLogoImg(r.team.logo) +
                 '<span style="font-weight:700;">' + esc(r.team.name) + '</span>' +
               '</a>' +
             '</div></td>' +
@@ -3237,7 +3254,7 @@
               return '<div class="team-card">' +
                 '<button type="button" class="star-btn team-card-star ' + (fav ? 'active' : '') + '" data-fav-team="' + esc(tm.id) + '" data-team-name="' + esc(tm.name) + '" data-team-logo="' + esc(tm.logo || '') + '" data-league="' + esc(tm.league.slug) + '">' + svgIcon(fav ? 'starFilled' : 'star', 'ui-icon-sm') + '</button>' +
                 '<a href="#team/' + esc(tm.id) + '?league=' + encodeURIComponent(tm.league.slug) + '">' +
-                  (tm.logo ? '<img class="team-card-logo" src="' + esc(tm.logo) + '" alt="" loading="lazy" />' : '<div class="team-card-logo" style="display:flex;align-items:center;justify-content:center;color:var(--text-muted);">' + svgIcon('shield', 'ui-icon-xl') + '</div>') +
+                  buildTeamLogoImg(tm.logo, 'team-card-logo') +
                   '<div class="team-card-name">' + esc(tm.name) + '</div>' +
                   '<div class="muted">' + esc(tm.league.name) + '</div>' +
                 '</a>' +
@@ -3270,7 +3287,7 @@
             '<div style="margin-bottom:16px;"><a href="#teams?league=' + encodeURIComponent(tm.league.slug) + '" class="link-more">' + svgIcon('arrowLeft', 'ui-icon-sm arrow-left-icon') + esc(t('common.back')) + '</a></div>' +
             '<div class="card" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px;margin-bottom:24px;">' +
               '<div style="display:flex;align-items:center;gap:18px;">' +
-                (tm.logo ? '<img src="' + esc(tm.logo) + '" alt="" style="width:76px;height:76px;object-fit:contain;" />' : '<span style="color:var(--text-muted);">' + svgIcon('shield', 'ui-icon-xl') + '</span>') +
+                buildTeamLogoImg(tm.logo, '', 'width:76px;height:76px;object-fit:contain;') +
                 '<div>' +
                   '<div class="accent" style="font-size:12px;font-weight:800;">' + esc(tm.league.name + (tm.league.country ? ' • ' + tm.league.country : '')) + '</div>' +
                   '<h1 style="margin:4px 0;font-size:clamp(1.5rem,3vw,2.2rem);">' + esc(tm.name) + '</h1>' +
@@ -3371,7 +3388,7 @@
                 '</div>' +
                 '<div class="match-scoreboard">' +
                   '<a href="#team/' + esc(m.homeTeam.id) + '?league=' + encodeURIComponent(m.league.slug) + '" class="sb-team">' +
-                    (m.homeTeam.logo ? '<img src="' + esc(m.homeTeam.logo) + '" alt="" />' : '') +
+                    buildTeamLogoImg(m.homeTeam.logo) +
                     '<strong>' + esc(m.homeTeam.name) + '</strong>' +
                   '</a>' +
                   '<div>' +
@@ -3379,7 +3396,7 @@
                     '<div class="sb-score">' + (isSched ? 'VS' : esc((m.homeTeam.score !== null ? m.homeTeam.score : 0) + ' : ' + (m.awayTeam.score !== null ? m.awayTeam.score : 0))) + '</div>' +
                   '</div>' +
                   '<a href="#team/' + esc(m.awayTeam.id) + '?league=' + encodeURIComponent(m.league.slug) + '" class="sb-team">' +
-                    (m.awayTeam.logo ? '<img src="' + esc(m.awayTeam.logo) + '" alt="" />' : '') +
+                    buildTeamLogoImg(m.awayTeam.logo) +
                     '<strong>' + esc(m.awayTeam.name) + '</strong>' +
                   '</a>' +
                 '</div>' +
@@ -3941,6 +3958,7 @@
     clearPoll();
     closeAllDropdowns();
     setMobileDrawerOpen(false);
+    document.title = t('brand.pageTitle') + ' | sportzone.uz';
     renderNavbar();
     renderFooter();
 

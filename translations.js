@@ -2,7 +2,8 @@ window.SPORTZONE_TRANSLATIONS = {
   uz: {
     brand: {
       name: 'SPORTZONE',
-      tagline: 'Jonli futbol natijalari, jadvallar va tezkor yangiliklar'
+      tagline: 'Jonli futbol natijalari, jadvallar va tezkor yangiliklar',
+      pageTitle: 'SPORTZONE — Jonli futbol natijalari, jadvallar va yangiliklar'
     },
     nav: {
       home: 'Bosh sahifa',
@@ -302,7 +303,8 @@ window.SPORTZONE_TRANSLATIONS = {
   ru: {
     brand: {
       name: 'SPORTZONE',
-      tagline: 'Футбол в реальном времени, таблицы и главные новости'
+      tagline: 'Футбол в реальном времени, таблицы и главные новости',
+      pageTitle: 'SPORTZONE — Футбол в реальном времени, таблицы и новости'
     },
     nav: {
       home: 'Главная',
@@ -602,7 +604,8 @@ window.SPORTZONE_TRANSLATIONS = {
   en: {
     brand: {
       name: 'SPORTZONE',
-      tagline: 'Real-time football scores, standings & breaking news'
+      tagline: 'Real-time football scores, standings & breaking news',
+      pageTitle: 'SPORTZONE — Live Football Scores, Standings & News'
     },
     nav: {
       home: 'Home',

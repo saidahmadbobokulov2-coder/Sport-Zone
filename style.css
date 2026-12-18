@@ -1940,7 +1940,7 @@ html.dark .navbar {
   margin-top: 56px;
   border-top: 1px solid var(--border);
   background: var(--bg-secondary);
-  padding: 44px 0 28px;
+  padding: 44px 0 78px;
 }
 
 .footer-grid {
@@ -2316,37 +2316,43 @@ html.dark .navbar {
 /* Floating Quick Feedback Button */
 .floating-feedback-btn {
   position: fixed;
-  right: 18px;
-  bottom: 18px;
+  right: 16px;
+  bottom: 14px;
   z-index: 35;
   display: inline-flex;
   align-items: center;
-  gap: 7px;
-  padding: 10px 15px;
+  gap: 6px;
+  padding: 7px 12px;
   border-radius: 999px;
   border: 1px solid var(--accent-border);
-  background: var(--bg-card);
+  background: rgba(15, 23, 36, 0.72);
   color: var(--text-primary);
-  font-size: 0.8rem;
+  font-size: 0.75rem;
   font-weight: 700;
-  box-shadow: 0 12px 30px -10px rgba(0, 0, 0, 0.55);
+  opacity: 0.86;
+  box-shadow: 0 8px 22px -10px rgba(0, 0, 0, 0.5);
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
-  transition: transform 160ms ease, border-color 160ms ease, background-color 160ms ease;
+  transition: transform 160ms ease, border-color 160ms ease, opacity 160ms ease;
+}
+
+html:not(.dark) .floating-feedback-btn {
+  background: rgba(255, 255, 255, 0.82);
 }
 
 .floating-feedback-btn:hover {
   transform: translateY(-2px);
   border-color: var(--accent);
   color: var(--accent);
+  opacity: 1;
 }
 
 @media (max-width: 639px) {
   .floating-feedback-btn {
-    right: 14px;
-    bottom: 14px;
-    padding: 9px 13px;
-    font-size: 0.76rem;
+    right: 12px;
+    bottom: 12px;
+    padding: 7px 11px;
+    font-size: 0.72rem;
   }
 }
 
