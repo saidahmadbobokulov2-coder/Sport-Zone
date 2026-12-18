@@ -301,7 +301,20 @@ window.SPORTZONE_TRANSLATIONS = {
       orDivider: 'yoki email bilan',
       errPopupClosed: 'Google oynasi yopildi. Kirish uchun qayta bosing.',
       errPopupBlocked: "Brauzer Google oynasini blokladi. Pop-up ruxsatini yoqib qayta urinib ko'ring.",
-      errGoogleDisabled: "Google orqali kirish Firebase Console'da hali yoqilmagan."
+      errGoogleDisabled: "Google orqali kirish Firebase Console'da hali yoqilmagan.",
+      sendCode: 'Kod yuborish',
+      sendingCode: 'Yuborilmoqda...',
+      resendCode: 'Qayta yuborish ({{sec}}s)',
+      resendNow: 'Qayta kod yuborish',
+      codeLabel: 'Emailga kelgan kod',
+      codePlaceholder: '6 xonali kod (masalan: 123456)',
+      createPasswordLabel: 'Parol yarating',
+      codeSentSuccess: '📩 {{email}} manziliga 6 xonali tasdiqlash kodi yuborildi! Kodni quyida kiriting va parol yarating.',
+      errSendCodeFirst: 'Avval emailingizga tasdiqlash kodini yuboring.',
+      errCodeInvalid: "Kod noto'g'ri yoki 6 xonali raqam kiritilmadi.",
+      errCodeExpired: 'Kodning vaqti tugagan. Qayta kod yuboring.',
+      errInvalidDomain: "Bunday email domeni mavjud emas. Haqiqiy emailingizni kiriting.",
+      errEmailServiceMissing: "Serverda email yuborish xizmati (RESEND_API_KEY / BREVO_API_KEY / OTP_EMAIL_WEBHOOK_URL) hali sozlanmagan."
     }
   },
   ru: {
@@ -606,7 +619,20 @@ window.SPORTZONE_TRANSLATIONS = {
       orDivider: 'или через email',
       errPopupClosed: 'Окно Google было закрыто. Нажмите снова, чтобы войти.',
       errPopupBlocked: 'Браузер заблокировал всплывающее окно Google. Разрешите pop-up и попробуйте снова.',
-      errGoogleDisabled: 'Вход через Google ещё не включён в Firebase Console.'
+      errGoogleDisabled: 'Вход через Google ещё не включён в Firebase Console.',
+      sendCode: 'Отправить код',
+      sendingCode: 'Отправка...',
+      resendCode: 'Повторить ({{sec}}с)',
+      resendNow: 'Отправить повторно',
+      codeLabel: 'Код из письма',
+      codePlaceholder: '6-значный код (например: 123456)',
+      createPasswordLabel: 'Придумайте пароль',
+      codeSentSuccess: '📩 6-значный код отправлен на {{email}}! Введите его ниже и придумайте пароль.',
+      errSendCodeFirst: 'Сначала отправьте код подтверждения на ваш email.',
+      errCodeInvalid: 'Неверный код или не введены 6 цифр.',
+      errCodeExpired: 'Срок действия кода истёк. Запросите код повторно.',
+      errInvalidDomain: 'Такого почтового домена не существует. Введите реальный email.',
+      errEmailServiceMissing: 'Сервис отправки писем (RESEND_API_KEY / BREVO_API_KEY / OTP_EMAIL_WEBHOOK_URL) не настроен на сервере.'
     }
   },
   en: {
@@ -911,7 +937,20 @@ window.SPORTZONE_TRANSLATIONS = {
       orDivider: 'or with email',
       errPopupClosed: 'Google sign-in popup was closed. Please try again.',
       errPopupBlocked: 'Your browser blocked the Google popup. Allow popups and try again.',
-      errGoogleDisabled: 'Google sign-in is not enabled in Firebase Console yet.'
+      errGoogleDisabled: 'Google sign-in is not enabled in Firebase Console yet.',
+      sendCode: 'Send code',
+      sendingCode: 'Sending...',
+      resendCode: 'Resend ({{sec}}s)',
+      resendNow: 'Resend code',
+      codeLabel: 'Code from email',
+      codePlaceholder: '6-digit code (e.g. 123456)',
+      createPasswordLabel: 'Create password',
+      codeSentSuccess: '📩 A 6-digit code was sent to {{email}}! Enter it below and create your password.',
+      errSendCodeFirst: 'Please send a verification code to your email first.',
+      errCodeInvalid: 'Invalid code. Please enter the 6-digit code sent to your email.',
+      errCodeExpired: 'This code has expired. Please request a new code.',
+      errInvalidDomain: 'This email domain does not exist. Please enter a real email address.',
+      errEmailServiceMissing: 'Email delivery service (RESEND_API_KEY / BREVO_API_KEY / OTP_EMAIL_WEBHOOK_URL) is not configured on the server yet.'
     }
   }
 };

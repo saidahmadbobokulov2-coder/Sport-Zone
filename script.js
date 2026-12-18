@@ -1702,8 +1702,22 @@
 
   function openAuthModal(initialMode) {
     var mode = initialMode === 'register' ? 'register' : 'login';
+    var otpState = {
+      challengeToken: '',
+      email: '',
+      cooldownTimer: null,
+      cooldownSec: 0
+    };
+
+    function clearOtpTimer() {
+      if (otpState.cooldownTimer) {
+        clearInterval(otpState.cooldownTimer);
+        otpState.cooldownTimer = null;
+      }
+    }
 
     function renderModalContent() {
+      clearOtpTimer();
       var isReg = mode === 'register';
       var notReadyHtml = !fbEnabled
         ? '<div class="feedback-alert error" style="margin-bottom:14px;">' + esc(t('auth.notConfigured')) + '</div>'
@@ -1728,11 +1742,6 @@
           '</div>' +
           notReadyHtml +
           '<p style="font-size:0.8rem;color:var(--text-muted);margin:0 0 14px;line-height:1.5;">' + esc(t('auth.syncDesc')) + '</p>' +
-          '<button type="button" class="btn btn-google-auth" id="authGoogleBtn">' +
-            googleIconSvg +
-            '<span>' + esc(t('auth.googleBtn')) + '</span>' +
-          '</button>' +
-          '<div class="auth-divider"><span>' + esc(t('auth.orDivider')) + '</span></div>' +
           '<form class="feedback-form" id="authForm" novalidate>' +
             (isReg
               ? '<div class="auth-name-row">' +
@@ -1748,23 +1757,48 @@
               : '') +
             '<div class="form-field">' +
               '<label class="form-label" for="authEmail">' + esc(t('auth.email')) + ' *</label>' +
-              '<input type="email" id="authEmail" class="input-control" placeholder="' + esc(t('auth.emailPlaceholder')) + '" required />' +
+              (isReg
+                ? '<div class="auth-email-row">' +
+                    '<input type="email" id="authEmail" class="input-control" placeholder="' + esc(t('auth.emailPlaceholder')) + '" required />' +
+                    '<button type="button" class="btn btn-outline auth-send-code-btn" id="authSendCodeBtn">' + esc(t('auth.sendCode')) + '</button>' +
+                  '</div>'
+                : '<input type="email" id="authEmail" class="input-control" placeholder="' + esc(t('auth.emailPlaceholder')) + '" required />') +
             '</div>' +
-            '<div class="form-field">' +
-              '<label class="form-label" for="authPassword">' + esc(t('auth.password')) + ' *</label>' +
-              '<input type="password" id="authPassword" class="input-control" placeholder="' + esc(t('auth.passwordPlaceholder')) + '" required />' +
-            '</div>' +
+            (isReg
+              ? '<div id="authOtpStep" class="auth-otp-step hidden">' +
+                  '<div class="form-field">' +
+                    '<label class="form-label" for="authCode">' + esc(t('auth.codeLabel')) + ' *</label>' +
+                    '<input type="text" inputmode="numeric" maxlength="6" autocomplete="one-time-code" id="authCode" class="input-control auth-code-input" placeholder="' + esc(t('auth.codePlaceholder')) + '" />' +
+                  '</div>' +
+                  '<div class="form-field">' +
+                    '<label class="form-label" for="authPassword">' + esc(t('auth.createPasswordLabel')) + ' *</label>' +
+                    '<input type="password" id="authPassword" class="input-control" placeholder="' + esc(t('auth.passwordPlaceholder')) + '" />' +
+                  '</div>' +
+                '</div>'
+              : '<div class="form-field">' +
+                  '<label class="form-label" for="authPassword">' + esc(t('auth.password')) + ' *</label>' +
+                  '<input type="password" id="authPassword" class="input-control" placeholder="' + esc(t('auth.passwordPlaceholder')) + '" required />' +
+                '</div>') +
             '<div id="authAlertSlot"></div>' +
             '<button type="submit" class="btn btn-primary" id="authSubmitBtn">' +
-              esc(isReg ? t('auth.submitRegister') : t('auth.submitLogin')) +
+              esc(isReg ? t('auth.sendCode') : t('auth.submitLogin')) +
             '</button>' +
           '</form>' +
+          (!isReg
+            ? '<div class="auth-divider"><span>' + esc(t('auth.orDivider')) + '</span></div>' +
+              '<button type="button" class="btn btn-google-auth" id="authGoogleBtn">' +
+                googleIconSvg +
+                '<span>' + esc(t('auth.googleBtn')) + '</span>' +
+              '</button>'
+            : '') +
         '</div>'
       );
 
       var card = document.getElementById('genericModalCard');
       card.querySelectorAll('[data-auth-mode]').forEach(function (tab) {
         tab.addEventListener('click', function () {
+          otpState.challengeToken = '';
+          otpState.email = '';
           mode = tab.getAttribute('data-auth-mode');
           renderModalContent();
         });
@@ -1793,13 +1827,124 @@
         });
       }
 
+      var emailEl = document.getElementById('authEmail');
+      var sendCodeBtn = document.getElementById('authSendCodeBtn');
+      var otpStepEl = document.getElementById('authOtpStep');
+      var submitBtn = document.getElementById('authSubmitBtn');
+      var alertSlot = document.getElementById('authAlertSlot');
+
+      function updateCooldownUi() {
+        if (!sendCodeBtn) return;
+        if (otpState.cooldownSec > 0) {
+          sendCodeBtn.disabled = true;
+          sendCodeBtn.textContent = t('auth.resendCode', { sec: otpState.cooldownSec });
+        } else {
+          sendCodeBtn.disabled = false;
+          sendCodeBtn.textContent = otpState.challengeToken ? t('auth.resendNow') : t('auth.sendCode');
+        }
+      }
+
+      function requestOtpCode() {
+        var email = emailEl ? emailEl.value.trim().toLowerCase() : '';
+        if (!isValidEmailAddress(email)) {
+          alertSlot.innerHTML = '<div class="feedback-alert error">' + esc(t('auth.errEmail')) + '</div>';
+          return;
+        }
+        alertSlot.innerHTML = '';
+        if (sendCodeBtn) {
+          sendCodeBtn.disabled = true;
+          sendCodeBtn.textContent = t('auth.sendingCode');
+        }
+        if (submitBtn && !otpState.challengeToken) {
+          submitBtn.disabled = true;
+          submitBtn.innerHTML = '<span class="spinner"></span><span>' + esc(t('auth.sendingCode')) + '</span>';
+        }
+
+        fetch('/api/auth/send-code', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ email: email, lang: state.lang })
+        })
+          .then(function (r) {
+            return r.json().then(function (data) {
+              return { ok: r.ok, status: r.status, data: data };
+            });
+          })
+          .then(function (res) {
+            if (!res.ok || !res.data || !res.data.challengeToken) {
+              var code = (res.data && res.data.error) || '';
+              var errText = code === 'INVALID_EMAIL_DOMAIN'
+                ? t('auth.errInvalidDomain')
+                : code === 'EMAIL_SERVICE_NOT_CONFIGURED'
+                  ? t('auth.errEmailServiceMissing')
+                  : (code || t('auth.errGeneric'));
+              throw new Error(errText);
+            }
+            otpState.challengeToken = res.data.challengeToken;
+            otpState.email = email;
+            if (otpStepEl) otpStepEl.classList.remove('hidden');
+            if (submitBtn) {
+              submitBtn.disabled = false;
+              submitBtn.textContent = t('auth.submitRegister');
+            }
+            alertSlot.innerHTML = '<div class="feedback-alert success">' + esc(t('auth.codeSentSuccess', { email: email })) + '</div>';
+            var codeInput = document.getElementById('authCode');
+            if (codeInput) codeInput.focus();
+
+            clearOtpTimer();
+            otpState.cooldownSec = 60;
+            updateCooldownUi();
+            otpState.cooldownTimer = setInterval(function () {
+              if (!sendCodeBtn || !document.body.contains(sendCodeBtn)) {
+                clearOtpTimer();
+                return;
+              }
+              otpState.cooldownSec -= 1;
+              if (otpState.cooldownSec <= 0) {
+                otpState.cooldownSec = 0;
+                clearOtpTimer();
+              }
+              updateCooldownUi();
+            }, 1000);
+          })
+          .catch(function (err) {
+            if (sendCodeBtn) {
+              sendCodeBtn.disabled = false;
+              sendCodeBtn.textContent = otpState.challengeToken ? t('auth.resendNow') : t('auth.sendCode');
+            }
+            if (submitBtn) {
+              submitBtn.disabled = false;
+              submitBtn.textContent = otpState.challengeToken ? t('auth.submitRegister') : t('auth.sendCode');
+            }
+            alertSlot.innerHTML = '<div class="feedback-alert error">' + esc((err && err.message) || t('auth.errGeneric')) + '</div>';
+          });
+      }
+
+      if (isReg && sendCodeBtn) {
+        sendCodeBtn.addEventListener('click', requestOtpCode);
+      }
+
+      if (isReg && emailEl) {
+        emailEl.addEventListener('input', function () {
+          var current = emailEl.value.trim().toLowerCase();
+          if (otpState.challengeToken && current !== otpState.email) {
+            otpState.challengeToken = '';
+            otpState.email = '';
+            clearOtpTimer();
+            otpState.cooldownSec = 0;
+            if (otpStepEl) otpStepEl.classList.add('hidden');
+            if (submitBtn) submitBtn.textContent = t('auth.sendCode');
+            updateCooldownUi();
+          }
+        });
+      }
+
       var form = document.getElementById('authForm');
       form.addEventListener('submit', function (e) {
         e.preventDefault();
-        var alertSlot = document.getElementById('authAlertSlot');
-        var submitBtn = document.getElementById('authSubmitBtn');
-        var email = document.getElementById('authEmail').value.trim();
-        var password = document.getElementById('authPassword').value;
+        var email = emailEl ? emailEl.value.trim().toLowerCase() : '';
+        var passwordEl = document.getElementById('authPassword');
+        var password = passwordEl ? passwordEl.value : '';
         var firstName = isReg ? document.getElementById('authFirstName').value.trim() : '';
         var lastName = isReg ? document.getElementById('authLastName').value.trim() : '';
 
@@ -1811,6 +1956,18 @@
           alertSlot.innerHTML = '<div class="feedback-alert error">' + esc(t('auth.errEmail')) + '</div>';
           return;
         }
+
+        if (isReg && !otpState.challengeToken) {
+          requestOtpCode();
+          return;
+        }
+
+        var codeVal = isReg ? String((document.getElementById('authCode') || {}).value || '').replace(/\s+/g, '') : '';
+        if (isReg && !/^\d{6}$/.test(codeVal)) {
+          alertSlot.innerHTML = '<div class="feedback-alert error">' + esc(t('auth.errCodeInvalid')) + '</div>';
+          return;
+        }
+
         if (password.length < 6) {
           alertSlot.innerHTML = '<div class="feedback-alert error">' + esc(t('auth.errPassword')) + '</div>';
           return;
@@ -1826,12 +1983,32 @@
 
         if (isReg) {
           var fullName = firstName + ' ' + lastName;
-          pendingRegistrationProfile = {
-            firstName: firstName,
-            lastName: lastName,
-            displayName: fullName
-          };
-          fbAuth.createUserWithEmailAndPassword(email, password)
+          fetch('/api/auth/verify-code', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+              email: email,
+              code: codeVal,
+              challengeToken: otpState.challengeToken
+            })
+          })
+            .then(function (r) {
+              return r.json().then(function (data) {
+                return { ok: r.ok, data: data };
+              });
+            })
+            .then(function (vRes) {
+              if (!vRes.ok || !vRes.data || !vRes.data.verified) {
+                var reason = (vRes.data && vRes.data.error) || '';
+                throw new Error(reason === 'CODE_EXPIRED' ? t('auth.errCodeExpired') : t('auth.errCodeInvalid'));
+              }
+              pendingRegistrationProfile = {
+                firstName: firstName,
+                lastName: lastName,
+                displayName: fullName
+              };
+              return fbAuth.createUserWithEmailAndPassword(email, password);
+            })
             .then(function (cred) {
               return cred.user.updateProfile({ displayName: fullName }).then(function () {
                 var snapshot = {
@@ -1853,6 +2030,7 @@
               });
             })
             .then(function () {
+              clearOtpTimer();
               pendingRegistrationProfile = null;
               closeGenericModal();
             })
@@ -1860,7 +2038,8 @@
               pendingRegistrationProfile = null;
               submitBtn.disabled = false;
               submitBtn.textContent = t('auth.submitRegister');
-              alertSlot.innerHTML = '<div class="feedback-alert error">' + esc(formatAuthError(err)) + '</div>';
+              var msg = err && err.code ? formatAuthError(err) : ((err && err.message) || t('auth.errGeneric'));
+              alertSlot.innerHTML = '<div class="feedback-alert error">' + esc(msg) + '</div>';
             });
         } else {
           fbAuth.signInWithEmailAndPassword(email, password)
