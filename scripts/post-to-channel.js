@@ -90,7 +90,7 @@ function saveState(state) {
     lastScheduleDate: state.lastScheduleDate,
     lastHourlySyncKey: state.lastHourlySyncKey,
     lastNewsBucketKey: state.lastNewsBucketKey,
-    postedNewsIds: state.postedNewsIds.slice(-150),
+    postedNewsIds: state.postedNewsIds.slice(-300),
     postedMatchResults: state.postedMatchResults.slice(-150),
     postedLineups: state.postedLineups.slice(-150),
     postedSquads: state.postedSquads.slice(-150),
@@ -816,16 +816,24 @@ async function rewriteVideoTitleWithAI(title, channelName) {
   return parsed?.title ? String(parsed.title).trim() : null;
 }
 
-async function postLatestNews(state) {
-  const { articles } = await getNews({ lang: 'uz', limit: 30 });
+async function postLatestNews(state, forceUrgentOnly = false) {
+  const { articles } = await getNews({ lang: 'uz', limit: 80, sortBy: 'latest' });
+  const nowMs = Date.now();
   const candidates = (articles || [])
     .filter((a) => !state.postedNewsIds.includes(a.id) && a.image)
-    .map((a) => ({ art: a, score: scoreUsefulNews(a) }))
-    .filter((x) => x.score >= 1)
-    .sort((a, b) => b.score - a.score)
-    .map((x) => x.art);
-  const urgent = candidates.filter((a) => scoreUsefulNews(a) >= 7);
-  const fresh = (urgent.length >= 2 ? urgent : candidates).slice(0, urgent.length >= 3 ? 4 : 3);
+    .map((a) => {
+      const ageHrs = Math.max(0, (nowMs - new Date(a.published).getTime()) / 3600000);
+      const recencyBoost = ageHrs <= 3 ? 6 : ageHrs <= 8 ? 3 : 0;
+      const baseScore = scoreUsefulNews(a);
+      return { art: a, baseScore, rank: baseScore + recencyBoost };
+    })
+    .filter((x) => x.baseScore >= 0)
+    .sort((a, b) => b.rank - a.rank);
+
+  const pool = forceUrgentOnly
+    ? candidates.filter((x) => x.baseScore >= 5)
+    : candidates;
+  const fresh = pool.map((x) => x.art).slice(0, forceUrgentOnly ? 2 : 3);
   let count = 0;
 
   for (const rawArt of fresh) {
@@ -842,7 +850,8 @@ async function postLatestNews(state) {
     if (looksEnglish(uzDescRaw)) {
       uzDescRaw = await translateTextUz(uzDescRaw);
     }
-    if (looksEnglish(uzHeadline)) {
+    if (looksEnglish(uzHeadline) && !/[o'g'qzx]/i.test(uzHeadline)) {
+      state.postedNewsIds.push(rawArt.id);
       continue;
     }
     const art = { ...rawArt, headline: uzHeadline, description: uzDescRaw };
@@ -1576,7 +1585,8 @@ function looksEnglish(text) {
   if (/(o['’`]|g['’`]|['’`]ning|['’`]ga|['’`]da|['’`]dan|['’`]ni|['’`]lar|\b(va|uchun|bilan|haqida|qarshi|bo['’]?ldi|qildi|etdi|jamoa|g['’]?alaba|o['’]?yin|kubogi|murabbiyi|shartnoma)\b)/i.test(s)) {
     return false;
   }
-  return /\b(the|to|in|of|a|an|is|are|was|were|has|have|had|with|for|from|after|before|over|into|that|this|his|her|their|will|would|could|said|says|backs|wins|win|go|points|clear|derby|league|champions|straight|row|third|first|second|impact|capable|former|against|hails|hailed|missing|insisted|starring|rout|admitted|deserved|issues|need|loss)\b/i.test(s);
+  const matches = s.match(/\b(the|to|in|of|a|an|is|are|was|were|has|have|had|with|for|from|after|before|over|into|that|this|his|her|their|will|would|could|said|says|backs|wins|straight|former|against|hails|hailed|insisted|admitted|deserved|issues)\b/gi);
+  return Array.isArray(matches) && matches.length >= 2;
 }
 
 async function translateTextUz(text) {
@@ -1986,22 +1996,22 @@ async function main() {
   const state = loadState();
   const tashkent = getTashkentInfo();
   const hourlyKey = `${tashkent.ymd}-${tashkent.hour}`;
-  const newsBucketKey = `${tashkent.ymd}-${tashkent.hour}-${Math.floor(tashkent.minute / 15)}`;
+  const newsBucketKey = `${tashkent.ymd}-${tashkent.hour}-${Math.floor(tashkent.minute / 10)}`;
   const runHourly = state.lastHourlySyncKey !== hourlyKey;
-  const runNews = state.lastNewsBucketKey !== newsBucketKey;
+  const runNewsBucket = state.lastNewsBucketKey !== newsBucketKey;
 
   const postedSchedule = await postScheduleIfDue(state, tashkent);
   const postedLineups = await postMatchLineups(state);
   const postedKickoffs = await postMatchKickoffs(state);
   const liveStats = await postLiveUpdates(state);
   const postedResults = await postFinishedResults(state);
-  const postedNews = runNews ? await postLatestNews(state) : 0;
+  const postedNews = await postLatestNews(state, !runNewsBucket);
   const postedVideos = runHourly ? await postAnimationVideos(state) : 0;
 
   if (runHourly) {
     state.lastHourlySyncKey = hourlyKey;
   }
-  if (runNews && postedNews > 0) {
+  if (runNewsBucket && postedNews > 0) {
     state.lastNewsBucketKey = newsBucketKey;
   }
 
