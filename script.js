@@ -99,7 +99,8 @@
     message: '<path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>',
     bug: '<path d="m8 2 1.88 1.88"/><path d="M14.12 3.88 16 2"/><path d="M9 7.13v-1a3.003 3.003 0 1 1 6 0v1"/><path d="M12 20c-3.3 0-6-2.7-6-6v-3a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v3c0 3.3-2.7 6-6 6"/><path d="M12 20v-9"/><path d="M6.53 9C4.6 8.8 3 7.1 3 5"/><path d="M6 13H2"/><path d="M3 21c0-2.1 1.7-3.9 3.8-4"/><path d="M20.97 5c0 2.1-1.6 3.8-3.5 4"/><path d="M22 13h-4"/><path d="M17.2 17c2.1.1 3.8 1.9 3.8 4"/>',
     sparkles: '<path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/>',
-    send: '<path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/>'
+    send: '<path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/>',
+    phone: '<path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92Z"/>'
   };
 
   function svgIcon(name, extraClass) {
@@ -1481,7 +1482,7 @@
       fbEnabled = true;
 
       fbAuth.onAuthStateChanged(function (fbUser) {
-        if (fbUser) {
+        if (fbUser && fbUser.emailVerified) {
           var pending = pendingRegistrationProfile;
           var fullName = String(fbUser.displayName || (pending && pending.displayName) || '').trim();
           var parts = fullName.split(/\s+/).filter(Boolean);
@@ -1680,6 +1681,17 @@
     return (err && err.message) || t('auth.errGeneric');
   }
 
+  function isValidEmailAddress(email) {
+    if (!/^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/.test(email)) return false;
+    if (email.indexOf('..') !== -1) return false;
+    var parts = email.split('@');
+    if (parts[0].charAt(0) === '.' || parts[0].charAt(parts[0].length - 1) === '.') return false;
+    var domain = parts[1].toLowerCase();
+    var badDomains = ['gmai.com', 'gmial.com', 'gmil.com', 'gmail.co', 'yaho.com', 'mail.r', 'test.com', 'example.com', 'fake.com', 'asd.asd', 'qwe.qwe'];
+    if (badDomains.indexOf(domain) !== -1) return false;
+    return true;
+  }
+
   function openAuthModal(initialMode) {
     var mode = initialMode === 'register' ? 'register' : 'login';
 
@@ -1752,7 +1764,7 @@
           alertSlot.innerHTML = '<div class="feedback-alert error">' + esc(t('auth.errName')) + '</div>';
           return;
         }
-        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+        if (!isValidEmailAddress(email)) {
           alertSlot.innerHTML = '<div class="feedback-alert error">' + esc(t('auth.errEmail')) + '</div>';
           return;
         }
@@ -1779,22 +1791,35 @@
           fbAuth.createUserWithEmailAndPassword(email, password)
             .then(function (cred) {
               return cred.user.updateProfile({ displayName: fullName }).then(function () {
-                state.user = {
-                  uid: cred.user.uid,
-                  email: cred.user.email || email,
+                var snapshot = {
                   firstName: firstName,
                   lastName: lastName,
-                  displayName: fullName
+                  email: cred.user.email || email,
+                  lang: state.lang,
+                  theme: state.theme,
+                  timeZone: state.timeZone,
+                  favorites: state.favorites,
+                  recentMatches: state.recentMatches,
+                  subscribedMatches: state.subscribedMatches,
+                  notifications: state.notifications,
+                  updatedAt: new Date().toISOString()
                 };
-                if (fbDb) {
-                  return fbDb.collection('users').doc(cred.user.uid).set(buildCloudSnapshot(), { merge: true });
-                }
+                var savePromise = fbDb
+                  ? fbDb.collection('users').doc(cred.user.uid).set(snapshot, { merge: true }).catch(function () {})
+                  : Promise.resolve();
+                return savePromise.then(function () {
+                  return cred.user.sendEmailVerification();
+                });
               });
             })
             .then(function () {
+              return fbAuth.signOut();
+            })
+            .then(function () {
               pendingRegistrationProfile = null;
-              closeGenericModal();
-              renderAuthControls();
+              submitBtn.disabled = false;
+              submitBtn.textContent = t('auth.submitRegister');
+              alertSlot.innerHTML = '<div class="feedback-alert success">' + esc(t('auth.verifySent', { email: email })) + '</div>';
             })
             .catch(function (err) {
               pendingRegistrationProfile = null;
@@ -1804,7 +1829,16 @@
             });
         } else {
           fbAuth.signInWithEmailAndPassword(email, password)
-            .then(function () {
+            .then(function (cred) {
+              if (cred && cred.user && !cred.user.emailVerified) {
+                return cred.user.sendEmailVerification().catch(function () {}).then(function () {
+                  return fbAuth.signOut();
+                }).then(function () {
+                  submitBtn.disabled = false;
+                  submitBtn.textContent = t('auth.submitLogin');
+                  alertSlot.innerHTML = '<div class="feedback-alert error">' + esc(t('auth.errNotVerified', { email: email })) + '</div>';
+                });
+              }
               closeGenericModal();
             })
             .catch(function (err) {
@@ -2036,7 +2070,93 @@
     });
   }
 
+  function renderContactSection() {
+    var sec = document.getElementById('contactSection');
+    if (!sec) return;
+    var channels = [
+      {
+        title: t('contactPage.telegramTitle'),
+        handle: t('contactPage.telegramHandle'),
+        desc: t('contactPage.telegramDesc'),
+        url: 'https://t.me/sportzone_futbol',
+        icon: 'telegram',
+        color: '#229ED9'
+      },
+      {
+        title: t('contactPage.xTitle'),
+        handle: t('contactPage.xHandle'),
+        desc: t('contactPage.xDesc'),
+        url: 'https://x.com/SportZone_X',
+        icon: 'xBrand',
+        color: '#94a3b8'
+      },
+      {
+        title: t('contactPage.instagramTitle'),
+        handle: t('contactPage.instagramHandle'),
+        desc: t('contactPage.instagramDesc'),
+        url: 'https://www.instagram.com/sportzone_ins/',
+        icon: 'instagram',
+        color: '#E1306C'
+      }
+    ];
+
+    sec.innerHTML =
+      '<div class="container">' +
+        '<div class="section-head" style="margin-bottom:20px;">' +
+          '<div>' +
+            '<h2 class="section-title">' + svgIcon('phone', 'ui-icon-lg accent') + ' <span>' + esc(t('contactPage.title')) + '</span></h2>' +
+            '<p class="page-subtitle">' + esc(t('contactPage.subtitle')) + '</p>' +
+          '</div>' +
+          '<a href="#feedback" class="btn btn-primary btn-sm">' + svgIcon('message', 'ui-icon-sm') + ' <span>' + esc(t('contactPage.feedbackBtn')) + '</span></a>' +
+        '</div>' +
+        '<div class="grid-2" style="margin-bottom:18px;">' +
+          '<div class="contact-card-item">' +
+            '<div>' +
+              '<div style="display:flex;align-items:center;gap:10px;margin-bottom:10px;">' +
+                '<div style="width:40px;height:40px;border-radius:11px;display:flex;align-items:center;justify-content:center;background:var(--accent-soft);color:var(--accent);">' + svgIcon('phone', 'ui-icon') + '</div>' +
+                '<div><h3 style="margin:0;font-size:1.02rem;">' + esc(t('contactPage.phoneTitle')) + '</h3><span class="muted">' + esc(t('contactPage.phoneDesc')) + '</span></div>' +
+              '</div>' +
+              '<div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:8px;">' +
+                '<a href="tel:+998959637300" class="contact-phone-link">' + svgIcon('phone', 'ui-icon-sm accent') + '<span>+998 95 963 7300</span></a>' +
+                '<a href="tel:+998958927300" class="contact-phone-link">' + svgIcon('phone', 'ui-icon-sm accent') + '<span>+998 95 892 7300</span></a>' +
+              '</div>' +
+            '</div>' +
+          '</div>' +
+          '<a href="https://t.me/saidahmad_bobokulov" target="_blank" rel="noreferrer" class="contact-card-item" style="text-decoration:none;">' +
+            '<div style="display:flex;align-items:center;justify-content:space-between;gap:12px;">' +
+              '<div style="display:flex;align-items:center;gap:12px;">' +
+                '<div style="width:42px;height:42px;border-radius:11px;display:flex;align-items:center;justify-content:center;background:var(--bg-subtle);border:1px solid var(--border);color:#229ED9;">' + svgIcon('telegram', 'ui-icon') + '</div>' +
+                '<div><h3 style="margin:0 0 2px;font-size:1.02rem;">' + esc(t('contactPage.adminTgTitle')) + '</h3><span style="font-size:0.84rem;color:var(--text-muted);">' + esc(t('contactPage.adminTgDesc')) + '</span></div>' +
+              '</div>' +
+              '<span class="status-pill" style="flex-shrink:0;">' + esc(t('contactPage.adminTgHandle')) + '</span>' +
+            '</div>' +
+          '</a>' +
+        '</div>' +
+        '<div class="grid-3">' +
+          channels.map(function (ch) {
+            return '<a href="' + esc(ch.url) + '" target="_blank" rel="noreferrer" class="contact-card-item" style="text-decoration:none;">' +
+              '<div>' +
+                '<div style="display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px;">' +
+                  '<div style="width:42px;height:42px;border-radius:12px;display:flex;align-items:center;justify-content:center;background:var(--bg-subtle);border:1px solid var(--border);color:' + ch.color + ';">' +
+                    svgIcon(ch.icon, 'ui-icon') +
+                  '</div>' +
+                  '<span class="status-pill">' + esc(ch.handle) + '</span>' +
+                '</div>' +
+                '<h3 style="margin:0 0 4px;font-size:1.05rem;">' + esc(ch.title) + '</h3>' +
+                '<p style="margin:0;font-size:0.82rem;line-height:1.55;color:var(--text-muted);">' + esc(ch.desc) + '</p>' +
+              '</div>' +
+              '<div style="display:flex;align-items:center;justify-content:space-between;padding-top:10px;border-top:1px solid var(--border);font-size:0.8rem;font-weight:700;color:var(--accent);">' +
+                '<span>' + esc(t('contactPage.openBtn')) + '</span>' +
+                svgIcon('external', 'ui-icon-sm') +
+              '</div>' +
+            '</a>';
+          }).join('') +
+        '</div>' +
+      '</div>';
+  }
+
   function renderFooter() {
+    renderContactSection();
     var year = new Date().getFullYear();
     var footer = document.getElementById('appFooter');
     footer.innerHTML =
@@ -3836,69 +3956,12 @@
       });
   }
 
-  function renderContactPage() {
-    var main = document.getElementById('mainContent');
-    var channels = [
-      {
-        title: t('contactPage.telegramTitle'),
-        handle: t('contactPage.telegramHandle'),
-        desc: t('contactPage.telegramDesc'),
-        url: 'https://t.me/sportzone_futbol',
-        icon: 'telegram',
-        color: '#229ED9'
-      },
-      {
-        title: t('contactPage.xTitle'),
-        handle: t('contactPage.xHandle'),
-        desc: t('contactPage.xDesc'),
-        url: 'https://x.com/SportZone_X',
-        icon: 'xBrand',
-        color: '#94a3b8'
-      },
-      {
-        title: t('contactPage.instagramTitle'),
-        handle: t('contactPage.instagramHandle'),
-        desc: t('contactPage.instagramDesc'),
-        url: 'https://www.instagram.com/sportzone_ins/',
-        icon: 'instagram',
-        color: '#E1306C'
-      }
-    ];
-
-    main.innerHTML =
-      '<div class="container page-wrap">' +
-        '<div style="margin-bottom:24px;">' +
-          '<h1 class="page-title">' + svgIcon('globe', 'ui-icon-lg accent') + ' ' + esc(t('contactPage.title')) + '</h1>' +
-          '<p class="page-subtitle">' + esc(t('contactPage.subtitle')) + '</p>' +
-        '</div>' +
-        '<div class="grid-3">' +
-          channels.map(function (ch) {
-            return '<a href="' + esc(ch.url) + '" target="_blank" rel="noreferrer" class="card" style="padding:22px;display:flex;flex-direction:column;justify-content:space-between;gap:16px;text-decoration:none;transition:transform 180ms ease,border-color 180ms ease;">' +
-              '<div>' +
-                '<div style="display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px;">' +
-                  '<div style="width:48px;height:48px;border-radius:14px;display:flex;align-items:center;justify-content:center;background:var(--bg-subtle);border:1px solid var(--border);color:' + ch.color + ';">' +
-                    svgIcon(ch.icon, 'ui-icon-lg') +
-                  '</div>' +
-                  '<span class="status-pill">' + esc(ch.handle) + '</span>' +
-                '</div>' +
-                '<h3 style="margin:0 0 8px;font-size:1.15rem;">' + esc(ch.title) + '</h3>' +
-                '<p style="margin:0;font-size:0.86rem;line-height:1.6;color:var(--text-muted);">' + esc(ch.desc) + '</p>' +
-              '</div>' +
-              '<div style="display:flex;align-items:center;justify-content:space-between;padding-top:12px;border-top:1px solid var(--border);font-size:0.84rem;font-weight:700;color:var(--accent);">' +
-                '<span>' + esc(t('contactPage.openBtn')) + '</span>' +
-                svgIcon('external', 'ui-icon-sm') +
-              '</div>' +
-            '</a>';
-          }).join('') +
-        '</div>' +
-        '<div class="card" style="padding:22px;margin-top:22px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;">' +
-          '<div>' +
-            '<h3 style="margin:0 0 4px;font-size:1.05rem;">' + esc(t('contactPage.feedbackTitle')) + '</h3>' +
-            '<p style="margin:0;font-size:0.86rem;color:var(--text-muted);">' + esc(t('contactPage.feedbackDesc')) + '</p>' +
-          '</div>' +
-          '<a href="#feedback" class="btn btn-primary btn-sm">' + svgIcon('message', 'ui-icon-sm') + ' <span>' + esc(t('contactPage.feedbackBtn')) + '</span></a>' +
-        '</div>' +
-      '</div>';
+  function scrollToContactSection() {
+    setMobileDrawerOpen(false);
+    var sec = document.getElementById('contactSection');
+    if (sec) {
+      sec.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
   }
 
   // --- Router ---
@@ -3910,6 +3973,14 @@
     renderFooter();
 
     var route = getRoute();
+    if (route.name === 'contact') {
+      var appMain = document.getElementById('appMain');
+      if (appMain && !appMain.innerHTML.trim()) {
+        renderHomePage();
+      }
+      setTimeout(scrollToContactSection, 40);
+      return;
+    }
     switch (route.name) {
       case 'live': renderLivePage(); break;
       case 'matches': renderMatchesPage(); break;
@@ -3919,7 +3990,6 @@
       case 'teams': renderTeamsPage(route); break;
       case 'team': renderTeamDetailPage(route); break;
       case 'match': renderMatchDetailPage(route); break;
-      case 'contact': renderContactPage(); break;
       case 'feedback': renderFeedbackPage(); break;
       default: renderHomePage(); break;
     }
@@ -3970,6 +4040,11 @@
     }
 
     document.addEventListener('click', function (e) {
+      var contactAnchor = e.target.closest('a[href="#contact"]');
+      if (contactAnchor) {
+        e.preventDefault();
+        scrollToContactSection();
+      }
       if (!e.target.closest('.dropdown-wrap')) closeAllDropdowns();
       if (!e.target.closest('#navbar')) setMobileDrawerOpen(false);
     });

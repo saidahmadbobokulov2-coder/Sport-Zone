@@ -217,7 +217,12 @@ window.SPORTZONE_TRANSLATIONS = {
     },
     contactPage: {
       title: 'Aloqa va ijtimoiy tarmoqlar',
-      subtitle: "SPORTZONE rasmiy sahifalariga obuna bo'ling — barcha futbol yangiliklari, gollar va tarkiblar bir joyda.",
+      subtitle: "Savol, hamkorlik yoki takliflar bo'yicha biz bilan bog'laning hamda rasmiy sahifalarimizga obuna bo'ling.",
+      phoneTitle: 'Telefon raqamlar',
+      phoneDesc: "Qo'ng'iroqlar va hamkorlik masalalari uchun har kuni aloqadamiz.",
+      adminTgTitle: 'Telegram admin',
+      adminTgHandle: '@saidahmad_bobokulov',
+      adminTgDesc: "Hamkorlik, reklama va texnik masalalar bo'yicha bevosita yozing.",
       telegramTitle: 'Telegram kanal',
       telegramHandle: '@sportzone_futbol',
       telegramDesc: "Kunlik o'yin jadvallari, rasmiy tarkiblar, jonli gollar va tezkor futbol yangiliklari.",
@@ -291,7 +296,9 @@ window.SPORTZONE_TRANSLATIONS = {
       errInvalidCredential: "Email yoki parol noto'g'ri, yoki hali ro'yxatdan o'tmagansiz.",
       errEmailInUse: "Bu email bilan hisob allaqachon ochilgan. Kirish bo'limidan kiring.",
       errTooMany: "Juda ko'p urinish bo'ldi. Biroz kutib qayta urinib ko'ring.",
-      errGeneric: "Xatolik yuz berdi. Qayta urinib ko'ring."
+      errGeneric: "Xatolik yuz berdi. Qayta urinib ko'ring.",
+      verifySent: "📩 {{email}} manziliga tasdiqlash xati yuborildi! Kirishdan oldin pochtangizni (yoki Spam bo'limini) ochib havolani bosing.",
+      errNotVerified: "📩 Emailingiz hali tasdiqlanmagan! Tasdiqlash xati {{email}} manziliga yuborildi — pochtangizni ochib tasdiqlang va qayta kiring."
     }
   },
   ru: {
@@ -512,7 +519,12 @@ window.SPORTZONE_TRANSLATIONS = {
     },
     contactPage: {
       title: 'Контакты и соцсети',
-      subtitle: 'Подписывайтесь на официальные страницы SPORTZONE — главные новости, голы и составы всегда под рукой.',
+      subtitle: 'Свяжитесь с нами по любым вопросам и подписывайтесь на официальные страницы SPORTZONE.',
+      phoneTitle: 'Телефоны',
+      phoneDesc: 'По вопросам сотрудничества и связи.',
+      adminTgTitle: 'Telegram админ',
+      adminTgHandle: '@saidahmad_bobokulov',
+      adminTgDesc: 'Прямая связь по сотрудничеству и техническим вопросам.',
       telegramTitle: 'Telegram-канал',
       telegramHandle: '@sportzone_futbol',
       telegramDesc: 'Ежедневное расписание матчей, официальные составы, live-голы и свежие футбольные новости.',
@@ -586,7 +598,9 @@ window.SPORTZONE_TRANSLATIONS = {
       errInvalidCredential: 'Неверный email или пароль, либо аккаунт ещё не зарегистрирован.',
       errEmailInUse: 'Этот email уже зарегистрирован. Войдите через вкладку «Войти».',
       errTooMany: 'Слишком много попыток. Подождите немного и попробуйте снова.',
-      errGeneric: 'Произошла ошибка. Попробуйте снова.'
+      errGeneric: 'Произошла ошибка. Попробуйте снова.',
+      verifySent: '📩 Письмо с подтверждением отправлено на {{email}}! Откройте почту (или папку Спам) и перейдите по ссылке перед входом.',
+      errNotVerified: '📩 Ваш email ещё не подтверждён! Ссылка отправлена на {{email}} — подтвердите почту и войдите снова.'
     }
   },
   en: {
@@ -807,7 +821,12 @@ window.SPORTZONE_TRANSLATIONS = {
     },
     contactPage: {
       title: 'Contact & Social Media',
-      subtitle: 'Follow official SPORTZONE channels for daily match schedules, official lineups, live goals, and breaking news.',
+      subtitle: 'Reach out directly or follow official SPORTZONE channels for daily schedules, lineups, and live goals.',
+      phoneTitle: 'Phone Numbers',
+      phoneDesc: 'Available for inquiries and partnerships.',
+      adminTgTitle: 'Telegram Admin',
+      adminTgHandle: '@saidahmad_bobokulov',
+      adminTgDesc: 'Message directly for partnerships, ads, or support.',
       telegramTitle: 'Telegram Channel',
       telegramHandle: '@sportzone_futbol',
       telegramDesc: 'Daily fixtures, official lineups, live goal alerts, and Uzbek football news.',
@@ -881,7 +900,9 @@ window.SPORTZONE_TRANSLATIONS = {
       errInvalidCredential: 'Incorrect email or password, or account not registered yet.',
       errEmailInUse: 'This email is already registered. Please sign in instead.',
       errTooMany: 'Too many attempts. Please wait a moment and try again.',
-      errGeneric: 'Authentication failed. Please try again.'
+      errGeneric: 'Authentication failed. Please try again.',
+      verifySent: '📩 Verification link sent to {{email}}! Please check your inbox (or Spam folder) and verify before signing in.',
+      errNotVerified: '📩 Your email is not verified yet! We sent a verification link to {{email}} — please verify and try again.'
     }
   }
 };

@@ -12,7 +12,7 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const ROOT_DIR = path.resolve(__dirname, '..');
 const STATE_FILE = path.join(ROOT_DIR, '.channel-state.json');
-const SITE_URL = 'https://sportzone-uz.vercel.app';
+const SITE_URL = 'https://sportzone.uz';
 const CHANNEL_LINK = 'https://t.me/sportzone_futbol';
 
 // Load local .env if present

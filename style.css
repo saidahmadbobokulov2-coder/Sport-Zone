@@ -181,13 +181,13 @@ html.dark .navbar {
   display: none;
   align-items: center;
   justify-content: center;
-  gap: clamp(2px, 0.65vw, 12px);
+  gap: clamp(3px, 0.45vw, 10px);
   flex: 1;
   min-width: 0;
-  padding: 0 16px;
+  padding: 0 14px;
 }
 
-@media (min-width: 1180px) {
+@media (min-width: 1240px) {
   .nav-links { display: flex; }
 }
 
@@ -196,9 +196,9 @@ html.dark .navbar {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  padding: 7px 9px;
+  padding: 6px 8px;
   border-radius: 10px;
-  font-size: 0.81rem;
+  font-size: 0.78rem;
   font-weight: 600;
   white-space: nowrap;
   flex-shrink: 0;
@@ -473,8 +473,14 @@ html.dark .navbar {
 @media (min-width: 640px) { .hide-xs { display: block; } }
 @media (min-width: 768px) { .hide-sm { display: inline; } }
 
-@media (min-width: 1180px) and (max-width: 1320px) {
+@media (min-width: 1240px) and (max-width: 1420px) {
   #tzLabelShort { display: none; }
+}
+
+.auth-trigger-btn span {
+  max-width: 96px;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 @media (max-width: 767px) {
@@ -494,7 +500,7 @@ html.dark .navbar {
   height: 40px;
   padding: 0;
 }
-@media (min-width: 1180px) {
+@media (min-width: 1240px) {
   .mobile-menu-btn { display: none; }
 }
 
@@ -1883,6 +1889,50 @@ html.dark .navbar {
   border-radius: 50%;
   display: inline-block;
   animation: spin 0.7s linear infinite;
+}
+
+/* Pre-footer Contact Section */
+.pre-footer-contact {
+  border-top: 1px solid var(--border);
+  background: var(--bg-subtle);
+  padding: 36px 0;
+  scroll-margin-top: 76px;
+}
+
+.contact-card-item {
+  padding: 18px;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border);
+  background: var(--bg-card);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 12px;
+  transition: border-color 160ms ease, transform 160ms ease;
+}
+
+.contact-card-item:hover {
+  border-color: var(--accent-border);
+  transform: translateY(-2px);
+}
+
+.contact-phone-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  padding: 6px 10px;
+  border-radius: 9px;
+  background: var(--bg-subtle);
+  border: 1px solid var(--border);
+  transition: border-color 150ms ease, color 150ms ease;
+}
+
+.contact-phone-link:hover {
+  border-color: var(--accent-border);
+  color: var(--accent);
 }
 
 /* Footer */
