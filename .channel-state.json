@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-19-v5",
   "lastHourlySyncKey": "2026-12-19-22",
-  "lastNewsBucketKey": "2026-12-19-22-0",
+  "lastNewsBucketKey": "2026-12-19-22-3",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -129,7 +129,9 @@
     "9ea701fa3612a",
     "sky_https://www.skysports.com/football/aston-villa-women-vs-london-city-lionesses/report/575840",
     "de053e80720ad",
-    "e13c8df5f9e4e"
+    "e13c8df5f9e4e",
+    "sky_https://www.skysports.com/watch/video/13625819/manchester-city-2-1-hull-city-premier-league-highlights",
+    "sky_https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
   ],
   "postedNewsTitles": [
     "arteta odegaard bilan muzokaralarni tasdiqladi va kronkes yangi vinger borasida qaror qabul qilishini aytdi",
@@ -265,7 +267,11 @@
     "ten man brentford thumped at home by newcastle",
     "o n kishilik brentford o z uyida nyukasl ni mag lub etdi",
     "erling haaland scores twice to beat hull man city pressurise leaders arsenal",
-    "erling xoland ikkita gol urib xall ni mag lub etdi man siti etakchi arsenal ga bosim o tkazmoqda"
+    "erling xoland ikkita gol urib xall ni mag lub etdi man siti etakchi arsenal ga bosim o tkazmoqda",
+    "haaland double enough to see man city edge past hull",
+    "haalandning dubli man siti ga xall ustidan g alaba keltirdi",
+    "liverpool latest iraola provides van dijk injury update",
+    "liverpul so nggi iraola van deykning jarohati haqida ma lumot beradi"
   ],
   "postedMatchResults": [
     "401932187",
@@ -333,7 +339,8 @@
     "401879199",
     "401878740",
     "401879201",
-    "401937567"
+    "401937567",
+    "401882757"
   ],
   "postedLineups": [
     "401900848",
@@ -422,7 +429,10 @@
     "401937576",
     "401937582",
     "401937560",
-    "401937564"
+    "401937564",
+    "401879200",
+    "401884699",
+    "401882760"
   ],
   "postedGoalVideos": [],
   "postedVideoIds": [
@@ -491,7 +501,7 @@
         },
         "telegram": null
       },
-      "updatedAt": 1797700204650
+      "updatedAt": 1797701700553
     },
     "401878740": {
       "hs": 1,
@@ -512,6 +522,22 @@
         "382:42"
       ],
       "updatedAt": 1797698356031
+    },
+    "401879200": {
+      "hs": 0,
+      "as": 0,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "streamLinks": {
+        "youtube": {
+          "url": "https://www.youtube.com/watch?v=2nTjtVz3MkI",
+          "title": "LIVERPOOL VS TOTTENHAM | The Mob Live",
+          "channelName": "The Big 6ix"
+        },
+        "telegram": null
+      },
+      "updatedAt": 1797701700553
     },
     "401879201": {
       "hs": 0,
@@ -561,6 +587,22 @@
       ],
       "updatedAt": 1797691497597
     },
+    "401882760": {
+      "hs": 0,
+      "as": 0,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "streamLinks": {
+        "youtube": {
+          "url": "https://www.youtube.com/watch?v=93C2loY2Yto",
+          "title": "La Liga-Osasuna-Villarreal-LIVE STREAM unofficial audio live commentary",
+          "channelName": "GBVision"
+        },
+        "telegram": null
+      },
+      "updatedAt": 1797701700553
+    },
     "401884692": {
       "hs": 0,
       "as": 1,
@@ -607,7 +649,7 @@
       ],
       "updatedAt": 1797696453284
     },
-    "401937560": {
+    "401884699": {
       "hs": 0,
       "as": 0,
       "halftimePosted": false,
@@ -615,13 +657,24 @@
       "postedGoalKeys": [],
       "streamLinks": {
         "youtube": {
-          "url": "https://www.youtube.com/watch?v=iGc-7roUcbc",
-          "title": "Saint Paul en Jarez vs Troyes - Coupe de France - Live Score",
-          "channelName": "Score Arena Live"
+          "url": "https://www.youtube.com/watch?v=2xgmwY-b9oA",
+          "title": "RB Leipzig vs Borussia Dortmund LIVE | Bundesliga | Live Football Match & Score",
+          "channelName": "The Daily Guardian"
         },
         "telegram": null
       },
-      "updatedAt": 1797700204650
+      "updatedAt": 1797701700553
+    },
+    "401937560": {
+      "hs": 0,
+      "as": 2,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "0:2",
+      "postedGoalKeys": [
+        "170:12",
+        "170:13"
+      ],
+      "updatedAt": 1797701703475
     },
     "401937561": {
       "hs": 1,
@@ -648,7 +701,7 @@
         },
         "telegram": null
       },
-      "updatedAt": 1797700204650
+      "updatedAt": 1797701703475
     },
     "401937567": {
       "hs": 1,
@@ -668,7 +721,7 @@
       "halftimePosted": false,
       "lastAnnouncedScore": "",
       "postedGoalKeys": [],
-      "updatedAt": 1797700204650
+      "updatedAt": 1797701700553
     },
     "401937575": {
       "hs": 1,
@@ -695,7 +748,7 @@
         },
         "telegram": null
       },
-      "updatedAt": 1797700204650
+      "updatedAt": 1797701700553
     },
     "401937582": {
       "hs": 0,
@@ -703,7 +756,7 @@
       "halftimePosted": false,
       "lastAnnouncedScore": "",
       "postedGoalKeys": [],
-      "updatedAt": 1797700204650
+      "updatedAt": 1797701700553
     },
     "401937594": {
       "hs": 0,
