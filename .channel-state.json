@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-19-v5",
   "lastHourlySyncKey": "2026-12-19-18",
-  "lastNewsBucketKey": "2026-12-19-18-2",
+  "lastNewsBucketKey": "2026-12-19-18-5",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -117,7 +117,9 @@
     "sky_https://www.skysports.com/football/birmingham-city-vs-west-ham-united/live/560750",
     "bbc_https://www.bbc.co.uk/sport/football/articles/c9vg2g8ejk0no?at_medium=RSS&amp;at_campaign=rss",
     "99b971eec173f",
-    "sky_https://www.skysports.com/football/leeds-united-vs-fulham/live/559599"
+    "sky_https://www.skysports.com/football/leeds-united-vs-fulham/live/559599",
+    "ca89c68cbf373",
+    "d9396342011d1"
   ],
   "postedNewsTitles": [
     "arteta odegaard bilan muzokaralarni tasdiqladi va kronkes yangi vinger borasida qaror qabul qilishini aytdi",
@@ -237,7 +239,11 @@
     "jos mourinho door even more firmly shut to endrick exiting real madrid",
     "joze mourino endrikning real dan ketishi uchun eshik yanada qattiqroq yopilgan",
     "leeds vs fulham live",
-    "lids fulxem o yini live"
+    "lids fulxem o yini live",
+    "premier league live updates man city host high flying hull liverpool vs spurs",
+    "premer liga jonli efiridagi yangiliklar man siti o z maydonida hall ni qabul qiladi liverpul esa tottenxem ga qarshi o ynaydi",
+    "mauricio pochettino vows not to punish man united players like schoolchildren",
+    "maurisio pochettino manchester yunayted futbolchilarini maktab o quvchilari kabi jazolamaslikka va da berdi"
   ],
   "postedMatchResults": [
     "401932187",
@@ -289,7 +295,8 @@
     "401937579",
     "401937593",
     "401937563",
-    "401938809"
+    "401938809",
+    "401937598"
   ],
   "postedLineups": [
     "401900848",
@@ -329,7 +336,11 @@
     "401879203",
     "401937598",
     "401882758",
-    "401874973"
+    "401874973",
+    "401884698",
+    "401884696",
+    "401884695",
+    "401884692"
   ],
   "postedSquads": [],
   "postedKickoffs": [
@@ -395,43 +406,26 @@
   "liveMatchSnapshots": {
     "401879203": {
       "hs": 1,
-      "as": 1,
+      "as": 4,
       "halftimePosted": true,
       "postedGoalKeys": [
         "337:4':Dango Ouattara",
-        "361:34':Harvey Barnes"
+        "361:34':Harvey Barnes",
+        "361:51':Harvey Barnes",
+        "361:57':Matias Fernandez-Pardo",
+        "361:47':Joelinton"
       ],
-      "updatedAt": 1797686714666
+      "updatedAt": 1797688552969
     },
     "401882758": {
-      "hs": 1,
+      "hs": 2,
       "as": 0,
-      "halftimePosted": false,
-      "postedGoalKeys": [],
-      "streamLinks": {
-        "youtube": {
-          "url": "https://www.youtube.com/watch?v=zzfwMgGMakw",
-          "title": "Sevilla vs Racing Santander LIVE Can Racing Shock Sevilla?",
-          "channelName": "ITV Blink"
-        },
-        "telegram": null
-      },
-      "updatedAt": 1797686714667
-    },
-    "401937598": {
-      "hs": 1,
-      "as": 0,
-      "halftimePosted": false,
-      "postedGoalKeys": [],
-      "streamLinks": {
-        "youtube": {
-          "url": "https://www.youtube.com/watch?v=vb3uRa4K218",
-          "title": "Les Ulis vs Saint-Ouen L'Aumône - Coupe de France - Live Scoreboard",
-          "channelName": "NetAndGoal"
-        },
-        "telegram": null
-      },
-      "updatedAt": 1797686714667
+      "halftimePosted": true,
+      "postedGoalKeys": [
+        "243:14':Robbie Ure",
+        "243:34':Rubén Vargas"
+      ],
+      "updatedAt": 1797688559487
     }
   }
 }
