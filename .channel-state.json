@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-19-v5",
-  "lastHourlySyncKey": "2026-12-19-6",
-  "lastNewsBucketKey": "2026-12-19-6-4",
+  "lastHourlySyncKey": "2026-12-19-7",
+  "lastNewsBucketKey": "2026-12-19-7-2",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -90,7 +90,9 @@
     "7de1bf4069199",
     "0005ecf95e358",
     "26ef1375a3693",
-    "e24204e304b47"
+    "e24204e304b47",
+    "c242d64e7ae9b",
+    "5de069b2d4799"
   ],
   "postedNewsTitles": [
     "arteta odegaard bilan muzokaralarni tasdiqladi va kronkes yangi vinger borasida qaror qabul qilishini aytdi",
@@ -156,7 +158,11 @@
     "vin cius j nior stunner in real madrid s big win over osasuna",
     "vinisius junior real madrid ning osasuna ustidan yirik hisobdagi g alabasini hayratda qoldirdi",
     "burley real madrid need to be flawless to catch barcelona",
-    "burley real madrid barselona ni ortda qoldirish uchun benuqson bo lishi kerak"
+    "burley real madrid barselona ni ortda qoldirish uchun benuqson bo lishi kerak",
+    "bayern overcome difficult times to end outstanding year with latest record",
+    "bavariya qiyin damlar ni yengib o tib ajoyib yilni so nggi rekord bilan yakunladi",
+    "real madrid cruise to rout of osasuna with five different scorers",
+    "real madrid beshta gol bilan osasuna ni mag lub etdi"
   ],
   "postedMatchResults": [
     "401932187",
@@ -259,7 +265,8 @@
     "401937581",
     "401937579",
     "401937593",
-    "401937563"
+    "401937563",
+    "401938809"
   ],
   "postedGoalVideos": [],
   "postedVideoIds": [
@@ -302,5 +309,21 @@
     "one piece of good news and one piece of bad news",
     "four years ago on this very night"
   ],
-  "liveMatchSnapshots": {}
+  "liveMatchSnapshots": {
+    "401938809": {
+      "hs": 0,
+      "as": 0,
+      "halftimePosted": false,
+      "postedGoalKeys": [],
+      "streamLinks": {
+        "youtube": {
+          "url": "https://www.youtube.com/watch?v=fUd-Enanask",
+          "title": "✅ LIVE | VANCOUVER WHITECAPS VS NEW ENGLAND REVOLUTION | MLS CUP | LIVE SCORE",
+          "channelName": "Fry Irish"
+        },
+        "telegram": null
+      },
+      "updatedAt": 1797646842241
+    }
+  }
 }
