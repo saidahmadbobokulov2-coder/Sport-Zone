@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-19-v5",
-  "lastHourlySyncKey": "2026-12-20-0",
-  "lastNewsBucketKey": "2026-12-20-0-5",
+  "lastHourlySyncKey": "2026-12-20-1",
+  "lastNewsBucketKey": "2026-12-20-1-1",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -141,7 +141,9 @@
     "feb60b5b5fe19",
     "bbc_https://www.bbc.co.uk/sport/football/articles/crkgvg1k3qdyo?at_medium=RSS&amp;at_campaign=rss",
     "a2b58cd567cae",
-    "sky_https://www.skysports.com/watch/video/13625914/liverpool-2-1-tottenham-hotspur-premier-league-highlights"
+    "sky_https://www.skysports.com/watch/video/13625914/liverpool-2-1-tottenham-hotspur-premier-league-highlights",
+    "2776016a50117",
+    "bbc_https://www.bbc.co.uk/sport/football/videos/cx8dvllr906vo?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
     "arteta odegaard bilan muzokaralarni tasdiqladi va kronkes yangi vinger borasida qaror qabul qilishini aytdi",
@@ -301,7 +303,11 @@
     "silky gakpo double downs spurs as liverpool remain in title picture",
     "silky gakpo tottenxem ning dublini nishonga oldi liverpul esa chempionlik poygasida o z o rnini saqlab qoldi",
     "gakpo double sees liverpool jump to third in pl table",
-    "gakpo dubli liverpul ga apl turnir jadvalida uchinchi o ringa ko tarilish imkonini berdi"
+    "gakpo dubli liverpul ga apl turnir jadvalida uchinchi o ringa ko tarilish imkonini berdi",
+    "nicol unhappy with liverpool s forwards despite victory vs tottenham",
+    "nikol tottenxem ustidan qozonilgan g alabaga qaramay liverpul hujumchilaridan norozi",
+    "gakpo nets twice as liverpool beat spurs to keep pressure on top two",
+    "gakpo ikkita gol urib liverpul kuchli ikkilikka bosimni saqlab qolish uchun tottenxem ni mag lub etdi"
   ],
   "postedMatchResults": [
     "401932187",
@@ -379,7 +385,8 @@
     "401879200",
     "401884699",
     "401882760",
-    "401937564"
+    "401937564",
+    "401885366"
   ],
   "postedLineups": [
     "401900848",
@@ -477,7 +484,9 @@
     "401884699",
     "401882760",
     "401885366",
-    "401874813"
+    "401874813",
+    "401882762",
+    "401937577"
   ],
   "postedGoalVideos": [],
   "postedVideoIds": [
@@ -525,19 +534,13 @@
   "liveMatchSnapshots": {
     "401874813": {
       "hs": 0,
-      "as": 0,
+      "as": 1,
       "halftimePosted": false,
-      "lastAnnouncedScore": "",
-      "postedGoalKeys": [],
-      "streamLinks": {
-        "youtube": {
-          "url": "https://www.youtube.com/watch?v=TgaPry2pvXY",
-          "title": "AS Roma vs Juventus LIVE | Italian Serie A | Live Football Match & Score",
-          "channelName": "The Daily Guardian"
-        },
-        "telegram": null
-      },
-      "updatedAt": 1797710210512
+      "lastAnnouncedScore": "0:1",
+      "postedGoalKeys": [
+        "111:18"
+      ],
+      "updatedAt": 1797711492635
     },
     "401874973": {
       "hs": 1,
@@ -651,6 +654,22 @@
         "102:35"
       ],
       "updatedAt": 1797706916318
+    },
+    "401882762": {
+      "hs": 2,
+      "as": 0,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "streamLinks": {
+        "youtube": {
+          "url": "https://www.youtube.com/watch?v=suEwGzTJlMI",
+          "title": "🔴 BARÇA LIVE | FC BARCELONA vs REAL SOCIEDAD | LALIGA 26/27 ⚽",
+          "channelName": "FC Barcelona"
+        },
+        "telegram": null
+      },
+      "updatedAt": 1797711491172
     },
     "401884692": {
       "hs": 0,
@@ -798,6 +817,22 @@
         "2697:52"
       ],
       "updatedAt": 1797704707799
+    },
+    "401937577": {
+      "hs": 0,
+      "as": 1,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "streamLinks": {
+        "youtube": {
+          "url": "https://www.youtube.com/watch?v=2YXOKmBkWkA",
+          "title": "Saint-Pierre Milizac – PSG EN DIRECT : Paris entre en Coupe de France ! (32es de finale)",
+          "channelName": "100% PSG - ICI Paris Ile-de-France"
+        },
+        "telegram": null
+      },
+      "updatedAt": 1797711492635
     },
     "401937582": {
       "hs": 1,
