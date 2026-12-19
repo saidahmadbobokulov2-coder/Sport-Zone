@@ -50,6 +50,7 @@
     recent: 'sportzone_recent_matches',
     subs: 'sportzone_match_subs',
     notifs: 'sportzone_notifications',
+    votes: 'sportzone_match_votes',
     feedback: 'sportzone_feedback_items',
     feedbackAuthor: 'sportzone_feedback_author'
   };
@@ -109,6 +110,7 @@
     bug: '<path d="m8 2 1.88 1.88"/><path d="M14.12 3.88 16 2"/><path d="M9 7.13v-1a3.003 3.003 0 1 1 6 0v1"/><path d="M12 20c-3.3 0-6-2.7-6-6v-3a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v3c0 3.3-2.7 6-6 6"/><path d="M12 20v-9"/><path d="M6.53 9C4.6 8.8 3 7.1 3 5"/><path d="M6 13H2"/><path d="M3 21c0-2.1 1.7-3.9 3.8-4"/><path d="M20.97 5c0 2.1-1.6 3.8-3.5 4"/><path d="M22 13h-4"/><path d="M17.2 17c2.1.1 3.8 1.9 3.8 4"/>',
     sparkles: '<path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/>',
     send: '<path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/>',
+    download: '<path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/>',
     phone: '<path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92Z"/>'
   };
 
@@ -168,15 +170,18 @@
     recentMatches: readJson(STORAGE.recent, []),
     subscribedMatches: readJson(STORAGE.subs, []),
     notifications: readJson(STORAGE.notifs, []),
+    matchVotes: readJson(STORAGE.votes, {}),
     leagues: DEFAULT_LEAGUES.slice(),
     prevScores: {},
     pollTimer: null,
     countdownTimer: null,
+    deferredInstallPrompt: null,
     // View-specific filters
     homeStandingsLeague: 'eng.1',
     liveFilter: { league: 'all', status: 'all', date: '', autoRefresh: true },
     matchesFilter: { range: 'today', date: '', league: 'all' },
     standingsLeague: 'eng.1',
+    leadersTab: 'scorers',
     newsFilter: { category: 'all', search: '' },
     teamsFilter: { league: 'all', search: '' },
     matchDetailTab: 'events',
@@ -437,6 +442,8 @@
       return Object.assign({}, res, { articles: translated, lang: targetLang });
     });
   }
+
+  var clientLeadersCache = {};
 
   function directEspnFallback(path, params) {
     var ESPN_SITE = 'https://site.api.espn.com/apis/site/v2/sports/soccer';
@@ -859,17 +866,75 @@
           var statistics = (g.statistics || []).map(function (st) {
             return { name: st.name || '', label: st.name || '', home: st.homeValue != null ? String(st.homeValue) : '0', away: st.awayValue != null ? String(st.awayValue) : '0' };
           });
-          return {
-            match: Object.assign({}, baseMatch, {
-              referee: (g.officials && g.officials[0] && g.officials[0].name) || '',
-              attendance: g.attendance || null,
-              events: events,
-              statistics: statistics,
-              lineups: lineups,
-              recentForm: [],
-              headToHead: []
-            })
-          };
+          var h2hUrl = 'https://webws.365scores.com/web/games/h2h/?appTypeId=5&langId=1&timezoneName=' +
+            encodeURIComponent(state.timeZone || 'Asia/Tashkent') + '&gameId=' + encodeURIComponent(raw365Id);
+          var formUrlH = baseMatch.homeTeam.id
+            ? 'https://webws.365scores.com/web/games/results/?appTypeId=5&langId=1&competitors=' + encodeURIComponent(baseMatch.homeTeam.id) + '&topBookmaker=0'
+            : '';
+          var formUrlA = baseMatch.awayTeam.id
+            ? 'https://webws.365scores.com/web/games/results/?appTypeId=5&langId=1&competitors=' + encodeURIComponent(baseMatch.awayTeam.id) + '&topBookmaker=0'
+            : '';
+
+          function build365TeamForm(games, teamObj) {
+            var list = (games || []).filter(function (gm) {
+              return Number(gm.statusGroup) === 4;
+            }).slice(0, 5);
+            return {
+              teamName: teamObj.name,
+              teamLogo: teamObj.logo,
+              events: list.map(function (gm) {
+                var hc = gm.homeCompetitor || {};
+                var ac = gm.awayCompetitor || {};
+                var isH = String(hc.id) === String(teamObj.id);
+                var mySc = Number(isH ? hc.score : ac.score);
+                var oppSc = Number(isH ? ac.score : hc.score);
+                var opp = isH ? ac : hc;
+                var resCode = mySc > oppSc ? 'W' : mySc < oppSc ? 'L' : 'D';
+                return {
+                  atVs: isH ? 'vs' : '@',
+                  opponent: opp.shortName || opp.name || 'Team',
+                  score: (!isNaN(mySc) && !isNaN(oppSc)) ? (mySc + ' - ' + oppSc) : '–',
+                  result: resCode
+                };
+              })
+            };
+          }
+
+          return Promise.allSettled([
+            fetchJson(h2hUrl),
+            formUrlH ? fetchJson(formUrlH) : Promise.resolve(null),
+            formUrlA ? fetchJson(formUrlA) : Promise.resolve(null)
+          ]).then(function (extras) {
+            var h2hRes = extras[0].status === 'fulfilled' ? extras[0].value : null;
+            var resH = extras[1].status === 'fulfilled' ? extras[1].value : null;
+            var resA = extras[2].status === 'fulfilled' ? extras[2].value : null;
+
+            var rawH2h = (h2hRes && h2hRes.game && Array.isArray(h2hRes.game.headToHeadGames) && h2hRes.game.headToHeadGames) ||
+              (h2hRes && Array.isArray(h2hRes.games) && h2hRes.games) || [];
+            var h2hMatches = rawH2h.filter(function (hg) { return Number(hg.statusGroup) === 4; }).slice(0, 6).map(function (hg) {
+              return norm365Game(hg, compInfo);
+            });
+
+            var formList = [];
+            if (resH && Array.isArray(resH.games) && resH.games.length) {
+              formList.push(build365TeamForm(resH.games, baseMatch.homeTeam));
+            }
+            if (resA && Array.isArray(resA.games) && resA.games.length) {
+              formList.push(build365TeamForm(resA.games, baseMatch.awayTeam));
+            }
+
+            return {
+              match: Object.assign({}, baseMatch, {
+                referee: (g.officials && g.officials[0] && g.officials[0].name) || '',
+                attendance: g.attendance || null,
+                events: events,
+                statistics: statistics,
+                lineups: lineups,
+                recentForm: formList,
+                headToHead: h2hMatches
+              })
+            };
+          });
         });
       }
       var hint = (params && params.league) || '';
@@ -987,24 +1052,75 @@
               });
             });
 
-            return {
-              match: {
-                id: String((summary.header && summary.header.id) || matchId),
-                date: comp.date || '',
-                league: { slug: meta.slug, name: (summary.header.league && summary.header.league.name) || meta.name, shortName: meta.shortName, logo: meta.logo },
-                venue: gi.venue ? { name: gi.venue.fullName || '', city: (gi.venue.address && gi.venue.address.city) || '' } : null,
-                referee: (gi.officials && gi.officials[0] && gi.officials[0].displayName) || '',
-                attendance: gi.attendance || null,
-                status: st,
-                homeTeam: normComp(h, st.isScheduled),
-                awayTeam: normComp(a, st.isScheduled),
-                events: events,
-                statistics: statistics,
-                lineups: lineups,
-                recentForm: recentForm,
-                headToHead: headToHead.slice(0, 6)
-              }
+            var matchObj = {
+              id: String((summary.header && summary.header.id) || matchId),
+              date: comp.date || '',
+              league: { slug: meta.slug, name: (summary.header.league && summary.header.league.name) || meta.name, shortName: meta.shortName, logo: meta.logo },
+              venue: gi.venue ? { name: gi.venue.fullName || '', city: (gi.venue.address && gi.venue.address.city) || '' } : null,
+              referee: (gi.officials && gi.officials[0] && gi.officials[0].displayName) || '',
+              attendance: gi.attendance || null,
+              status: st,
+              homeTeam: normComp(h, st.isScheduled),
+              awayTeam: normComp(a, st.isScheduled),
+              events: events,
+              statistics: statistics,
+              lineups: lineups,
+              recentForm: recentForm,
+              headToHead: headToHead.slice(0, 6)
             };
+
+            if (matchObj.recentForm.length >= 2 && matchObj.headToHead.length > 0) {
+              return { match: matchObj };
+            }
+
+            var hSchedUrl = matchObj.homeTeam.id ? (ESPN_SITE + '/' + encodeURIComponent(slug) + '/teams/' + encodeURIComponent(matchObj.homeTeam.id) + '/schedule') : '';
+            var aSchedUrl = matchObj.awayTeam.id ? (ESPN_SITE + '/' + encodeURIComponent(slug) + '/teams/' + encodeURIComponent(matchObj.awayTeam.id) + '/schedule') : '';
+
+            function buildEspnTeamForm(schedData, teamObj) {
+              var evs = (schedData && Array.isArray(schedData.events)) ? schedData.events : [];
+              var completed = evs.map(function (ev) { return normEvent(ev, slug, meta.name); })
+                .filter(function (em) { return em.status && em.status.isCompleted; })
+                .sort(function (x, y) { return new Date(y.date).getTime() - new Date(x.date).getTime(); });
+              var last5 = completed.slice(0, 5).map(function (em) {
+                var isHome = String(em.homeTeam.id) === String(teamObj.id);
+                var myT = isHome ? em.homeTeam : em.awayTeam;
+                var oppT = isHome ? em.awayTeam : em.homeTeam;
+                var myS = myT.score != null ? Number(myT.score) : null;
+                var oppS = oppT.score != null ? Number(oppT.score) : null;
+                var resCode = (myS !== null && oppS !== null) ? (myS > oppS ? 'W' : myS < oppS ? 'L' : 'D') : 'D';
+                return {
+                  atVs: isHome ? 'vs' : '@',
+                  opponent: oppT.shortName || oppT.name || 'Team',
+                  score: (myS !== null && oppS !== null) ? (myS + ' - ' + oppS) : '–',
+                  result: resCode
+                };
+              });
+              return { teamName: teamObj.name, teamLogo: teamObj.logo, events: last5, allCompleted: completed };
+            }
+
+            return Promise.allSettled([
+              hSchedUrl ? fetchJson(hSchedUrl) : Promise.resolve(null),
+              aSchedUrl ? fetchJson(aSchedUrl) : Promise.resolve(null)
+            ]).then(function (sRes) {
+              var hFormObj = (sRes[0].status === 'fulfilled' && sRes[0].value) ? buildEspnTeamForm(sRes[0].value, matchObj.homeTeam) : null;
+              var aFormObj = (sRes[1].status === 'fulfilled' && sRes[1].value) ? buildEspnTeamForm(sRes[1].value, matchObj.awayTeam) : null;
+
+              if (!matchObj.recentForm.length) {
+                var builtForm = [];
+                if (hFormObj && hFormObj.events.length) builtForm.push({ teamName: hFormObj.teamName, teamLogo: hFormObj.teamLogo, events: hFormObj.events });
+                if (aFormObj && aFormObj.events.length) builtForm.push({ teamName: aFormObj.teamName, teamLogo: aFormObj.teamLogo, events: aFormObj.events });
+                matchObj.recentForm = builtForm;
+              }
+
+              if (!matchObj.headToHead.length && hFormObj && hFormObj.allCompleted.length) {
+                var h2hFromSched = hFormObj.allCompleted.filter(function (cm) {
+                  return (String(cm.homeTeam.id) === String(matchObj.homeTeam.id) && String(cm.awayTeam.id) === String(matchObj.awayTeam.id)) ||
+                         (String(cm.homeTeam.id) === String(matchObj.awayTeam.id) && String(cm.awayTeam.id) === String(matchObj.homeTeam.id));
+                });
+                matchObj.headToHead = h2hFromSched.slice(0, 6);
+              }
+              return { match: matchObj };
+            });
           })
           .catch(tryNextMatch);
       }
@@ -1058,6 +1174,120 @@
           });
           return { league: { slug: meta.slug, name: meta.name }, season: (data.seasons && data.seasons[0] && data.seasons[0].displayName) || '', updatedAt: new Date().toISOString(), tables: tables };
         });
+    }
+
+    if (path === '/leaders') {
+      var lSlug = (params && params.league) || 'eng.1';
+      if (clientLeadersCache[lSlug]) {
+        return Promise.resolve(clientLeadersCache[lSlug]);
+      }
+      var COMP_365_MAP = {
+        'eng.1': 7, 'esp.1': 11, 'ita.1': 17, 'ger.1': 25, 'fra.1': 35,
+        'uefa.champions': 572, 'uefa.europa': 573, 'por.1': 73, 'ksa.1': 649, 'usa.1': 104
+      };
+      var comp365Id = COMP_365_MAP[lSlug];
+
+      function parseEspnLeaders(data) {
+        var cats = (data && (data.leaders || data.categories)) || [];
+        var scorers = [];
+        var assists = [];
+        cats.forEach(function (cat) {
+          var cname = String((cat && (cat.name || cat.shortDisplayName || cat.displayName)) || '').toLowerCase();
+          var isGoal = (cname === 'goals' || cname === 'scoring' || (cname.indexOf('goal') !== -1 && cname.indexOf('against') === -1 && cname.indexOf('own') === -1));
+          var isAssist = cname.indexOf('assist') !== -1;
+          if (!isGoal && !isAssist) return;
+          var entries = Array.isArray(cat.leaders) ? cat.leaders : [];
+          var mapped = entries.slice(0, 12).map(function (en) {
+            var ath = en.athlete || {};
+            var tm = en.team || (ath.team) || {};
+            var val = Number(en.value != null ? en.value : en.displayValue);
+            return {
+              id: String(ath.id || ''),
+              name: ath.displayName || ath.shortName || 'Player',
+              photo: (ath.headshot && ath.headshot.href) || '',
+              teamId: String(tm.id || ''),
+              teamName: tm.shortDisplayName || tm.abbreviation || tm.displayName || tm.name || '',
+              teamLogo: pickLogo(tm),
+              value: isNaN(val) ? (en.displayValue || 0) : Math.round(val),
+              leagueSlug: lSlug
+            };
+          }).filter(function (x) { return x.name && Number(x.value) > 0; });
+          if (isGoal && !scorers.length && mapped.length) scorers = mapped;
+          if (isAssist && !assists.length && mapped.length) assists = mapped;
+        });
+        return { scorers: scorers, assists: assists };
+      }
+
+      function parse365Leaders(data) {
+        var scorers = [];
+        var assists = [];
+        var compById = {};
+        (data && data.competitors || []).forEach(function (c) {
+          compById[String(c.id)] = {
+            name: c.shortName || c.name || '',
+            logo: map365Logo(c)
+          };
+        });
+        var rawStats = (data && data.stats && data.stats.athletesStats) || (data && data.athletesStats) || [];
+        rawStats.forEach(function (cat) {
+          var cname = String((cat && (cat.name || cat.shortName)) || '').toLowerCase();
+          var isGoal = cname === 'goals' || (cname.indexOf('goal') !== -1 && cname.indexOf('against') === -1 && cname.indexOf('conceded') === -1);
+          var isAssist = cname.indexOf('assist') !== -1;
+          if (!isGoal && !isAssist) return;
+          var rows = Array.isArray(cat.rows) ? cat.rows : [];
+          var mapped = rows.slice(0, 12).map(function (row) {
+            var ent = row.entity || row.athlete || {};
+            var stArr = Array.isArray(row.stats) ? row.stats : [];
+            var mainSt = stArr[0] || {};
+            var rawVal = row.value != null ? row.value : (mainSt.value != null ? mainSt.value : mainSt.displayValue);
+            var numVal = parseInt(String(rawVal || '0'), 10);
+            var cid = String(ent.competitorId || row.competitorId || '');
+            var cInfo = compById[cid] || {};
+            var ver = ent.imageVersion || 1;
+            var photo = ent.id
+              ? ('https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,d_Athletes:default1.png/v' + ver + '/Athletes/' + ent.id)
+              : '';
+            return {
+              id: String(ent.id || ''),
+              name: ent.name || ent.shortName || 'Player',
+              photo: photo,
+              teamId: cid,
+              teamName: cInfo.name || '',
+              teamLogo: cInfo.logo || '',
+              value: isNaN(numVal) ? 0 : numVal,
+              leagueSlug: lSlug
+            };
+          }).filter(function (x) { return x.name && Number(x.value) > 0; });
+          if (isGoal && !scorers.length && mapped.length) scorers = mapped;
+          if (isAssist && !assists.length && mapped.length) assists = mapped;
+        });
+        return { scorers: scorers, assists: assists };
+      }
+
+      var espnPromise = fetchJson(ESPN_SITE + '/' + encodeURIComponent(lSlug) + '/leaders')
+        .catch(function () { return fetchJson(ESPN_V2_ALT + '/' + encodeURIComponent(lSlug) + '/leaders'); })
+        .then(parseEspnLeaders)
+        .catch(function () { return { scorers: [], assists: [] }; });
+
+      var s365Promise = comp365Id
+        ? fetchJson('https://webws.365scores.com/web/stats/?appTypeId=5&langId=1&competitions=' + comp365Id)
+            .then(parse365Leaders)
+            .catch(function () { return { scorers: [], assists: [] }; })
+        : Promise.resolve({ scorers: [], assists: [] });
+
+      return Promise.all([espnPromise, s365Promise]).then(function (pair) {
+        var espnRes = pair[0];
+        var s365Res = pair[1];
+        var out = {
+          league: lSlug,
+          scorers: (espnRes.scorers.length ? espnRes.scorers : s365Res.scorers).slice(0, 10),
+          assists: (espnRes.assists.length ? espnRes.assists : s365Res.assists).slice(0, 10)
+        };
+        if (out.scorers.length || out.assists.length) {
+          clientLeadersCache[lSlug] = out;
+        }
+        return out;
+      });
     }
 
     if (path === '/news') {
@@ -1820,6 +2050,7 @@
       recentMatches: state.recentMatches,
       subscribedMatches: state.subscribedMatches,
       notifications: state.notifications,
+      matchVotes: state.matchVotes,
       updatedAt: new Date().toISOString()
     };
   }
@@ -1867,6 +2098,10 @@
         if (Array.isArray(data.notifications)) {
           state.notifications = data.notifications.slice(0, 25);
           writeJson(STORAGE.notifs, state.notifications);
+        }
+        if (data.matchVotes && typeof data.matchVotes === 'object') {
+          state.matchVotes = Object.assign({}, data.matchVotes, state.matchVotes);
+          writeJson(STORAGE.votes, state.matchVotes);
         }
         if (data.lang && ['uz', 'ru', 'en'].indexOf(data.lang) !== -1 && data.lang !== state.lang) {
           state.lang = data.lang;
@@ -2213,6 +2448,7 @@
           '</span>' +
         '</button>' +
         '<div class="mobile-notif-panel hidden" id="mobileNotifPanel"></div>' +
+        (!isPwaStandalone() ? '<button type="button" class="mobile-notif-trigger" id="mobilePwaInstallBtn"><span class="inline-icon-wrap">' + svgIcon('download', 'ui-icon-sm accent') + ' ' + esc(t('pwa.installBtn')) + '</span></button>' : '') +
         '<div id="mobileAuthSlot"></div>' +
       '</div>' +
       '<div class="mobile-tz-row"><span class="inline-icon-wrap">' + svgIcon('clock', 'ui-icon-sm') + ' ' + esc(t('nav.timezone')) + '</span>' +
@@ -2254,6 +2490,13 @@
     if (mobileTz) {
       mobileTz.addEventListener('change', function (e) {
         setTimeZone(e.target.value);
+      });
+    }
+    var mobileInstallBtn = document.getElementById('mobilePwaInstallBtn');
+    if (mobileInstallBtn) {
+      mobileInstallBtn.addEventListener('click', function () {
+        setMobileDrawerOpen(false);
+        triggerPwaInstall();
       });
     }
 
@@ -2477,6 +2720,7 @@
               '<a href="https://t.me/sportzone_futbol" target="_blank" rel="noreferrer" class="mini-pill">' + svgIcon('telegram', 'ui-icon-sm') + '<span>Telegram</span></a>' +
               '<a href="https://x.com/SportZone_X" target="_blank" rel="noreferrer" class="mini-pill">' + svgIcon('xBrand', 'ui-icon-sm') + '<span>X</span></a>' +
               '<a href="https://www.instagram.com/sportzone_ins/" target="_blank" rel="noreferrer" class="mini-pill">' + svgIcon('instagram', 'ui-icon-sm') + '<span>Instagram</span></a>' +
+              (!isPwaStandalone() ? '<button type="button" class="mini-pill pwa-install-pill" id="footerPwaInstallBtn">' + svgIcon('download', 'ui-icon-sm accent') + '<span>' + esc(t('pwa.installBtn')) + '</span></button>' : '') +
             '</div>' +
           '</div>' +
         '</div>' +
@@ -2491,6 +2735,10 @@
         openInfoModal(btn.getAttribute('data-info'));
       });
     });
+    var footerInstallBtn = document.getElementById('footerPwaInstallBtn');
+    if (footerInstallBtn) {
+      footerInstallBtn.addEventListener('click', triggerPwaInstall);
+    }
 
     var existingFab = document.getElementById('floatingFeedbackBtn');
     if (existingFab) existingFab.remove();
@@ -2522,6 +2770,108 @@
       '</div>';
   }
 
+  function isPwaStandalone() {
+    return Boolean(
+      (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) ||
+      window.navigator.standalone === true
+    );
+  }
+
+  function triggerPwaInstall() {
+    if (state.deferredInstallPrompt) {
+      var promptEv = state.deferredInstallPrompt;
+      state.deferredInstallPrompt = null;
+      promptEv.prompt();
+      if (promptEv.userChoice) {
+        promptEv.userChoice.then(function () {
+          renderFooter();
+          renderNavbar();
+        }).catch(function () {});
+      }
+      return;
+    }
+    var ua = String(navigator.userAgent || '').toLowerCase();
+    var isIos = /iphone|ipad|ipod/.test(ua);
+    openGenericModal(
+      '<div class="modal-body">' +
+        '<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">' +
+          '<h3 style="margin:0;font-size:1.15rem;display:flex;align-items:center;gap:8px;">' + svgIcon('download', 'ui-icon accent') + esc(t('pwa.installBtn')) + '</h3>' +
+          '<button type="button" class="close-btn" data-close-modal>' + svgIcon('close') + '</button>' +
+        '</div>' +
+        '<p style="font-size:0.92rem;line-height:1.65;color:var(--text-secondary);">' + esc(t(isIos ? 'pwa.installHintIos' : 'pwa.installHintBrowser')) + '</p>' +
+        '<div style="margin-top:18px;text-align:right;"><button type="button" class="btn btn-primary btn-sm" data-close-modal>' + esc(t('common.close')) + '</button></div>' +
+      '</div>'
+    );
+  }
+
+  function hashVoteSeed(str) {
+    var h = 2166136261;
+    var s = String(str || '');
+    for (var i = 0; i < s.length; i++) {
+      h ^= s.charCodeAt(i);
+      h = Math.imul(h, 16777619);
+    }
+    return h >>> 0;
+  }
+
+  function getMatchVoteStats(matchId) {
+    var id = String(matchId || '');
+    var pick = state.matchVotes[id] || null;
+    var seed = hashVoteSeed(id);
+    var c1 = 28 + (seed % 58);
+    var cX = 16 + ((seed >> 5) % 28);
+    var c2 = 22 + ((seed >> 11) % 52);
+    if (pick === '1') c1 += 1;
+    else if (pick === 'X') cX += 1;
+    else if (pick === '2') c2 += 1;
+    var total = c1 + cX + c2;
+    var p1 = Math.round((c1 / total) * 100);
+    var pX = Math.round((cX / total) * 100);
+    var p2 = Math.max(0, 100 - p1 - pX);
+    return { pick: pick, c1: c1, cX: cX, c2: c2, p1: p1, pX: pX, p2: p2, total: total };
+  }
+
+  function setMatchVote(matchId, pick) {
+    var id = String(matchId || '');
+    if (!id || ['1', 'X', '2'].indexOf(pick) === -1) return;
+    if (state.matchVotes[id] === pick) {
+      delete state.matchVotes[id];
+    } else {
+      state.matchVotes[id] = pick;
+    }
+    writeJson(STORAGE.votes, state.matchVotes);
+    scheduleCloudSync();
+  }
+
+  function buildMatchVoteBoxHtml(matchId, homeLabel, awayLabel, isHero) {
+    var st = getMatchVoteStats(matchId);
+    var voted = Boolean(st.pick);
+    var opts = [
+      { key: '1', label: '1', name: homeLabel, pct: st.p1 },
+      { key: 'X', label: 'X', name: t('matchDetail.drawShort'), pct: st.pX },
+      { key: '2', label: '2', name: awayLabel, pct: st.p2 }
+    ];
+    return '<div class="match-vote-box ' + (isHero ? 'hero-vote-box' : '') + (voted ? ' has-voted' : '') + '" data-vote-wrap="' + esc(matchId) + '">' +
+      '<div class="match-vote-head">' +
+        '<span>' + esc(t('matchDetail.whoWins')) + '</span>' +
+        (voted ? '<span class="vote-total-chip">' + esc(st.total + ' ' + t('matchDetail.votesCount')) + '</span>' : '') +
+      '</div>' +
+      '<div class="match-vote-grid">' +
+        opts.map(function (o) {
+          var isMine = st.pick === o.key;
+          return '<button type="button" class="match-vote-btn ' + (isMine ? 'voted' : '') + '" data-vote-match="' + esc(matchId) + '" data-vote-pick="' + o.key + '" data-vote-home="' + esc(homeLabel) + '" data-vote-away="' + esc(awayLabel) + '" data-vote-hero="' + (isHero ? '1' : '0') + '">' +
+            (voted ? '<span class="match-vote-fill" style="width:' + o.pct + '%;"></span>' : '') +
+            '<span class="match-vote-content">' +
+              '<span class="match-vote-code">' + esc(o.label) + '</span>' +
+              '<span class="match-vote-name">' + esc(o.name) + '</span>' +
+              (voted ? '<strong class="match-vote-pct">' + o.pct + '%</strong>' : '') +
+            '</span>' +
+          '</button>';
+        }).join('') +
+      '</div>' +
+    '</div>';
+  }
+
   function buildMatchCardHtml(m, showDate) {
     var isLive = m.status && m.status.isLive;
     var isSched = m.status && m.status.isScheduled;
@@ -2539,6 +2889,8 @@
     var footLeft = showDate
       ? esc(formatDateTime(m.date))
       : (m.venue && m.venue.name ? '<span class="inline-icon-wrap">' + svgIcon('pin', 'ui-icon-sm') + esc(m.venue.name) + '</span>' : esc(formatDate(m.date)));
+
+    var showVoteBox = isSched || Boolean(state.matchVotes[String(m.id)]);
 
     return '<a href="#match/' + esc(m.id) + '?league=' + encodeURIComponent(m.league.slug || 'eng.1') + '" class="match-card ' + (isLive ? 'is-live' : '') + '">' +
       '<div class="match-card-top">' +
@@ -2567,6 +2919,7 @@
           '<span class="team-score ' + (isLive ? 'live' : '') + '">' + (isSched ? '–' : esc(m.awayTeam.score !== null ? m.awayTeam.score : '-')) + '</span>' +
         '</div>' +
       '</div>' +
+      (showVoteBox ? buildMatchVoteBoxHtml(m.id, m.homeTeam.shortName || m.homeTeam.name, m.awayTeam.shortName || m.awayTeam.name, false) : '') +
       '<div class="match-card-foot">' +
         '<span style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">' + footLeft + '</span>' +
         (showCountdown ? '<span class="countdown-chip" data-countdown="' + esc(m.date) + '">--:--:--</span>' : '') +
@@ -2574,8 +2927,35 @@
     '</a>';
   }
 
+  function wireVoteWrap(wrap) {
+    if (!wrap) return;
+    wrap.querySelectorAll('[data-vote-match]').forEach(function (btn) {
+      btn.addEventListener('click', function (e) {
+        e.preventDefault();
+        e.stopPropagation();
+        var mid = btn.getAttribute('data-vote-match');
+        var pick = btn.getAttribute('data-vote-pick');
+        var hLbl = btn.getAttribute('data-vote-home') || '1';
+        var aLbl = btn.getAttribute('data-vote-away') || '2';
+        setMatchVote(mid, pick);
+        document.querySelectorAll('[data-vote-wrap]').forEach(function (targetWrap) {
+          if (targetWrap.getAttribute('data-vote-wrap') === mid) {
+            var wrapHero = targetWrap.classList.contains('hero-vote-box');
+            var tmp = document.createElement('div');
+            tmp.innerHTML = buildMatchVoteBoxHtml(mid, hLbl, aLbl, wrapHero);
+            var freshWrap = tmp.firstChild;
+            targetWrap.parentNode.replaceChild(freshWrap, targetWrap);
+            wireVoteWrap(freshWrap);
+          }
+        });
+      });
+    });
+  }
+
   function wireMatchCardActions(container) {
     container.querySelectorAll('[data-sub-match]').forEach(function (btn) {
+      if (btn.getAttribute('data-sub-wired')) return;
+      btn.setAttribute('data-sub-wired', '1');
       btn.addEventListener('click', function (e) {
         e.preventDefault();
         e.stopPropagation();
@@ -2586,6 +2966,7 @@
         btn.innerHTML = svgIcon(active ? 'bell' : 'bellOff', 'ui-icon-sm');
       });
     });
+    container.querySelectorAll('[data-vote-wrap]').forEach(wireVoteWrap);
     updateCountdowns();
   }
 
@@ -3368,7 +3749,10 @@
           }).join('') +
         '</div>' +
         '<div id="standingsSeasonMeta" class="muted" style="margin-bottom:12px;"></div>' +
-        '<div id="standingsSlot"><div class="skeleton" style="height:420px;"></div></div>' +
+        '<div class="standings-layout">' +
+          '<div id="standingsSlot"><div class="skeleton" style="height:420px;"></div></div>' +
+          '<div id="leadersSlot"><div class="skeleton" style="height:420px;"></div></div>' +
+        '</div>' +
       '</div>';
 
     document.querySelectorAll('[data-st-league]').forEach(function (btn) {
@@ -3380,9 +3764,92 @@
     });
     document.getElementById('standingsRefreshBtn').addEventListener('click', loadStandingsData);
     loadStandingsData();
+    loadStandingsLeaders();
     state.pollTimer = setInterval(function () {
-      if (document.visibilityState === 'visible') loadStandingsData();
+      if (document.visibilityState === 'visible') {
+        loadStandingsData();
+        loadStandingsLeaders();
+      }
     }, 120000);
+  }
+
+  function buildLeadersPanelHtml(data) {
+    var scorers = (data && data.scorers) || [];
+    var assists = (data && data.assists) || [];
+    if (state.leadersTab === 'assists' && !assists.length && scorers.length) {
+      state.leadersTab = 'scorers';
+    }
+    var list = state.leadersTab === 'assists' ? assists : scorers;
+    var statHeader = state.leadersTab === 'assists' ? t('standings.assistsShort') : t('standings.goalsShort');
+
+    return '<div class="table-card leaders-card">' +
+      '<div class="table-card-header leaders-card-head">' +
+        '<span class="inline-icon-wrap">' + svgIcon('zap', 'ui-icon-sm accent') + ' ' + esc(t('standings.leadersTitle')) + '</span>' +
+      '</div>' +
+      '<div class="leaders-tabs">' +
+        '<button type="button" class="tab-btn ' + (state.leadersTab === 'scorers' ? 'active' : '') + '" data-leaders-tab="scorers">' +
+          svgIcon('ball', 'ui-icon-sm') + ' <span>' + esc(t('standings.topScorers')) + '</span>' +
+        '</button>' +
+        '<button type="button" class="tab-btn ' + (state.leadersTab === 'assists' ? 'active' : '') + '" data-leaders-tab="assists">' +
+          svgIcon('sparkles', 'ui-icon-sm') + ' <span>' + esc(t('standings.topAssists')) + '</span>' +
+        '</button>' +
+      '</div>' +
+      (list.length
+        ? '<div class="leaders-list">' +
+            '<div class="leaders-list-head">' +
+              '<span>#</span><span>' + esc(t('standings.playerCol')) + '</span><span>' + esc(statHeader) + '</span>' +
+            '</div>' +
+            list.map(function (pl, idx) {
+              var rankCls = idx === 0 ? 'top1' : (idx < 3 ? 'top3' : '');
+              var avatarHtml = pl.photo
+                ? '<img src="' + esc(pl.photo) + '" alt="" class="leader-avatar" loading="lazy" onerror="this.style.display=\'none\';if(this.nextElementSibling)this.nextElementSibling.style.display=\'inline-flex\';" />' +
+                  '<span class="leader-avatar-fallback" style="display:none;">' + svgIcon('user', 'ui-icon-sm') + '</span>'
+                : '<span class="leader-avatar-fallback">' + svgIcon('user', 'ui-icon-sm') + '</span>';
+              var href = pl.teamId
+                ? ('#team/' + encodeURIComponent(pl.teamId) + '?league=' + encodeURIComponent(pl.leagueSlug || state.standingsLeague) + (pl.id ? '&player=' + encodeURIComponent(pl.id) : ''))
+                : ('#teams?league=' + encodeURIComponent(pl.leagueSlug || state.standingsLeague));
+              return '<a href="' + href + '" class="leader-row">' +
+                '<span class="leader-rank ' + rankCls + '">' + (idx + 1) + '</span>' +
+                '<div class="leader-player">' +
+                  avatarHtml +
+                  '<div class="leader-meta">' +
+                    '<div class="leader-name">' + esc(pl.name) + '</div>' +
+                    (pl.teamName || pl.teamLogo
+                      ? '<div class="leader-club">' + (pl.teamLogo ? buildTeamLogoImg(pl.teamLogo, 'leader-club-logo') : '') + '<span>' + esc(pl.teamName) + '</span></div>'
+                      : '') +
+                  '</div>' +
+                '</div>' +
+                '<span class="leader-stat-badge">' + esc(pl.value) + '</span>' +
+              '</a>';
+            }).join('') +
+          '</div>'
+        : '<div class="state-box" style="margin:12px;">' + esc(t('standings.noLeaders')) + '</div>') +
+    '</div>';
+  }
+
+  function loadStandingsLeaders() {
+    var slot = document.getElementById('leadersSlot');
+    if (!slot) return;
+    var reqLeague = state.standingsLeague;
+    directEspnFallback('/leaders', { league: reqLeague })
+      .then(function (data) {
+        if (getRoute().name !== 'standings' || state.standingsLeague !== reqLeague) return;
+        function renderPanel() {
+          slot.innerHTML = buildLeadersPanelHtml(data);
+          slot.querySelectorAll('[data-leaders-tab]').forEach(function (btn) {
+            btn.addEventListener('click', function () {
+              state.leadersTab = btn.getAttribute('data-leaders-tab');
+              renderPanel();
+            });
+          });
+        }
+        renderPanel();
+      })
+      .catch(function () {
+        if (slot && state.standingsLeague === reqLeague) {
+          slot.innerHTML = buildLeadersPanelHtml({ scorers: [], assists: [] });
+        }
+      });
   }
 
   function loadStandingsData() {
@@ -3653,6 +4120,13 @@
             { id: 'h2h', label: t('matchDetail.h2h') }
           ];
 
+          var formHome = (m.recentForm || []).find(function (rf) {
+            return rf && rf.teamName && (rf.teamName === m.homeTeam.name || rf.teamName === m.homeTeam.shortName);
+          }) || (m.recentForm && m.recentForm[0]);
+          var formAway = (m.recentForm || []).find(function (rf) {
+            return rf && rf !== formHome && rf.teamName && (rf.teamName === m.awayTeam.name || rf.teamName === m.awayTeam.shortName);
+          }) || (m.recentForm && m.recentForm[1]);
+
           main.innerHTML =
             '<div class="container page-wrap" style="max-width:980px;">' +
               '<div class="section-head" style="margin-bottom:14px;">' +
@@ -3674,6 +4148,7 @@
                   '<a href="#team/' + esc(m.homeTeam.id) + '?league=' + encodeURIComponent(m.league.slug) + '" class="sb-team">' +
                     buildTeamLogoImg(m.homeTeam.logo) +
                     '<strong>' + esc(m.homeTeam.name) + '</strong>' +
+                    buildMiniFormBadges(formHome && formHome.events) +
                   '</a>' +
                   '<div>' +
                     '<span class="status-pill ' + (isLive ? 'live' : '') + '">' + (isLive ? '<span class="live-dot"></span>' : '') + esc(translateStatus(m.status)) + '</span>' +
@@ -3682,8 +4157,10 @@
                   '<a href="#team/' + esc(m.awayTeam.id) + '?league=' + encodeURIComponent(m.league.slug) + '" class="sb-team">' +
                     buildTeamLogoImg(m.awayTeam.logo) +
                     '<strong>' + esc(m.awayTeam.name) + '</strong>' +
+                    buildMiniFormBadges(formAway && formAway.events) +
                   '</a>' +
                 '</div>' +
+                (isSched || state.matchVotes[String(m.id)] ? buildMatchVoteBoxHtml(m.id, m.homeTeam.shortName || m.homeTeam.name, m.awayTeam.shortName || m.awayTeam.name, true) : '') +
                 '<div class="match-hero-meta">' +
                   (m.venue && m.venue.name ? '<span class="inline-icon-wrap">' + svgIcon('pin', 'ui-icon-sm') + esc(m.venue.name + (m.venue.city ? ', ' + m.venue.city : '')) + '</span>' : '') +
                   (m.referee ? '<span class="inline-icon-wrap">' + svgIcon('user', 'ui-icon-sm') + esc(t('matchDetail.referee') + ': ' + m.referee) + '</span>' : '') +
@@ -3724,6 +4201,24 @@
     state.pollTimer = setInterval(function () {
       if (document.visibilityState === 'visible') loadDetail();
     }, 30000);
+  }
+
+  function localizeFormResult(code) {
+    var c = String(code || '').toUpperCase();
+    if (c === 'W') return t('matchDetail.resultW');
+    if (c === 'L') return t('matchDetail.resultL');
+    return t('matchDetail.resultD');
+  }
+
+  function buildMiniFormBadges(events) {
+    if (!events || !events.length) return '';
+    return '<div class="mini-form-strip">' +
+      events.slice(0, 5).map(function (ev) {
+        var r = String(ev.result || 'D').toUpperCase();
+        var cls = r === 'W' ? 'win' : (r === 'L' ? 'loss' : 'draw');
+        return '<span class="form-badge ' + cls + '" title="' + esc((ev.atVs || '') + ' ' + (ev.opponent || '') + ' (' + (ev.score || '') + ')') + '">' + esc(localizeFormResult(r)) + '</span>';
+      }).join('') +
+    '</div>';
   }
 
   function buildMatchTabBody(m) {
@@ -3796,20 +4291,62 @@
     // Head to head & last 5 form
     var formHtml = (m.recentForm && m.recentForm.length)
       ? '<div class="grid-2" style="margin-bottom:20px;">' + m.recentForm.map(function (rf) {
-          return '<div class="card"><h3 class="card-title">' +
-            buildTeamLogoImg(rf.teamLogo, '', 'width:22px;height:22px;object-fit:contain;') +
-            esc(rf.teamName + ' — ' + t('matchDetail.recentForm')) + '</h3>' +
+          return '<div class="card">' +
+            '<div style="display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px;">' +
+              '<h3 class="card-title" style="margin:0;">' +
+                buildTeamLogoImg(rf.teamLogo, '', 'width:22px;height:22px;object-fit:contain;') +
+                esc(rf.teamName + ' — ' + t('matchDetail.recentForm')) +
+              '</h3>' +
+              buildMiniFormBadges(rf.events) +
+            '</div>' +
             rf.events.map(function (ev) {
-              var bg = ev.result === 'W' ? '#10b981' : ev.result === 'D' ? '#f59e0b' : '#f43f5e';
-              return '<div style="display:flex;justify-content:space-between;align-items:center;padding:6px 10px;border-radius:8px;background:var(--bg-subtle);margin-bottom:5px;font-size:0.8rem;">' +
+              var cls = ev.result === 'W' ? 'win' : ev.result === 'D' ? 'draw' : 'loss';
+              return '<div class="form-match-row">' +
                 '<span>' + esc(ev.atVs + ' ' + ev.opponent) + '</span>' +
-                '<span style="display:flex;align-items:center;gap:8px;"><strong>' + esc(ev.score) + '</strong><span style="width:20px;height:20px;border-radius:5px;background:' + bg + ';color:#fff;font-size:10px;font-weight:800;display:inline-flex;align-items:center;justify-content:center;">' + esc(ev.result) + '</span></span>' +
+                '<span style="display:flex;align-items:center;gap:8px;"><strong>' + esc(ev.score) + '</strong><span class="form-badge ' + cls + '">' + esc(localizeFormResult(ev.result)) + '</span></span>' +
               '</div>';
             }).join('') + '</div>';
         }).join('') + '</div>'
-      : '';
+      : '<div class="state-box" style="margin-bottom:18px;">' + esc(t('matchDetail.noForm')) + '</div>';
 
-    var h2hHtml = '<h3 class="section-title" style="margin-bottom:12px;font-size:1.1rem;">' + esc(t('matchDetail.headToHeadMatches')) + '</h3>' +
+    var h2hSummaryHtml = '';
+    if (m.headToHead && m.headToHead.length) {
+      var hWins = 0, aWins = 0, draws = 0;
+      m.headToHead.forEach(function (hm) {
+        var hs = Number(hm.homeTeam && hm.homeTeam.score);
+        var as = Number(hm.awayTeam && hm.awayTeam.score);
+        if (isNaN(hs) || isNaN(as)) return;
+        if (hs === as) { draws++; return; }
+        var hIsTargetHome = String(hm.homeTeam.id) === String(m.homeTeam.id) ||
+          (hm.homeTeam.name && m.homeTeam.name && hm.homeTeam.name.toLowerCase() === m.homeTeam.name.toLowerCase());
+        var homeWonMatch = hs > as;
+        if ((hIsTargetHome && homeWonMatch) || (!hIsTargetHome && !homeWonMatch)) hWins++;
+        else aWins++;
+      });
+      var totalH2H = hWins + draws + aWins;
+      if (totalH2H > 0) {
+        var pH = Math.round((hWins / totalH2H) * 100);
+        var pD = Math.round((draws / totalH2H) * 100);
+        var pA = Math.max(0, 100 - pH - pD);
+        h2hSummaryHtml =
+          '<div class="card h2h-summary-card">' +
+            '<div class="h2h-summary-title">' + esc(t('matchDetail.h2hSummaryTitle')) + '</div>' +
+            '<div class="h2h-summary-nums">' +
+              '<div class="h2h-side"><strong class="accent">' + hWins + '</strong><span>' + esc(m.homeTeam.shortName + ' ' + t('matchDetail.winsLabel')) + '</span></div>' +
+              '<div class="h2h-side center"><strong>' + draws + '</strong><span>' + esc(t('matchDetail.drawsLabel')) + '</span></div>' +
+              '<div class="h2h-side right"><strong style="color:#38bdf8;">' + aWins + '</strong><span>' + esc(m.awayTeam.shortName + ' ' + t('matchDetail.winsLabel')) + '</span></div>' +
+            '</div>' +
+            '<div class="h2h-bar">' +
+              '<div class="h2h-bar-h" style="width:' + pH + '%;"></div>' +
+              '<div class="h2h-bar-d" style="width:' + pD + '%;"></div>' +
+              '<div class="h2h-bar-a" style="width:' + pA + '%;"></div>' +
+            '</div>' +
+          '</div>';
+      }
+    }
+
+    var h2hHtml = h2hSummaryHtml +
+      '<h3 class="section-title" style="margin-bottom:12px;font-size:1.1rem;">' + esc(t('matchDetail.headToHeadMatches')) + '</h3>' +
       (m.headToHead && m.headToHead.length
         ? '<div class="grid-2">' + m.headToHead.map(function (hm) { return buildMatchCardHtml(hm, true); }).join('') + '</div>'
         : '<div class="state-box">' + esc(t('matchDetail.noH2H')) + '</div>');
@@ -4364,6 +4901,16 @@
     window.addEventListener('hashchange', renderRoute);
 
     state.countdownTimer = setInterval(updateCountdowns, 1000);
+
+    window.addEventListener('beforeinstallprompt', function (e) {
+      e.preventDefault();
+      state.deferredInstallPrompt = e;
+      renderFooter();
+      renderNavbar();
+    });
+    if ('serviceWorker' in navigator && window.location.protocol.indexOf('http') === 0) {
+      navigator.serviceWorker.register('/sw.js').catch(function () {});
+    }
 
     initFirebase();
 

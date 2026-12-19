@@ -109,7 +109,17 @@ window.SPORTZONE_TRANSLATIONS = {
       starters: 'Asosiy tarkib',
       substitutes: "Zaxira o'yinchilari",
       recentForm: "So'nggi 5 o'yin",
-      headToHeadMatches: "O'zaro uchrashuvlar tarixi"
+      headToHeadMatches: "O'zaro uchrashuvlar tarixi",
+      resultW: "G'",
+      resultD: 'D',
+      resultL: 'M',
+      noForm: "So'nggi 5 o'yin formasi hozircha mavjud emas.",
+      h2hSummaryTitle: "O'zaro uchrashuvlar statistikasi",
+      winsLabel: "g'alaba",
+      drawsLabel: 'durang',
+      whoWins: 'Kim yutadi?',
+      drawShort: 'Durang',
+      votesCount: 'ta ovoz'
     },
     statsLabels: {
       possessionPct: "To'pga egalik (%)",
@@ -139,7 +149,19 @@ window.SPORTZONE_TRANSLATIONS = {
       gf: 'UG',
       ga: "O'G",
       gd: 'TF',
-      points: 'O'
+      points: 'O',
+      topScorers: "To'purarlar",
+      topAssists: 'Assistentlar',
+      leadersTitle: "To'purarlar va assistentlar",
+      playerCol: 'Futbolchi',
+      goalsShort: 'Gol',
+      assistsShort: 'Pas',
+      noLeaders: "Ushbu musobaqa bo'yicha to'purarlar ro'yxati hozircha mavjud emas."
+    },
+    pwa: {
+      installBtn: "Ilovani o'rnatish",
+      installHintIos: "iPhone/iPad da: «Ulashish» (Share) -> «Asosiy ekranga qo'shish» ni bosing.",
+      installHintBrowser: "Brauzer menyusidan «Asosiy ekranga qo'shish» yoki «Ilovani o'rnatish» ni tanlang."
     },
     leaguesPage: {
       title: 'Nufuzli futbol ligalari',
@@ -410,7 +432,17 @@ window.SPORTZONE_TRANSLATIONS = {
       starters: 'Стартовый состав',
       substitutes: 'Запасные',
       recentForm: 'Последние 5 матчей',
-      headToHeadMatches: 'История личных встреч'
+      headToHeadMatches: 'История личных встреч',
+      resultW: 'В',
+      resultD: 'Н',
+      resultL: 'П',
+      noForm: 'Форма за последние 5 матчей пока недоступна.',
+      h2hSummaryTitle: 'Статистика личных встреч',
+      winsLabel: 'побед',
+      drawsLabel: 'ничьих',
+      whoWins: 'Кто победит?',
+      drawShort: 'Ничья',
+      votesCount: 'голосов'
     },
     statsLabels: {
       possessionPct: 'Владение мячом (%)',
@@ -440,7 +472,19 @@ window.SPORTZONE_TRANSLATIONS = {
       gf: 'ЗМ',
       ga: 'ПМ',
       gd: 'РМ',
-      points: 'О'
+      points: 'О',
+      topScorers: 'Бомбардиры',
+      topAssists: 'Ассистенты',
+      leadersTitle: 'Бомбардиры и ассистенты',
+      playerCol: 'Игрок',
+      goalsShort: 'Голы',
+      assistsShort: 'Пасы',
+      noLeaders: 'Список бомбардиров для этого турнира пока недоступен.'
+    },
+    pwa: {
+      installBtn: 'Установить приложение',
+      installHintIos: 'На iPhone/iPad: нажмите «Поделиться» -> «На экран Домой».',
+      installHintBrowser: 'Выберите «Установить приложение» или «На главный экран» в меню браузера.'
     },
     leaguesPage: {
       title: 'Ведущие футбольные лиги',
@@ -711,7 +755,17 @@ window.SPORTZONE_TRANSLATIONS = {
       starters: 'Starting XI',
       substitutes: 'Substitutes',
       recentForm: 'Last 5 Matches',
-      headToHeadMatches: 'Head-to-Head History'
+      headToHeadMatches: 'Head-to-Head History',
+      resultW: 'W',
+      resultD: 'D',
+      resultL: 'L',
+      noForm: 'Last 5 matches form is not available yet.',
+      h2hSummaryTitle: 'Head-to-Head Summary',
+      winsLabel: 'wins',
+      drawsLabel: 'draws',
+      whoWins: 'Who will win?',
+      drawShort: 'Draw',
+      votesCount: 'votes'
     },
     statsLabels: {
       possessionPct: 'Possession (%)',
@@ -741,7 +795,19 @@ window.SPORTZONE_TRANSLATIONS = {
       gf: 'GF',
       ga: 'GA',
       gd: 'GD',
-      points: 'PTS'
+      points: 'PTS',
+      topScorers: 'Top Scorers',
+      topAssists: 'Top Assists',
+      leadersTitle: 'Top Scorers & Assists',
+      playerCol: 'Player',
+      goalsShort: 'Goals',
+      assistsShort: 'Assists',
+      noLeaders: 'Leaderboard data is not yet available for this competition.'
+    },
+    pwa: {
+      installBtn: 'Install App',
+      installHintIos: 'On iPhone/iPad: tap Share -> Add to Home Screen.',
+      installHintBrowser: 'Choose "Install app" or "Add to Home Screen" from your browser menu.'
     },
     leaguesPage: {
       title: 'Football Competitions',
