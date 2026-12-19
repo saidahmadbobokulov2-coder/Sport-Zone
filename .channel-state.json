@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-19-v5",
   "lastHourlySyncKey": "2026-12-19-14",
-  "lastNewsBucketKey": "2026-12-19-14-2",
+  "lastNewsBucketKey": "2026-12-19-14-5",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -106,7 +106,9 @@
     "bbc_https://www.bbc.co.uk/sport/football/articles/cmgrevlzevzwo?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cmx272925q9do?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cm9q88v15x15o?at_medium=RSS&amp;at_campaign=rss",
-    "e0d67195d5bae"
+    "e0d67195d5bae",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cmwy8qeqpyjdo?at_medium=RSS&amp;at_campaign=rss",
+    "7f5138b8158b1"
   ],
   "postedNewsTitles": [
     "arteta odegaard bilan muzokaralarni tasdiqladi va kronkes yangi vinger borasida qaror qabul qilishini aytdi",
@@ -204,7 +206,11 @@
     "who am i plus today s other quizzes",
     "men kimman bundan tashqari bugungi boshqa viktorinalar",
     "m ller celebrates 36th career title with vancouver s mls cup",
-    "myuller vankuverning mls kubogi bilan faoliyatidagi 36 chempionligini nishonladi"
+    "myuller vankuverning mls kubogi bilan faoliyatidagi 36 chempionligini nishonladi",
+    "the people in football with a mission to save lives",
+    "hayotni saqlab qolish missiyasi bilan futboldagi odamlar",
+    "world cup hero torres leads psg past sundowns to win intercontinental cup",
+    "jahon chempionati qahramoni torres psjni sundowns ustidan g alaba qozonishga undadi va qit alararo kubokni qo lga kiritdi"
   ],
   "postedMatchResults": [
     "401932187",
