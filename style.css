@@ -143,7 +143,7 @@ html.dark .navbar {
 }
 
 .navbar .container {
-  max-width: 1440px;
+  max-width: 1580px;
 }
 
 .navbar-inner {
@@ -151,7 +151,7 @@ html.dark .navbar {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 16px;
+  gap: 24px;
 }
 
 .brand-link {
@@ -184,7 +184,7 @@ html.dark .navbar {
   gap: clamp(3px, 0.45vw, 10px);
   flex: 1;
   min-width: 0;
-  padding: 0 14px;
+  padding: 0 18px;
 }
 
 @media (min-width: 1240px) {
@@ -196,9 +196,9 @@ html.dark .navbar {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  padding: 6px 8px;
+  padding: 6px 7px;
   border-radius: 10px;
-  font-size: 0.78rem;
+  font-size: 0.75rem;
   font-weight: 600;
   white-space: nowrap;
   flex-shrink: 0;
@@ -206,10 +206,17 @@ html.dark .navbar {
   transition: color 180ms ease, background-color 180ms ease;
 }
 
-@media (min-width: 1440px) {
+@media (min-width: 1400px) {
+  .nav-item {
+    padding: 6px 9px;
+    font-size: 0.79rem;
+  }
+}
+
+@media (min-width: 1560px) {
   .nav-item {
     padding: 7px 11px;
-    font-size: 0.84rem;
+    font-size: 0.83rem;
   }
 }
 
@@ -473,14 +480,8 @@ html.dark .navbar {
 @media (min-width: 640px) { .hide-xs { display: block; } }
 @media (min-width: 768px) { .hide-sm { display: inline; } }
 
-@media (min-width: 1240px) and (max-width: 1420px) {
+@media (min-width: 1240px) and (max-width: 1559px) {
   #tzLabelShort { display: none; }
-}
-
-.auth-trigger-btn span {
-  max-width: 96px;
-  overflow: hidden;
-  text-overflow: ellipsis;
 }
 
 @media (max-width: 767px) {
@@ -1894,25 +1895,27 @@ html.dark .navbar {
 /* Pre-footer Contact Section */
 .pre-footer-contact {
   border-top: 1px solid var(--border);
-  background: var(--bg-subtle);
-  padding: 36px 0;
+  background: radial-gradient(circle at 50% 0%, rgba(16, 185, 129, 0.06), transparent 60%), var(--bg-subtle);
+  padding: 44px 0;
   scroll-margin-top: 76px;
 }
 
 .contact-card-item {
-  padding: 18px;
-  border-radius: var(--radius-lg);
+  padding: 20px;
+  border-radius: 16px;
   border: 1px solid var(--border);
   background: var(--bg-card);
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  gap: 12px;
-  transition: border-color 160ms ease, transform 160ms ease;
+  gap: 14px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.14);
+  transition: border-color 180ms ease, transform 180ms ease, box-shadow 180ms ease;
 }
 
 .contact-card-item:hover {
   border-color: var(--accent-border);
+  box-shadow: 0 10px 26px rgba(16, 185, 129, 0.12);
   transform: translateY(-2px);
 }
 
@@ -1923,15 +1926,16 @@ html.dark .navbar {
   font-size: 0.92rem;
   font-weight: 700;
   color: var(--text-primary);
-  padding: 6px 10px;
-  border-radius: 9px;
+  padding: 7px 12px;
+  border-radius: 10px;
   background: var(--bg-subtle);
   border: 1px solid var(--border);
-  transition: border-color 150ms ease, color 150ms ease;
+  transition: border-color 150ms ease, color 150ms ease, background-color 150ms ease;
 }
 
 .contact-phone-link:hover {
   border-color: var(--accent-border);
+  background: var(--accent-soft);
   color: var(--accent);
 }
 
@@ -2358,29 +2362,39 @@ html:not(.dark) .floating-feedback-btn {
 
 /* Auth & Account */
 .auth-trigger-btn {
-  padding: 0 11px;
+  padding: 0 12px;
+  width: auto;
+  max-width: none;
+  flex-shrink: 0;
 }
 
 .auth-name-label {
-  max-width: 110px;
-  overflow: hidden;
-  text-overflow: ellipsis;
+  max-width: none;
+  overflow: visible;
+  text-overflow: clip;
   white-space: nowrap;
 }
 
 .auth-avatar-chip {
-  width: 22px;
-  height: 22px;
+  width: 26px;
+  height: 26px;
+  min-width: 26px;
+  min-height: 26px;
+  aspect-ratio: 1 / 1;
+  padding: 0;
   border-radius: 50%;
   background: var(--accent-soft);
   border: 1px solid var(--accent-border);
   color: var(--accent);
   font-family: 'Outfit', sans-serif;
-  font-size: 0.68rem;
+  font-size: 0.7rem;
   font-weight: 800;
+  line-height: 1;
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  flex-shrink: 0;
+  box-sizing: border-box;
 }
 
 .auth-tabs {

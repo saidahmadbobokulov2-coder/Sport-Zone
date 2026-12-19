@@ -495,7 +495,16 @@
 
     function pickLogo(tm) {
       if (!tm) return '';
-      return tm.logo || (tm.logos && tm.logos[0] && tm.logos[0].href) || '';
+      var isBad = function (u) {
+        return !u || /default[-_]?team|default\.png|no[-_]?logo|placeholder|blank/i.test(String(u));
+      };
+      if (tm.logo && !isBad(tm.logo)) return tm.logo;
+      if (Array.isArray(tm.logos)) {
+        for (var i = 0; i < tm.logos.length; i++) {
+          if (tm.logos[i] && tm.logos[i].href && !isBad(tm.logos[i].href)) return tm.logos[i].href;
+        }
+      }
+      return '';
     }
 
     function normComp(c, isSched) {
@@ -1386,6 +1395,16 @@
     return Promise.reject(new Error('Failed to fetch'));
   }
 
+  function extractApiErrText(data, status) {
+    var raw = data && data.error;
+    if (typeof raw === 'string' && raw.trim()) return raw;
+    if (raw && typeof raw === 'object') {
+      return String(raw.message || raw.code || ('Request failed (' + status + ')'));
+    }
+    if (data && typeof data.message === 'string' && data.message.trim()) return data.message;
+    return 'Request failed (' + status + ')';
+  }
+
   function apiGet(path, params) {
     if (isLocalStaticPreview && localBackendUnavailable) {
       return directEspnFallback(path, params);
@@ -1393,18 +1412,14 @@
     var urlStr = buildApiUrl(path, params);
     return fetchWithTimeout(urlStr, isLocalStaticPreview ? 1800 : 12000).then(function (res) {
       return res.json().catch(function () { return {}; }).then(function (data) {
-        if (!res.ok) throw new Error(data.error || 'Request failed (' + res.status + ')');
+        if (!res.ok) throw new Error(extractApiErrText(data, res.status));
         return data;
       });
-    }).catch(function (err) {
+    }).catch(function () {
       if (isLocalStaticPreview) {
         localBackendUnavailable = true;
-        return directEspnFallback(path, params);
       }
-      if (err && /404|500|502|503|504|Unable to load|Upstream|Request failed|Failed to fetch|NetworkError|aborted/i.test(String(err.message))) {
-        return directEspnFallback(path, params);
-      }
-      throw err;
+      return directEspnFallback(path, params);
     });
   }
 
@@ -1424,7 +1439,7 @@
       if (timer) clearTimeout(timer);
     }).then(function (res) {
       return res.json().catch(function () { return {}; }).then(function (data) {
-        if (!res.ok) throw new Error(data.error || 'Request failed (' + res.status + ')');
+        if (!res.ok) throw new Error(extractApiErrText(data, res.status));
         return data;
       });
     });
@@ -1881,9 +1896,10 @@
 
     if (inner) {
       if (state.user) {
+        var firstOnly = String(state.user.firstName || String(state.user.displayName || '').split(/\s+/)[0] || '').trim();
         inner.innerHTML =
           '<span class="auth-avatar-chip">' + esc(getPlayerInitials(state.user.displayName || state.user.email)) + '</span>' +
-          '<span class="hide-sm auth-name-label">' + esc(state.user.firstName || state.user.displayName) + '</span>' +
+          '<span class="hide-sm auth-name-label">' + esc(firstOnly) + '</span>' +
           svgIcon('chevronDown', 'caret-svg');
       } else {
         inner.innerHTML =
@@ -1925,7 +1941,7 @@
         mobileSlot.innerHTML =
           '<div class="mobile-account-box">' +
             '<div style="display:flex;align-items:center;gap:10px;min-width:0;">' +
-              '<span class="auth-avatar-chip" style="width:32px;height:32px;font-size:0.78rem;">' + esc(getPlayerInitials(state.user.displayName || state.user.email)) + '</span>' +
+              '<span class="auth-avatar-chip" style="width:32px;height:32px;min-width:32px;min-height:32px;font-size:0.78rem;">' + esc(getPlayerInitials(state.user.displayName || state.user.email)) + '</span>' +
               '<div style="min-width:0;">' +
                 '<div style="font-weight:700;font-size:0.86rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">' + esc(state.user.displayName) + '</div>' +
                 '<div class="muted" style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">' + esc(state.user.email) + '</div>' +
