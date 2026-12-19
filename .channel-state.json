@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-19-v5",
-  "lastHourlySyncKey": "2026-12-20-2",
-  "lastNewsBucketKey": "2026-12-20-2-1",
+  "lastHourlySyncKey": "2026-12-20-3",
+  "lastNewsBucketKey": "2026-12-20-3-0",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -147,7 +147,9 @@
     "bbc_https://www.bbc.co.uk/sport/football/videos/cvn0d07gz05jo?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/videos/c60mdmy8lv92o?at_medium=RSS&amp;at_campaign=rss",
     "b6e78d7983464",
-    "0f92b798fbda0"
+    "0f92b798fbda0",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cr5y1yz7g0k3o?at_medium=RSS&amp;at_campaign=rss",
+    "85d9044a73190"
   ],
   "postedNewsTitles": [
     "arteta odegaard bilan muzokaralarni tasdiqladi va kronkes yangi vinger borasida qaror qabul qilishini aytdi",
@@ -319,7 +321,11 @@
     "usmnt star christian pulisic scores 50th ac milan goal in draw with como",
     "usmnt yulduzi kristian pulishich milan safida komo bilan durang o ynagan 50 golini urdi",
     "tottenham s de zerbi slams officials in defeat we re waiting for another excuse",
-    "tottenxem futbolchisi de zerbi mag lubiyatda rasmiylarni tanqid qildi biz boshqa bahona kutmoqdamiz"
+    "tottenxem futbolchisi de zerbi mag lubiyatda rasmiylarni tanqid qildi biz boshqa bahona kutmoqdamiz",
+    "two goal gakpo offers liverpool timely reminder of quality",
+    "ikki golli gakpo liverpul ga sifatni o z vaqtida eslatadi",
+    "iraola heaps praise on gakpo after he comes back to haunt spurs again",
+    "iraola gakpo yana tottenxem ga qaytganidan keyin uni maqtadi"
   ],
   "postedMatchResults": [
     "401932187",
@@ -399,7 +405,9 @@
     "401882760",
     "401937564",
     "401885366",
-    "401874813"
+    "401874813",
+    "401882762",
+    "401937577"
   ],
   "postedLineups": [
     "401900848",
@@ -744,7 +752,7 @@
       "halftimePosted": true,
       "lastAnnouncedScore": "",
       "postedGoalKeys": [],
-      "updatedAt": 1797716447226
+      "updatedAt": 1797717899754
     },
     "401885366": {
       "hs": 0,
