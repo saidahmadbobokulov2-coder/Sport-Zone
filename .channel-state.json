@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-19-v5",
-  "lastHourlySyncKey": "2026-12-19-23",
-  "lastNewsBucketKey": "2026-12-19-23-2",
+  "lastHourlySyncKey": "2026-12-20-0",
+  "lastNewsBucketKey": "2026-12-20-0-0",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -135,7 +135,9 @@
     "sky_https://www.skysports.com/football/manchester-city-vs-hull-city/report/559601",
     "sky_https://www.skysports.com/football/liverpool-vs-tottenham-hotspur/live/559600",
     "a45690e0691ff",
-    "bbc_https://www.bbc.co.uk/sport/football/videos/cqvg2gekk9v7o?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/football/videos/cqvg2gekk9v7o?at_medium=RSS&amp;at_campaign=rss",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o?at_medium=RSS&amp;at_campaign=rss",
+    "bbc_https://www.bbc.co.uk/sport/football/videos/c6wy0kk7epjvo?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
     "arteta odegaard bilan muzokaralarni tasdiqladi va kronkes yangi vinger borasida qaror qabul qilishini aytdi",
@@ -283,7 +285,11 @@
     "gianluigi donnarumma backed by man city boss despite leaving him shaking",
     "janluiji donnarumma man siti bosh murabbiyi tomonidan qo llab quvvatlandi garchi u titrab qolsa ham",
     "man city deserved to win against complicated hull maresca",
-    "mareska man siti murakkab hullga qarshi g alaba qozonishga haqli edi"
+    "mareska man siti murakkab hullga qarshi g alaba qozonishga haqli edi",
+    "donnarumma slips up again to leave questions over man city keeper",
+    "donnarumma yana man siti darvozaboni borasida savollar tug dirish uchun xato qildi",
+    "wsl leaders chelsea beat gutsy brighton to extend unbeaten run",
+    "wsl peshqadami chelsi mag lubiyatsiz seriyasini uzaytirish uchun kuchli brayton ni mag lub etdi"
   ],
   "postedMatchResults": [
     "401932187",
@@ -352,7 +358,12 @@
     "401878740",
     "401879201",
     "401937567",
-    "401882757"
+    "401882757",
+    "401875044",
+    "401937572",
+    "401937576",
+    "401937582",
+    "401937560"
   ],
   "postedLineups": [
     "401900848",
@@ -415,7 +426,9 @@
     "401937582",
     "401937560",
     "401937564",
-    "401885366"
+    "401885366",
+    "401882762",
+    "401874813"
   ],
   "postedSquads": [],
   "postedKickoffs": [
@@ -534,13 +547,14 @@
     },
     "401879200": {
       "hs": 1,
-      "as": 0,
+      "as": 1,
       "halftimePosted": true,
-      "lastAnnouncedScore": "1:0",
+      "lastAnnouncedScore": "1:1",
       "postedGoalKeys": [
-        "364:37"
+        "364:37",
+        "367:55"
       ],
-      "updatedAt": 1797704697215
+      "updatedAt": 1797706916318
     },
     "401879201": {
       "hs": 0,
@@ -601,7 +615,7 @@
         "102:31",
         "102:35"
       ],
-      "updatedAt": 1797704706091
+      "updatedAt": 1797706916318
     },
     "401884692": {
       "hs": 0,
@@ -657,23 +671,15 @@
       "postedGoalKeys": [
         "11420:10"
       ],
-      "updatedAt": 1797704698752
+      "updatedAt": 1797706916318
     },
     "401885366": {
       "hs": 0,
       "as": 0,
-      "halftimePosted": false,
+      "halftimePosted": true,
       "lastAnnouncedScore": "",
       "postedGoalKeys": [],
-      "streamLinks": {
-        "youtube": {
-          "url": "https://www.youtube.com/watch?v=_dIdJwXyfTA",
-          "title": "✅ LIVE | ALVERCA VS GIL VICENTE | LIGA PORTUGAL | LIVE SCORE",
-          "channelName": "Fry Irish"
-        },
-        "telegram": null
-      },
-      "updatedAt": 1797704715032
+      "updatedAt": 1797706917939
     },
     "401937560": {
       "hs": 0,
@@ -715,7 +721,7 @@
         },
         "telegram": null
       },
-      "updatedAt": 1797704715032
+      "updatedAt": 1797706916318
     },
     "401937567": {
       "hs": 1,
