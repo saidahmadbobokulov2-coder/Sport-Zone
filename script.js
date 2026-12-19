@@ -24,12 +24,21 @@
 
   var CUP_COMPETITIONS = [
     { slug: 'uefa.europa.conf', name: 'UEFA Conference League', shortName: 'UECL', country: 'Europe', logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png' },
+    { slug: 'uefa.super_cup', name: 'UEFA Super Cup', shortName: 'USC', country: 'Europe', logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/1746.png' },
     { slug: 'esp.copa_del_rey', name: 'Copa del Rey', shortName: 'CDR', country: 'Spain', logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/80.png' },
+    { slug: 'esp.super_cup', name: 'Spanish Super Cup', shortName: 'SSC', country: 'Spain', logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/431.png' },
     { slug: 'eng.league_cup', name: 'Carabao Cup', shortName: 'EFL', country: 'England', logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/41.png' },
     { slug: 'eng.fa', name: 'FA Cup', shortName: 'FAC', country: 'England', logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/40.png' },
+    { slug: 'eng.charity', name: 'Community Shield', shortName: 'CSH', country: 'England', logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/42.png' },
     { slug: 'ita.coppa_italia', name: 'Coppa Italia', shortName: 'COP', country: 'Italy', logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/2192.png' },
+    { slug: 'ita.super_cup', name: 'Supercoppa Italiana', shortName: 'SCI', country: 'Italy', logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/2193.png' },
     { slug: 'ger.dfb_pokal', name: 'DFB Pokal', shortName: 'DFB', country: 'Germany', logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/2061.png' },
-    { slug: 'fra.coupe_de_france', name: 'Coupe de France', shortName: 'CDF', country: 'France', logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/182.png' }
+    { slug: 'ger.super_cup', name: 'DFL-Supercup', shortName: 'DSC', country: 'Germany', logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/2062.png' },
+    { slug: 'fra.coupe_de_france', name: 'Coupe de France', shortName: 'CDF', country: 'France', logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/182.png' },
+    { slug: 'fra.super_cup', name: 'Trophée des Champions', shortName: 'TDC', country: 'France', logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/183.png' },
+    { slug: 'por.taca.portugal', name: 'Taça de Portugal', shortName: 'TDP', country: 'Portugal', logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/14.png' },
+    { slug: 'ksa.kings.cup', name: "King's Cup", shortName: 'KKC', country: 'Saudi Arabia', logo: 'ksa-logo.svg' },
+    { slug: 'usa.open', name: 'US Open Cup', shortName: 'USO', country: 'USA', logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/19.png' }
   ];
   var ALL_MATCH_COMPETITIONS = DEFAULT_LEAGUES.concat(CUP_COMPETITIONS);
 
@@ -524,56 +533,247 @@
       };
     }
 
+    function format365Date(ymd) {
+      var pts = ymd.split('-');
+      return pts[2] + '/' + pts[1] + '/' + pts[0];
+    }
+
+    function map365Competition(comp) {
+      if (!comp) return null;
+      var id = Number(comp.id);
+      var cid = Number(comp.countryId);
+      var nm = String(comp.name || '');
+      var lower = nm.toLowerCase();
+      var byId = {
+        7: 'eng.1',
+        11: 'esp.1',
+        17: 'ita.1',
+        25: 'ger.1',
+        35: 'fra.1',
+        572: 'uefa.champions',
+        573: 'uefa.europa',
+        7082: 'uefa.europa.conf',
+        104: 'usa.1',
+        73: 'por.1',
+        75: 'por.1',
+        37: 'fra.coupe_de_france',
+        10: 'eng.fa',
+        14: 'eng.league_cup',
+        13: 'esp.copa_del_rey',
+        20: 'ita.coppa_italia',
+        28: 'ger.dfb_pokal',
+        649: 'ksa.1',
+        6164: 'ksa.1',
+        650: 'ksa.1'
+      };
+      var slug = byId[id] || null;
+      if (!slug && cid === 1 && /community shield/i.test(lower)) slug = 'eng.charity';
+      if (!slug && cid === 2 && /super cup|supercopa/i.test(lower)) slug = 'esp.super_cup';
+      if (!slug && cid === 3 && /super cup|supercoppa/i.test(lower)) slug = 'ita.super_cup';
+      if (!slug && cid === 4 && /super cup|supercup/i.test(lower)) slug = 'ger.super_cup';
+      if (!slug && cid === 5 && /troph|super cup/i.test(lower)) slug = 'fra.super_cup';
+      if (!slug && cid === 122 && /pro|saudi|super cup|king/i.test(lower)) slug = 'ksa.1';
+      if (!slug && cid === 11 && /primeira|liga portugal|taça/i.test(lower)) slug = 'por.1';
+      if (!slug) return null;
+      var meta = leagueMeta(slug, nm);
+      var displayName = (slug === 'ksa.1' && id === 6164) ? 'Saudi Super Cup' : meta.name;
+      return { slug: slug, name: displayName, shortName: meta.shortName, logo: meta.logo };
+    }
+
+    function map365Logo(compObj) {
+      if (!compObj || !compObj.id) return '';
+      var v = compObj.imageVersion || 1;
+      return 'https://imagecache.365scores.com/image/upload/f_png,w_80,h_80,c_limit,q_auto:eco,dpr_2,d_Competitors:default1.png/v' + v + '/Competitors/' + compObj.id;
+    }
+
+    function map365Status(g) {
+      var sg = Number(g.statusGroup);
+      var stTxt = String(g.statusText || '').toLowerCase();
+      var isLive = sg === 3;
+      var isCompleted = sg === 4;
+      var isScheduled = sg === 2 || (!isLive && !isCompleted);
+      var isHalftime = isLive && (stTxt.indexOf('half') !== -1 || stTxt === 'ht');
+      var code = isLive ? (isHalftime ? 'halftime' : 'live')
+        : stTxt.indexOf('postponed') !== -1 ? 'postponed'
+        : stTxt.indexOf('cancel') !== -1 ? 'cancelled'
+        : isCompleted ? (stTxt.indexOf('pen') !== -1 ? 'ft_pen' : stTxt.indexOf('aet') !== -1 ? 'ft_aet' : 'finished')
+        : 'scheduled';
+      return {
+        isLive: isLive,
+        isHalftime: isHalftime,
+        isScheduled: isScheduled,
+        isCompleted: isCompleted,
+        displayClock: g.gameTimeDisplay || (isLive && g.gameTime > 0 ? (g.gameTime + "'") : (isCompleted ? 'FT' : '')),
+        code: code
+      };
+    }
+
+    function norm365Game(g, compInfo) {
+      var st = map365Status(g);
+      var h = g.homeCompetitor || {};
+      var a = g.awayCompetitor || {};
+      var hs = (!st.isScheduled && h.score != null && Number(h.score) >= 0) ? Number(h.score) : null;
+      var as = (!st.isScheduled && a.score != null && Number(a.score) >= 0) ? Number(a.score) : null;
+      return {
+        id: '365_' + g.id,
+        date: g.startTime || '',
+        league: compInfo,
+        venue: g.venue ? { name: g.venue.name || '', city: '' } : null,
+        status: st,
+        homeTeam: {
+          id: String(h.id || ''),
+          name: h.name || h.longName || 'Home',
+          shortName: h.shortName || h.symbolicName || h.name || 'Home',
+          logo: map365Logo(h),
+          score: hs,
+          winner: Boolean(h.isWinner)
+        },
+        awayTeam: {
+          id: String(a.id || ''),
+          name: a.name || a.longName || 'Away',
+          shortName: a.shortName || a.symbolicName || a.name || 'Away',
+          logo: map365Logo(a),
+          score: as,
+          winner: Boolean(a.isWinner)
+        }
+      };
+    }
+
+    function normTeamKey(name) {
+      return String(name || '')
+        .toLowerCase()
+        .replace(/\b(fc|cf|sc|ac|afc|club|jeddah|riyadh|al)\b/g, '')
+        .replace(/[^a-z0-9]/g, '')
+        .slice(0, 8);
+    }
+
+    var RELATED_CUP_SLUGS = {
+      'eng.1': ['eng.1', 'eng.fa', 'eng.league_cup', 'eng.charity'],
+      'esp.1': ['esp.1', 'esp.copa_del_rey', 'esp.super_cup'],
+      'ita.1': ['ita.1', 'ita.coppa_italia', 'ita.super_cup'],
+      'ger.1': ['ger.1', 'ger.dfb_pokal', 'ger.super_cup'],
+      'fra.1': ['fra.1', 'fra.coupe_de_france', 'fra.super_cup'],
+      'por.1': ['por.1', 'por.taca.portugal'],
+      'ksa.1': ['ksa.1', 'ksa.kings.cup'],
+      'usa.1': ['usa.1', 'usa.open'],
+      'uefa.champions': ['uefa.champions', 'uefa.champions_qual', 'uefa.super_cup'],
+      'uefa.europa': ['uefa.europa', 'uefa.europa_qual']
+    };
+
+    function expandLeagueSlugs(leagueFilter) {
+      if (!leagueFilter || leagueFilter === 'all') {
+        return ALL_MATCH_COMPETITIONS.map(function (l) { return l.slug; });
+      }
+      return RELATED_CUP_SLUGS[leagueFilter] || [leagueFilter];
+    }
+
+    function fetch365Matches(startYmd, endYmd, allowedSlugs, tz) {
+      var url = 'https://webws.365scores.com/web/games/allscores/?appTypeId=5&langId=1&timezoneName=' +
+        encodeURIComponent(tz || 'Asia/Tashkent') +
+        '&userCountryId=1&sports=1&startDate=' + encodeURIComponent(format365Date(startYmd)) +
+        '&endDate=' + encodeURIComponent(format365Date(endYmd));
+      return fetchJson(url).then(function (data) {
+        var compMap = {};
+        (data.competitions || []).forEach(function (c) { compMap[c.id] = c; });
+        var list = [];
+        (data.games || []).forEach(function (g) {
+          var mappedComp = map365Competition(compMap[g.competitionId]);
+          if (!mappedComp) return;
+          if (allowedSlugs && allowedSlugs.indexOf(mappedComp.slug) === -1) return;
+          list.push(norm365Game(g, mappedComp));
+        });
+        return list;
+      }).catch(function () { return []; });
+    }
+
+    function buildDateRangeWindow(p) {
+      var tz = (p && p.tz) || state.timeZone;
+      var today = getYmdInZone(new Date(), tz);
+      var startYmd = (p && p.date) || today;
+      var endYmd = (p && p.date) || today;
+      if (!p || !p.date) {
+        var rng = (p && p.range) || 'today';
+        if (rng === 'yesterday') { startYmd = shiftYmd(today, -1); endYmd = startYmd; }
+        else if (rng === 'tomorrow') { startYmd = shiftYmd(today, 1); endYmd = startYmd; }
+        else if (rng === 'upcoming') { startYmd = today; endYmd = shiftYmd(today, 5); }
+        else if (rng === 'results') { startYmd = shiftYmd(today, -5); endYmd = today; }
+      }
+      var days = [];
+      var cur = shiftYmd(startYmd, -1);
+      while (cur <= endYmd && days.length < 8) {
+        days.push(cur.replace(/-/g, ''));
+        cur = shiftYmd(cur, 1);
+      }
+      return { tz: tz, startYmd: startYmd, endYmd: endYmd, espnDays: days };
+    }
+
     if (path === '/leagues') {
       return Promise.resolve({ leagues: DEFAULT_LEAGUES.slice() });
     }
 
     if (path === '/matches') {
       var p = params || {};
-      var dates = buildDatesParam(p);
-      var slugs = (!p.league || p.league === 'all') ? ALL_MATCH_COMPETITIONS.map(function (l) { return l.slug; }) : [p.league];
+      var win = buildDateRangeWindow(p);
+      var isAllLeagues = !p.league || p.league === 'all';
+      var slugs = expandLeagueSlugs(p.league);
 
-      function runMatchQueries(dateQueries) {
-        var tasks = [];
-        slugs.forEach(function (slug) {
-          dateQueries.forEach(function (dq) {
-            tasks.push(
-              fetchJson(ESPN_SITE + '/' + encodeURIComponent(slug) + '/scoreboard?dates=' + dq)
-                .then(function (d) {
-                  var ln = (d.leagues && d.leagues[0] && d.leagues[0].name) || slug;
-                  return (d.events || []).map(function (ev) { return normEvent(ev, slug, ln); });
-                })
-            );
-          });
+      var espnTasks = [];
+      slugs.forEach(function (slug) {
+        win.espnDays.forEach(function (dq) {
+          espnTasks.push(
+            fetchJson(ESPN_SITE + '/' + encodeURIComponent(slug) + '/scoreboard?dates=' + dq)
+              .then(function (d) {
+                var ln = (d.leagues && d.leagues[0] && d.leagues[0].name) || slug;
+                return (d.events || []).map(function (ev) { return normEvent(ev, slug, ln); });
+              })
+          );
         });
-        return Promise.allSettled(tasks).then(function (resList) {
-          var seen = {};
-          var out = [];
-          var ok = 0;
-          resList.forEach(function (r) {
-            if (r.status === 'fulfilled') {
-              ok++;
-              r.value.forEach(function (m) {
-                if (!seen[m.id]) { seen[m.id] = true; out.push(m); }
-              });
-            }
-          });
-          return { ok: ok, out: out };
-        });
-      }
+      });
 
-      return runMatchQueries([dates]).then(function (res) {
-        if (res.ok === 0 && !p.date && (p.range === 'results' || p.range === 'upcoming')) {
-          var todayStr = getYmdInZone(new Date(), p.tz || state.timeZone);
-          var days = p.range === 'results'
-            ? [todayStr.replace(/-/g, ''), shiftYmd(todayStr, -1).replace(/-/g, ''), shiftYmd(todayStr, -2).replace(/-/g, '')]
-            : [todayStr.replace(/-/g, ''), shiftYmd(todayStr, 1).replace(/-/g, ''), shiftYmd(todayStr, 2).replace(/-/g, '')];
-          return runMatchQueries(days);
-        }
-        return res;
-      }).then(function (res) {
-        if (!res.ok) throw new Error('Failed to fetch');
-        var out = res.out;
+      return Promise.all([
+        Promise.allSettled(espnTasks),
+        fetch365Matches(win.startYmd, win.endYmd, isAllLeagues ? null : slugs, win.tz)
+      ]).then(function (both) {
+        var espnResults = both[0];
+        var extra365 = both[1] || [];
+        var seenIds = {};
+        var seenMatchKeys = {};
+        var out = [];
+        var ok = 0;
+
+        espnResults.forEach(function (r) {
+          if (r.status === 'fulfilled') {
+            ok++;
+            r.value.forEach(function (m) {
+              if (seenIds[m.id]) return;
+              seenIds[m.id] = true;
+              var dayKey = getYmdInZone(new Date(m.date), win.tz);
+              var mKey = dayKey + ':' + normTeamKey(m.homeTeam.name) + ':' + normTeamKey(m.awayTeam.name);
+              seenMatchKeys[mKey] = true;
+              out.push(m);
+            });
+          }
+        });
+
+        extra365.forEach(function (m) {
+          ok++;
+          var dayKey = getYmdInZone(new Date(m.date), win.tz);
+          var mKey = dayKey + ':' + normTeamKey(m.homeTeam.name) + ':' + normTeamKey(m.awayTeam.name);
+          if (!seenIds[m.id] && !seenMatchKeys[mKey]) {
+            seenIds[m.id] = true;
+            seenMatchKeys[mKey] = true;
+            out.push(m);
+          }
+        });
+
+        if (!ok) throw new Error('Failed to fetch');
+
+        out = out.filter(function (m) {
+          if (p.status === 'live' && m.status.isLive) return true;
+          var localDay = getYmdInZone(new Date(m.date), win.tz);
+          return localDay >= win.startYmd && localDay <= win.endYmd;
+        });
+
         if (p.status === 'live') out = out.filter(function (m) { return m.status.isLive; });
         else if (p.status === 'scheduled') out = out.filter(function (m) { return m.status.isScheduled; });
         else if (p.status === 'finished') out = out.filter(function (m) { return m.status.isCompleted; });
@@ -596,6 +796,73 @@
     var matchDetailMatch = path.match(/^\/matches\/([^/]+)$/);
     if (matchDetailMatch) {
       var matchId = decodeURIComponent(matchDetailMatch[1]);
+      if (matchId.indexOf('365_') === 0) {
+        var raw365Id = matchId.slice(4);
+        var url365 = 'https://webws.365scores.com/web/game/?appTypeId=5&langId=1&timezoneName=' +
+          encodeURIComponent(state.timeZone || 'Asia/Tashkent') + '&gameId=' + encodeURIComponent(raw365Id);
+        return fetchJson(url365).then(function (resp) {
+          var g = resp.game;
+          if (!g) throw new Error('Match not found');
+          var compObj = (resp.competitions && resp.competitions[0]) || { id: g.competitionId, name: g.competitionDisplayName || 'Football' };
+          var compInfo = map365Competition(compObj) || { slug: 'ksa.1', name: compObj.name || 'Football', shortName: 'FTB', logo: '' };
+          var baseMatch = norm365Game(g, compInfo);
+          var membersMap = {};
+          [g.homeCompetitor, g.awayCompetitor].forEach(function (tm) {
+            ((tm && tm.lineups && tm.lineups.members) || []).forEach(function (mb) {
+              membersMap[mb.id] = mb.name || '';
+            });
+          });
+          var events = (g.events || []).map(function (ev) {
+            var en = String((ev.eventType && ev.eventType.name) || '').toLowerCase();
+            var cat = en.indexOf('goal') !== -1 ? 'goal'
+              : en.indexOf('red') !== -1 ? 'red_card'
+              : en.indexOf('yellow') !== -1 ? 'yellow_card'
+              : en.indexOf('sub') !== -1 ? 'substitution' : null;
+            if (!cat) return null;
+            var pName = membersMap[ev.playerId] || '';
+            var extraName = (ev.extraPlayers && ev.extraPlayers[0] && membersMap[ev.extraPlayers[0]]) || '';
+            return {
+              category: cat,
+              teamId: String(ev.competitorId || ''),
+              teamName: String(ev.competitorId) === baseMatch.homeTeam.id ? baseMatch.homeTeam.name : baseMatch.awayTeam.name,
+              clock: ev.gameTimeDisplay || (ev.gameTime ? ev.gameTime + "'" : ''),
+              period: ev.stageId || 1,
+              player: pName,
+              isPenalty: en.indexOf('pen') !== -1,
+              isOwnGoal: en.indexOf('own') !== -1,
+              assist: cat === 'goal' ? extraName : '',
+              playerIn: cat === 'substitution' ? pName : '',
+              playerOut: cat === 'substitution' ? extraName : ''
+            };
+          }).filter(Boolean);
+          var lineups = [g.homeCompetitor, g.awayCompetitor].map(function (tm) {
+            var mbs = (tm && tm.lineups && tm.lineups.members) || [];
+            if (!mbs.length) return null;
+            var starters = [];
+            var subs = [];
+            mbs.forEach(function (mb) {
+              var item = { jersey: mb.jerseyNumber || '–', name: mb.name || '', position: (mb.position && mb.position.shortName) || '' };
+              if (mb.status === 1) starters.push(item);
+              else subs.push(item);
+            });
+            return { teamName: (tm && tm.name) || '', formation: (tm && tm.lineups && tm.lineups.formation) || '', starters: starters, substitutes: subs };
+          }).filter(Boolean);
+          var statistics = (g.statistics || []).map(function (st) {
+            return { name: st.name || '', label: st.name || '', home: st.homeValue != null ? String(st.homeValue) : '0', away: st.awayValue != null ? String(st.awayValue) : '0' };
+          });
+          return {
+            match: Object.assign({}, baseMatch, {
+              referee: (g.officials && g.officials[0] && g.officials[0].name) || '',
+              attendance: g.attendance || null,
+              events: events,
+              statistics: statistics,
+              lineups: lineups,
+              recentForm: [],
+              headToHead: []
+            })
+          };
+        });
+      }
       var hint = (params && params.league) || '';
       var trySlugs = hint
         ? [hint].concat(ALL_MATCH_COMPETITIONS.map(function (l) { return l.slug; }).filter(function (s) { return s !== hint; }))
