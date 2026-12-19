@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-19-v5",
   "lastHourlySyncKey": "2026-12-20-0",
-  "lastNewsBucketKey": "2026-12-20-0-3",
+  "lastNewsBucketKey": "2026-12-20-0-5",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -139,7 +139,9 @@
     "bbc_https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/videos/c6wy0kk7epjvo?at_medium=RSS&amp;at_campaign=rss",
     "feb60b5b5fe19",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/crkgvg1k3qdyo?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/football/articles/crkgvg1k3qdyo?at_medium=RSS&amp;at_campaign=rss",
+    "a2b58cd567cae",
+    "sky_https://www.skysports.com/watch/video/13625914/liverpool-2-1-tottenham-hotspur-premier-league-highlights"
   ],
   "postedNewsTitles": [
     "arteta odegaard bilan muzokaralarni tasdiqladi va kronkes yangi vinger borasida qaror qabul qilishini aytdi",
@@ -295,7 +297,11 @@
     "cody gakpo scores twice against tottenham sends liverpool third",
     "kodi gakpo tottenxem ga qarshi o yinda ikkita gol urdi va liverpul ni uchinchi o ringa olib chiqdi",
     "gakpo stars while solanke flops player ratings for liverpool v spurs",
-    "gakpo yulduz bo ldi solanke esa muvaffaqiyatsizlikka uchradi liverpul tottenxem o rtasidagi o yin uchun o yinchilar reytingi"
+    "gakpo yulduz bo ldi solanke esa muvaffaqiyatsizlikka uchradi liverpul tottenxem o rtasidagi o yin uchun o yinchilar reytingi",
+    "silky gakpo double downs spurs as liverpool remain in title picture",
+    "silky gakpo tottenxem ning dublini nishonga oldi liverpul esa chempionlik poygasida o z o rnini saqlab qoldi",
+    "gakpo double sees liverpool jump to third in pl table",
+    "gakpo dubli liverpul ga apl turnir jadvalida uchinchi o ringa ko tarilish imkonini berdi"
   ],
   "postedMatchResults": [
     "401932187",
@@ -439,7 +445,8 @@
     "401885366",
     "401882762",
     "401874813",
-    "401937577"
+    "401937577",
+    "401885364"
   ],
   "postedSquads": [],
   "postedKickoffs": [
@@ -469,7 +476,8 @@
     "401879200",
     "401884699",
     "401882760",
-    "401885366"
+    "401885366",
+    "401874813"
   ],
   "postedGoalVideos": [],
   "postedVideoIds": [
@@ -515,6 +523,22 @@
     "haaland the kind giant"
   ],
   "liveMatchSnapshots": {
+    "401874813": {
+      "hs": 0,
+      "as": 0,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "streamLinks": {
+        "youtube": {
+          "url": "https://www.youtube.com/watch?v=TgaPry2pvXY",
+          "title": "AS Roma vs Juventus LIVE | Italian Serie A | Live Football Match & Score",
+          "channelName": "The Daily Guardian"
+        },
+        "telegram": null
+      },
+      "updatedAt": 1797710210512
+    },
     "401874973": {
       "hs": 1,
       "as": 1,
@@ -690,7 +714,7 @@
       "halftimePosted": true,
       "lastAnnouncedScore": "",
       "postedGoalKeys": [],
-      "updatedAt": 1797708624151
+      "updatedAt": 1797710210512
     },
     "401937560": {
       "hs": 0,
