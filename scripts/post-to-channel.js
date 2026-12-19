@@ -1251,17 +1251,21 @@ async function postMatchKickoffs(state) {
       if (seen.has(m.id)) return false;
       seen.add(m.id);
       if (m.status?.isCompleted) return false;
-      if (!isImportantChannelMatch(m)) return false;
+      if (!isImportantChannelMatch(m) && !state.postedLineups.includes(m.id)) return false;
       if (state.postedKickoffs.includes(m.id)) return false;
       const ageMs = nowMs - new Date(m.date).getTime();
       if (m.status?.isLive) {
-        return ageMs >= -5 * 60 * 1000 && ageMs <= 12 * 60 * 1000;
+        return ageMs >= -5 * 60 * 1000 && ageMs <= 35 * 60 * 1000;
       }
-      // Probe matches whose kickoff time just arrived (scoreboard can lag 1-3 min)
-      return ageMs >= -60 * 1000 && ageMs <= 8 * 60 * 1000;
+      // Probe matches around kickoff time (scoreboard can lag summary by 1-3 min)
+      return ageMs >= -90 * 1000 && ageMs <= 15 * 60 * 1000;
     })
-    .sort((a, b) => matchPriorityScore(b) - matchPriorityScore(a))
-    .slice(0, 12);
+    .sort((a, b) => {
+      const liveDiff = Number(Boolean(b.status?.isLive)) - Number(Boolean(a.status?.isLive));
+      if (liveDiff !== 0) return liveDiff;
+      return matchPriorityScore(b) - matchPriorityScore(a);
+    })
+    .slice(0, 20);
 
   if (!candidates.length) return 0;
 
@@ -1284,8 +1288,8 @@ async function postMatchKickoffs(state) {
     if (!m.status?.isLive || m.status?.isCompleted) continue;
 
     const clockMin = parseClockMinutes(m.status?.displayClock);
-    // Do NOT post late "O'yin boshlandi!" alerts at random minutes like 18', 27', 45'
-    if (m.status?.isHalftime || clockMin > 7) {
+    // Only skip if match is already at halftime or late 2nd half
+    if (m.status?.isHalftime || clockMin > 40) {
       state.postedKickoffs.push(m.id);
       continue;
     }
@@ -1296,13 +1300,18 @@ async function postMatchKickoffs(state) {
 
     const streams = await findLiveBroadcastLinks(m);
     const streamBlock = formatStreamLinksBlock(streams);
-    const clockLabel = clockMin <= 1 ? "0'" : `${clockMin}'`;
+    const kickoffTimeStr = formatTashkentTime(m.date);
+    const titleSuffix = clockMin <= 3 ? "(0')" : '';
+    const timeLine = clockMin <= 3
+      ? `🕒 Boshlanish vaqti: ${escHtml(kickoffTimeStr)}`
+      : `🕒 Boshlangan: ${escHtml(kickoffTimeStr)} (⏱ ${clockMin}'-daqiqa)`;
 
     const caption = [
-      `🟢 <b>O'YIN BOSHLANDI! (${escHtml(clockLabel)})</b>`,
+      `🟢 <b>O'YIN BOSHLANDI!${titleSuffix ? ' ' + titleSuffix : ''}</b>`,
       '',
       `🏆 ${escHtml(leagueUz(m.league))}`,
       `🏟 "${escHtml(m.homeTeam.shortName)}" — "${escHtml(m.awayTeam.shortName)}"`,
+      timeLine,
       ...(venueLine ? [venueLine] : []),
       ...(streamBlock ? ['', streamBlock] : []),
       '',
@@ -1340,6 +1349,7 @@ async function postMatchKickoffs(state) {
       hs: Number(m.homeTeam.score ?? 0),
       as: Number(m.awayTeam.score ?? 0),
       halftimePosted: false,
+      lastAnnouncedScore: '',
       postedGoalKeys: []
     };
     state.liveMatchSnapshots[m.id] = {
@@ -1348,7 +1358,7 @@ async function postMatchKickoffs(state) {
       updatedAt: Date.now()
     };
     posted++;
-    if (posted >= 8) break;
+    if (posted >= 10) break;
     await new Promise((r) => setTimeout(r, 700));
   }
   return posted;
@@ -1365,7 +1375,7 @@ async function postLiveUpdates(state) {
     .filter((m) => {
       if (seen.has(m.id)) return false;
       seen.add(m.id);
-      return Boolean(m.status?.isLive) && isImportantChannelMatch(m);
+      return Boolean(m.status?.isLive) && (isImportantChannelMatch(m) || state.postedLineups.includes(m.id));
     })
     .sort((a, b) => matchPriorityScore(b) - matchPriorityScore(a));
 
@@ -1403,7 +1413,7 @@ async function postLiveUpdates(state) {
       continue;
     }
 
-    if (totalAlerts >= 8) continue;
+    if (totalAlerts >= 10) continue;
 
     let detailEvents = [];
     let matchVideos = [];
@@ -1420,37 +1430,55 @@ async function postLiveUpdates(state) {
     const goalEvents = [
       ...detailEvents,
       ...sbGoals.filter((g) => !seenGoalSignatures.has(buildGoalDedupKey(g)))
-    ];
-    const homeGoals = groupGoalTexts(goalEvents.filter((g) => String(g.teamId) === String(m.homeTeam.id)));
-    const awayGoals = groupGoalTexts(goalEvents.filter((g) => String(g.teamId) === String(m.awayTeam.id)));
+    ].sort((a, b) => parseClockMinutes(a.clock) - parseClockMinutes(b.clock));
+
+    const homeGoalsAll = groupGoalTexts(goalEvents.filter((g) => String(g.teamId) === String(m.homeTeam.id)));
+    const awayGoalsAll = groupGoalTexts(goalEvents.filter((g) => String(g.teamId) === String(m.awayTeam.id)));
 
     const postedKeys = new Set(prev.postedGoalKeys || []);
 
     if (scoreIncreased) {
-      const newGoals = goalEvents
-        .map((g) => ({
+      const isLateMidGameJoin = !hasPrevSnap && (hs + as > 3 || currentClockMin > 45);
+      const indexedNewGoals = goalEvents
+        .map((g, idx) => ({
           g,
+          idx,
           key: buildGoalDedupKey(g),
           min: parseClockMinutes(g.clock)
         }))
         .filter((x) => {
           if (postedKeys.has(x.key)) return false;
-          // Ignore stale goals from > 12 min earlier when joining a match mid-game
-          if (!hasPrevSnap && currentClockMin > 10 && x.min > 0 && currentClockMin - x.min > 8) {
-            return false;
-          }
-          if (currentClockMin > 15 && x.min > 0 && currentClockMin - x.min > 12) {
-            return false;
-          }
+          if (isLateMidGameJoin && x.min > 0 && currentClockMin - x.min > 12) return false;
           return true;
         });
 
-      const scoreDiff = Math.max(1, Math.min(hasPrevSnap ? 2 : 1, (hs + as) - (prev.hs + prev.as)));
-      const goalsToAnnounce = newGoals.slice(-scoreDiff);
-      const midGameMissingSnap = !hasPrevSnap && (hs + as > 1 || currentClockMin > 12);
+      const scoreDiff = Math.max(1, (hs + as) - (prev.hs + prev.as));
+      const maxBatch = isLateMidGameJoin ? 1 : Math.min(3, scoreDiff);
+      const goalsToAnnounce = indexedNewGoals.slice(-maxBatch);
 
       if (goalsToAnnounce.length) {
-        for (const { g, key } of goalsToAnnounce) {
+        let newHomeCount = 0;
+        let newAwayCount = 0;
+        for (const item of goalsToAnnounce) {
+          if (String(item.g.teamId) === String(m.homeTeam.id)) newHomeCount++;
+          else newAwayCount++;
+        }
+        let stepHs = Math.max(0, hs - newHomeCount);
+        let stepAs = Math.max(0, as - newAwayCount);
+
+        for (const { g, idx, key } of goalsToAnnounce) {
+          if (String(g.teamId) === String(m.homeTeam.id)) stepHs++;
+          else stepAs++;
+
+          const stepMatch = {
+            ...m,
+            homeTeam: { ...m.homeTeam, score: stepHs },
+            awayTeam: { ...m.awayTeam, score: stepAs }
+          };
+          const stepEvents = goalEvents.slice(0, idx + 1);
+          const stepHomeGoals = groupGoalTexts(stepEvents.filter((ev) => String(ev.teamId) === String(m.homeTeam.id)));
+          const stepAwayGoals = groupGoalTexts(stepEvents.filter((ev) => String(ev.teamId) === String(m.awayTeam.id)));
+
           const scorer = decodeEntities(g.player || 'Gol').trim();
           const clock = g.clock ? `${g.clock}` : m.status?.displayClock || 'JONLI';
           const tag = g.isPenalty ? ' (penalti)' : g.isOwnGoal ? ' (avtogol)' : '';
@@ -1459,7 +1487,7 @@ async function postLiveUpdates(state) {
             `⚽️ <b>GOOOL! ${escHtml(scorer)}${tag} (${escHtml(clock)})</b>`,
             '',
             `🏆 ${escHtml(leagueUz(m.league))}`,
-            `🏟 "${escHtml(m.homeTeam.shortName)}" <b>${hs} : ${as}</b> "${escHtml(m.awayTeam.shortName)}"${assistLine}`,
+            `🏟 "${escHtml(m.homeTeam.shortName)}" <b>${stepHs} : ${stepAs}</b> "${escHtml(m.awayTeam.shortName)}"${assistLine}`,
             '',
             `📲 <a href="${CHANNEL_LINK}">SPORTZONE | Futbol</a> • <a href="${SITE_URL}">Sayt</a>`
           ].join('\n');
@@ -1467,9 +1495,9 @@ async function postLiveUpdates(state) {
           let sent = false;
           try {
             const png = await buildMatchResultCard(
-              m,
-              homeGoals,
-              awayGoals,
+              stepMatch,
+              stepHomeGoals,
+              stepAwayGoals,
               `GOOOL! ${clock.toUpperCase()}`,
               '#10b981'
             );
@@ -1511,7 +1539,7 @@ async function postLiveUpdates(state) {
           totalAlerts++;
           await new Promise((r) => setTimeout(r, 800));
         }
-      } else if (!midGameMissingSnap) {
+      } else if (!isLateMidGameJoin) {
         const liveClock = m.status?.displayClock || 'JONLI';
         const caption = [
           `⚽️ <b>GOOOL! Hisob o'zgardi (${escHtml(liveClock)})</b>`,
@@ -1525,8 +1553,8 @@ async function postLiveUpdates(state) {
         try {
           const png = await buildMatchResultCard(
             m,
-            homeGoals,
-            awayGoals,
+            homeGoalsAll,
+            awayGoalsAll,
             `GOOOL! ${String(liveClock).toUpperCase()}`,
             '#10b981'
           );
@@ -1556,10 +1584,10 @@ async function postLiveUpdates(state) {
       prev.lastAnnouncedScore = scoreSig;
     }
 
-    if (shouldCheckHalftime && totalAlerts < 10) {
+    if (shouldCheckHalftime && totalAlerts < 12) {
       const scorersBlock =
-        homeGoals.length || awayGoals.length
-          ? `⚽ Gollar: ${escHtml(homeGoals.join(', ') || '—')} — ${escHtml(awayGoals.join(', ') || '—')}`
+        homeGoalsAll.length || awayGoalsAll.length
+          ? `⚽ Gollar: ${escHtml(homeGoalsAll.join(', ') || '—')} — ${escHtml(awayGoalsAll.join(', ') || '—')}`
           : '';
       const caption = [
         `⏱ <b>1-TAYM YAKUNLANDI (Tanaffus)</b>`,
@@ -1575,8 +1603,8 @@ async function postLiveUpdates(state) {
       try {
         const png = await buildMatchResultCard(
           m,
-          homeGoals,
-          awayGoals,
+          homeGoalsAll,
+          awayGoalsAll,
           '1-TAYM YAKUNLANDI',
           '#f59e0b'
         );
@@ -2015,17 +2043,31 @@ async function postMatchLineups(state) {
 
   const nowMs = Date.now();
   const seen = new Set();
-  const targets = [...(todayRes.matches || []), ...(upcomingRes.matches || []), ...(yestRes.matches || [])]
+  const allCandidates = [...(todayRes.matches || []), ...(upcomingRes.matches || []), ...(yestRes.matches || [])]
     .filter((m) => {
       if (seen.has(m.id)) return false;
       seen.add(m.id);
       if (state.postedLineups.includes(m.id)) return false;
       if (m.status?.isCompleted) return false;
       const diffMs = new Date(m.date).getTime() - nowMs;
-      return m.status?.isLive || (diffMs <= 24 * 3600 * 1000 && diffMs >= -25 * 60 * 1000);
-    })
+      return m.status?.isLive || (diffMs <= 24 * 3600 * 1000 && diffMs >= -45 * 60 * 1000);
+    });
+
+  // Always check live & imminent (<= 2.5h to kickoff) matches first so tomorrow's games never push today's Man City/etc. out of the batch
+  const isImminent = (m) => {
+    if (m.status?.isLive) return true;
+    const diffMs = new Date(m.date).getTime() - nowMs;
+    return diffMs <= 2.5 * 3600 * 1000;
+  };
+  const tier1 = allCandidates
+    .filter(isImminent)
     .sort((a, b) => matchPriorityScore(b) - matchPriorityScore(a))
-    .slice(0, 28);
+    .slice(0, 32);
+  const tier2 = allCandidates
+    .filter((m) => !isImminent(m) && !state.postedSquads.includes(m.id))
+    .sort((a, b) => matchPriorityScore(b) - matchPriorityScore(a))
+    .slice(0, 12);
+  const targets = [...tier1, ...tier2];
 
   if (!targets.length) return 0;
 
