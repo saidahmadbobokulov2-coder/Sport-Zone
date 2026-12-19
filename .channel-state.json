@@ -1,7 +1,7 @@
 {
-  "lastScheduleDate": "2026-12-19-v5",
-  "lastHourlySyncKey": "2026-12-20-3",
-  "lastNewsBucketKey": "2026-12-20-3-0",
+  "lastScheduleDate": "2026-12-20-v5",
+  "lastHourlySyncKey": "2026-12-20-4",
+  "lastNewsBucketKey": "2026-12-20-4-1",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -149,7 +149,9 @@
     "b6e78d7983464",
     "0f92b798fbda0",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cr5y1yz7g0k3o?at_medium=RSS&amp;at_campaign=rss",
-    "85d9044a73190"
+    "85d9044a73190",
+    "sky_https://www.skysports.com/football/news/11095/13625963/paper-talkman-utd-and-arsenal-transfer-news-premier-league-rivals-in-race-to-sign-ollie-watkins-paper-talk",
+    "bbc_https://www.bbc.co.uk/iplayer/episode/m0035znn?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
     "arteta odegaard bilan muzokaralarni tasdiqladi va kronkes yangi vinger borasida qaror qabul qilishini aytdi",
@@ -325,7 +327,11 @@
     "two goal gakpo offers liverpool timely reminder of quality",
     "ikki golli gakpo liverpul ga sifatni o z vaqtida eslatadi",
     "iraola heaps praise on gakpo after he comes back to haunt spurs again",
-    "iraola gakpo yana tottenxem ga qaytganidan keyin uni maqtadi"
+    "iraola gakpo yana tottenxem ga qaytganidan keyin uni maqtadi",
+    "papers man utd and arsenal in race to sign watkins",
+    "gazetalar manchester yunayted va arsenal uotkins bilan shartnoma imzolash uchun kurashmoqda",
+    "match of the day",
+    "kunning eng yaxshi o yini"
   ],
   "postedMatchResults": [
     "401932187",
@@ -534,7 +540,8 @@
     "OOl6ByOSw3Q",
     "kRzuqsRBAYk",
     "R5j7M6kX_lo",
-    "o6L-je6hbck"
+    "o6L-je6hbck",
+    "KAkwr_76KOk"
   ],
   "postedVideoTitles": [
     "maguire headbutts heaven episode 4 the mockumentary crystal palace 2 1 manchester united",
@@ -552,7 +559,8 @@
     "12 days of football christmas 2026",
     "one piece of good news and one piece of bad news",
     "four years ago on this very night",
-    "haaland the kind giant"
+    "haaland the kind giant",
+    "gerard maldini gerard lee"
   ],
   "liveMatchSnapshots": {
     "401874813": {
