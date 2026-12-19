@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-19-v5",
   "lastHourlySyncKey": "2026-12-19-21",
-  "lastNewsBucketKey": "2026-12-19-21-0",
+  "lastNewsBucketKey": "2026-12-19-21-3",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -127,7 +127,8 @@
     "40983f100f97c",
     "d61d2f8bae84d",
     "9ea701fa3612a",
-    "sky_https://www.skysports.com/football/aston-villa-women-vs-london-city-lionesses/report/575840"
+    "sky_https://www.skysports.com/football/aston-villa-women-vs-london-city-lionesses/report/575840",
+    "de053e80720ad"
   ],
   "postedNewsTitles": [
     "arteta odegaard bilan muzokaralarni tasdiqladi va kronkes yangi vinger borasida qaror qabul qilishini aytdi",
@@ -259,7 +260,9 @@
     "usmnt s antonee robinson sent off for fulham vs leeds",
     "usmnt himoyachisi antonee robinson fulxem va lids o rtasidagi o yinda maydondan chetlatildi",
     "earps saves another penalty in london city win at villa",
-    "earps london sitining villa ustidan qozongan g alabasida yana bir penaltini qaytarib oldi"
+    "earps london sitining villa ustidan qozongan g alabasida yana bir penaltini qaytarib oldi",
+    "ten man brentford thumped at home by newcastle",
+    "o n kishilik brentford o z uyida nyukasl ni mag lub etdi"
   ],
   "postedMatchResults": [
     "401932187",
@@ -315,7 +318,15 @@
     "401937598",
     "401879203",
     "401882758",
-    "401874973"
+    "401874973",
+    "401884698",
+    "401884696",
+    "401884695",
+    "401884692",
+    "401937594",
+    "401937595",
+    "401937575",
+    "401937561"
   ],
   "postedLineups": [
     "401900848",
@@ -368,7 +379,16 @@
     "401937595",
     "401937575",
     "401937567",
-    "401937561"
+    "401937561",
+    "401879200",
+    "401875044",
+    "401884699",
+    "401882760",
+    "401937572",
+    "401937576",
+    "401937582",
+    "401937560",
+    "401937564"
   ],
   "postedSquads": [],
   "postedKickoffs": [
@@ -451,7 +471,7 @@
       "postedGoalKeys": [
         "349:45"
       ],
-      "updatedAt": 1797696454702
+      "updatedAt": 1797698356031
     },
     "401879199": {
       "hs": 1,
@@ -461,7 +481,7 @@
       "postedGoalKeys": [
         "382:42"
       ],
-      "updatedAt": 1797696453284
+      "updatedAt": 1797698356031
     },
     "401879201": {
       "hs": 0,
@@ -469,7 +489,7 @@
       "halftimePosted": true,
       "lastAnnouncedScore": "",
       "postedGoalKeys": [],
-      "updatedAt": 1797696456152
+      "updatedAt": 1797698356031
     },
     "401879203": {
       "hs": 1,
@@ -499,7 +519,7 @@
         "88:9",
         "88:45"
       ],
-      "updatedAt": 1797696458926
+      "updatedAt": 1797698356031
     },
     "401882758": {
       "hs": 2,
@@ -569,14 +589,16 @@
       "updatedAt": 1797694771694
     },
     "401937567": {
-      "hs": 0,
+      "hs": 1,
       "as": 1,
       "halftimePosted": true,
-      "lastAnnouncedScore": "0:1",
+      "lastAnnouncedScore": "1:1",
       "postedGoalKeys": [
-        "17483:45"
+        "17483:45",
+        "19386:92",
+        "19386:90"
       ],
-      "updatedAt": 1797696464726
+      "updatedAt": 1797698360189
     },
     "401937575": {
       "hs": 1,
