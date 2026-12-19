@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-19-v5",
-  "lastHourlySyncKey": "2026-12-19-16",
-  "lastNewsBucketKey": "2026-12-19-16-4",
+  "lastHourlySyncKey": "2026-12-19-17",
+  "lastNewsBucketKey": "2026-12-19-17-0",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -114,7 +114,8 @@
     "sky_https://www.skysports.com/football/news/11095/13625288/john-mcginn-exclusive-aston-villa-captain-hopeful-for-the-future-ahead-of-morgan-rogers-and-emi-martinez-reunion",
     "sky_https://www.skysports.com/football/live-blog/11095/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
     "sky_https://www.skysports.com/football/news/11095/13624532/fran-kirby-brighton-women-midfielder-on-chelsea-women-career-and-seagulls-progress-ahead-of-wsl-clash",
-    "sky_https://www.skysports.com/football/birmingham-city-vs-west-ham-united/live/560750"
+    "sky_https://www.skysports.com/football/birmingham-city-vs-west-ham-united/live/560750",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/c9vg2g8ejk0no?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
     "arteta odegaard bilan muzokaralarni tasdiqladi va kronkes yangi vinger borasida qaror qabul qilishini aytdi",
@@ -228,7 +229,9 @@
     "kirby would i celebrate against chelsea we ve got to get past them first",
     "kirbi chelsi ga qarshi o yinni nishonlaymanmi biz birinchi navbatda ulardan o tishimiz kerak",
     "birmingham vs west ham team news live",
-    "birmingem vest xem o yini jonli efirda"
+    "birmingem vest xem o yini jonli efirda",
+    "door even more closed on endrick exit mourinho",
+    "endrikning chiqishida eshik bundan ham yopiq mourino"
   ],
   "postedMatchResults": [
     "401932187",
@@ -318,7 +321,8 @@
     "401874996",
     "401937569",
     "401879203",
-    "401937598"
+    "401937598",
+    "401882758"
   ],
   "postedSquads": [],
   "postedKickoffs": [
@@ -335,7 +339,8 @@
     "401937579",
     "401937593",
     "401937563",
-    "401938809"
+    "401938809",
+    "401937598"
   ],
   "postedGoalVideos": [],
   "postedVideoIds": [
@@ -378,5 +383,21 @@
     "one piece of good news and one piece of bad news",
     "four years ago on this very night"
   ],
-  "liveMatchSnapshots": {}
+  "liveMatchSnapshots": {
+    "401937598": {
+      "hs": 1,
+      "as": 0,
+      "halftimePosted": false,
+      "postedGoalKeys": [],
+      "streamLinks": {
+        "youtube": {
+          "url": "https://www.youtube.com/watch?v=vb3uRa4K218",
+          "title": "Les Ulis vs Saint-Ouen L'Aumône - Coupe de France - Live Scoreboard",
+          "channelName": "NetAndGoal"
+        },
+        "telegram": null
+      },
+      "updatedAt": 1797682020665
+    }
+  }
 }
