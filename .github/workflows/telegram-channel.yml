@@ -40,8 +40,42 @@ jobs:
         run: |
           git config user.name "SPORTZONE Bot"
           git config user.email "bot@sportzone.uz"
-          git add .channel-state.json
-          if ! git diff --cached --quiet; then
+          for i in 1 2 3; do
+            git fetch origin main
+            node -e '
+              const fs = require("fs");
+              const { execSync } = require("child_process");
+              const local = JSON.parse(fs.readFileSync(".channel-state.json", "utf8"));
+              let remote = {};
+              try {
+                remote = JSON.parse(execSync("git show origin/main:.channel-state.json", { encoding: "utf8" }));
+              } catch {}
+              const union = (a, b, cap) => Array.from(new Set([...(b || []), ...(a || [])])).slice(-cap);
+              const merged = {
+                lastScheduleDate: local.lastScheduleDate || remote.lastScheduleDate || "",
+                lastHourlySyncKey: local.lastHourlySyncKey || remote.lastHourlySyncKey || "",
+                lastNewsBucketKey: local.lastNewsBucketKey || remote.lastNewsBucketKey || "",
+                postedNewsIds: union(local.postedNewsIds, remote.postedNewsIds, 500),
+                postedNewsTitles: union(local.postedNewsTitles, remote.postedNewsTitles, 500),
+                postedMatchResults: union(local.postedMatchResults, remote.postedMatchResults, 150),
+                postedLineups: union(local.postedLineups, remote.postedLineups, 150),
+                postedSquads: union(local.postedSquads, remote.postedSquads, 150),
+                postedKickoffs: union(local.postedKickoffs, remote.postedKickoffs, 150),
+                postedGoalVideos: union(local.postedGoalVideos, remote.postedGoalVideos, 150),
+                postedVideoIds: union(local.postedVideoIds, remote.postedVideoIds, 150),
+                postedVideoTitles: union(local.postedVideoTitles, remote.postedVideoTitles, 150),
+                liveMatchSnapshots: { ...(remote.liveMatchSnapshots || {}), ...(local.liveMatchSnapshots || {}) }
+              };
+              fs.writeFileSync(".channel-state.json", JSON.stringify(merged, null, 2) + "\n", "utf8");
+            '
+            git reset --soft origin/main
+            git add .channel-state.json
+            if git diff --cached --quiet; then
+              exit 0
+            fi
             git commit -m "chore: update telegram channel state"
-            git push
-          fi
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            sleep 2
+          done
