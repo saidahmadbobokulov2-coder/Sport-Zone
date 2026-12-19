@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-19-v5",
-  "lastHourlySyncKey": "2026-12-19-19",
-  "lastNewsBucketKey": "2026-12-19-19-1",
+  "lastHourlySyncKey": "2026-12-19-20",
+  "lastNewsBucketKey": "2026-12-19-20-1",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -121,7 +121,9 @@
     "ca89c68cbf373",
     "d9396342011d1",
     "sky_https://www.skysports.com/football/news/11095/13625513/man-utd-transfer-news-united-expected-to-bank-seven-figure-transfer-fee-for-jj-gabriel-from-real-madrid",
-    "sky_https://www.skysports.com/football/bournemouth-vs-coventry-city/live/559595"
+    "sky_https://www.skysports.com/football/bournemouth-vs-coventry-city/live/559595",
+    "sky_https://www.skysports.com/football/brighton-and-hove-albion-women-vs-chelsea-women/report/575839",
+    "sky_https://www.skysports.com/football/manchester-city-vs-hull-city/live/559601"
   ],
   "postedNewsTitles": [
     "arteta odegaard bilan muzokaralarni tasdiqladi va kronkes yangi vinger borasida qaror qabul qilishini aytdi",
@@ -241,7 +243,11 @@
     "papers man utd expected to bank seven figure transfer fee for jj gabriel",
     "hujjatlar manchester yunayted jj gabriel uchun yetti xonali transfer narxini to lashi kutilmoqda",
     "bournemouth bring in adli for rayan as coventry change two live",
-    "bornmut rayan o rniga adlini olib keldi koventri esa jonli efirda ikkita o yinchini almashtirdi"
+    "bornmut rayan o rniga adlini olib keldi koventri esa jonli efirda ikkita o yinchini almashtirdi",
+    "chelsea edge past brighton to extend wsl lead ahead of winter break",
+    "chelsi qishki ta til oldidan wsl peshqadamligini uzaytirish uchun brayton ni mag lub etdi",
+    "man city seeking breakthrough against hull live",
+    "man siti hall ga qarshi o yinda g alaba qozonishga harakat qilmoqda jonli efir"
   ],
   "postedMatchResults": [
     "401932187",
@@ -295,7 +301,8 @@
     "401937563",
     "401938809",
     "401937598",
-    "401879203"
+    "401879203",
+    "401882758"
   ],
   "postedLineups": [
     "401900848",
@@ -420,7 +427,31 @@
       "postedGoalKeys": [
         "115:40"
       ],
-      "updatedAt": 1797691499006
+      "updatedAt": 1797693148189
+    },
+    "401878740": {
+      "hs": 0,
+      "as": 0,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "updatedAt": 1797693148189
+    },
+    "401879199": {
+      "hs": 0,
+      "as": 0,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "updatedAt": 1797693148189
+    },
+    "401879201": {
+      "hs": 0,
+      "as": 0,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "updatedAt": 1797693148189
     },
     "401879203": {
       "hs": 1,
@@ -457,26 +488,29 @@
       "halftimePosted": false,
       "lastAnnouncedScore": "",
       "postedGoalKeys": [],
-      "updatedAt": 1797691500392
+      "updatedAt": 1797693151512
     },
     "401884695": {
       "hs": 2,
-      "as": 0,
+      "as": 1,
       "halftimePosted": false,
-      "lastAnnouncedScore": "2:0",
+      "lastAnnouncedScore": "2:1",
       "postedGoalKeys": [
         "2950:11",
-        "2950:4"
+        "2950:4",
+        "122:21"
       ],
-      "updatedAt": 1797691500392
+      "updatedAt": 1797693151512
     },
     "401884696": {
       "hs": 0,
-      "as": 0,
+      "as": 1,
       "halftimePosted": false,
-      "lastAnnouncedScore": "",
-      "postedGoalKeys": [],
-      "updatedAt": 1797691499006
+      "lastAnnouncedScore": "0:1",
+      "postedGoalKeys": [
+        "3307:20"
+      ],
+      "updatedAt": 1797693150049
     },
     "401884698": {
       "hs": 1,
@@ -486,17 +520,18 @@
       "postedGoalKeys": [
         "131:11"
       ],
-      "updatedAt": 1797691497597
+      "updatedAt": 1797693148189
     },
     "401937561": {
-      "hs": 0,
+      "hs": 1,
       "as": 1,
       "halftimePosted": false,
-      "lastAnnouncedScore": "0:1",
+      "lastAnnouncedScore": "1:1",
       "postedGoalKeys": [
-        "21769:5"
+        "21769:5",
+        "274:17"
       ],
-      "updatedAt": 1797691501763
+      "updatedAt": 1797693154402
     },
     "401937567": {
       "hs": 0,
@@ -504,15 +539,17 @@
       "halftimePosted": false,
       "lastAnnouncedScore": "",
       "postedGoalKeys": [],
-      "updatedAt": 1797691501763
+      "updatedAt": 1797693154402
     },
     "401937575": {
       "hs": 0,
-      "as": 0,
+      "as": 1,
       "halftimePosted": false,
-      "lastAnnouncedScore": "",
-      "postedGoalKeys": [],
-      "updatedAt": 1797691500413
+      "lastAnnouncedScore": "0:1",
+      "postedGoalKeys": [
+        "18066:18"
+      ],
+      "updatedAt": 1797693152956
     },
     "401937594": {
       "hs": 0,
@@ -522,7 +559,7 @@
       "postedGoalKeys": [
         "7721:2"
       ],
-      "updatedAt": 1797691500413
+      "updatedAt": 1797693151512
     },
     "401937595": {
       "hs": 0,
@@ -530,7 +567,7 @@
       "halftimePosted": false,
       "lastAnnouncedScore": "",
       "postedGoalKeys": [],
-      "updatedAt": 1797691500413
+      "updatedAt": 1797693151512
     }
   }
 }
