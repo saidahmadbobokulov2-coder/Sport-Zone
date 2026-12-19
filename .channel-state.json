@@ -231,7 +231,8 @@
     "401937581",
     "401937579",
     "401937593",
-    "401937563"
+    "401937563",
+    "401938809"
   ],
   "postedLineups": [
     "401900848",
@@ -327,21 +328,5 @@
     "one piece of good news and one piece of bad news",
     "four years ago on this very night"
   ],
-  "liveMatchSnapshots": {
-    "401938809": {
-      "hs": 0,
-      "as": 0,
-      "halftimePosted": false,
-      "postedGoalKeys": [],
-      "streamLinks": {
-        "youtube": {
-          "url": "https://www.youtube.com/watch?v=fUd-Enanask",
-          "title": "✅ LIVE | VANCOUVER WHITECAPS VS NEW ENGLAND REVOLUTION | MLS CUP | LIVE SCORE",
-          "channelName": "Fry Irish"
-        },
-        "telegram": null
-      },
-      "updatedAt": 1797646842241
-    }
-  }
+  "liveMatchSnapshots": {}
 }
