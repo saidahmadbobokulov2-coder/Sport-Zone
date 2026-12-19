@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-19-v5",
   "lastHourlySyncKey": "2026-12-19-22",
-  "lastNewsBucketKey": "2026-12-19-22-3",
+  "lastNewsBucketKey": "2026-12-19-22-5",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -131,7 +131,9 @@
     "de053e80720ad",
     "e13c8df5f9e4e",
     "sky_https://www.skysports.com/watch/video/13625819/manchester-city-2-1-hull-city-premier-league-highlights",
-    "sky_https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
+    "sky_https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+    "sky_https://www.skysports.com/football/manchester-city-vs-hull-city/report/559601",
+    "sky_https://www.skysports.com/football/liverpool-vs-tottenham-hotspur/live/559600"
   ],
   "postedNewsTitles": [
     "arteta odegaard bilan muzokaralarni tasdiqladi va kronkes yangi vinger borasida qaror qabul qilishini aytdi",
@@ -271,7 +273,11 @@
     "haaland double enough to see man city edge past hull",
     "haalandning dubli man siti ga xall ustidan g alaba keltirdi",
     "liverpool latest iraola provides van dijk injury update",
-    "liverpul so nggi iraola van deykning jarohati haqida ma lumot beradi"
+    "liverpul so nggi iraola van deykning jarohati haqida ma lumot beradi",
+    "haaland sees off hull despite scare after donnarumma error",
+    "xoland donnarumma xatosidan keyin qo rqib ketganiga qaramay xallni tark etadi",
+    "solanke misses great chance for spurs at liverpool live",
+    "solanke liverpulga qarshi o yinda tottenxem uchun ajoyib imkoniyatni boy berdi jonli ijro"
   ],
   "postedMatchResults": [
     "401932187",
@@ -488,20 +494,14 @@
       "updatedAt": 1797694765401
     },
     "401875044": {
-      "hs": 0,
+      "hs": 1,
       "as": 0,
-      "halftimePosted": false,
-      "lastAnnouncedScore": "",
-      "postedGoalKeys": [],
-      "streamLinks": {
-        "youtube": {
-          "url": "https://www.youtube.com/watch?v=SRmJ2wIWf1I",
-          "title": "MILAN-COMO LIVE 🔴 Segui la partita di Serie A con Rinaldo Morelli!",
-          "channelName": "Rinaldo Morelli"
-        },
-        "telegram": null
-      },
-      "updatedAt": 1797701700553
+      "halftimePosted": true,
+      "lastAnnouncedScore": "1:0",
+      "postedGoalKeys": [
+        "103:40"
+      ],
+      "updatedAt": 1797703100329
     },
     "401878740": {
       "hs": 1,
@@ -537,7 +537,7 @@
         },
         "telegram": null
       },
-      "updatedAt": 1797701700553
+      "updatedAt": 1797703096043
     },
     "401879201": {
       "hs": 0,
@@ -588,20 +588,15 @@
       "updatedAt": 1797691497597
     },
     "401882760": {
-      "hs": 0,
-      "as": 0,
+      "hs": 1,
+      "as": 1,
       "halftimePosted": false,
-      "lastAnnouncedScore": "",
-      "postedGoalKeys": [],
-      "streamLinks": {
-        "youtube": {
-          "url": "https://www.youtube.com/watch?v=93C2loY2Yto",
-          "title": "La Liga-Osasuna-Villarreal-LIVE STREAM unofficial audio live commentary",
-          "channelName": "GBVision"
-        },
-        "telegram": null
-      },
-      "updatedAt": 1797701700553
+      "lastAnnouncedScore": "1:1",
+      "postedGoalKeys": [
+        "97:5",
+        "102:8"
+      ],
+      "updatedAt": 1797703112341
     },
     "401884692": {
       "hs": 0,
@@ -650,31 +645,26 @@
       "updatedAt": 1797696453284
     },
     "401884699": {
-      "hs": 0,
+      "hs": 1,
       "as": 0,
       "halftimePosted": false,
-      "lastAnnouncedScore": "",
-      "postedGoalKeys": [],
-      "streamLinks": {
-        "youtube": {
-          "url": "https://www.youtube.com/watch?v=2xgmwY-b9oA",
-          "title": "RB Leipzig vs Borussia Dortmund LIVE | Bundesliga | Live Football Match & Score",
-          "channelName": "The Daily Guardian"
-        },
-        "telegram": null
-      },
-      "updatedAt": 1797701700553
+      "lastAnnouncedScore": "1:0",
+      "postedGoalKeys": [
+        "11420:10"
+      ],
+      "updatedAt": 1797703102110
     },
     "401937560": {
       "hs": 0,
-      "as": 2,
-      "halftimePosted": false,
-      "lastAnnouncedScore": "0:2",
+      "as": 3,
+      "halftimePosted": true,
+      "lastAnnouncedScore": "0:3",
       "postedGoalKeys": [
         "170:12",
-        "170:13"
+        "170:13",
+        "170:41"
       ],
-      "updatedAt": 1797701703475
+      "updatedAt": 1797703120877
     },
     "401937561": {
       "hs": 1,
@@ -718,10 +708,10 @@
     "401937572": {
       "hs": 0,
       "as": 0,
-      "halftimePosted": false,
+      "halftimePosted": true,
       "lastAnnouncedScore": "",
       "postedGoalKeys": [],
-      "updatedAt": 1797701700553
+      "updatedAt": 1797703114348
     },
     "401937575": {
       "hs": 1,
@@ -737,26 +727,18 @@
     "401937576": {
       "hs": 0,
       "as": 0,
-      "halftimePosted": false,
+      "halftimePosted": true,
       "lastAnnouncedScore": "",
       "postedGoalKeys": [],
-      "streamLinks": {
-        "youtube": {
-          "url": "https://www.youtube.com/watch?v=tQplXD7pDUE",
-          "title": "✅ LIVE | LANNION VS LE MANS | COUPE DE FRANCE | LIVE SCORE",
-          "channelName": "Fry Irish"
-        },
-        "telegram": null
-      },
-      "updatedAt": 1797701700553
+      "updatedAt": 1797703116155
     },
     "401937582": {
       "hs": 0,
       "as": 0,
-      "halftimePosted": false,
+      "halftimePosted": true,
       "lastAnnouncedScore": "",
       "postedGoalKeys": [],
-      "updatedAt": 1797701700553
+      "updatedAt": 1797703117764
     },
     "401937594": {
       "hs": 0,
