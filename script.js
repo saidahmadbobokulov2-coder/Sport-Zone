@@ -2890,8 +2890,6 @@
       ? esc(formatDateTime(m.date))
       : (m.venue && m.venue.name ? '<span class="inline-icon-wrap">' + svgIcon('pin', 'ui-icon-sm') + esc(m.venue.name) + '</span>' : esc(formatDate(m.date)));
 
-    var showVoteBox = isSched || Boolean(state.matchVotes[String(m.id)]);
-
     return '<a href="#match/' + esc(m.id) + '?league=' + encodeURIComponent(m.league.slug || 'eng.1') + '" class="match-card ' + (isLive ? 'is-live' : '') + '">' +
       '<div class="match-card-top">' +
         '<div class="match-league">' +
@@ -2919,7 +2917,6 @@
           '<span class="team-score ' + (isLive ? 'live' : '') + '">' + (isSched ? '–' : esc(m.awayTeam.score !== null ? m.awayTeam.score : '-')) + '</span>' +
         '</div>' +
       '</div>' +
-      (showVoteBox ? buildMatchVoteBoxHtml(m.id, m.homeTeam.shortName || m.homeTeam.name, m.awayTeam.shortName || m.awayTeam.name, false) : '') +
       '<div class="match-card-foot">' +
         '<span style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">' + footLeft + '</span>' +
         (showCountdown ? '<span class="countdown-chip" data-countdown="' + esc(m.date) + '">--:--:--</span>' : '') +
@@ -4160,7 +4157,6 @@
                     buildMiniFormBadges(formAway && formAway.events) +
                   '</a>' +
                 '</div>' +
-                (isSched || state.matchVotes[String(m.id)] ? buildMatchVoteBoxHtml(m.id, m.homeTeam.shortName || m.homeTeam.name, m.awayTeam.shortName || m.awayTeam.name, true) : '') +
                 '<div class="match-hero-meta">' +
                   (m.venue && m.venue.name ? '<span class="inline-icon-wrap">' + svgIcon('pin', 'ui-icon-sm') + esc(m.venue.name + (m.venue.city ? ', ' + m.venue.city : '')) + '</span>' : '') +
                   (m.referee ? '<span class="inline-icon-wrap">' + svgIcon('user', 'ui-icon-sm') + esc(t('matchDetail.referee') + ': ' + m.referee) + '</span>' : '') +
