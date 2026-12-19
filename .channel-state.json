@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-19-v5",
   "lastHourlySyncKey": "2026-12-19-8",
-  "lastNewsBucketKey": "2026-12-19-8-0",
+  "lastNewsBucketKey": "2026-12-19-8-3",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -94,7 +94,9 @@
     "c242d64e7ae9b",
     "5de069b2d4799",
     "e38c40a11b979",
-    "7a765217116be"
+    "7a765217116be",
+    "0ee11a4ad5ee3",
+    "a9df2275d70cb"
   ],
   "postedNewsTitles": [
     "arteta odegaard bilan muzokaralarni tasdiqladi va kronkes yangi vinger borasida qaror qabul qilishini aytdi",
@@ -168,7 +170,11 @@
     "real madrid vs osasuna game highlights",
     "real madrid va osasuna o yinning eng yaxshi o yinlari",
     "bayern munich lose again to sink to third in bundesliga",
-    "bavariya yana mag lubiyatga uchradi va bundesligada uchinchi o ringa tushib ketdi"
+    "bavariya yana mag lubiyatga uchradi va bundesligada uchinchi o ringa tushib ketdi",
+    "sunderland suffer painful thrashing at ac milan to dent europa league hopes",
+    "sanderlend milan ustidan og riqli mag lubiyatga uchradi va yevropa ligasiga chiqish umidlariga putur yetkazdi",
+    "ramos nets beauty as sunderland s europa league hopes hit in milan",
+    "ramosning ajoyib goli sanderlend ning yevropa ligasidagi umidlarini milanda ro yobga chiqardi"
   ],
   "postedMatchResults": [
     "401932187",
