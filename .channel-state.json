@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-19-v5",
   "lastHourlySyncKey": "2026-12-19-20",
-  "lastNewsBucketKey": "2026-12-19-20-1",
+  "lastNewsBucketKey": "2026-12-19-20-3",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -123,7 +123,9 @@
     "sky_https://www.skysports.com/football/news/11095/13625513/man-utd-transfer-news-united-expected-to-bank-seven-figure-transfer-fee-for-jj-gabriel-from-real-madrid",
     "sky_https://www.skysports.com/football/bournemouth-vs-coventry-city/live/559595",
     "sky_https://www.skysports.com/football/brighton-and-hove-albion-women-vs-chelsea-women/report/575839",
-    "sky_https://www.skysports.com/football/manchester-city-vs-hull-city/live/559601"
+    "sky_https://www.skysports.com/football/manchester-city-vs-hull-city/live/559601",
+    "40983f100f97c",
+    "d61d2f8bae84d"
   ],
   "postedNewsTitles": [
     "arteta odegaard bilan muzokaralarni tasdiqladi va kronkes yangi vinger borasida qaror qabul qilishini aytdi",
@@ -247,7 +249,11 @@
     "chelsea edge past brighton to extend wsl lead ahead of winter break",
     "chelsi qishki ta til oldidan wsl peshqadamligini uzaytirish uchun brayton ni mag lub etdi",
     "man city seeking breakthrough against hull live",
-    "man siti hall ga qarshi o yinda g alaba qozonishga harakat qilmoqda jonli efir"
+    "man siti hall ga qarshi o yinda g alaba qozonishga harakat qilmoqda jonli efir",
+    "yoane wissa s attempt to prod brentford fans backfires spectacularly",
+    "yoane wissaning brentford muxlislarini hayajonga solishga urinishi ajoyib tarzda teskari natija berdi",
+    "sevilla vs racing santander game highlights",
+    "sevilya va racing santander o yinning asosiy voqealari"
   ],
   "postedMatchResults": [
     "401932187",
@@ -420,14 +426,15 @@
   ],
   "liveMatchSnapshots": {
     "401874973": {
-      "hs": 0,
+      "hs": 1,
       "as": 1,
       "halftimePosted": false,
-      "lastAnnouncedScore": "0:1",
+      "lastAnnouncedScore": "1:1",
       "postedGoalKeys": [
-        "115:40"
+        "115:40",
+        "3997:68"
       ],
-      "updatedAt": 1797693148189
+      "updatedAt": 1797694765401
     },
     "401878740": {
       "hs": 0,
@@ -435,7 +442,7 @@
       "halftimePosted": false,
       "lastAnnouncedScore": "",
       "postedGoalKeys": [],
-      "updatedAt": 1797693148189
+      "updatedAt": 1797694762738
     },
     "401879199": {
       "hs": 0,
@@ -443,7 +450,7 @@
       "halftimePosted": false,
       "lastAnnouncedScore": "",
       "postedGoalKeys": [],
-      "updatedAt": 1797693148189
+      "updatedAt": 1797694762738
     },
     "401879201": {
       "hs": 0,
@@ -451,7 +458,7 @@
       "halftimePosted": false,
       "lastAnnouncedScore": "",
       "postedGoalKeys": [],
-      "updatedAt": 1797693148189
+      "updatedAt": 1797694762738
     },
     "401879203": {
       "hs": 1,
@@ -472,6 +479,16 @@
       ],
       "updatedAt": 1797689769325
     },
+    "401882757": {
+      "hs": 0,
+      "as": 1,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "0:1",
+      "postedGoalKeys": [
+        "88:9"
+      ],
+      "updatedAt": 1797694762753
+    },
     "401882758": {
       "hs": 2,
       "as": 0,
@@ -484,11 +501,13 @@
     },
     "401884692": {
       "hs": 0,
-      "as": 0,
+      "as": 1,
       "halftimePosted": false,
-      "lastAnnouncedScore": "",
-      "postedGoalKeys": [],
-      "updatedAt": 1797693151512
+      "lastAnnouncedScore": "0:1",
+      "postedGoalKeys": [
+        "127:49"
+      ],
+      "updatedAt": 1797694767006
     },
     "401884695": {
       "hs": 2,
@@ -500,7 +519,7 @@
         "2950:4",
         "122:21"
       ],
-      "updatedAt": 1797693151512
+      "updatedAt": 1797694765401
     },
     "401884696": {
       "hs": 0,
@@ -510,7 +529,7 @@
       "postedGoalKeys": [
         "3307:20"
       ],
-      "updatedAt": 1797693150049
+      "updatedAt": 1797694765401
     },
     "401884698": {
       "hs": 1,
@@ -520,7 +539,7 @@
       "postedGoalKeys": [
         "131:11"
       ],
-      "updatedAt": 1797693148189
+      "updatedAt": 1797694762738
     },
     "401937561": {
       "hs": 1,
@@ -531,25 +550,28 @@
         "21769:5",
         "274:17"
       ],
-      "updatedAt": 1797693154402
+      "updatedAt": 1797694771694
     },
     "401937567": {
       "hs": 0,
-      "as": 0,
-      "halftimePosted": false,
-      "lastAnnouncedScore": "",
-      "postedGoalKeys": [],
-      "updatedAt": 1797693154402
-    },
-    "401937575": {
-      "hs": 0,
       "as": 1,
-      "halftimePosted": false,
+      "halftimePosted": true,
       "lastAnnouncedScore": "0:1",
       "postedGoalKeys": [
-        "18066:18"
+        "17483:45"
       ],
-      "updatedAt": 1797693152956
+      "updatedAt": 1797694774866
+    },
+    "401937575": {
+      "hs": 1,
+      "as": 1,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "1:1",
+      "postedGoalKeys": [
+        "18066:18",
+        "19388:49"
+      ],
+      "updatedAt": 1797694771694
     },
     "401937594": {
       "hs": 0,
@@ -559,15 +581,17 @@
       "postedGoalKeys": [
         "7721:2"
       ],
-      "updatedAt": 1797693151512
+      "updatedAt": 1797694767006
     },
     "401937595": {
-      "hs": 0,
+      "hs": 2,
       "as": 0,
       "halftimePosted": false,
-      "lastAnnouncedScore": "",
-      "postedGoalKeys": [],
-      "updatedAt": 1797693151512
+      "lastAnnouncedScore": "2:0",
+      "postedGoalKeys": [
+        "11880:45"
+      ],
+      "updatedAt": 1797694770239
     }
   }
 }
