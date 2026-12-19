@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-19-v5",
-  "lastHourlySyncKey": "2026-12-19-22",
-  "lastNewsBucketKey": "2026-12-19-22-5",
+  "lastHourlySyncKey": "2026-12-19-23",
+  "lastNewsBucketKey": "2026-12-19-23-2",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -133,7 +133,9 @@
     "sky_https://www.skysports.com/watch/video/13625819/manchester-city-2-1-hull-city-premier-league-highlights",
     "sky_https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
     "sky_https://www.skysports.com/football/manchester-city-vs-hull-city/report/559601",
-    "sky_https://www.skysports.com/football/liverpool-vs-tottenham-hotspur/live/559600"
+    "sky_https://www.skysports.com/football/liverpool-vs-tottenham-hotspur/live/559600",
+    "a45690e0691ff",
+    "bbc_https://www.bbc.co.uk/sport/football/videos/cqvg2gekk9v7o?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
     "arteta odegaard bilan muzokaralarni tasdiqladi va kronkes yangi vinger borasida qaror qabul qilishini aytdi",
@@ -277,7 +279,11 @@
     "haaland sees off hull despite scare after donnarumma error",
     "xoland donnarumma xatosidan keyin qo rqib ketganiga qaramay xallni tark etadi",
     "solanke misses great chance for spurs at liverpool live",
-    "solanke liverpulga qarshi o yinda tottenxem uchun ajoyib imkoniyatni boy berdi jonli ijro"
+    "solanke liverpulga qarshi o yinda tottenxem uchun ajoyib imkoniyatni boy berdi jonli ijro",
+    "gianluigi donnarumma backed by man city boss despite leaving him shaking",
+    "janluiji donnarumma man siti bosh murabbiyi tomonidan qo llab quvvatlandi garchi u titrab qolsa ham",
+    "man city deserved to win against complicated hull maresca",
+    "mareska man siti murakkab hullga qarshi g alaba qozonishga haqli edi"
   ],
   "postedMatchResults": [
     "401932187",
@@ -438,7 +444,8 @@
     "401937564",
     "401879200",
     "401884699",
-    "401882760"
+    "401882760",
+    "401885366"
   ],
   "postedGoalVideos": [],
   "postedVideoIds": [
@@ -462,7 +469,8 @@
     "2p9sRzjx6JE",
     "OOl6ByOSw3Q",
     "kRzuqsRBAYk",
-    "R5j7M6kX_lo"
+    "R5j7M6kX_lo",
+    "o6L-je6hbck"
   ],
   "postedVideoTitles": [
     "maguire headbutts heaven episode 4 the mockumentary crystal palace 2 1 manchester united",
@@ -479,7 +487,8 @@
     "man utd bus fan protest episode 3 the mockumentary manchester united 3 1 coventry highlights",
     "12 days of football christmas 2026",
     "one piece of good news and one piece of bad news",
-    "four years ago on this very night"
+    "four years ago on this very night",
+    "haaland the kind giant"
   ],
   "liveMatchSnapshots": {
     "401874973": {
@@ -501,7 +510,7 @@
       "postedGoalKeys": [
         "103:40"
       ],
-      "updatedAt": 1797703100329
+      "updatedAt": 1797704697215
     },
     "401878740": {
       "hs": 1,
@@ -524,20 +533,14 @@
       "updatedAt": 1797698356031
     },
     "401879200": {
-      "hs": 0,
+      "hs": 1,
       "as": 0,
-      "halftimePosted": false,
-      "lastAnnouncedScore": "",
-      "postedGoalKeys": [],
-      "streamLinks": {
-        "youtube": {
-          "url": "https://www.youtube.com/watch?v=2nTjtVz3MkI",
-          "title": "LIVERPOOL VS TOTTENHAM | The Mob Live",
-          "channelName": "The Big 6ix"
-        },
-        "telegram": null
-      },
-      "updatedAt": 1797703096043
+      "halftimePosted": true,
+      "lastAnnouncedScore": "1:0",
+      "postedGoalKeys": [
+        "364:37"
+      ],
+      "updatedAt": 1797704697215
     },
     "401879201": {
       "hs": 0,
@@ -589,14 +592,16 @@
     },
     "401882760": {
       "hs": 1,
-      "as": 1,
+      "as": 3,
       "halftimePosted": false,
-      "lastAnnouncedScore": "1:1",
+      "lastAnnouncedScore": "1:3",
       "postedGoalKeys": [
         "97:5",
-        "102:8"
+        "102:8",
+        "102:31",
+        "102:35"
       ],
-      "updatedAt": 1797703112341
+      "updatedAt": 1797704706091
     },
     "401884692": {
       "hs": 0,
@@ -647,24 +652,43 @@
     "401884699": {
       "hs": 1,
       "as": 0,
-      "halftimePosted": false,
+      "halftimePosted": true,
       "lastAnnouncedScore": "1:0",
       "postedGoalKeys": [
         "11420:10"
       ],
-      "updatedAt": 1797703102110
+      "updatedAt": 1797704698752
+    },
+    "401885366": {
+      "hs": 0,
+      "as": 0,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "streamLinks": {
+        "youtube": {
+          "url": "https://www.youtube.com/watch?v=_dIdJwXyfTA",
+          "title": "✅ LIVE | ALVERCA VS GIL VICENTE | LIGA PORTUGAL | LIVE SCORE",
+          "channelName": "Fry Irish"
+        },
+        "telegram": null
+      },
+      "updatedAt": 1797704715032
     },
     "401937560": {
       "hs": 0,
-      "as": 3,
+      "as": 6,
       "halftimePosted": true,
-      "lastAnnouncedScore": "0:3",
+      "lastAnnouncedScore": "0:6",
       "postedGoalKeys": [
         "170:12",
         "170:13",
-        "170:41"
+        "170:41",
+        "170:47",
+        "170:51",
+        "170:61"
       ],
-      "updatedAt": 1797703120877
+      "updatedAt": 1797704715032
     },
     "401937561": {
       "hs": 1,
@@ -691,7 +715,7 @@
         },
         "telegram": null
       },
-      "updatedAt": 1797701703475
+      "updatedAt": 1797704715032
     },
     "401937567": {
       "hs": 1,
@@ -711,7 +735,7 @@
       "halftimePosted": true,
       "lastAnnouncedScore": "",
       "postedGoalKeys": [],
-      "updatedAt": 1797703114348
+      "updatedAt": 1797704706091
     },
     "401937575": {
       "hs": 1,
@@ -726,19 +750,24 @@
     },
     "401937576": {
       "hs": 0,
-      "as": 0,
+      "as": 1,
       "halftimePosted": true,
-      "lastAnnouncedScore": "",
-      "postedGoalKeys": [],
-      "updatedAt": 1797703116155
+      "lastAnnouncedScore": "0:1",
+      "postedGoalKeys": [
+        "2697:52"
+      ],
+      "updatedAt": 1797704707799
     },
     "401937582": {
-      "hs": 0,
-      "as": 0,
+      "hs": 1,
+      "as": 1,
       "halftimePosted": true,
-      "lastAnnouncedScore": "",
-      "postedGoalKeys": [],
-      "updatedAt": 1797703117764
+      "lastAnnouncedScore": "1:1",
+      "postedGoalKeys": [
+        "3236:60",
+        "22139:61"
+      ],
+      "updatedAt": 1797704710587
     },
     "401937594": {
       "hs": 0,
