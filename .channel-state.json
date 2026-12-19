@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-19-v5",
-  "lastHourlySyncKey": "2026-12-19-17",
-  "lastNewsBucketKey": "2026-12-19-17-4",
+  "lastHourlySyncKey": "2026-12-19-18",
+  "lastNewsBucketKey": "2026-12-19-18-2",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -116,7 +116,8 @@
     "sky_https://www.skysports.com/football/news/11095/13624532/fran-kirby-brighton-women-midfielder-on-chelsea-women-career-and-seagulls-progress-ahead-of-wsl-clash",
     "sky_https://www.skysports.com/football/birmingham-city-vs-west-ham-united/live/560750",
     "bbc_https://www.bbc.co.uk/sport/football/articles/c9vg2g8ejk0no?at_medium=RSS&amp;at_campaign=rss",
-    "99b971eec173f"
+    "99b971eec173f",
+    "sky_https://www.skysports.com/football/leeds-united-vs-fulham/live/559599"
   ],
   "postedNewsTitles": [
     "arteta odegaard bilan muzokaralarni tasdiqladi va kronkes yangi vinger borasida qaror qabul qilishini aytdi",
@@ -234,7 +235,9 @@
     "door even more closed on endrick exit mourinho",
     "endrikning chiqishida eshik bundan ham yopiq mourino",
     "jos mourinho door even more firmly shut to endrick exiting real madrid",
-    "joze mourino endrikning real dan ketishi uchun eshik yanada qattiqroq yopilgan"
+    "joze mourino endrikning real dan ketishi uchun eshik yanada qattiqroq yopilgan",
+    "leeds vs fulham live",
+    "lids fulxem o yini live"
   ],
   "postedMatchResults": [
     "401932187",
@@ -325,7 +328,8 @@
     "401937569",
     "401879203",
     "401937598",
-    "401882758"
+    "401882758",
+    "401874973"
   ],
   "postedSquads": [],
   "postedKickoffs": [
@@ -344,7 +348,8 @@
     "401937563",
     "401938809",
     "401937598",
-    "401879203"
+    "401879203",
+    "401882758"
   ],
   "postedGoalVideos": [],
   "postedVideoIds": [
@@ -390,18 +395,28 @@
   "liveMatchSnapshots": {
     "401879203": {
       "hs": 1,
+      "as": 1,
+      "halftimePosted": true,
+      "postedGoalKeys": [
+        "337:4':Dango Ouattara",
+        "361:34':Harvey Barnes"
+      ],
+      "updatedAt": 1797686714666
+    },
+    "401882758": {
+      "hs": 1,
       "as": 0,
       "halftimePosted": false,
       "postedGoalKeys": [],
       "streamLinks": {
         "youtube": {
-          "url": "https://www.youtube.com/watch?v=ubOeV7nEcVI",
-          "title": "WATCH | Brentford vs Newcastle United LIVE |English Premier League 2026-27|Live Football Match Today",
-          "channelName": "The Daily Guardian"
+          "url": "https://www.youtube.com/watch?v=zzfwMgGMakw",
+          "title": "Sevilla vs Racing Santander LIVE Can Racing Shock Sevilla?",
+          "channelName": "ITV Blink"
         },
         "telegram": null
       },
-      "updatedAt": 1797684417705
+      "updatedAt": 1797686714667
     },
     "401937598": {
       "hs": 1,
@@ -416,7 +431,7 @@
         },
         "telegram": null
       },
-      "updatedAt": 1797684417705
+      "updatedAt": 1797686714667
     }
   }
 }
