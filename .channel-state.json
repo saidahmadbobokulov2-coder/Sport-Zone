@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-19-v5",
-  "lastHourlySyncKey": "2026-12-19-10",
-  "lastNewsBucketKey": "2026-12-19-10-4",
+  "lastHourlySyncKey": "2026-12-19-13",
+  "lastNewsBucketKey": "2026-12-19-13-5",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -102,7 +102,9 @@
     "21c0274e28e16",
     "a236ca6ea8a4c",
     "daa750ee48907",
-    "bea584ae2bb9d"
+    "bea584ae2bb9d",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cmgrevlzevzwo?at_medium=RSS&amp;at_campaign=rss",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cmx272925q9do?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
     "arteta odegaard bilan muzokaralarni tasdiqladi va kronkes yangi vinger borasida qaror qabul qilishini aytdi",
@@ -192,7 +194,11 @@
     "whitecaps hang on vs revs to win first mls cup",
     "whitecaps birinchi mls kubogini qo lga kiritish uchun vs revs osilgan",
     "mls cup all time winners list mvp and more stats to know",
-    "mls kubogi barcha vaqtlar g oliblari ro yxati mvp va bilish uchun boshqa statistika"
+    "mls kubogi barcha vaqtlar g oliblari ro yxati mvp va bilish uchun boshqa statistika",
+    "fernandez v cherki man city s revolving door at number 10",
+    "fernandes cherki man siti ning 10 raqamdagi aylanuvchi eshigi",
+    "muller helps vancouver whitecaps win first mls cup",
+    "myuller vancouver whitecapsga mls kubogini yutishda yordam beradi"
   ],
   "postedMatchResults": [
     "401932187",
