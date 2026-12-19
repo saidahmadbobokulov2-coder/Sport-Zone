@@ -398,7 +398,8 @@
     "401884699",
     "401882760",
     "401937564",
-    "401885366"
+    "401885366",
+    "401874813"
   ],
   "postedLineups": [
     "401900848",
@@ -670,20 +671,16 @@
       "updatedAt": 1797706916318
     },
     "401882762": {
-      "hs": 2,
+      "hs": 3,
       "as": 0,
       "halftimePosted": false,
-      "lastAnnouncedScore": "",
-      "postedGoalKeys": [],
-      "streamLinks": {
-        "youtube": {
-          "url": "https://www.youtube.com/watch?v=suEwGzTJlMI",
-          "title": "🔴 BARÇA LIVE | FC BARCELONA vs REAL SOCIEDAD | LALIGA 26/27 ⚽",
-          "channelName": "FC Barcelona"
-        },
-        "telegram": null
-      },
-      "updatedAt": 1797714863087
+      "lastAnnouncedScore": "3:0",
+      "postedGoalKeys": [
+        "83:51",
+        "83:1",
+        "83:5"
+      ],
+      "updatedAt": 1797716443799
     },
     "401884692": {
       "hs": 0,
@@ -744,18 +741,10 @@
     "401885364": {
       "hs": 1,
       "as": 1,
-      "halftimePosted": false,
+      "halftimePosted": true,
       "lastAnnouncedScore": "",
       "postedGoalKeys": [],
-      "streamLinks": {
-        "youtube": {
-          "url": "https://www.youtube.com/watch?v=Jdtb6VLikyg",
-          "title": "DIRETO ᯓ⚽️ Arouca vs Casa Pia",
-          "channelName": "Golo FM"
-        },
-        "telegram": null
-      },
-      "updatedAt": 1797714865367
+      "updatedAt": 1797716447226
     },
     "401885366": {
       "hs": 0,
@@ -850,15 +839,16 @@
     },
     "401937577": {
       "hs": 0,
-      "as": 3,
+      "as": 4,
       "halftimePosted": true,
-      "lastAnnouncedScore": "0:3",
+      "lastAnnouncedScore": "0:4",
       "postedGoalKeys": [
         "160:36",
         "160:15",
-        "160:54"
+        "160:54",
+        "160:82"
       ],
-      "updatedAt": 1797714865367
+      "updatedAt": 1797716445523
     },
     "401937582": {
       "hs": 1,
