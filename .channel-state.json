@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-20-v5",
   "lastHourlySyncKey": "2026-12-20-23",
-  "lastNewsBucketKey": "2026-12-20-22-3",
+  "lastNewsBucketKey": "2026-12-20-23-5",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -199,7 +199,9 @@
     "69cb37bc1455d",
     "sky_https://www.skysports.com/watch/video/13626180/nottingham-forest-2-1-everton-premier-league-highlights",
     "7ba4d1de26602",
-    "sky_https://www.skysports.com/watch/video/13626210/goal-p-hincapie-32-arsenal-2-0-manchester-utd"
+    "sky_https://www.skysports.com/watch/video/13626210/goal-p-hincapie-32-arsenal-2-0-manchester-utd",
+    "sky_https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+    "b93d7b868c039"
   ],
   "postedNewsTitles": [
     "arteta odegaard bilan muzokaralarni tasdiqladi va kronkes yangi vinger borasida qaror qabul qilishini aytdi",
@@ -474,7 +476,9 @@
     "celta vigo vs atletico madrid game highlights",
     "selta vigo atletiko madrid o yinning asosiy voqealari",
     "hincapie diving header puts arsenal two up vs man utd",
-    "xinkapi boshi bilan urilgan gol arsenal ni manchester yunayted ga qarshi o yinda ikkinchi o ringa olib chiqdi"
+    "xinkapi boshi bilan urilgan gol arsenal ni manchester yunayted ga qarshi o yinda ikkinchi o ringa olib chiqdi",
+    "man utd bottom at christmas all the key relegation stats",
+    "manchester yunayted rojdestvoda eng past ko rsatkichga yetdi barcha asosiy pasayish statistikasi"
   ],
   "postedMatchResults": [
     "401932187",
@@ -572,7 +576,15 @@
     "401879198",
     "401884697",
     "401882764",
-    "401885361"
+    "401885361",
+    "401879204",
+    "401884694",
+    "401875045",
+    "401937570",
+    "401937578",
+    "401937583",
+    "401937573",
+    "401937574"
   ],
   "postedDailyResultsDates": [
     "2026-12-19"
@@ -729,7 +741,8 @@
     "401882766",
     "401882761",
     "401875045",
-    "401885365"
+    "401885365",
+    "401884693"
   ],
   "postedGoalVideos": [],
   "postedVideoIds": [
@@ -1031,7 +1044,7 @@
         },
         "telegram": null
       },
-      "updatedAt": 1797790432391
+      "updatedAt": 1797792900657
     },
     "401882762": {
       "hs": 3,
@@ -1056,20 +1069,14 @@
       "updatedAt": 1797785103100
     },
     "401882766": {
-      "hs": 0,
+      "hs": 1,
       "as": 0,
       "halftimePosted": false,
-      "lastAnnouncedScore": "",
-      "postedGoalKeys": [],
-      "streamLinks": {
-        "youtube": {
-          "url": "https://www.youtube.com/watch?v=U-lCBH1Z66g",
-          "title": "✅ LIVE | DEPORTIVO ALAVÉS VS ELCHE | LALIGA | LIVE SCORE",
-          "channelName": "Fry Irish"
-        },
-        "telegram": null
-      },
-      "updatedAt": 1797790432391
+      "lastAnnouncedScore": "1:0",
+      "postedGoalKeys": [
+        "96:59"
+      ],
+      "updatedAt": 1797792900657
     },
     "401884692": {
       "hs": 0,
@@ -1080,6 +1087,22 @@
         "127:49"
       ],
       "updatedAt": 1797694767006
+    },
+    "401884693": {
+      "hs": 0,
+      "as": 0,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "streamLinks": {
+        "youtube": {
+          "url": "https://www.youtube.com/watch?v=rn0T2oZbRWs",
+          "title": "Schalke 04 vs Borussia Monchengladbach | Bundesliga 2026 | Live Score",
+          "channelName": "Headline Pulse"
+        },
+        "telegram": null
+      },
+      "updatedAt": 1797792900657
     },
     "401884694": {
       "hs": 1,
@@ -1178,11 +1201,13 @@
     },
     "401885365": {
       "hs": 0,
-      "as": 0,
-      "halftimePosted": false,
-      "lastAnnouncedScore": "",
-      "postedGoalKeys": [],
-      "updatedAt": 1797790448885
+      "as": 1,
+      "halftimePosted": true,
+      "lastAnnouncedScore": "0:1",
+      "postedGoalKeys": [
+        "552:29"
+      ],
+      "updatedAt": 1797792903752
     },
     "401885366": {
       "hs": 0,
