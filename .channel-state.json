@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-20-v5",
-  "lastHourlySyncKey": "2026-12-20-21",
-  "lastNewsBucketKey": "2026-12-20-21-4",
+  "lastHourlySyncKey": "2026-12-20-22",
+  "lastNewsBucketKey": "2026-12-20-22-3",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -197,7 +197,9 @@
     "sky_https://www.skysports.com/football/arsenal-vs-manchester-united/live/559594",
     "39f06b678a226",
     "69cb37bc1455d",
-    "sky_https://www.skysports.com/watch/video/13626180/nottingham-forest-2-1-everton-premier-league-highlights"
+    "sky_https://www.skysports.com/watch/video/13626180/nottingham-forest-2-1-everton-premier-league-highlights",
+    "7ba4d1de26602",
+    "sky_https://www.skysports.com/watch/video/13626210/goal-p-hincapie-32-arsenal-2-0-manchester-utd"
   ],
   "postedNewsTitles": [
     "arteta odegaard bilan muzokaralarni tasdiqladi va kronkes yangi vinger borasida qaror qabul qilishini aytdi",
@@ -468,7 +470,11 @@
     "liam delap fires nottingham forest past everton to move clear of relegation danger",
     "liam delap nottingem forest ni everton ga qarshi o yinda mag lub etib ligaga tushib ketish xavfidan xalos bo ldi",
     "forest survive nervy finish to secure win against everton",
-    "forest asabiy o yindan omon qoldi va everton ustidan g alaba qozondi"
+    "forest asabiy o yindan omon qoldi va everton ustidan g alaba qozondi",
+    "celta vigo vs atletico madrid game highlights",
+    "selta vigo atletiko madrid o yinning asosiy voqealari",
+    "hincapie diving header puts arsenal two up vs man utd",
+    "xinkapi boshi bilan urilgan gol arsenal ni manchester yunayted ga qarshi o yinda ikkinchi o ringa olib chiqdi"
   ],
   "postedMatchResults": [
     "401932187",
@@ -564,7 +570,9 @@
     "401937568",
     "401937596",
     "401879198",
-    "401884697"
+    "401884697",
+    "401882764",
+    "401885361"
   ],
   "postedDailyResultsDates": [
     "2026-12-19"
@@ -659,7 +667,8 @@
     "401937578",
     "401937583",
     "401937573",
-    "401937574"
+    "401937574",
+    "401885365"
   ],
   "postedSquads": [],
   "postedKickoffs": [
@@ -715,7 +724,10 @@
     "401937578",
     "401937583",
     "401937573",
-    "401937574"
+    "401937574",
+    "401882766",
+    "401882761",
+    "401875045"
   ],
   "postedGoalVideos": [],
   "postedVideoIds": [
@@ -819,6 +831,22 @@
         "103:40"
       ],
       "updatedAt": 1797704697215
+    },
+    "401875045": {
+      "hs": 0,
+      "as": 0,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "streamLinks": {
+        "youtube": {
+          "url": "https://www.youtube.com/watch?v=-CDcGc4Rub4",
+          "title": "🔴 In Diretta : Genoa vs Udinese | Serie A 2026/27 | Streaming della partita completa",
+          "channelName": "The Futbol Simulator"
+        },
+        "telegram": null
+      },
+      "updatedAt": 1797788082842
     },
     "401875118": {
       "hs": 1,
@@ -926,20 +954,16 @@
       "updatedAt": 1797689769325
     },
     "401879204": {
-      "hs": 1,
-      "as": 0,
-      "halftimePosted": false,
-      "lastAnnouncedScore": "",
-      "postedGoalKeys": [],
-      "streamLinks": {
-        "youtube": {
-          "url": "https://www.youtube.com/watch?v=pQk9XiiLzOc",
-          "title": "Arsenal 1-0 Manchester United | Match Day Live",
-          "channelName": "AFTV"
-        },
-        "telegram": null
-      },
-      "updatedAt": 1797785098156
+      "hs": 2,
+      "as": 1,
+      "halftimePosted": true,
+      "lastAnnouncedScore": "2:1",
+      "postedGoalKeys": [
+        "359:32",
+        "360:45",
+        "359:7"
+      ],
+      "updatedAt": 1797788077803
     },
     "401882757": {
       "hs": 0,
@@ -989,6 +1013,22 @@
       ],
       "updatedAt": 1797706916318
     },
+    "401882761": {
+      "hs": 0,
+      "as": 0,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "streamLinks": {
+        "youtube": {
+          "url": "https://www.youtube.com/watch?v=AhfJFn7pK5s",
+          "title": "✅ LIVE | GETAFE VS LEVANTE | LALIGA | LIVE SCORE",
+          "channelName": "Fry Irish"
+        },
+        "telegram": null
+      },
+      "updatedAt": 1797788077803
+    },
     "401882762": {
       "hs": 3,
       "as": 0,
@@ -1011,6 +1051,22 @@
       ],
       "updatedAt": 1797785103100
     },
+    "401882766": {
+      "hs": 0,
+      "as": 0,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "streamLinks": {
+        "youtube": {
+          "url": "https://www.youtube.com/watch?v=U-lCBH1Z66g",
+          "title": "✅ LIVE | DEPORTIVO ALAVÉS VS ELCHE | LALIGA | LIVE SCORE",
+          "channelName": "Fry Irish"
+        },
+        "telegram": null
+      },
+      "updatedAt": 1797788077803
+    },
     "401884692": {
       "hs": 0,
       "as": 1,
@@ -1023,19 +1079,15 @@
     },
     "401884694": {
       "hs": 0,
-      "as": 1,
-      "halftimePosted": false,
-      "lastAnnouncedScore": "",
-      "postedGoalKeys": [],
-      "streamLinks": {
-        "youtube": {
-          "url": "https://www.youtube.com/watch?v=Bjnf7WIl9mQ",
-          "title": "✅ LIVE | UNION BERLIN VS HOFFENHEIM | BUNDESLIGA | LIVE SCORE",
-          "channelName": "Fry Irish"
-        },
-        "telegram": null
-      },
-      "updatedAt": 1797785103100
+      "as": 3,
+      "halftimePosted": true,
+      "lastAnnouncedScore": "0:3",
+      "postedGoalKeys": [
+        "7911:14",
+        "7911:43",
+        "7911:6"
+      ],
+      "updatedAt": 1797788082842
     },
     "401884695": {
       "hs": 2,
@@ -1213,20 +1265,16 @@
       "updatedAt": 1797776041639
     },
     "401937570": {
-      "hs": 0,
-      "as": 0,
+      "hs": 1,
+      "as": 2,
       "halftimePosted": false,
-      "lastAnnouncedScore": "",
-      "postedGoalKeys": [],
-      "streamLinks": {
-        "youtube": {
-          "url": "https://www.youtube.com/watch?v=O6LwemuelBQ",
-          "title": "Bressuire vs Genets Anglet Live Score - Coupe de France",
-          "channelName": "PFX LALMONI"
-        },
-        "telegram": null
-      },
-      "updatedAt": 1797785103100
+      "lastAnnouncedScore": "1:2",
+      "postedGoalKeys": [
+        "17621:36",
+        "16925:41",
+        "17621:45"
+      ],
+      "updatedAt": 1797788087495
     },
     "401937572": {
       "hs": 0,
@@ -1297,10 +1345,10 @@
     "401937578": {
       "hs": 0,
       "as": 1,
-      "halftimePosted": false,
+      "halftimePosted": true,
       "lastAnnouncedScore": "",
       "postedGoalKeys": [],
-      "updatedAt": 1797785103100
+      "updatedAt": 1797788089303
     },
     "401937582": {
       "hs": 1,
