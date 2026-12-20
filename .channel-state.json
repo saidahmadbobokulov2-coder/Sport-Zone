@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-20-v5",
   "lastHourlySyncKey": "2026-12-21-0",
-  "lastNewsBucketKey": "2026-12-21-0-2",
+  "lastNewsBucketKey": "2026-12-21-0-5",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -203,7 +203,9 @@
     "sky_https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
     "b93d7b868c039",
     "9c9d794e71232",
-    "sky_https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
+    "sky_https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+    "6803add8d93ce",
+    "0009776caaaca"
   ],
   "postedNewsTitles": [
     "arteta odegaard bilan muzokaralarni tasdiqladi va kronkes yangi vinger borasida qaror qabul qilishini aytdi",
@@ -484,7 +486,11 @@
     "hislop man united will feel hard done by in arsenal defeat",
     "hislop manchester yunayted arsenal ga qarshi o yinda o zini qiyin his qiladi",
     "stale lacking control and disrespectful what pundits said about arsenal win",
-    "eskirgan nazoratsiz va hurmatsizlik mutaxassislar arsenal ning g alabasi haqida nima deyishdi"
+    "eskirgan nazoratsiz va hurmatsizlik mutaxassislar arsenal ning g alabasi haqida nima deyishdi",
+    "man united are bottom but was loss at arsenal the beginning of a turnaround",
+    "manchester yunayted eng past pog onada ammo arsenal ga qarshi mag lubiyat burilishning boshlanishi bo ldimi",
+    "var review man united fortunate to get penalty decision in defeat at arsenal",
+    "var sharhi manchester yunayted arsenal ga qarshi o yinda mag lubiyatga uchraganida penaltidan foydalanishga muvaffaq bo ldi"
   ],
   "postedMatchResults": [
     "401932187",
@@ -591,7 +597,8 @@
     "401937583",
     "401937573",
     "401937574",
-    "401882766"
+    "401882766",
+    "401882761"
   ],
   "postedDailyResultsDates": [
     "2026-12-19"
@@ -691,7 +698,8 @@
     "401884693",
     "401882763",
     "401874777",
-    "401937580"
+    "401937580",
+    "401885359"
   ],
   "postedSquads": [],
   "postedKickoffs": [
@@ -752,7 +760,8 @@
     "401882761",
     "401875045",
     "401885365",
-    "401884693"
+    "401884693",
+    "401874777"
   ],
   "postedGoalVideos": [],
   "postedVideoIds": [
@@ -804,6 +813,22 @@
     "manchester united s fall to 20th place at the hands of league leaders arsenal"
   ],
   "liveMatchSnapshots": {
+    "401874777": {
+      "hs": 0,
+      "as": 0,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "streamLinks": {
+        "youtube": {
+          "url": "https://www.youtube.com/watch?v=i6f3xHW2l3I",
+          "title": "🔴 ATALANTA - NAPOLI LIVE | PASSIONE AZZURRA | Diretta, Commento e Reazioni in Tempo Reale 🩵",
+          "channelName": "Prima Tivvù (prima tivvù)"
+        },
+        "telegram": null
+      },
+      "updatedAt": 1797796587345
+    },
     "401874785": {
       "hs": 1,
       "as": 0,
@@ -1096,13 +1121,14 @@
     },
     "401884693": {
       "hs": 1,
-      "as": 0,
+      "as": 1,
       "halftimePosted": true,
-      "lastAnnouncedScore": "1:0",
+      "lastAnnouncedScore": "1:1",
       "postedGoalKeys": [
-        "133:30"
+        "133:30",
+        "268:50"
       ],
-      "updatedAt": 1797794885950
+      "updatedAt": 1797796588832
     },
     "401884694": {
       "hs": 1,
@@ -1208,7 +1234,7 @@
         "552:29",
         "21610:47"
       ],
-      "updatedAt": 1797794887376
+      "updatedAt": 1797796588832
     },
     "401885366": {
       "hs": 0,
