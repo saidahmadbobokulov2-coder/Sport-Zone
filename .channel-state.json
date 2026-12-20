@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-20-v5",
-  "lastHourlySyncKey": "2026-12-20-15",
-  "lastNewsBucketKey": "2026-12-20-15-3",
+  "lastHourlySyncKey": "2026-12-20-16",
+  "lastNewsBucketKey": "2026-12-20-16-0",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -183,7 +183,9 @@
     "262822f0af43f",
     "3afbdc7159e89",
     "69c02dfa3382e",
-    "bbc_https://www.bbc.co.uk/sport/football/videos/crwy4yzp51l7o?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/football/videos/crwy4yzp51l7o?at_medium=RSS&amp;at_campaign=rss",
+    "sky_https://www.skysports.com/football/aberdeen-vs-celtic/live/558441",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/c67020dp5117o?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
     "arteta odegaard bilan muzokaralarni tasdiqladi va kronkes yangi vinger borasida qaror qabul qilishini aytdi",
@@ -426,7 +428,11 @@
     "cody gakpo s silky double lifts liverpool over spurs",
     "kodi gakponing dubli liverpul ga tottenxem ustidan g alaba keltirdi",
     "could valdimarsson have saved barnes free kick",
-    "valdimarsson barnesning jarima zarbasini qaytara olarmidi"
+    "valdimarsson barnesning jarima zarbasini qaytara olarmidi",
+    "mcgregor missing for celtic nisbet on bench for aberdeen live",
+    "makgregor seltik safida yo q nisbet esa aberdin safida zaxirada o tirdi jonli efirda",
+    "thief of our own wallets again reedijk bemoans hibs collapse",
+    "yana o z hamyonimizni o g ri reedijk hibsning qulashidan noliydi"
   ],
   "postedMatchResults": [
     "401932187",
@@ -576,7 +582,8 @@
     "401882762",
     "401874813",
     "401937577",
-    "401885364"
+    "401885364",
+    "401874836"
   ],
   "postedSquads": [],
   "postedKickoffs": [
