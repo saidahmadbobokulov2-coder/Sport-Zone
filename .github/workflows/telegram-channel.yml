@@ -58,6 +58,7 @@ jobs:
                 postedNewsIds: union(local.postedNewsIds, remote.postedNewsIds, 500),
                 postedNewsTitles: union(local.postedNewsTitles, remote.postedNewsTitles, 500),
                 postedMatchResults: union(local.postedMatchResults, remote.postedMatchResults, 150),
+                postedDailyResultsDates: union(local.postedDailyResultsDates, remote.postedDailyResultsDates, 30),
                 postedLineups: union(local.postedLineups, remote.postedLineups, 150),
                 postedSquads: union(local.postedSquads, remote.postedSquads, 150),
                 postedKickoffs: union(local.postedKickoffs, remote.postedKickoffs, 150),

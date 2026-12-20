@@ -57,6 +57,7 @@ function loadState() {
         postedNewsIds: Array.isArray(parsed.postedNewsIds) ? parsed.postedNewsIds : [],
         postedNewsTitles: Array.isArray(parsed.postedNewsTitles) ? parsed.postedNewsTitles : [],
         postedMatchResults: Array.isArray(parsed.postedMatchResults) ? parsed.postedMatchResults : [],
+        postedDailyResultsDates: Array.isArray(parsed.postedDailyResultsDates) ? parsed.postedDailyResultsDates : [],
         postedLineups: Array.isArray(parsed.postedLineups) ? parsed.postedLineups : [],
         postedSquads: Array.isArray(parsed.postedSquads) ? parsed.postedSquads : [],
         postedKickoffs: Array.isArray(parsed.postedKickoffs) ? parsed.postedKickoffs : [],
@@ -74,6 +75,7 @@ function loadState() {
     postedNewsIds: [],
     postedNewsTitles: [],
     postedMatchResults: [],
+    postedDailyResultsDates: [],
     postedLineups: [],
     postedSquads: [],
     postedKickoffs: [],
@@ -95,6 +97,7 @@ function saveState(state) {
     postedNewsIds: state.postedNewsIds.slice(-500),
     postedNewsTitles: state.postedNewsTitles.slice(-500),
     postedMatchResults: state.postedMatchResults.slice(-150),
+    postedDailyResultsDates: (state.postedDailyResultsDates || []).slice(-30),
     postedLineups: state.postedLineups.slice(-150),
     postedSquads: state.postedSquads.slice(-150),
     postedKickoffs: state.postedKickoffs.slice(-150),
@@ -1867,6 +1870,237 @@ async function postFinishedResults(state) {
   return posted;
 }
 
+function getFootballDayInfo(now = new Date()) {
+  const shifted = new Date(now.getTime() - 6 * 3600 * 1000);
+  const dayYmd = new Intl.DateTimeFormat('en-CA', {
+    timeZone: 'Asia/Tashkent',
+    year: 'numeric',
+    month: '2-digit',
+    day: '2-digit'
+  }).format(shifted);
+  const shiftedHour = Number(
+    new Intl.DateTimeFormat('en-GB', {
+      timeZone: 'Asia/Tashkent',
+      hour: '2-digit',
+      hour12: false
+    }).format(shifted)
+  );
+  return { dayYmd, shiftedHour };
+}
+
+function getFootballDayYmd(iso) {
+  return getFootballDayInfo(new Date(iso)).dayYmd;
+}
+
+function shiftDayYmd(ymd, delta) {
+  const [y, m, d] = ymd.split('-').map(Number);
+  return new Date(Date.UTC(y, m - 1, d + delta)).toISOString().slice(0, 10);
+}
+
+async function buildDailyResultsCard(matches, dayYmd, partNum, totalParts, totalCount) {
+  let Resvg;
+  try {
+    ({ Resvg } = await import('@resvg/resvg-js'));
+  } catch {
+    return null;
+  }
+
+  const list = matches.slice(0, 12);
+  const logoUris = await Promise.all(
+    list.flatMap((m) => [fetchImageAsDataUri(m.homeTeam.logo), fetchImageAsDataUri(m.awayTeam.logo)])
+  );
+
+  const rowH = 82;
+  const headerH = 175;
+  const footerH = 72;
+  const totalH = headerH + list.length * rowH + footerH;
+  const partSuffix = totalParts > 1 ? ` (${partNum}/${totalParts})` : '';
+
+  const rowsSvg = list
+    .map((m, idx) => {
+      const y = headerH + idx * rowH;
+      const homeUri = logoUris[idx * 2];
+      const awayUri = logoUris[idx * 2 + 1];
+      const hs = m.homeTeam.score ?? 0;
+      const as = m.awayTeam.score ?? 0;
+      const scoreText = `${hs} : ${as}`;
+      const lgLabel = leagueUz(m.league);
+      const homeWon = Number(hs) > Number(as);
+      const awayWon = Number(as) > Number(hs);
+      const homeFill = homeWon ? '#ffffff' : (awayWon ? '#94a3b8' : '#e2e8f0');
+      const awayFill = awayWon ? '#ffffff' : (homeWon ? '#94a3b8' : '#e2e8f0');
+
+      const homeName = escXml((m.homeTeam.shortName || m.homeTeam.name || '').slice(0, 17));
+      const awayName = escXml((m.awayTeam.shortName || m.awayTeam.name || '').slice(0, 17));
+
+      return `
+  <rect x="48" y="${y}" width="1104" height="68" rx="14" fill="#0f1722" fill-opacity="0.92" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="72" y="${y + 40}" fill="#64748b" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="14" font-weight="700">${escXml(lgLabel.slice(0, 14))}</text>
+  ${renderCardTeamLogo(homeUri, 220, y + 13, 42)}
+  <text x="274" y="${y + 42}" fill="${homeFill}" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="22" font-weight="700">${homeName}</text>
+  <rect x="540" y="${y + 16}" width="120" height="36" rx="10" fill="#10b981" fill-opacity="0.18" stroke="#10b981" stroke-opacity="0.6" stroke-width="1.2"/>
+  <text x="600" y="${y + 41}" text-anchor="middle" fill="#34d399" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="21" font-weight="800">${escXml(scoreText)}</text>
+  <text x="926" y="${y + 42}" text-anchor="end" fill="${awayFill}" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="22" font-weight="700">${awayName}</text>
+  ${renderCardTeamLogo(awayUri, 940, y + 13, 42)}`;
+    })
+    .join('\n');
+
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="${totalH}" viewBox="0 0 1200 ${totalH}">
+  <defs>
+    <radialGradient id="glowTop" cx="50%" cy="0%" r="75%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#070a0f" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="brandZ" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="${totalH}" fill="#070a0f"/>
+  <rect width="1200" height="${totalH}" fill="url(#glowTop)"/>
+
+  <rect x="48" y="34" width="218" height="54" rx="14" fill="#0b1118" stroke="#10b981" stroke-opacity="0.55" stroke-width="1.5"/>
+  <g transform="translate(59, 43) scale(0.75)">
+    <rect x="2" y="2" width="44" height="44" rx="12" fill="#0d171f" stroke="#34d399" stroke-opacity="0.65" stroke-width="1.8"/>
+    <path d="M24.2 13H13.4L10.6 15.8L9.5 22.8L11.8 25.6H18.6L18 30.6H9.4L8.6 35H19.6L22.4 32.2L23.6 24.4L21.3 21.6H14.4L15 17.4H23.5L24.2 13Z" fill="#ffffff"/>
+    <path d="M26.8 13H39.6L38.9 17.2L30.2 30.6H38.2L37.4 35H24.2L24.9 30.8L33.6 17.4H26L26.8 13Z" fill="url(#brandZ)"/>
+  </g>
+  <text x="108" y="69" fill="#ffffff" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="22" font-weight="800">SPORT<tspan fill="#10b981">ZONE</tspan></text>
+
+  <rect x="890" y="36" width="262" height="48" rx="24" fill="#10b981"/>
+  <text x="1021" y="67" text-anchor="middle" fill="#ffffff" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="18" font-weight="800">KUN NATIJALARI</text>
+
+  <text x="48" y="132" fill="#ffffff" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="34" font-weight="800">Kun yakunlari${escXml(partSuffix)} • ${escXml(dayYmd)}</text>
+  <text x="48" y="158" fill="#94a3b8" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="16" font-weight="600">Jami ${totalCount} ta yakunlangan o'yin natijalari</text>
+
+  ${rowsSvg}
+
+  <text x="600" y="${totalH - 26}" text-anchor="middle" fill="#34d399" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="17" font-weight="700" letter-spacing="1">SPORTZONE.UZ • JONLI NATIJALAR VA JADVALLAR</text>
+</svg>`;
+
+  const resvg = new Resvg(svg, { fitTo: { mode: 'width', value: 1200 } });
+  return resvg.render().asPng();
+}
+
+async function postDailyResultsSummary(state) {
+  const { dayYmd: curFootballDay, shiftedHour } = getFootballDayInfo();
+  const prevFootballDay = shiftDayYmd(curFootballDay, -1);
+
+  const daysToCheck = [];
+  if (!state.postedDailyResultsDates.includes(prevFootballDay)) {
+    daysToCheck.push(prevFootballDay);
+  }
+  // Check current football matchday once evening/night hours begin (>= 21:00 UZT, including 00:00-05:59 UZT)
+  if (shiftedHour >= 15 && !state.postedDailyResultsDates.includes(curFootballDay)) {
+    daysToCheck.push(curFootballDay);
+  }
+  if (!daysToCheck.length) return 0;
+
+  const [yestRes, todayRes, tomRes] = await Promise.all([
+    getMatches({ league: 'all', range: 'yesterday', tz: 'Asia/Tashkent' }),
+    getMatches({ league: 'all', range: 'today', tz: 'Asia/Tashkent' }),
+    getMatches({ league: 'all', range: 'tomorrow', tz: 'Asia/Tashkent' })
+  ]);
+
+  const seen = new Set();
+  const allMatches = [...(yestRes.matches || []), ...(todayRes.matches || []), ...(tomRes.matches || [])]
+    .filter((m) => {
+      if (!m || !m.id || seen.has(m.id)) return false;
+      seen.add(m.id);
+      const code = m.status?.code || '';
+      return code !== 'postponed' && code !== 'cancelled';
+    });
+
+  let summariesSent = 0;
+
+  for (const targetDay of daysToCheck) {
+    const dayMatches = allMatches.filter((m) => getFootballDayYmd(m.date) === targetDay);
+    if (!dayMatches.length) continue;
+
+    const pending = dayMatches.filter((m) => !m.status?.isCompleted);
+    if (pending.length > 0) continue; // Wait until EVERY match of that day (even 02:00/03:00/04:00) finishes!
+
+    const completed = dayMatches
+      .filter((m) => m.status?.isCompleted)
+      .sort((a, b) => {
+        const diff = matchPriorityScore(b) - matchPriorityScore(a);
+        if (diff !== 0) return diff;
+        return new Date(a.date).getTime() - new Date(b.date).getTime();
+      });
+
+    if (!completed.length) continue;
+
+    const chunkSize = 10;
+    const chunks = [];
+    for (let i = 0; i < completed.length; i += chunkSize) {
+      chunks.push(completed.slice(i, i + chunkSize));
+    }
+
+    for (let idx = 0; idx < chunks.length; idx++) {
+      const batch = chunks[idx];
+      const partLabel = chunks.length > 1 ? ` (${idx + 1}/${chunks.length})` : '';
+      const header = `📊 <b>${escHtml(targetDay)} — BARCHA O'YINLAR NATIJALARI${escHtml(partLabel)}</b>`;
+      const lines = batch.map((m) => {
+        const hs = m.homeTeam.score ?? 0;
+        const as = m.awayTeam.score ?? 0;
+        return `• <b>${escHtml(m.homeTeam.shortName)} ${hs}:${as} ${escHtml(m.awayTeam.shortName)}</b> <i>(${escHtml(leagueUz(m.league))})</i>`;
+      });
+
+      let caption = [
+        header,
+        '',
+        ...lines,
+        '',
+        `✅ Jami: ${completed.length} ta o'yin yakunlandi`,
+        `📲 <a href="${CHANNEL_LINK}">SPORTZONE | Futbol</a> • <a href="${SITE_URL}">Sayt</a>`
+      ].join('\n');
+
+      if (caption.length > 980) {
+        const shortLines = batch.map((m) => {
+          const hs = m.homeTeam.score ?? 0;
+          const as = m.awayTeam.score ?? 0;
+          return `• <b>${escHtml(m.homeTeam.shortName)} ${hs}:${as} ${escHtml(m.awayTeam.shortName)}</b>`;
+        });
+        caption = [
+          header,
+          '',
+          ...shortLines,
+          '',
+          `✅ Jami: ${completed.length} ta o'yin`,
+          `📲 <a href="${CHANNEL_LINK}">SPORTZONE | Futbol</a> • <a href="${SITE_URL}">Sayt</a>`
+        ].join('\n');
+      }
+
+      let sent = false;
+      try {
+        const png = await buildDailyResultsCard(batch, targetDay, idx + 1, chunks.length, completed.length);
+        if (png) {
+          await tgSendPhotoBuffer(png, caption);
+          sent = true;
+        }
+      } catch {
+        sent = false;
+      }
+
+      if (!sent) {
+        await tgCall('sendMessage', {
+          chat_id: CHANNEL_ID,
+          text: caption,
+          parse_mode: 'HTML',
+          disable_web_page_preview: true
+        });
+      }
+      await new Promise((r) => setTimeout(r, 1000));
+    }
+
+    state.postedDailyResultsDates.push(targetDay);
+    summariesSent++;
+  }
+
+  return summariesSent;
+}
+
 const ANIMATION_CHANNELS = [
   { id: 'UC3Ad7MMhJ1NHAkYbtgbVJ1Q', name: 'Hamid Sahari' },
   { id: 'UC4SUUloEcrgjsxbmy_rQQXA', name: '442oons' },
@@ -2341,6 +2575,7 @@ async function main() {
   const postedSchedule = await postScheduleIfDue(state, tashkent);
   const postedLineups = await postMatchLineups(state);
   const postedResults = await postFinishedResults(state);
+  const postedDailySummaries = await postDailyResultsSummary(state);
   const postedNews = await postLatestNews(state);
   const postedVideos = runHourly ? await postAnimationVideos(state) : 0;
 
@@ -2362,6 +2597,7 @@ async function main() {
     postedKickoffs,
     ...liveStats,
     postedResults,
+    postedDailySummaries,
     postedNews,
     postedVideos
   });
