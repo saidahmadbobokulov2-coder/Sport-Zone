@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-20-v5",
   "lastHourlySyncKey": "2026-12-20-13",
-  "lastNewsBucketKey": "2026-12-20-12-2",
+  "lastNewsBucketKey": "2026-12-20-13-3",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -173,7 +173,9 @@
     "bbc_https://www.bbc.co.uk/sport/football/videos/ck868ee7wx5no?at_medium=RSS&amp;at_campaign=rss",
     "f8aaa54372356",
     "bbc_https://www.bbc.co.uk/sport/football/articles/c60md3zxl27do?at_medium=RSS&amp;at_campaign=rss",
-    "sky_https://www.skysports.com/watch/video/13625835/gianluigi-donnarumma-howler-gifts-hull-late-goal"
+    "sky_https://www.skysports.com/watch/video/13625835/gianluigi-donnarumma-howler-gifts-hull-late-goal",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/crq5v57611yzo?at_medium=RSS&amp;at_campaign=rss",
+    "d31169ad997ff"
   ],
   "postedNewsTitles": [
     "arteta odegaard bilan muzokaralarni tasdiqladi va kronkes yangi vinger borasida qaror qabul qilishini aytdi",
@@ -396,7 +398,11 @@
     "man utd s january signings need mentality for a relegation battle",
     "manchester yunayted ning yanvar oyidagi transferlari qulash uchun kurash uchun mentalitetga muhtoj",
     "donnarumma howler gifts hull late goal",
-    "donnarumma howler xallga so nggi daqiqalardagi golni sovg a qildi"
+    "donnarumma howler xallga so nggi daqiqalardagi golni sovg a qildi",
+    "why real madrid are thriving in europe but stumbling in la liga",
+    "nima uchun real madrid yevropada gullab yashnayapti lekin la ligada qoqilyapti",
+    "matheus cunha relegation a worry we forgot what man united is",
+    "mateus kunya chiqib ketish xavotirli biz manchester yunayted nima ekanligini unutib qo ydik"
   ],
   "postedMatchResults": [
     "401932187",
