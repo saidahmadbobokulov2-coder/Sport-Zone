@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-20-v5",
-  "lastHourlySyncKey": "2026-12-20-6",
-  "lastNewsBucketKey": "2026-12-20-6-5",
+  "lastHourlySyncKey": "2026-12-20-7",
+  "lastNewsBucketKey": "2026-12-20-7-2",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -159,7 +159,9 @@
     "bbc_https://www.bbc.co.uk/sport/football/videos/cq3dgd7x4epno?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/programmes/p0pv6rqq?at_medium=RSS&amp;at_campaign=rss",
     "3df1696c56f4b",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/ck3wgw7pg9p0o?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/football/articles/ck3wgw7pg9p0o?at_medium=RSS&amp;at_campaign=rss",
+    "ad5a807b239c9",
+    "60665ebd6c9fc"
   ],
   "postedNewsTitles": [
     "arteta odegaard bilan muzokaralarni tasdiqladi va kronkes yangi vinger borasida qaror qabul qilishini aytdi",
@@ -355,7 +357,11 @@
     "mourinho rules out endrick exit saying the door is closed",
     "mourino endrickning ketishini rad etdi va eshik yopiq deb aytdi",
     "watkins attracting premier league interest sunday s gossip",
-    "uotkins premer liga qiziqishini uyg otmoqda yakshanba kungi mish mishlar"
+    "uotkins premer liga qiziqishini uyg otmoqda yakshanba kungi mish mishlar",
+    "mikel arteta on 7 years at arsenal being guided by man united s pochettino",
+    "mikel arteta arsenal da 7 yil o tkazganini va manchester yunayted bosh murabbiyi pochettino qo l ostida ishlaganini aytdi",
+    "luis garcia can t see barcelona faltering in laliga title race",
+    "luis garsiya barselona la liga chempionligi uchun kurashda muvaffaqiyatsizlikka uchrashini tasavvur qila olmayman"
   ],
   "postedMatchResults": [
     "401932187",
