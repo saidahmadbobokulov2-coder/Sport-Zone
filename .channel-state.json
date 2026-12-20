@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-20-v5",
-  "lastHourlySyncKey": "2026-12-20-17",
-  "lastNewsBucketKey": "2026-12-20-17-3",
+  "lastHourlySyncKey": "2026-12-20-18",
+  "lastNewsBucketKey": "2026-12-20-18-2",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -186,7 +186,8 @@
     "bbc_https://www.bbc.co.uk/sport/football/videos/crwy4yzp51l7o?at_medium=RSS&amp;at_campaign=rss",
     "sky_https://www.skysports.com/football/aberdeen-vs-celtic/live/558441",
     "bbc_https://www.bbc.co.uk/sport/football/articles/c67020dp5117o?at_medium=RSS&amp;at_campaign=rss",
-    "sky_https://www.skysports.com/football/sunderland-vs-crystal-palace/live/559603"
+    "sky_https://www.skysports.com/football/sunderland-vs-crystal-palace/live/559603",
+    "10475f5769ca4"
   ],
   "postedNewsTitles": [
     "arteta odegaard bilan muzokaralarni tasdiqladi va kronkes yangi vinger borasida qaror qabul qilishini aytdi",
@@ -435,7 +436,9 @@
     "thief of our own wallets again reedijk bemoans hibs collapse",
     "yana o z hamyonimizni o g ri reedijk hibsning qulashidan noliydi",
     "sunderland vs crystal palace team news live",
-    "sanderlend kristal pelas jamoalari o rtasidagi jonli efirdagi anones"
+    "sanderlend kristal pelas jamoalari o rtasidagi jonli efirdagi anones",
+    "tottenham will be successful under roberto de zerbi andy robertson",
+    "endi robertson tottenxem roberto de zerbi qo l ostida muvaffaqiyat qozonadi"
   ],
   "postedMatchResults": [
     "401932187",
@@ -587,7 +590,16 @@
     "401937577",
     "401885364",
     "401874836",
-    "401882759"
+    "401882759",
+    "401879198",
+    "401937599",
+    "401878739",
+    "401878738",
+    "401874785",
+    "401937566",
+    "401937584",
+    "401937568",
+    "401937596"
   ],
   "postedSquads": [],
   "postedKickoffs": [
@@ -622,7 +634,8 @@
     "401882762",
     "401937577",
     "401885364",
-    "401874836"
+    "401874836",
+    "401882759"
   ],
   "postedGoalVideos": [],
   "postedVideoIds": [
@@ -685,11 +698,16 @@
     },
     "401874836": {
       "hs": 1,
-      "as": 0,
+      "as": 3,
       "halftimePosted": true,
-      "lastAnnouncedScore": "",
-      "postedGoalKeys": [],
-      "updatedAt": 1797769907905
+      "lastAnnouncedScore": "1:3",
+      "postedGoalKeys": [
+        "107:51",
+        "107:66",
+        "107:87",
+        "109:12"
+      ],
+      "updatedAt": 1797772916410
     },
     "401874973": {
       "hs": 1,
@@ -790,6 +808,22 @@
         "243:34':Rubén Vargas"
       ],
       "updatedAt": 1797691497597
+    },
+    "401882759": {
+      "hs": 0,
+      "as": 1,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "streamLinks": {
+        "youtube": {
+          "url": "https://www.youtube.com/watch?v=RGY2-tib4Qg",
+          "title": "✅ LIVE | RAYO VALLECANO VS MÁLAGA | LALIGA | LIVE SCORE",
+          "channelName": "Fry Irish"
+        },
+        "telegram": null
+      },
+      "updatedAt": 1797772912345
     },
     "401882760": {
       "hs": 1,
