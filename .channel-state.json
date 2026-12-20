@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-20-v5",
-  "lastHourlySyncKey": "2026-12-20-7",
-  "lastNewsBucketKey": "2026-12-20-7-2",
+  "lastHourlySyncKey": "2026-12-20-8",
+  "lastNewsBucketKey": "2026-12-20-8-0",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -161,7 +161,9 @@
     "3df1696c56f4b",
     "bbc_https://www.bbc.co.uk/sport/football/articles/ck3wgw7pg9p0o?at_medium=RSS&amp;at_campaign=rss",
     "ad5a807b239c9",
-    "60665ebd6c9fc"
+    "60665ebd6c9fc",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cr15e59v5ggdo?at_medium=RSS&amp;at_campaign=rss",
+    "c29b6ec156f38"
   ],
   "postedNewsTitles": [
     "arteta odegaard bilan muzokaralarni tasdiqladi va kronkes yangi vinger borasida qaror qabul qilishini aytdi",
@@ -361,7 +363,11 @@
     "mikel arteta on 7 years at arsenal being guided by man united s pochettino",
     "mikel arteta arsenal da 7 yil o tkazganini va manchester yunayted bosh murabbiyi pochettino qo l ostida ishlaganini aytdi",
     "luis garcia can t see barcelona faltering in laliga title race",
-    "luis garsiya barselona la liga chempionligi uchun kurashda muvaffaqiyatsizlikka uchrashini tasavvur qila olmayman"
+    "luis garsiya barselona la liga chempionligi uchun kurashda muvaffaqiyatsizlikka uchrashini tasavvur qila olmayman",
+    "pochettino was once his protection now arteta is the benchmark",
+    "pochettino bir vaqtlar uning himoyachisi edi endi esa arteta etalonga aylandi",
+    "raphinha scores 2 early goals as bar a cruise to win over real sociedad",
+    "rafinya barselona ga real sosedad ustidan g alaba keltirgan dastlabki 2 ta golni urdi"
   ],
   "postedMatchResults": [
     "401932187",
