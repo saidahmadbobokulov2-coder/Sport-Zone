@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-20-v5",
   "lastHourlySyncKey": "2026-12-21-3",
-  "lastNewsBucketKey": "2026-12-21-2-1",
+  "lastNewsBucketKey": "2026-12-21-3-3",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -209,7 +209,9 @@
     "63c38328bfe8a",
     "bbc_https://www.bbc.co.uk/sport/football/videos/ckd773vzpd2yo?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cj200r4ev26po?at_medium=RSS&amp;at_campaign=rss",
-    "e9d205d3588d6"
+    "e9d205d3588d6",
+    "06b1968096614",
+    "sky_https://www.skysports.com/football/live-blog/11095/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more"
   ],
   "postedNewsTitles": [
     "arteta odegaard bilan muzokaralarni tasdiqladi va kronkes yangi vinger borasida qaror qabul qilishini aytdi",
@@ -501,7 +503,11 @@
     "palas liverpul bilan durang o ynadi ammo pley offga yo llanma oldi",
     "man utd hit rock bottom but pochettino sure disaster only temporary",
     "manchester yunayted eng past cho qqiga chiqdi ammo pochettino vaqtinchalik falokat ga duch keldi",
-    "arsenal hold on to leave man united bottom at christmas"
+    "arsenal hold on to leave man united bottom at christmas",
+    "mbapp s birthday double powers real madrid past deportivo",
+    "mbappening tug ilgan kuni real madrid ni deportivo ustidan qozongan g alabadan keyin dubl qayd etdi",
+    "euro latest bellingham scores real madrid s last goal of 2026 in win at deportivo",
+    "yevrodagi so nggi yangiliklar bellingham real madrid ning 2026 yildagi so nggi golini deportivo ga qarshi o yinda urdi"
   ],
   "postedMatchResults": [
     "401932187",
@@ -614,10 +620,12 @@
     "401885365",
     "401882763",
     "401874777",
-    "401937580"
+    "401937580",
+    "401885359"
   ],
   "postedDailyResultsDates": [
-    "2026-12-19"
+    "2026-12-19",
+    "2026-12-20"
   ],
   "postedLineups": [
     "401900848",
