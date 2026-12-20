@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-20-v5",
-  "lastHourlySyncKey": "2026-12-20-18",
-  "lastNewsBucketKey": "2026-12-20-18-2",
+  "lastHourlySyncKey": "2026-12-20-19",
+  "lastNewsBucketKey": "2026-12-20-19-1",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -187,7 +187,9 @@
     "sky_https://www.skysports.com/football/aberdeen-vs-celtic/live/558441",
     "bbc_https://www.bbc.co.uk/sport/football/articles/c67020dp5117o?at_medium=RSS&amp;at_campaign=rss",
     "sky_https://www.skysports.com/football/sunderland-vs-crystal-palace/live/559603",
-    "10475f5769ca4"
+    "10475f5769ca4",
+    "sky_https://www.skysports.com/football/manchester-city-women-vs-everton-women/live/575843",
+    "sky_https://www.skysports.com/football/aberdeen-vs-celtic/report/558441"
   ],
   "postedNewsTitles": [
     "arteta odegaard bilan muzokaralarni tasdiqladi va kronkes yangi vinger borasida qaror qabul qilishini aytdi",
@@ -438,7 +440,11 @@
     "sunderland vs crystal palace team news live",
     "sanderlend kristal pelas jamoalari o rtasidagi jonli efirdagi anones",
     "tottenham will be successful under roberto de zerbi andy robertson",
-    "endi robertson tottenxem roberto de zerbi qo l ostida muvaffaqiyat qozonadi"
+    "endi robertson tottenxem roberto de zerbi qo l ostida muvaffaqiyat qozonadi",
+    "wsl city thump five past everton arsenal win highlights",
+    "wsl siti everton ni beshta golga tor mor qildi arsenal g alaba qozondi lavhalar",
+    "duran stars as celtic cruise to win at aberdeen",
+    "duran seltik safida aberdin ustidan g alaba qozondi"
   ],
   "postedMatchResults": [
     "401932187",
@@ -521,7 +527,8 @@
     "401874813",
     "401882762",
     "401937577",
-    "401885364"
+    "401885364",
+    "401874836"
   ],
   "postedLineups": [
     "401900848",
@@ -599,7 +606,9 @@
     "401937566",
     "401937584",
     "401937568",
-    "401937596"
+    "401937596",
+    "401875118",
+    "401884697"
   ],
   "postedSquads": [],
   "postedKickoffs": [
@@ -635,7 +644,17 @@
     "401937577",
     "401885364",
     "401874836",
-    "401882759"
+    "401882759",
+    "401879198",
+    "401937599",
+    "401878739",
+    "401878738",
+    "401874785",
+    "401875118",
+    "401937566",
+    "401937584",
+    "401937568",
+    "401937596"
   ],
   "postedGoalVideos": [],
   "postedVideoIds": [
@@ -685,6 +704,22 @@
     "this season s barca have what it takes to win all four trophies"
   ],
   "liveMatchSnapshots": {
+    "401874785": {
+      "hs": 0,
+      "as": 0,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "streamLinks": {
+        "youtube": {
+          "url": "https://www.youtube.com/watch?v=uENpOiZarvE",
+          "title": "DIRETTA Torino Cagliari Serie A | Live Score, Cronaca e Gol in Tempo Reale 🔴",
+          "channelName": "PallaCampanile"
+        },
+        "telegram": null
+      },
+      "updatedAt": 1797776041639
+    },
     "401874813": {
       "hs": 0,
       "as": 2,
@@ -730,6 +765,46 @@
       ],
       "updatedAt": 1797704697215
     },
+    "401875118": {
+      "hs": 0,
+      "as": 0,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "streamLinks": {
+        "youtube": {
+          "url": "https://www.youtube.com/watch?v=vnj2z5_r4Ck",
+          "title": "🇮🇹 VENEZIA vs MONZA in DIRETTA con TELECRONACA | SERIE A LIVE",
+          "channelName": "Calcio360.OFFICIAL"
+        },
+        "telegram": null
+      },
+      "updatedAt": 1797776041639
+    },
+    "401878738": {
+      "hs": 0,
+      "as": 0,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "updatedAt": 1797776041639
+    },
+    "401878739": {
+      "hs": 0,
+      "as": 0,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "streamLinks": {
+        "youtube": {
+          "url": "https://www.youtube.com/watch?v=-ZDcbYCJ3tg",
+          "title": "BRIGHTON vs IPSWICH TOWN LIVE | Premier League Football | LIVE Match Today",
+          "channelName": "ITV Blink"
+        },
+        "telegram": null
+      },
+      "updatedAt": 1797776041639
+    },
     "401878740": {
       "hs": 1,
       "as": 0,
@@ -739,6 +814,22 @@
         "349:45"
       ],
       "updatedAt": 1797698356031
+    },
+    "401879198": {
+      "hs": 0,
+      "as": 0,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "streamLinks": {
+        "youtube": {
+          "url": "https://www.youtube.com/watch?v=UtIkb2vnS3s",
+          "title": "Nottingham Forest vs Everton | Premier League Live Commentary",
+          "channelName": "SportsFlare"
+        },
+        "telegram": null
+      },
+      "updatedAt": 1797776035111
     },
     "401879199": {
       "hs": 1,
@@ -810,20 +901,17 @@
       "updatedAt": 1797691497597
     },
     "401882759": {
-      "hs": 0,
+      "hs": 3,
       "as": 1,
       "halftimePosted": false,
-      "lastAnnouncedScore": "",
-      "postedGoalKeys": [],
-      "streamLinks": {
-        "youtube": {
-          "url": "https://www.youtube.com/watch?v=RGY2-tib4Qg",
-          "title": "✅ LIVE | RAYO VALLECANO VS MÁLAGA | LALIGA | LIVE SCORE",
-          "channelName": "Fry Irish"
-        },
-        "telegram": null
-      },
-      "updatedAt": 1797772912345
+      "lastAnnouncedScore": "3:1",
+      "postedGoalKeys": [
+        "101:23",
+        "101:50",
+        "101:52",
+        "99:3"
+      ],
+      "updatedAt": 1797776041639
     },
     "401882760": {
       "hs": 1,
@@ -964,6 +1052,22 @@
       },
       "updatedAt": 1797706916318
     },
+    "401937566": {
+      "hs": 0,
+      "as": 1,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "streamLinks": {
+        "youtube": {
+          "url": "https://www.youtube.com/watch?v=UwVFUUoQge0",
+          "title": "✅ LIVE | CASTANET US VS MARSEILLE | COUPE DE FRANCE | LIVE SCORE",
+          "channelName": "Fry Irish"
+        },
+        "telegram": null
+      },
+      "updatedAt": 1797776041639
+    },
     "401937567": {
       "hs": 1,
       "as": 1,
@@ -975,6 +1079,22 @@
         "19386:90"
       ],
       "updatedAt": 1797698360189
+    },
+    "401937568": {
+      "hs": 0,
+      "as": 1,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "streamLinks": {
+        "youtube": {
+          "url": "https://www.youtube.com/watch?v=6EngeyKBrRQ",
+          "title": "Sablé FC / RENNES Live commenté Allez RENNES !!",
+          "channelName": "Roazhon-twins"
+        },
+        "telegram": null
+      },
+      "updatedAt": 1797776041639
     },
     "401937572": {
       "hs": 0,
@@ -1029,6 +1149,22 @@
       ],
       "updatedAt": 1797704710587
     },
+    "401937584": {
+      "hs": 1,
+      "as": 1,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "streamLinks": {
+        "youtube": {
+          "url": "https://www.youtube.com/watch?v=G8cQbgV5oGQ",
+          "title": "🔴 MULTIPLEX COUPE DE FRANCE LIVE / LYON - NANCY / CASTANET - OM / PARIS FC - SOCHAUX... (direct) 🔥",
+          "channelName": "Rostom Foot"
+        },
+        "telegram": null
+      },
+      "updatedAt": 1797776041639
+    },
     "401937594": {
       "hs": 0,
       "as": 1,
@@ -1048,6 +1184,38 @@
         "11880:45"
       ],
       "updatedAt": 1797694770239
+    },
+    "401937596": {
+      "hs": 0,
+      "as": 1,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "streamLinks": {
+        "youtube": {
+          "url": "https://www.youtube.com/watch?v=KmT2CkRLWrk",
+          "title": "Valenciennes - Lille: LIVE score and stats of French Cup - Coupe de France",
+          "channelName": "tab BRasileirão"
+        },
+        "telegram": null
+      },
+      "updatedAt": 1797776041639
+    },
+    "401937599": {
+      "hs": 1,
+      "as": 0,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "streamLinks": {
+        "youtube": {
+          "url": "https://www.youtube.com/watch?v=8NAGFC-FWEY",
+          "title": "🔴 PARIS FC - SOCHAUX | COUPE DE FRANCE | LIVE COMMENTÉ 🇫🇷",
+          "channelName": "CT FOOT"
+        },
+        "telegram": null
+      },
+      "updatedAt": 1797776035111
     }
   }
 }
