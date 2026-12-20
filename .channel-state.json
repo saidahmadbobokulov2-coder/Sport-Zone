@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-20-v5",
-  "lastHourlySyncKey": "2026-12-20-4",
-  "lastNewsBucketKey": "2026-12-20-4-5",
+  "lastHourlySyncKey": "2026-12-20-5",
+  "lastNewsBucketKey": "2026-12-20-5-2",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -155,7 +155,9 @@
     "1edffe553b517",
     "e236e8869c481",
     "bbc_https://www.bbc.co.uk/sport/football/articles/c98r7r2m84n4o?at_medium=RSS&amp;at_campaign=rss",
-    "4f0f4f58f9c52"
+    "4f0f4f58f9c52",
+    "bbc_https://www.bbc.co.uk/sport/football/videos/cq3dgd7x4epno?at_medium=RSS&amp;at_campaign=rss",
+    "bbc_https://www.bbc.co.uk/programmes/p0pv6rqq?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
     "arteta odegaard bilan muzokaralarni tasdiqladi va kronkes yangi vinger borasida qaror qabul qilishini aytdi",
@@ -343,7 +345,11 @@
     "spurs crying out for a goalscorer and a penalty",
     "tottenxem gol muallifi va penalti talab qilmoqda",
     "raphinha scores quick fire double as 10 man barcelona win",
-    "rafinya tezkor dubl qayd etdi va barselona ning 10 kishilik g alabasini ta minladi"
+    "rafinya tezkor dubl qayd etdi va barselona ning 10 kishilik g alabasini ta minladi",
+    "he s forcing it what went wrong with donnarumma blunder",
+    "u majburlayapti donnarummaning xatosi nimada bo ldi",
+    "why spurs should have been given a penalty in liverpool loss",
+    "nima uchun tottenxem ga liverpul ga qarshi o yinda penalti berilishi kerak edi"
   ],
   "postedMatchResults": [
     "401932187",
@@ -553,7 +559,8 @@
     "kRzuqsRBAYk",
     "R5j7M6kX_lo",
     "o6L-je6hbck",
-    "KAkwr_76KOk"
+    "KAkwr_76KOk",
+    "wVR6EL2LYKo"
   ],
   "postedVideoTitles": [
     "maguire headbutts heaven episode 4 the mockumentary crystal palace 2 1 manchester united",
@@ -572,7 +579,8 @@
     "one piece of good news and one piece of bad news",
     "four years ago on this very night",
     "haaland the kind giant",
-    "gerard maldini gerard lee"
+    "gerard maldini gerard lee",
+    "this season s barca have what it takes to win all four trophies"
   ],
   "liveMatchSnapshots": {
     "401874813": {
