@@ -1,6 +1,6 @@
 {
   "lastScheduleDate": "2026-12-20-v5",
-  "lastHourlySyncKey": "2026-12-21-2",
+  "lastHourlySyncKey": "2026-12-21-3",
   "lastNewsBucketKey": "2026-12-21-2-1",
   "postedNewsIds": [
     "8195657ba4fa1",
@@ -611,7 +611,10 @@
     "401882766",
     "401882761",
     "401884693",
-    "401885365"
+    "401885365",
+    "401882763",
+    "401874777",
+    "401937580"
   ],
   "postedDailyResultsDates": [
     "2026-12-19"
@@ -1235,11 +1238,13 @@
     },
     "401885359": {
       "hs": 0,
-      "as": 0,
+      "as": 1,
       "halftimePosted": true,
-      "lastAnnouncedScore": "",
-      "postedGoalKeys": [],
-      "updatedAt": 1797801589442
+      "lastAnnouncedScore": "0:1",
+      "postedGoalKeys": [
+        "5309:63"
+      ],
+      "updatedAt": 1797804040988
     },
     "401885361": {
       "hs": 0,
