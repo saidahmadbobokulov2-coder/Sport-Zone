@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-20-v5",
-  "lastHourlySyncKey": "2026-12-20-10",
-  "lastNewsBucketKey": "2026-12-20-10-5",
+  "lastHourlySyncKey": "2026-12-20-11",
+  "lastNewsBucketKey": "2026-12-20-11-2",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -169,7 +169,9 @@
     "sky_https://www.skysports.com/watch/video/13625936/james-maddison-claims-spurs-denied-clear-penalty-at-anfield-jamie-redknapp-its-a-penalty",
     "sky_https://www.skysports.com/football/news/11095/13625687/xxxx-premier-league-hits-and-misses",
     "sky_https://www.skysports.com/football/live-blog/11095/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-    "sky_https://www.skysports.com/football/liverpool-vs-tottenham-hotspur/report/559600"
+    "sky_https://www.skysports.com/football/liverpool-vs-tottenham-hotspur/report/559600",
+    "bbc_https://www.bbc.co.uk/sport/football/videos/ck868ee7wx5no?at_medium=RSS&amp;at_campaign=rss",
+    "f8aaa54372356"
   ],
   "postedNewsTitles": [
     "arteta odegaard bilan muzokaralarni tasdiqladi va kronkes yangi vinger borasida qaror qabul qilishini aytdi",
@@ -384,7 +386,11 @@
     "man city latest donnarumma problem looms over maresca",
     "man siti ning so nggi yangiliklari donnarumma muammosi mareska ustidan chiqmoqda",
     "gakpo hits double to haunt spurs again as liverpool go third",
-    "gakpo dubl qayd etib tottenxem ni yana ortda qoldirdi liverpul esa uchinchi o ringa ko tarildi"
+    "gakpo dubl qayd etib tottenxem ni yana ortda qoldirdi liverpul esa uchinchi o ringa ko tarildi",
+    "haaland scores twice as man city beat hull to keep pressure on arsenal",
+    "xolandning dubl qayd etishi man siti ga arsenal ustidan bosimni saqlab qolishga yordam berdi",
+    "maresca backs donnarumma after howler against hull",
+    "mareska xallga qarshi o yinda donnarummani qo llab quvvatladi"
   ],
   "postedMatchResults": [
     "401932187",
