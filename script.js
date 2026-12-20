@@ -111,6 +111,7 @@
     sparkles: '<path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/>',
     send: '<path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/>',
     download: '<path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/>',
+    settings: '<path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/>',
     phone: '<path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92Z"/>'
   };
 
@@ -2153,12 +2154,23 @@
               svgIcon('check', 'ui-icon-sm') + '<span>' + esc(t('auth.syncedBadge')) + '</span>' +
             '</div>' +
           '</div>' +
-          '<div style="padding:6px;">' +
+          '<div style="padding:6px;display:flex;flex-direction:column;gap:2px;">' +
+            '<button type="button" class="dropdown-item" id="authSettingsBtn">' +
+              '<span class="inline-icon-wrap">' + svgIcon('settings', 'ui-icon-sm accent') + '<span>' + esc(t('settings.title')) + '</span></span>' +
+              svgIcon('arrowRight', 'ui-icon-sm') +
+            '</button>' +
             '<button type="button" class="dropdown-item" id="authLogoutBtn" style="color:#fb7185;">' +
               '<span>' + esc(t('auth.logout')) + '</span>' +
               svgIcon('arrowRight', 'ui-icon-sm') +
             '</button>' +
           '</div>';
+        var settingsBtn = document.getElementById('authSettingsBtn');
+        if (settingsBtn) {
+          settingsBtn.addEventListener('click', function () {
+            closeAllDropdowns();
+            openSettingsModal();
+          });
+        }
         var logoutBtn = document.getElementById('authLogoutBtn');
         if (logoutBtn) {
           logoutBtn.addEventListener('click', function () {
@@ -2174,7 +2186,7 @@
     if (mobileSlot) {
       if (state.user) {
         mobileSlot.innerHTML =
-          '<div class="mobile-account-box">' +
+          '<div class="mobile-account-box" style="flex-direction:column;align-items:stretch;gap:10px;">' +
             '<div style="display:flex;align-items:center;gap:10px;min-width:0;">' +
               '<span class="auth-avatar-chip" style="width:32px;height:32px;min-width:32px;min-height:32px;font-size:0.78rem;">' + esc(getPlayerInitials(state.user.displayName || state.user.email)) + '</span>' +
               '<div style="min-width:0;">' +
@@ -2182,8 +2194,18 @@
                 '<div class="muted" style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">' + esc(state.user.email) + '</div>' +
               '</div>' +
             '</div>' +
-            '<button type="button" class="btn btn-outline btn-sm" id="mobileLogoutBtn">' + esc(t('auth.logout')) + '</button>' +
+            '<div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">' +
+              '<button type="button" class="btn btn-outline btn-sm" id="mobileSettingsBtn">' + svgIcon('settings', 'ui-icon-sm accent') + '<span>' + esc(t('settings.title')) + '</span></button>' +
+              '<button type="button" class="btn btn-outline btn-sm" id="mobileLogoutBtn" style="color:#fb7185;">' + esc(t('auth.logout')) + '</button>' +
+            '</div>' +
           '</div>';
+        var mSet = document.getElementById('mobileSettingsBtn');
+        if (mSet) {
+          mSet.addEventListener('click', function () {
+            setMobileDrawerOpen(false);
+            openSettingsModal();
+          });
+        }
         var mOut = document.getElementById('mobileLogoutBtn');
         if (mOut) {
           mOut.addEventListener('click', function () {
@@ -4468,12 +4490,17 @@
     renderAll();
   }
 
-  function toggleTheme() {
-    state.theme = state.theme === 'dark' ? 'light' : 'dark';
-    localStorage.setItem(STORAGE.theme, state.theme);
-    document.documentElement.classList.toggle('dark', state.theme === 'dark');
+  function setTheme(nextTheme) {
+    var mode = nextTheme === 'light' ? 'light' : 'dark';
+    state.theme = mode;
+    localStorage.setItem(STORAGE.theme, mode);
+    document.documentElement.classList.toggle('dark', mode === 'dark');
     scheduleCloudSync();
     renderNavbar();
+  }
+
+  function toggleTheme() {
+    setTheme(state.theme === 'dark' ? 'light' : 'dark');
   }
 
   function setTimeZone(tz) {
@@ -4481,6 +4508,183 @@
     localStorage.setItem(STORAGE.tz, tz);
     scheduleCloudSync();
     renderAll();
+  }
+
+  function openSettingsModal() {
+    if (!state.user) {
+      openAuthModal('login');
+      return;
+    }
+    var unreadCount = state.notifications.filter(function (n) { return !n.read; }).length;
+    var langs = [
+      { id: 'uz', label: "O'zbek", code: 'UZ', flag: FLAG_SVGS.uz },
+      { id: 'ru', label: 'Русский', code: 'RU', flag: FLAG_SVGS.ru },
+      { id: 'en', label: 'English', code: 'EN', flag: FLAG_SVGS.en }
+    ];
+
+    openGenericModal(
+      '<div class="modal-body settings-modal-body">' +
+        '<div style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:16px;">' +
+          '<div>' +
+            '<h3 style="margin:0;font-size:1.25rem;display:flex;align-items:center;gap:8px;">' + svgIcon('settings', 'ui-icon accent') + '<span>' + esc(t('settings.title')) + '</span></h3>' +
+            '<p class="muted" style="margin:4px 0 0;font-size:0.82rem;">' + esc(t('settings.subtitle')) + '</p>' +
+          '</div>' +
+          '<button type="button" class="close-btn" data-close-modal aria-label="Close">' + svgIcon('close') + '</button>' +
+        '</div>' +
+
+        '<div class="settings-profile-card">' +
+          '<div style="display:flex;align-items:center;gap:12px;min-width:0;">' +
+            '<span class="auth-avatar-chip" style="width:42px;height:42px;min-width:42px;min-height:42px;font-size:0.9rem;">' + esc(getPlayerInitials(state.user.displayName || state.user.email)) + '</span>' +
+            '<div style="min-width:0;">' +
+              '<div style="font-weight:800;font-size:0.98rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">' + esc(state.user.displayName) + '</div>' +
+              '<div class="muted" style="font-size:0.8rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">' + esc(state.user.email) + '</div>' +
+            '</div>' +
+          '</div>' +
+          '<span class="status-pill live" style="flex-shrink:0;">' + svgIcon('check', 'ui-icon-sm') + '<span>' + esc(t('auth.syncedBadge')) + '</span></span>' +
+        '</div>' +
+
+        '<div class="settings-stats-row">' +
+          '<div class="settings-stat-box"><strong>' + state.favorites.teams.length + '</strong><span>' + esc(t('settings.statsFavTeams')) + '</span></div>' +
+          '<div class="settings-stat-box"><strong>' + state.favorites.leagues.length + '</strong><span>' + esc(t('settings.statsFavLeagues')) + '</span></div>' +
+          '<div class="settings-stat-box"><strong>' + state.subscribedMatches.length + '</strong><span>' + esc(t('settings.statsSubs')) + '</span></div>' +
+        '</div>' +
+
+        '<div class="settings-section">' +
+          '<div class="settings-section-title">' + svgIcon('theme', 'ui-icon-sm accent') + '<span>' + esc(t('settings.appearanceTitle')) + '</span></div>' +
+          '<div class="settings-theme-grid">' +
+            '<button type="button" class="settings-theme-card ' + (state.theme === 'dark' ? 'active' : '') + '" data-settings-theme="dark">' +
+              '<div class="theme-preview dark-prev"><span></span><span></span></div>' +
+              '<div class="theme-card-meta">' +
+                '<strong>' + svgIcon('moon', 'ui-icon-sm') + ' ' + esc(t('settings.darkLabel')) + '</strong>' +
+                '<small>' + esc(t('settings.darkDesc')) + '</small>' +
+              '</div>' +
+              (state.theme === 'dark' ? '<span class="settings-check-dot">' + svgIcon('check', 'ui-icon-sm') + '</span>' : '') +
+            '</button>' +
+            '<button type="button" class="settings-theme-card ' + (state.theme === 'light' ? 'active' : '') + '" data-settings-theme="light">' +
+              '<div class="theme-preview light-prev"><span></span><span></span></div>' +
+              '<div class="theme-card-meta">' +
+                '<strong>' + svgIcon('sun', 'ui-icon-sm') + ' ' + esc(t('settings.lightLabel')) + '</strong>' +
+                '<small>' + esc(t('settings.lightDesc')) + '</small>' +
+              '</div>' +
+              (state.theme === 'light' ? '<span class="settings-check-dot">' + svgIcon('check', 'ui-icon-sm') + '</span>' : '') +
+            '</button>' +
+          '</div>' +
+        '</div>' +
+
+        '<div class="settings-section">' +
+          '<div class="settings-section-title">' + svgIcon('globe', 'ui-icon-sm accent') + '<span>' + esc(t('settings.languageTitle')) + '</span></div>' +
+          '<div class="settings-lang-grid">' +
+            langs.map(function (lg) {
+              var active = state.lang === lg.id;
+              return '<button type="button" class="settings-lang-btn ' + (active ? 'active' : '') + '" data-settings-lang="' + lg.id + '">' +
+                lg.flag +
+                '<span>' + esc(lg.label) + '</span>' +
+                '<small>' + lg.code + '</small>' +
+              '</button>';
+            }).join('') +
+          '</div>' +
+        '</div>' +
+
+        '<div class="settings-section">' +
+          '<div class="settings-section-title">' + svgIcon('clock', 'ui-icon-sm accent') + '<span>' + esc(t('settings.timezoneTitle')) + '</span></div>' +
+          '<select id="settingsTzSelect" class="select-control" style="width:100%;">' +
+            TIMEZONES.map(function (tz) {
+              return '<option value="' + esc(tz.id) + '" ' + (tz.id === state.timeZone ? 'selected' : '') + '>' + esc(tz.label) + '</option>';
+            }).join('') +
+          '</select>' +
+        '</div>' +
+
+        '<div class="settings-section">' +
+          '<div class="settings-section-title">' + svgIcon('zap', 'ui-icon-sm accent') + '<span>' + esc(t('settings.quickActions')) + '</span></div>' +
+          '<div class="settings-actions-row">' +
+            (unreadCount > 0
+              ? '<button type="button" class="btn btn-outline btn-sm" id="settingsMarkReadBtn">' + svgIcon('check', 'ui-icon-sm accent') + '<span>' + esc(t('settings.markNotifsRead')) + '</span></button>'
+              : '') +
+            '<button type="button" class="btn btn-outline btn-sm" id="settingsClearRecentBtn" ' + (!state.recentMatches.length ? 'disabled style="opacity:0.55;cursor:not-allowed;"' : '') + '>' +
+              svgIcon('refresh', 'ui-icon-sm') + '<span>' + esc(t('settings.clearRecent')) + '</span>' +
+            '</button>' +
+            (!isPwaStandalone()
+              ? '<button type="button" class="btn btn-outline btn-sm" id="settingsInstallPwaBtn">' + svgIcon('download', 'ui-icon-sm accent') + '<span>' + esc(t('pwa.installBtn')) + '</span></button>'
+              : '') +
+          '</div>' +
+        '</div>' +
+
+        '<div class="settings-modal-foot">' +
+          '<button type="button" class="btn btn-outline btn-sm" id="settingsLogoutBtn" style="color:#fb7185;border-color:rgba(244,63,94,0.3);">' + svgIcon('arrowRight', 'ui-icon-sm') + '<span>' + esc(t('auth.logout')) + '</span></button>' +
+          '<button type="button" class="btn btn-primary btn-sm" data-close-modal>' + esc(t('common.close')) + '</button>' +
+        '</div>' +
+      '</div>'
+    );
+
+    var cardEl = document.getElementById('genericModalCard');
+    if (!cardEl) return;
+
+    cardEl.querySelectorAll('[data-settings-theme]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        setTheme(btn.getAttribute('data-settings-theme'));
+        openSettingsModal();
+      });
+    });
+
+    cardEl.querySelectorAll('[data-settings-lang]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var nextLang = btn.getAttribute('data-settings-lang');
+        if (nextLang && nextLang !== state.lang) {
+          setLanguage(nextLang);
+        }
+        openSettingsModal();
+      });
+    });
+
+    var tzSel = document.getElementById('settingsTzSelect');
+    if (tzSel) {
+      tzSel.addEventListener('change', function (e) {
+        setTimeZone(e.target.value);
+        openSettingsModal();
+      });
+    }
+
+    var markBtn = document.getElementById('settingsMarkReadBtn');
+    if (markBtn) {
+      markBtn.addEventListener('click', function () {
+        state.notifications = state.notifications.map(function (n) {
+          return Object.assign({}, n, { read: true });
+        });
+        writeJson(STORAGE.notifs, state.notifications);
+        renderNotificationsMenu();
+        scheduleCloudSync();
+        openSettingsModal();
+      });
+    }
+
+    var clrBtn = document.getElementById('settingsClearRecentBtn');
+    if (clrBtn && state.recentMatches.length) {
+      clrBtn.addEventListener('click', function () {
+        state.recentMatches = [];
+        writeJson(STORAGE.recent, []);
+        scheduleCloudSync();
+        if (getRoute().name === 'home') renderHomeUserPanels();
+        clrBtn.disabled = true;
+        clrBtn.style.opacity = '0.7';
+        clrBtn.innerHTML = svgIcon('check', 'ui-icon-sm accent') + '<span>' + esc(t('settings.recentCleared')) + '</span>';
+      });
+    }
+
+    var pwaBtn = document.getElementById('settingsInstallPwaBtn');
+    if (pwaBtn) {
+      pwaBtn.addEventListener('click', function () {
+        closeGenericModal();
+        triggerPwaInstall();
+      });
+    }
+
+    var outBtn = document.getElementById('settingsLogoutBtn');
+    if (outBtn) {
+      outBtn.addEventListener('click', function () {
+        closeGenericModal();
+        if (fbAuth) fbAuth.signOut();
+      });
+    }
   }
 
   function closeAllDropdowns() {
@@ -4780,6 +4984,17 @@
     renderFooter();
 
     var route = getRoute();
+    if (route.name === 'settings') {
+      var mainEl = document.getElementById('appMain');
+      if (mainEl && !mainEl.innerHTML.trim()) {
+        renderHomePage();
+      }
+      setTimeout(function () {
+        if (state.user) openSettingsModal();
+        else openAuthModal('login');
+      }, 30);
+      return;
+    }
     if (route.name === 'contact') {
       var appMain = document.getElementById('appMain');
       if (appMain && !appMain.innerHTML.trim()) {

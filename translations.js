@@ -163,6 +163,24 @@ window.SPORTZONE_TRANSLATIONS = {
       installHintIos: "iPhone/iPad da: «Ulashish» (Share) -> «Asosiy ekranga qo'shish» ni bosing.",
       installHintBrowser: "Brauzer menyusidan «Asosiy ekranga qo'shish» yoki «Ilovani o'rnatish» ni tanlang."
     },
+    settings: {
+      title: 'Sozlamalar',
+      subtitle: "Hisobingiz uchun ko'rinish, til va shaxsiy qulayliklarni boshqaring",
+      appearanceTitle: "Mavzu (Ko'rinish)",
+      darkLabel: 'Tungi rejim (Dark)',
+      darkDesc: "Ko'zga qulay qora fon",
+      lightLabel: 'Kunduzgi rejim (Light)',
+      lightDesc: "Yorug' va tiniq kunduzgi fon",
+      languageTitle: 'Platforma tili',
+      timezoneTitle: 'Vaqt mintaqasi',
+      statsFavTeams: 'Sevimli jamoalar',
+      statsFavLeagues: 'Sevimli ligalar',
+      statsSubs: "Kuzatilayotgan o'yinlar",
+      quickActions: 'Tezkor boshqaruv',
+      clearRecent: "Ko'rilgan o'yinlar tarixini tozalash",
+      recentCleared: 'Tarix tozalandi',
+      markNotifsRead: "Bildirishnomalarni o'qilgan qilish"
+    },
     leaguesPage: {
       title: 'Nufuzli futbol ligalari',
       subtitle: 'Dunyo va Yevropaning eng kuchli 10 ta futbol musobaqasi',
@@ -486,6 +504,24 @@ window.SPORTZONE_TRANSLATIONS = {
       installHintIos: 'На iPhone/iPad: нажмите «Поделиться» -> «На экран Домой».',
       installHintBrowser: 'Выберите «Установить приложение» или «На главный экран» в меню браузера.'
     },
+    settings: {
+      title: 'Настройки',
+      subtitle: 'Управление темой оформления, языком и параметрами аккаунта',
+      appearanceTitle: 'Тема оформления',
+      darkLabel: 'Тёмная тема (Dark)',
+      darkDesc: 'Комфортный тёмный интерфейс',
+      lightLabel: 'Светлая тема (Light)',
+      lightDesc: 'Чистая светлая тема',
+      languageTitle: 'Язык платформы',
+      timezoneTitle: 'Часовой пояс',
+      statsFavTeams: 'Избранные клубы',
+      statsFavLeagues: 'Избранные лиги',
+      statsSubs: 'Отслеживаемые матчи',
+      quickActions: 'Быстрые действия',
+      clearRecent: 'Очистить историю просмотров',
+      recentCleared: 'История очищена',
+      markNotifsRead: 'Отметить уведомления прочитанными'
+    },
     leaguesPage: {
       title: 'Ведущие футбольные лиги',
       subtitle: '10 главных клубных турниров Европы и мира',
@@ -808,6 +844,24 @@ window.SPORTZONE_TRANSLATIONS = {
       installBtn: 'Install App',
       installHintIos: 'On iPhone/iPad: tap Share -> Add to Home Screen.',
       installHintBrowser: 'Choose "Install app" or "Add to Home Screen" from your browser menu.'
+    },
+    settings: {
+      title: 'Settings',
+      subtitle: 'Customize theme appearance, language, and account preferences',
+      appearanceTitle: 'Appearance',
+      darkLabel: 'Dark Mode',
+      darkDesc: 'Comfortable dark theme',
+      lightLabel: 'Light Mode',
+      lightDesc: 'Clean bright interface',
+      languageTitle: 'Language',
+      timezoneTitle: 'Time Zone',
+      statsFavTeams: 'Favorite Teams',
+      statsFavLeagues: 'Favorite Leagues',
+      statsSubs: 'Match Alerts',
+      quickActions: 'Quick Actions',
+      clearRecent: 'Clear Recent Matches',
+      recentCleared: 'History cleared',
+      markNotifsRead: 'Mark notifications read'
     },
     leaguesPage: {
       title: 'Football Competitions',
