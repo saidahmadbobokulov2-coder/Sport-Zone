@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-20-v5",
-  "lastHourlySyncKey": "2026-12-20-19",
-  "lastNewsBucketKey": "2026-12-20-19-5",
+  "lastHourlySyncKey": "2026-12-20-20",
+  "lastNewsBucketKey": "2026-12-20-20-2",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -191,7 +191,9 @@
     "sky_https://www.skysports.com/football/manchester-city-women-vs-everton-women/live/575843",
     "sky_https://www.skysports.com/football/aberdeen-vs-celtic/report/558441",
     "4048587984e9a",
-    "sky_https://www.skysports.com/football/manchester-city-women-vs-everton-women/report/575843"
+    "sky_https://www.skysports.com/football/manchester-city-women-vs-everton-women/report/575843",
+    "2a4b439117fbc",
+    "08f94a34ef380"
   ],
   "postedNewsTitles": [
     "arteta odegaard bilan muzokaralarni tasdiqladi va kronkes yangi vinger borasida qaror qabul qilishini aytdi",
@@ -450,7 +452,11 @@
     "erling haaland service is man city duty enzo maresca",
     "erling xoland xizmati man siti vazifasi enzo mareska",
     "wsl man city thrash everton as russo nets in arsenal win",
-    "wsl manchester siti everton ni mag lub etdi russo esa arsenal ga g alaba keltirdi"
+    "wsl manchester siti everton ni mag lub etdi russo esa arsenal ga g alaba keltirdi",
+    "arsenal vs man united team news lineups marcus rashford starts",
+    "arsenal manchester yunayted jamoalari haqidagi yangiliklar tarkiblar markus reshford asosiy tarkibda maydonga tushadi",
+    "premier league live updates can arsenal send man united to foot of the table",
+    "premer liga jonli efirlari arsenal manchester yunayted ni turnir jadvalining pastki qismiga tushira oladimi"
   ],
   "postedMatchResults": [
     "401932187",
@@ -534,7 +540,8 @@
     "401882762",
     "401937577",
     "401885364",
-    "401874836"
+    "401874836",
+    "401882759"
   ],
   "postedLineups": [
     "401900848",
@@ -663,7 +670,8 @@
     "401937584",
     "401937568",
     "401937596",
-    "401884697"
+    "401884697",
+    "401882764"
   ],
   "postedGoalVideos": [],
   "postedVideoIds": [
@@ -721,7 +729,7 @@
       "postedGoalKeys": [
         "239:31"
       ],
-      "updatedAt": 1797778495948
+      "updatedAt": 1797780371063
     },
     "401874813": {
       "hs": 0,
@@ -769,41 +777,39 @@
       "updatedAt": 1797704697215
     },
     "401875118": {
-      "hs": 0,
-      "as": 0,
+      "hs": 1,
+      "as": 2,
       "halftimePosted": false,
-      "lastAnnouncedScore": "",
-      "postedGoalKeys": [],
-      "streamLinks": {
-        "youtube": {
-          "url": "https://www.youtube.com/watch?v=vnj2z5_r4Ck",
-          "title": "🇮🇹 VENEZIA vs MONZA in DIRETTA con TELECRONACA | SERIE A LIVE",
-          "channelName": "Calcio360.OFFICIAL"
-        },
-        "telegram": null
-      },
-      "updatedAt": 1797776041639
+      "lastAnnouncedScore": "1:2",
+      "postedGoalKeys": [
+        "17530:21",
+        "4007:28",
+        "4007:63"
+      ],
+      "updatedAt": 1797780375707
     },
     "401878738": {
-      "hs": 0,
+      "hs": 1,
       "as": 2,
       "halftimePosted": true,
-      "lastAnnouncedScore": "0:2",
+      "lastAnnouncedScore": "1:2",
       "postedGoalKeys": [
         "384:18",
-        "384:45"
+        "384:45",
+        "366:54"
       ],
-      "updatedAt": 1797778492726
+      "updatedAt": 1797780371063
     },
     "401878739": {
-      "hs": 1,
+      "hs": 2,
       "as": 0,
       "halftimePosted": true,
-      "lastAnnouncedScore": "1:0",
+      "lastAnnouncedScore": "2:0",
       "postedGoalKeys": [
-        "331:36"
+        "331:36",
+        "331:59"
       ],
-      "updatedAt": 1797778488078
+      "updatedAt": 1797780369521
     },
     "401878740": {
       "hs": 1,
@@ -816,14 +822,15 @@
       "updatedAt": 1797698356031
     },
     "401879198": {
-      "hs": 1,
+      "hs": 2,
       "as": 0,
       "halftimePosted": true,
-      "lastAnnouncedScore": "1:0",
+      "lastAnnouncedScore": "2:0",
       "postedGoalKeys": [
-        "393:42"
+        "393:42",
+        "393:60"
       ],
-      "updatedAt": 1797778480570
+      "updatedAt": 1797780363312
     },
     "401879199": {
       "hs": 1,
@@ -933,6 +940,22 @@
       ],
       "updatedAt": 1797716443799
     },
+    "401882764": {
+      "hs": 0,
+      "as": 0,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "streamLinks": {
+        "youtube": {
+          "url": "https://www.youtube.com/watch?v=h-6WdhAYsbI",
+          "title": "Celta Vigo vs Atletico Madrid LIVE | La Liga Football Match Today | Spanish La Liga LIVE",
+          "channelName": "NewsX World"
+        },
+        "telegram": null
+      },
+      "updatedAt": 1797780371063
+    },
     "401884692": {
       "hs": 0,
       "as": 1,
@@ -972,18 +995,10 @@
     "401884697": {
       "hs": 1,
       "as": 0,
-      "halftimePosted": false,
+      "halftimePosted": true,
       "lastAnnouncedScore": "",
       "postedGoalKeys": [],
-      "streamLinks": {
-        "youtube": {
-          "url": "https://www.youtube.com/watch?v=cBL4-VvntJ0",
-          "title": "✅ LIVE | FREIBURG VS VFB STUTTGART | BUNDESLIGA | LIVE SCORE",
-          "channelName": "Fry Irish"
-        },
-        "telegram": null
-      },
-      "updatedAt": 1797778495949
+      "updatedAt": 1797780377258
     },
     "401884698": {
       "hs": 1,
@@ -1213,20 +1228,18 @@
       "updatedAt": 1797778495949
     },
     "401937599": {
-      "hs": 1,
-      "as": 0,
+      "hs": 2,
+      "as": 3,
       "halftimePosted": false,
-      "lastAnnouncedScore": "",
-      "postedGoalKeys": [],
-      "streamLinks": {
-        "youtube": {
-          "url": "https://www.youtube.com/watch?v=8NAGFC-FWEY",
-          "title": "🔴 PARIS FC - SOCHAUX | COUPE DE FRANCE | LIVE COMMENTÉ 🇫🇷",
-          "channelName": "CT FOOT"
-        },
-        "telegram": null
-      },
-      "updatedAt": 1797778480570
+      "lastAnnouncedScore": "2:3",
+      "postedGoalKeys": [
+        "272:64",
+        "272:69",
+        "6851:78",
+        "6851:11",
+        "272:52"
+      ],
+      "updatedAt": 1797780368008
     }
   }
 }
