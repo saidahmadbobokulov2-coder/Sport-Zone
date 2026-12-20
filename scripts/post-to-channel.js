@@ -267,23 +267,38 @@ function wrapLines(text, maxChars = 34, maxLines = 3) {
 
 async function fetchImageAsDataUri(url) {
   if (!url || /default[-_]?team|default\.png|no[-_]?logo|placeholder|blank/i.test(String(url))) return '';
-  const candidates = [url];
-  if (/ichef\.bbci\.co\.uk/i.test(url) && /\/1024/i.test(url)) {
-    candidates.push(url.replace(/\/1024/i, '/976'));
-    candidates.push(url.replace(/\/1024/i, '/640'));
+  const raw = String(url).trim();
+  const candidates = [];
+  if (/ichef\.bbci\.co\.uk/i.test(raw) && /\.webp(\?.*)?$/i.test(raw)) {
+    candidates.push(raw.replace(/\.webp(\?.*)?$/i, '$1'));
+  }
+  candidates.push(raw);
+  if (/ichef\.bbci\.co\.uk/i.test(raw) && /\/1024/i.test(raw)) {
+    const cleanBbc = raw.replace(/\.webp(\?.*)?$/i, '$1');
+    candidates.push(cleanBbc.replace(/\/1024/i, '/976'));
+    candidates.push(cleanBbc.replace(/\/1024/i, '/640'));
   }
   for (const targetUrl of candidates) {
     const controller = new AbortController();
     const timer = setTimeout(() => controller.abort(), 8000);
     try {
-      const res = await fetch(targetUrl, { signal: controller.signal });
+      const res = await fetch(targetUrl, {
+        headers: {
+          Accept: 'image/jpeg,image/png;q=0.9,*/*;q=0.1',
+          'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36'
+        },
+        signal: controller.signal
+      });
       if (!res.ok) continue;
-      const contentType = res.headers.get('content-type') || 'image/jpeg';
       const buf = Buffer.from(await res.arrayBuffer());
       if (buf.length < 1500) continue;
-      return `data:${contentType.split(';')[0]};base64,${buf.toString('base64')}`;
+      const isJpeg = buf[0] === 0xff && buf[1] === 0xd8 && buf[2] === 0xff;
+      const isPng = buf[0] === 0x89 && buf[1] === 0x50 && buf[2] === 0x4e && buf[3] === 0x47;
+      if (!isJpeg && !isPng) continue;
+      const mime = isPng ? 'image/png' : 'image/jpeg';
+      return `data:${mime};base64,${buf.toString('base64')}`;
     } catch {
-      // try next fallback size
+      // try next fallback
     } finally {
       clearTimeout(timer);
     }
@@ -299,6 +314,7 @@ const NEWS_CATEGORY_BADGE = {
   'premier-league': 'PREMIER LIGA',
   'la-liga': 'LA LIGA',
   international: 'XALQARO FUTBOL',
+  uzbekistan: "O'ZBEKISTON FUTBOLI",
   animation: 'ANIMATSIYA'
 };
 
@@ -624,7 +640,7 @@ async function buildMatchResultCard(match, homeGoals, awayGoals, statusLabel = "
   return resvg.render().asPng();
 }
 
-const BIG_CLUB_RE = /\b(real madrid|barcelona|atletico|athletic|man city|manchester city|arsenal|liverpool|manchester united|man utd|chelsea|tottenham|everton|newcastle|aston villa|bayern|dortmund|leverkusen|psg|paris|inter|milan|juventus|napoli|roma|lazio|al hilal|al-hilal|al nassr|al-nassr|al ittihad|al-ittihad|inter miami|ajax|porto|benfica|sporting cp|sporting lisbon)\b/i;
+const BIG_CLUB_RE = /\b(real madrid|barcelona|atletico|athletic|man city|manchester city|arsenal|liverpool|liverpul|manchester united|man utd|chelsea|tottenham|everton|newcastle|aston villa|bayern|dortmund|leverkusen|psg|paris|inter|milan|juventus|napoli|roma|lazio|al hilal|al-hilal|al nassr|al-nassr|al ittihad|al-ittihad|inter miami|ajax|porto|benfica|sporting cp|sporting lisbon|uzbekistan|o'zbekiston)\b/i;
 
 function matchPriorityScore(m) {
   const names = `${m.homeTeam?.name || ''} ${m.homeTeam?.shortName || ''} ${m.awayTeam?.name || ''} ${m.awayTeam?.shortName || ''}`;
@@ -738,16 +754,99 @@ const NEWS_CATEGORY_ICON = {
   'champions-league': '🏆',
   'premier-league': '🏴󠁧󠁢󠁥󠁮󠁧󠁿',
   'la-liga': '🇪🇸',
-  international: '🌍'
+  international: '🌍',
+  uzbekistan: '🇺🇿'
 };
 
 const NOISE_NEWS_RE = /\b(podcast|quiz|how to watch|tv channel|live stream|betting|odds|best bets|fantasy|power rankings|prediction|predictions|mailbag|brackets)\b/i;
-const TOP_CLUB_OR_TOPIC_RE = /\b(real madrid|barcelona|barselona|man city|manchester city|arsenal|liverpool|liverpul|manchester united|man utd|chelsea|chelsi|bayern|bavariya|psg|parij|inter|milan|juventus|yuventus|atletico|atletiko|al-nassr|inter miami|messi|ronaldo|mbappe|yamal|haaland|holand|bellingham|vinicius|khusanov|xusanov|shomurodov|uzbekistan|o'zbekiston|transfer|rasman|shartnoma|chempionlar ligasi|champions league)\b/i;
+const UZBEK_TOPIC_RE = /\b(uzbekistan|o'zbekiston|ozbekiston|khusanov|husanov|xusanov|shomurodov|fayzullaev|fayzullayev|urunov|o'runov|masharipov|pakhtakor|paxtakor|nasaf|navbahor|neftchi|bunyodkor|okmk|superliga|terma jamoa)\b/i;
+const TOP_CLUB_OR_TOPIC_RE = /\b(real madrid|barcelona|barselona|man city|manchester city|arsenal|liverpool|liverpul|manchester united|man utd|chelsea|chelsi|bayern|bavariya|psg|parij|inter|milan|juventus|yuventus|atletico|atletiko|al-nassr|inter miami|messi|ronaldo|mbappe|yamal|haaland|holand|bellingham|vinicius|khusanov|xusanov|shomurodov|fayzullaev|uzbekistan|o'zbekiston|transfer|rasman|shartnoma|chempionlar ligasi|champions league)\b/i;
+
+function cyrillicToUzLatin(str) {
+  if (!/[а-яёўқғҳ]/i.test(String(str || ''))) return String(str || '');
+  const map = {
+    А: 'A', а: 'a', Б: 'B', б: 'b', В: 'V', в: 'v', Г: 'G', г: 'g',
+    Д: 'D', д: 'd', Е: 'E', е: 'e', Ё: 'Yo', ё: 'yo', Ж: 'J', ж: 'j',
+    З: 'Z', з: 'z', И: 'I', и: 'i', Й: 'Y', й: 'y', К: 'K', к: 'k',
+    Л: 'L', л: 'l', М: 'M', м: 'm', Н: 'N', н: 'n', О: 'O', о: 'o',
+    П: 'P', п: 'p', Р: 'R', р: 'r', С: 'S', с: 's', Т: 'T', т: 't',
+    У: 'U', у: 'u', Ф: 'F', ф: 'f', Х: 'X', х: 'x', Ц: 'Ts', ц: 'ts',
+    Ч: 'Ch', ч: 'ch', Ш: 'Sh', ш: 'sh', Ъ: "'", ъ: "'", Ы: 'I', ы: 'i',
+    Ь: '', ь: '', Э: 'E', э: 'e', Ю: 'Yu', ю: 'yu', Я: 'Ya', я: 'ya',
+    Ў: "O'", ў: "o'", Қ: 'Q', қ: 'q', Ғ: "G'", ғ: "g'", Ҳ: 'H', ҳ: 'h'
+  };
+  return String(str).replace(/[А-Яа-яЁёЎўҚқҒғҲҳЪъЬь]/g, (ch) => (ch in map ? map[ch] : ch));
+}
+
+async function fetchUzbekistanChannelNews() {
+  const out = [];
+  const nowMs = Date.now();
+  try {
+    const res = await fetch('https://t.me/s/UZBEKISTANFA', {
+      headers: { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36' },
+      signal: AbortSignal.timeout(8000)
+    });
+    if (!res.ok) return out;
+    const html = await res.text();
+    const blocks = html.split('<div class="tgme_widget_message_wrap');
+    for (const blk of blocks.slice(-14)) {
+      const postIdMatch = blk.match(/data-post="([^"]+)"/);
+      const timeMatch = blk.match(/<time[^>]+datetime="([^"]+)"/);
+      const photoMatch = blk.match(/tgme_widget_message_photo_wrap[^>]*style="[^"]*background-image:url\('([^']+)'\)/i);
+      const textMatch = blk.match(/<div class="tgme_widget_message_text[^"]*"[^>]*>([\s\S]*?)<\/div>/);
+      if (!postIdMatch || !photoMatch || !textMatch) continue;
+      const postMs = timeMatch ? new Date(timeMatch[1]).getTime() : 0;
+      if (postMs && nowMs - postMs > 48 * 3600 * 1000) continue;
+
+      const rawLines = decodeEntities(textMatch[1].replace(/<br\s*\/?>/gi, '\n').replace(/<[^>]+>/g, ' '))
+        .split(/\r?\n/)
+        .map((ln) => ln.replace(/\s+/g, ' ').trim())
+        .filter((ln) => {
+          if (!ln || ln.length < 4) return false;
+          if (/https?:\/\/|t\.me\/|@[a-z0-9_]{3,}|obuna\s*bo['’]?ling|kanalimiz|▶️|📲/i.test(ln)) return false;
+          return true;
+        });
+      if (!rawLines.length) continue;
+
+      const latinLines = rawLines.map((ln) => cyrillicToUzLatin(ln));
+      const fullText = latinLines.join(' ').trim();
+      if (fullText.length < 35) continue;
+
+      let headline = latinLines[0].replace(/^[^\w"']+|[\s.,;:!?-]+$/g, '').trim();
+      let description = latinLines.slice(1).join(' ').trim();
+      if (headline.length > 95) {
+        const splitIdx = headline.indexOf('. ');
+        if (splitIdx >= 22 && splitIdx <= 90) {
+          description = `${headline.slice(splitIdx + 2)} ${description}`.trim();
+          headline = headline.slice(0, splitIdx).trim();
+        } else {
+          description = fullText;
+          headline = headline.slice(0, 88).replace(/\s+\S*$/, '') + '...';
+        }
+      }
+      if (headline.length < 18) continue;
+
+      out.push({
+        id: `ufa_${postIdMatch[1]}`,
+        headline,
+        description: description.slice(0, 420),
+        image: photoMatch[1],
+        category: 'uzbekistan',
+        published: timeMatch ? timeMatch[1] : new Date().toISOString(),
+        source: 'UFA',
+        alreadyUz: true,
+        url: `https://t.me/${postIdMatch[1]}`
+      });
+    }
+  } catch {}
+  return out.reverse();
+}
 
 function scoreUsefulNews(art) {
   const hay = `${art.headline || ''} ${art.description || ''}`;
   if (NOISE_NEWS_RE.test(hay)) return -100;
   let score = 0;
+  if (art.category === 'uzbekistan' || UZBEK_TOPIC_RE.test(hay)) score += 10;
   if (art.category === 'transfers') score += 5;
   if (art.category === 'champions-league') score += 4;
   if (art.category === 'premier-league' || art.category === 'la-liga') score += 3;
@@ -869,9 +968,21 @@ function isNearDuplicateTitle(candidateKey, existingKeys) {
 }
 
 async function postLatestNews(state) {
-  const { articles } = await getNews({ lang: 'en', limit: 120, sortBy: 'latest' });
+  const [globalRes, uzNews] = await Promise.all([
+    getNews({ lang: 'en', limit: 120, sortBy: 'latest' }),
+    fetchUzbekistanChannelNews()
+  ]);
   const nowMs = Date.now();
-  const candidates = (articles || [])
+  const combinedRaw = [...(uzNews || []), ...((globalRes && globalRes.articles) || [])]
+    .map((a) => {
+      const hay = `${a.headline || ''} ${a.description || ''}`;
+      if (a.category !== 'uzbekistan' && UZBEK_TOPIC_RE.test(hay)) {
+        return { ...a, category: 'uzbekistan' };
+      }
+      return a;
+    });
+
+  const candidates = combinedRaw
     .filter((a) => {
       if (!a.image) return false;
       if (state.postedNewsIds.includes(a.id)) return false;
@@ -888,7 +999,10 @@ async function postLatestNews(state) {
     .filter((x) => x.baseScore >= 0)
     .sort((a, b) => b.rank - a.rank);
 
-  const fresh = candidates.map((x) => x.art).slice(0, 2);
+  const ranked = candidates.map((x) => x.art);
+  const firstUz = ranked.find((a) => a.category === 'uzbekistan');
+  const others = ranked.filter((a) => a !== firstUz).slice(0, firstUz ? 1 : 2);
+  const fresh = firstUz ? [firstUz, ...others] : others;
   let count = 0;
 
   for (const rawArt of fresh) {
@@ -897,37 +1011,52 @@ async function postLatestNews(state) {
       state.postedNewsIds.push(rawArt.id);
       continue;
     }
-    const aiResult = await curateNewsWithAI(rawArt);
-    if (aiResult && aiResult.keep === false) {
-      state.postedNewsIds.push(rawArt.id);
-      if (rawTitleKey) state.postedNewsTitles.push(rawTitleKey);
-      continue;
+
+    let uzHeadline = '';
+    let uzDescRaw = '';
+    if (rawArt.alreadyUz) {
+      const aiUz = await curateNewsWithAI(rawArt);
+      if (aiUz && aiUz.keep === false) {
+        state.postedNewsIds.push(rawArt.id);
+        if (rawTitleKey) state.postedNewsTitles.push(rawTitleKey);
+        continue;
+      }
+      uzHeadline = (aiUz && aiUz.headline) ? aiUz.headline : rawArt.headline;
+      uzDescRaw = (aiUz && aiUz.description) ? aiUz.description : rawArt.description;
+    } else {
+      const aiResult = await curateNewsWithAI(rawArt);
+      if (aiResult && aiResult.keep === false) {
+        state.postedNewsIds.push(rawArt.id);
+        if (rawTitleKey) state.postedNewsTitles.push(rawTitleKey);
+        continue;
+      }
+      uzHeadline = aiResult?.headline || '';
+      uzDescRaw = aiResult?.description || '';
+      if (!uzHeadline || looksEnglish(uzHeadline) || uzHeadline.toLowerCase().trim() === rawArt.headline.toLowerCase().trim()) {
+        uzHeadline = await translateTextUz(rawArt.headline);
+      }
+      if (rawArt.description && (!uzDescRaw || looksEnglish(uzDescRaw) || uzDescRaw.toLowerCase().trim() === rawArt.description.toLowerCase().trim())) {
+        uzDescRaw = await translateTextUz(rawArt.description);
+      }
+      if (looksEnglish(uzHeadline)) {
+        uzHeadline = await translateTextUz(uzHeadline);
+      }
+      if (uzDescRaw && looksEnglish(uzDescRaw)) {
+        uzDescRaw = await translateTextUz(uzDescRaw);
+      }
+      if (
+        !uzHeadline ||
+        looksEnglish(uzHeadline) ||
+        uzHeadline.toLowerCase().trim() === rawArt.headline.toLowerCase().trim() ||
+        (!hasUzbekMarkers(uzHeadline) && !hasUzbekMarkers(uzDescRaw))
+      ) {
+        continue;
+      }
+      if (uzDescRaw && (looksEnglish(uzDescRaw) || (rawArt.description && uzDescRaw.toLowerCase().trim() === rawArt.description.toLowerCase().trim()))) {
+        uzDescRaw = '';
+      }
     }
-    let uzHeadline = aiResult?.headline || '';
-    let uzDescRaw = aiResult?.description || '';
-    if (!uzHeadline || looksEnglish(uzHeadline) || uzHeadline.toLowerCase().trim() === rawArt.headline.toLowerCase().trim()) {
-      uzHeadline = await translateTextUz(rawArt.headline);
-    }
-    if (rawArt.description && (!uzDescRaw || looksEnglish(uzDescRaw) || uzDescRaw.toLowerCase().trim() === rawArt.description.toLowerCase().trim())) {
-      uzDescRaw = await translateTextUz(rawArt.description);
-    }
-    if (looksEnglish(uzHeadline)) {
-      uzHeadline = await translateTextUz(uzHeadline);
-    }
-    if (uzDescRaw && looksEnglish(uzDescRaw)) {
-      uzDescRaw = await translateTextUz(uzDescRaw);
-    }
-    if (
-      !uzHeadline ||
-      looksEnglish(uzHeadline) ||
-      uzHeadline.toLowerCase().trim() === rawArt.headline.toLowerCase().trim() ||
-      (!hasUzbekMarkers(uzHeadline) && !hasUzbekMarkers(uzDescRaw))
-    ) {
-      continue;
-    }
-    if (uzDescRaw && (looksEnglish(uzDescRaw) || (rawArt.description && uzDescRaw.toLowerCase().trim() === rawArt.description.toLowerCase().trim()))) {
-      uzDescRaw = '';
-    }
+
     const uzTitleKey = normalizeVideoKey(uzHeadline);
     if (isNearDuplicateTitle(uzTitleKey, state.postedNewsTitles)) {
       state.postedNewsIds.push(rawArt.id);
@@ -977,13 +1106,9 @@ async function postLatestNews(state) {
       }
     }
 
-    if (!sent && !uploadTimedOut) {
-      await tgCall('sendMessage', {
-        chat_id: CHANNEL_ID,
-        text,
-        parse_mode: 'HTML',
-        disable_web_page_preview: true
-      });
+    // Never post photo-less text-only news messages
+    if (!sent) {
+      continue;
     }
 
     state.postedNewsIds.push(art.id);
