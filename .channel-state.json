@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-20-v5",
-  "lastHourlySyncKey": "2026-12-20-16",
-  "lastNewsBucketKey": "2026-12-20-16-0",
+  "lastHourlySyncKey": "2026-12-20-17",
+  "lastNewsBucketKey": "2026-12-20-17-3",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -185,7 +185,8 @@
     "69c02dfa3382e",
     "bbc_https://www.bbc.co.uk/sport/football/videos/crwy4yzp51l7o?at_medium=RSS&amp;at_campaign=rss",
     "sky_https://www.skysports.com/football/aberdeen-vs-celtic/live/558441",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/c67020dp5117o?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/football/articles/c67020dp5117o?at_medium=RSS&amp;at_campaign=rss",
+    "sky_https://www.skysports.com/football/sunderland-vs-crystal-palace/live/559603"
   ],
   "postedNewsTitles": [
     "arteta odegaard bilan muzokaralarni tasdiqladi va kronkes yangi vinger borasida qaror qabul qilishini aytdi",
@@ -432,7 +433,9 @@
     "mcgregor missing for celtic nisbet on bench for aberdeen live",
     "makgregor seltik safida yo q nisbet esa aberdin safida zaxirada o tirdi jonli efirda",
     "thief of our own wallets again reedijk bemoans hibs collapse",
-    "yana o z hamyonimizni o g ri reedijk hibsning qulashidan noliydi"
+    "yana o z hamyonimizni o g ri reedijk hibsning qulashidan noliydi",
+    "sunderland vs crystal palace team news live",
+    "sanderlend kristal pelas jamoalari o rtasidagi jonli efirdagi anones"
   ],
   "postedMatchResults": [
     "401932187",
@@ -583,7 +586,8 @@
     "401874813",
     "401937577",
     "401885364",
-    "401874836"
+    "401874836",
+    "401882759"
   ],
   "postedSquads": [],
   "postedKickoffs": [
@@ -682,18 +686,10 @@
     "401874836": {
       "hs": 1,
       "as": 0,
-      "halftimePosted": false,
+      "halftimePosted": true,
       "lastAnnouncedScore": "",
       "postedGoalKeys": [],
-      "streamLinks": {
-        "youtube": {
-          "url": "https://www.youtube.com/watch?v=IkdJl2avzBs",
-          "title": "🔴Live FIORENTINA-BOLOGNA - SERIE A🔴",
-          "channelName": "Il bar del calcio"
-        },
-        "telegram": null
-      },
-      "updatedAt": 1797767901122
+      "updatedAt": 1797769907905
     },
     "401874973": {
       "hs": 1,
