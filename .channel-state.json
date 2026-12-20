@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-20-v5",
-  "lastHourlySyncKey": "2026-12-21-1",
-  "lastNewsBucketKey": "2026-12-21-1-2",
+  "lastHourlySyncKey": "2026-12-21-2",
+  "lastNewsBucketKey": "2026-12-21-2-1",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -207,7 +207,9 @@
     "6803add8d93ce",
     "0009776caaaca",
     "63c38328bfe8a",
-    "bbc_https://www.bbc.co.uk/sport/football/videos/ckd773vzpd2yo?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/football/videos/ckd773vzpd2yo?at_medium=RSS&amp;at_campaign=rss",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cj200r4ev26po?at_medium=RSS&amp;at_campaign=rss",
+    "e9d205d3588d6"
   ],
   "postedNewsTitles": [
     "arteta odegaard bilan muzokaralarni tasdiqladi va kronkes yangi vinger borasida qaror qabul qilishini aytdi",
@@ -496,7 +498,10 @@
     "bruno fernandes relegation won t happen to man united",
     "bruno fernandes manchester yunayted ga quyi ligaga tushib ketish nasib qilmaydi",
     "palace earn draw at liverpool but drop into relegation play off spot",
-    "palas liverpul bilan durang o ynadi ammo pley offga yo llanma oldi"
+    "palas liverpul bilan durang o ynadi ammo pley offga yo llanma oldi",
+    "man utd hit rock bottom but pochettino sure disaster only temporary",
+    "manchester yunayted eng past cho qqiga chiqdi ammo pochettino vaqtinchalik falokat ga duch keldi",
+    "arsenal hold on to leave man united bottom at christmas"
   ],
   "postedMatchResults": [
     "401932187",
@@ -824,15 +829,17 @@
   ],
   "liveMatchSnapshots": {
     "401874777": {
-      "hs": 1,
-      "as": 1,
+      "hs": 2,
+      "as": 2,
       "halftimePosted": false,
-      "lastAnnouncedScore": "1:1",
+      "lastAnnouncedScore": "2:2",
       "postedGoalKeys": [
         "114:15",
-        "105:40"
+        "105:40",
+        "114:45",
+        "105:65"
       ],
-      "updatedAt": 1797798528359
+      "updatedAt": 1797801587864
     },
     "401874785": {
       "hs": 1,
@@ -1112,7 +1119,7 @@
           "embeddedUrl": "https://t.me/zortv_kanal"
         }
       },
-      "updatedAt": 1797798525507
+      "updatedAt": 1797801584558
     },
     "401882764": {
       "hs": 0,
@@ -1225,6 +1232,14 @@
         "11420:10"
       ],
       "updatedAt": 1797706916318
+    },
+    "401885359": {
+      "hs": 0,
+      "as": 0,
+      "halftimePosted": true,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "updatedAt": 1797801589442
     },
     "401885361": {
       "hs": 0,
@@ -1450,7 +1465,7 @@
       "halftimePosted": false,
       "lastAnnouncedScore": "",
       "postedGoalKeys": [],
-      "updatedAt": 1797798528359
+      "updatedAt": 1797801587864
     },
     "401937582": {
       "hs": 1,
