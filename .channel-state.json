@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-20-v5",
-  "lastHourlySyncKey": "2026-12-20-20",
-  "lastNewsBucketKey": "2026-12-20-20-5",
+  "lastHourlySyncKey": "2026-12-20-21",
+  "lastNewsBucketKey": "2026-12-20-21-4",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -195,7 +195,9 @@
     "2a4b439117fbc",
     "08f94a34ef380",
     "sky_https://www.skysports.com/football/arsenal-vs-manchester-united/live/559594",
-    "39f06b678a226"
+    "39f06b678a226",
+    "69cb37bc1455d",
+    "sky_https://www.skysports.com/watch/video/13626180/nottingham-forest-2-1-everton-premier-league-highlights"
   ],
   "postedNewsTitles": [
     "arteta odegaard bilan muzokaralarni tasdiqladi va kronkes yangi vinger borasida qaror qabul qilishini aytdi",
@@ -462,7 +464,11 @@
     "rashford starts and pochettino shuffles defence at arsenal live",
     "rashford arsenal ga qarshi o yinda maydonga tushadi va pochettino himoyani o zgartiradi jonli ijro",
     "rayo vallecano vs m laga game highlights",
-    "rayo valyekano malaga o yinning asosiy lavhalari"
+    "rayo valyekano malaga o yinning asosiy lavhalari",
+    "liam delap fires nottingham forest past everton to move clear of relegation danger",
+    "liam delap nottingem forest ni everton ga qarshi o yinda mag lub etib ligaga tushib ketish xavfidan xalos bo ldi",
+    "forest survive nervy finish to secure win against everton",
+    "forest asabiy o yindan omon qoldi va everton ustidan g alaba qozondi"
   ],
   "postedMatchResults": [
     "401932187",
@@ -556,7 +562,9 @@
     "401937566",
     "401937584",
     "401937568",
-    "401937596"
+    "401937596",
+    "401879198",
+    "401884697"
   ],
   "postedDailyResultsDates": [
     "2026-12-19"
@@ -643,7 +651,15 @@
     "401882764",
     "401885361",
     "401879204",
-    "401884694"
+    "401884694",
+    "401882766",
+    "401882761",
+    "401875045",
+    "401937570",
+    "401937578",
+    "401937583",
+    "401937573",
+    "401937574"
   ],
   "postedSquads": [],
   "postedKickoffs": [
@@ -692,7 +708,14 @@
     "401937596",
     "401884697",
     "401882764",
-    "401885361"
+    "401885361",
+    "401879204",
+    "401884694",
+    "401937570",
+    "401937578",
+    "401937583",
+    "401937573",
+    "401937574"
   ],
   "postedGoalVideos": [],
   "postedVideoIds": [
@@ -902,6 +925,22 @@
       ],
       "updatedAt": 1797689769325
     },
+    "401879204": {
+      "hs": 1,
+      "as": 0,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "streamLinks": {
+        "youtube": {
+          "url": "https://www.youtube.com/watch?v=pQk9XiiLzOc",
+          "title": "Arsenal 1-0 Manchester United | Match Day Live",
+          "channelName": "AFTV"
+        },
+        "telegram": null
+      },
+      "updatedAt": 1797785098156
+    },
     "401882757": {
       "hs": 0,
       "as": 2,
@@ -964,19 +1003,13 @@
     },
     "401882764": {
       "hs": 0,
-      "as": 0,
+      "as": 1,
       "halftimePosted": false,
-      "lastAnnouncedScore": "",
-      "postedGoalKeys": [],
-      "streamLinks": {
-        "youtube": {
-          "url": "https://www.youtube.com/watch?v=h-6WdhAYsbI",
-          "title": "Celta Vigo vs Atletico Madrid LIVE | La Liga Football Match Today | Spanish La Liga LIVE",
-          "channelName": "NewsX World"
-        },
-        "telegram": null
-      },
-      "updatedAt": 1797782294320
+      "lastAnnouncedScore": "0:1",
+      "postedGoalKeys": [
+        "1068:45"
+      ],
+      "updatedAt": 1797785103100
     },
     "401884692": {
       "hs": 0,
@@ -987,6 +1020,22 @@
         "127:49"
       ],
       "updatedAt": 1797694767006
+    },
+    "401884694": {
+      "hs": 0,
+      "as": 1,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "streamLinks": {
+        "youtube": {
+          "url": "https://www.youtube.com/watch?v=Bjnf7WIl9mQ",
+          "title": "✅ LIVE | UNION BERLIN VS HOFFENHEIM | BUNDESLIGA | LIVE SCORE",
+          "channelName": "Fry Irish"
+        },
+        "telegram": null
+      },
+      "updatedAt": 1797785103100
     },
     "401884695": {
       "hs": 2,
@@ -1059,7 +1108,7 @@
         },
         "telegram": null
       },
-      "updatedAt": 1797782295682
+      "updatedAt": 1797785103100
     },
     "401885364": {
       "hs": 1,
@@ -1163,6 +1212,22 @@
       },
       "updatedAt": 1797776041639
     },
+    "401937570": {
+      "hs": 0,
+      "as": 0,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "streamLinks": {
+        "youtube": {
+          "url": "https://www.youtube.com/watch?v=O6LwemuelBQ",
+          "title": "Bressuire vs Genets Anglet Live Score - Coupe de France",
+          "channelName": "PFX LALMONI"
+        },
+        "telegram": null
+      },
+      "updatedAt": 1797785103100
+    },
     "401937572": {
       "hs": 0,
       "as": 0,
@@ -1170,6 +1235,30 @@
       "lastAnnouncedScore": "",
       "postedGoalKeys": [],
       "updatedAt": 1797704706091
+    },
+    "401937573": {
+      "hs": 0,
+      "as": 0,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "streamLinks": {
+        "youtube": {
+          "url": "https://www.youtube.com/watch?v=0-rc7RR1Dok",
+          "title": "✅ LIVE | RIVIERA VS MONACO | COUPE DE FRANCE | LIVE SCORE",
+          "channelName": "Fry Irish"
+        },
+        "telegram": null
+      },
+      "updatedAt": 1797785103100
+    },
+    "401937574": {
+      "hs": 0,
+      "as": 0,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "updatedAt": 1797785103100
     },
     "401937575": {
       "hs": 1,
@@ -1205,6 +1294,14 @@
       ],
       "updatedAt": 1797716445523
     },
+    "401937578": {
+      "hs": 0,
+      "as": 1,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "updatedAt": 1797785103100
+    },
     "401937582": {
       "hs": 1,
       "as": 1,
@@ -1215,6 +1312,14 @@
         "22139:61"
       ],
       "updatedAt": 1797704710587
+    },
+    "401937583": {
+      "hs": 0,
+      "as": 1,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "updatedAt": 1797785103100
     },
     "401937584": {
       "hs": 1,
