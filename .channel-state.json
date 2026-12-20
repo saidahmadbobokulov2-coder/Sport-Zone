@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-20-v5",
   "lastHourlySyncKey": "2026-12-20-14",
-  "lastNewsBucketKey": "2026-12-20-14-1",
+  "lastNewsBucketKey": "2026-12-20-14-4",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -177,7 +177,9 @@
     "bbc_https://www.bbc.co.uk/sport/football/articles/crq5v57611yzo?at_medium=RSS&amp;at_campaign=rss",
     "d31169ad997ff",
     "6f948062c4fdf",
-    "8d99859aeb8a3"
+    "8d99859aeb8a3",
+    "sky_https://www.skysports.com/football/news/11095/13624047/should-mauricio-pochettino-wait-to-change-man-utd-style-of-play-until-after-arsenal-trip",
+    "sky_https://www.skysports.com/football/news/11095/13624811/bruno-fernandes-sums-up-man-utds-shooting-problem-as-ben-whites-overlaps-unlock-arsenals-attack-the-radar"
   ],
   "postedNewsTitles": [
     "arteta odegaard bilan muzokaralarni tasdiqladi va kronkes yangi vinger borasida qaror qabul qilishini aytdi",
@@ -408,7 +410,11 @@
     "mikel arteta premier league standard best by far in last 20 years",
     "mikel arteta premer liga standartlari so nggi 20 yil ichida eng yaxshisi",
     "massimiliano allegri fumes after waiting for ruben amorim interview to finish",
-    "massimiliano allegri ruben amorim bilan intervyu tugashini kutganidan keyin jahli chiqdi"
+    "massimiliano allegri ruben amorim bilan intervyu tugashini kutganidan keyin jahli chiqdi",
+    "man utd need to play survival football but will that work against arsenal",
+    "manchester yunayted omon qolish futboli o ynashi kerak ammo bu arsenal ga qarshi ish beradimi",
+    "fernandes sums up man utd s shot problem as white unlocks arsenal",
+    "fernandes uayt arsenal ni mag lub etganida manchester yunayted ning zarba muammosini umumlashtirdi"
   ],
   "postedMatchResults": [
     "401932187",
