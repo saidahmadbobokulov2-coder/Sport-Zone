@@ -617,7 +617,8 @@
     "401874813",
     "401882762",
     "401937577",
-    "401885364"
+    "401885364",
+    "401874836"
   ],
   "postedGoalVideos": [],
   "postedVideoIds": [
@@ -677,6 +678,22 @@
         "111:42"
       ],
       "updatedAt": 1797714863087
+    },
+    "401874836": {
+      "hs": 1,
+      "as": 0,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "streamLinks": {
+        "youtube": {
+          "url": "https://www.youtube.com/watch?v=IkdJl2avzBs",
+          "title": "🔴Live FIORENTINA-BOLOGNA - SERIE A🔴",
+          "channelName": "Il bar del calcio"
+        },
+        "telegram": null
+      },
+      "updatedAt": 1797767901122
     },
     "401874973": {
       "hs": 1,
