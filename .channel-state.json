@@ -1,7 +1,7 @@
 {
-  "lastScheduleDate": "2026-12-20-v5",
-  "lastHourlySyncKey": "2026-12-21-3",
-  "lastNewsBucketKey": "2026-12-21-3-3",
+  "lastScheduleDate": "2026-12-21-v5",
+  "lastHourlySyncKey": "2026-12-21-4",
+  "lastNewsBucketKey": "2026-12-21-4-1",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -211,7 +211,9 @@
     "bbc_https://www.bbc.co.uk/sport/football/articles/cj200r4ev26po?at_medium=RSS&amp;at_campaign=rss",
     "e9d205d3588d6",
     "06b1968096614",
-    "sky_https://www.skysports.com/football/live-blog/11095/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more"
+    "sky_https://www.skysports.com/football/live-blog/11095/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more",
+    "sky_https://www.skysports.com/football/news/11095/13626330/transfer-news-federico-chiesa-to-leave-liverpool-in-january-as-spurs-outcast-richarlison-nears-move-to-turkey-paper-talk",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cm366new5y0jo?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
     "arteta odegaard bilan muzokaralarni tasdiqladi va kronkes yangi vinger borasida qaror qabul qilishini aytdi",
@@ -507,7 +509,11 @@
     "mbapp s birthday double powers real madrid past deportivo",
     "mbappening tug ilgan kuni real madrid ni deportivo ustidan qozongan g alabadan keyin dubl qayd etdi",
     "euro latest bellingham scores real madrid s last goal of 2026 in win at deportivo",
-    "yevrodagi so nggi yangiliklar bellingham real madrid ning 2026 yildagi so nggi golini deportivo ga qarshi o yinda urdi"
+    "yevrodagi so nggi yangiliklar bellingham real madrid ning 2026 yildagi so nggi golini deportivo ga qarshi o yinda urdi",
+    "papers chiesa to leave liverpool richarlison set for turkey switch",
+    "gazetalar kyeza liverpul ni tark etadi richarlison esa turkiyaga ko chib o tishga tayyor",
+    "bayern confident of ngumoha deal monday s gossip",
+    "bavariya ngumohaning transferiga ishonadi dushanba kuni e lon qilingan mish mishlar"
   ],
   "postedMatchResults": [
     "401932187",
@@ -815,7 +821,8 @@
     "o6L-je6hbck",
     "KAkwr_76KOk",
     "wVR6EL2LYKo",
-    "ZLg4cIR94qs"
+    "ZLg4cIR94qs",
+    "S303ob-AI8g"
   ],
   "postedVideoTitles": [
     "maguire headbutts heaven episode 4 the mockumentary crystal palace 2 1 manchester united",
@@ -836,7 +843,8 @@
     "haaland the kind giant",
     "gerard maldini gerard lee",
     "this season s barca have what it takes to win all four trophies",
-    "manchester united s fall to 20th place at the hands of league leaders arsenal"
+    "manchester united s fall to 20th place at the hands of league leaders arsenal",
+    "real madrid ended 2026 without winning a single trophy"
   ],
   "liveMatchSnapshots": {
     "401874777": {
