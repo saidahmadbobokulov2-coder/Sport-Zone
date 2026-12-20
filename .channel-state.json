@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-20-v5",
-  "lastHourlySyncKey": "2026-12-20-11",
-  "lastNewsBucketKey": "2026-12-20-11-2",
+  "lastHourlySyncKey": "2026-12-20-12",
+  "lastNewsBucketKey": "2026-12-20-12-2",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -171,7 +171,9 @@
     "sky_https://www.skysports.com/football/live-blog/11095/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
     "sky_https://www.skysports.com/football/liverpool-vs-tottenham-hotspur/report/559600",
     "bbc_https://www.bbc.co.uk/sport/football/videos/ck868ee7wx5no?at_medium=RSS&amp;at_campaign=rss",
-    "f8aaa54372356"
+    "f8aaa54372356",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/c60md3zxl27do?at_medium=RSS&amp;at_campaign=rss",
+    "sky_https://www.skysports.com/watch/video/13625835/gianluigi-donnarumma-howler-gifts-hull-late-goal"
   ],
   "postedNewsTitles": [
     "arteta odegaard bilan muzokaralarni tasdiqladi va kronkes yangi vinger borasida qaror qabul qilishini aytdi",
@@ -390,7 +392,11 @@
     "haaland scores twice as man city beat hull to keep pressure on arsenal",
     "xolandning dubl qayd etishi man siti ga arsenal ustidan bosimni saqlab qolishga yordam berdi",
     "maresca backs donnarumma after howler against hull",
-    "mareska xallga qarshi o yinda donnarummani qo llab quvvatladi"
+    "mareska xallga qarshi o yinda donnarummani qo llab quvvatladi",
+    "man utd s january signings need mentality for a relegation battle",
+    "manchester yunayted ning yanvar oyidagi transferlari qulash uchun kurash uchun mentalitetga muhtoj",
+    "donnarumma howler gifts hull late goal",
+    "donnarumma howler xallga so nggi daqiqalardagi golni sovg a qildi"
   ],
   "postedMatchResults": [
     "401932187",
