@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-20-v5",
   "lastHourlySyncKey": "2026-12-20-20",
-  "lastNewsBucketKey": "2026-12-20-20-2",
+  "lastNewsBucketKey": "2026-12-20-20-5",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -193,7 +193,9 @@
     "4048587984e9a",
     "sky_https://www.skysports.com/football/manchester-city-women-vs-everton-women/report/575843",
     "2a4b439117fbc",
-    "08f94a34ef380"
+    "08f94a34ef380",
+    "sky_https://www.skysports.com/football/arsenal-vs-manchester-united/live/559594",
+    "39f06b678a226"
   ],
   "postedNewsTitles": [
     "arteta odegaard bilan muzokaralarni tasdiqladi va kronkes yangi vinger borasida qaror qabul qilishini aytdi",
@@ -456,7 +458,11 @@
     "arsenal vs man united team news lineups marcus rashford starts",
     "arsenal manchester yunayted jamoalari haqidagi yangiliklar tarkiblar markus reshford asosiy tarkibda maydonga tushadi",
     "premier league live updates can arsenal send man united to foot of the table",
-    "premer liga jonli efirlari arsenal manchester yunayted ni turnir jadvalining pastki qismiga tushira oladimi"
+    "premer liga jonli efirlari arsenal manchester yunayted ni turnir jadvalining pastki qismiga tushira oladimi",
+    "rashford starts and pochettino shuffles defence at arsenal live",
+    "rashford arsenal ga qarshi o yinda maydonga tushadi va pochettino himoyani o zgartiradi jonli ijro",
+    "rayo vallecano vs m laga game highlights",
+    "rayo valyekano malaga o yinning asosiy lavhalari"
   ],
   "postedMatchResults": [
     "401932187",
@@ -541,7 +547,19 @@
     "401937577",
     "401885364",
     "401874836",
-    "401882759"
+    "401882759",
+    "401937599",
+    "401878739",
+    "401878738",
+    "401874785",
+    "401875118",
+    "401937566",
+    "401937584",
+    "401937568",
+    "401937596"
+  ],
+  "postedDailyResultsDates": [
+    "2026-12-19"
   ],
   "postedLineups": [
     "401900848",
@@ -623,7 +641,9 @@
     "401875118",
     "401884697",
     "401882764",
-    "401885361"
+    "401885361",
+    "401879204",
+    "401884694"
   ],
   "postedSquads": [],
   "postedKickoffs": [
@@ -671,7 +691,8 @@
     "401937568",
     "401937596",
     "401884697",
-    "401882764"
+    "401882764",
+    "401885361"
   ],
   "postedGoalVideos": [],
   "postedVideoIds": [
@@ -823,14 +844,15 @@
     },
     "401879198": {
       "hs": 2,
-      "as": 0,
+      "as": 1,
       "halftimePosted": true,
-      "lastAnnouncedScore": "2:0",
+      "lastAnnouncedScore": "2:1",
       "postedGoalKeys": [
         "393:42",
-        "393:60"
+        "393:60",
+        "368:75"
       ],
-      "updatedAt": 1797780363312
+      "updatedAt": 1797782294320
     },
     "401879199": {
       "hs": 1,
@@ -954,7 +976,7 @@
         },
         "telegram": null
       },
-      "updatedAt": 1797780371063
+      "updatedAt": 1797782294320
     },
     "401884692": {
       "hs": 0,
@@ -994,11 +1016,14 @@
     },
     "401884697": {
       "hs": 1,
-      "as": 0,
+      "as": 1,
       "halftimePosted": true,
-      "lastAnnouncedScore": "",
-      "postedGoalKeys": [],
-      "updatedAt": 1797780377258
+      "lastAnnouncedScore": "1:1",
+      "postedGoalKeys": [
+        "134:48",
+        "126:16"
+      ],
+      "updatedAt": 1797782295682
     },
     "401884698": {
       "hs": 1,
@@ -1019,6 +1044,22 @@
         "11420:10"
       ],
       "updatedAt": 1797706916318
+    },
+    "401885361": {
+      "hs": 0,
+      "as": 1,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "streamLinks": {
+        "youtube": {
+          "url": "https://www.youtube.com/watch?v=TuwTS67NKgI",
+          "title": "Nacional da Madeira vs Moreirense | Portuguese Primeria Liga | Live Score",
+          "channelName": "Kang Fahmi"
+        },
+        "telegram": null
+      },
+      "updatedAt": 1797782295682
     },
     "401885364": {
       "hs": 1,
