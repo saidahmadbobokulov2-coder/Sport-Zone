@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-20-v5",
   "lastHourlySyncKey": "2026-12-20-19",
-  "lastNewsBucketKey": "2026-12-20-19-1",
+  "lastNewsBucketKey": "2026-12-20-19-5",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -189,7 +189,9 @@
     "sky_https://www.skysports.com/football/sunderland-vs-crystal-palace/live/559603",
     "10475f5769ca4",
     "sky_https://www.skysports.com/football/manchester-city-women-vs-everton-women/live/575843",
-    "sky_https://www.skysports.com/football/aberdeen-vs-celtic/report/558441"
+    "sky_https://www.skysports.com/football/aberdeen-vs-celtic/report/558441",
+    "4048587984e9a",
+    "sky_https://www.skysports.com/football/manchester-city-women-vs-everton-women/report/575843"
   ],
   "postedNewsTitles": [
     "arteta odegaard bilan muzokaralarni tasdiqladi va kronkes yangi vinger borasida qaror qabul qilishini aytdi",
@@ -444,7 +446,11 @@
     "wsl city thump five past everton arsenal win highlights",
     "wsl siti everton ni beshta golga tor mor qildi arsenal g alaba qozondi lavhalar",
     "duran stars as celtic cruise to win at aberdeen",
-    "duran seltik safida aberdin ustidan g alaba qozondi"
+    "duran seltik safida aberdin ustidan g alaba qozondi",
+    "erling haaland service is man city duty enzo maresca",
+    "erling xoland xizmati man siti vazifasi enzo mareska",
+    "wsl man city thrash everton as russo nets in arsenal win",
+    "wsl manchester siti everton ni mag lub etdi russo esa arsenal ga g alaba keltirdi"
   ],
   "postedMatchResults": [
     "401932187",
@@ -608,7 +614,9 @@
     "401937568",
     "401937596",
     "401875118",
-    "401884697"
+    "401884697",
+    "401882764",
+    "401885361"
   ],
   "postedSquads": [],
   "postedKickoffs": [
@@ -654,7 +662,8 @@
     "401937566",
     "401937584",
     "401937568",
-    "401937596"
+    "401937596",
+    "401884697"
   ],
   "postedGoalVideos": [],
   "postedVideoIds": [
@@ -705,20 +714,14 @@
   ],
   "liveMatchSnapshots": {
     "401874785": {
-      "hs": 0,
+      "hs": 1,
       "as": 0,
-      "halftimePosted": false,
-      "lastAnnouncedScore": "",
-      "postedGoalKeys": [],
-      "streamLinks": {
-        "youtube": {
-          "url": "https://www.youtube.com/watch?v=uENpOiZarvE",
-          "title": "DIRETTA Torino Cagliari Serie A | Live Score, Cronaca e Gol in Tempo Reale 🔴",
-          "channelName": "PallaCampanile"
-        },
-        "telegram": null
-      },
-      "updatedAt": 1797776041639
+      "halftimePosted": true,
+      "lastAnnouncedScore": "1:0",
+      "postedGoalKeys": [
+        "239:31"
+      ],
+      "updatedAt": 1797778495948
     },
     "401874813": {
       "hs": 0,
@@ -783,27 +786,24 @@
     },
     "401878738": {
       "hs": 0,
-      "as": 0,
-      "halftimePosted": false,
-      "lastAnnouncedScore": "",
-      "postedGoalKeys": [],
-      "updatedAt": 1797776041639
+      "as": 2,
+      "halftimePosted": true,
+      "lastAnnouncedScore": "0:2",
+      "postedGoalKeys": [
+        "384:18",
+        "384:45"
+      ],
+      "updatedAt": 1797778492726
     },
     "401878739": {
-      "hs": 0,
+      "hs": 1,
       "as": 0,
-      "halftimePosted": false,
-      "lastAnnouncedScore": "",
-      "postedGoalKeys": [],
-      "streamLinks": {
-        "youtube": {
-          "url": "https://www.youtube.com/watch?v=-ZDcbYCJ3tg",
-          "title": "BRIGHTON vs IPSWICH TOWN LIVE | Premier League Football | LIVE Match Today",
-          "channelName": "ITV Blink"
-        },
-        "telegram": null
-      },
-      "updatedAt": 1797776041639
+      "halftimePosted": true,
+      "lastAnnouncedScore": "1:0",
+      "postedGoalKeys": [
+        "331:36"
+      ],
+      "updatedAt": 1797778488078
     },
     "401878740": {
       "hs": 1,
@@ -816,20 +816,14 @@
       "updatedAt": 1797698356031
     },
     "401879198": {
-      "hs": 0,
+      "hs": 1,
       "as": 0,
-      "halftimePosted": false,
-      "lastAnnouncedScore": "",
-      "postedGoalKeys": [],
-      "streamLinks": {
-        "youtube": {
-          "url": "https://www.youtube.com/watch?v=UtIkb2vnS3s",
-          "title": "Nottingham Forest vs Everton | Premier League Live Commentary",
-          "channelName": "SportsFlare"
-        },
-        "telegram": null
-      },
-      "updatedAt": 1797776035111
+      "halftimePosted": true,
+      "lastAnnouncedScore": "1:0",
+      "postedGoalKeys": [
+        "393:42"
+      ],
+      "updatedAt": 1797778480570
     },
     "401879199": {
       "hs": 1,
@@ -902,16 +896,17 @@
     },
     "401882759": {
       "hs": 3,
-      "as": 1,
+      "as": 2,
       "halftimePosted": false,
-      "lastAnnouncedScore": "3:1",
+      "lastAnnouncedScore": "3:2",
       "postedGoalKeys": [
         "101:23",
         "101:50",
         "101:52",
-        "99:3"
+        "99:3",
+        "99:82"
       ],
-      "updatedAt": 1797776041639
+      "updatedAt": 1797778484964
     },
     "401882760": {
       "hs": 1,
@@ -973,6 +968,22 @@
         "3841:75"
       ],
       "updatedAt": 1797696463191
+    },
+    "401884697": {
+      "hs": 1,
+      "as": 0,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "streamLinks": {
+        "youtube": {
+          "url": "https://www.youtube.com/watch?v=cBL4-VvntJ0",
+          "title": "✅ LIVE | FREIBURG VS VFB STUTTGART | BUNDESLIGA | LIVE SCORE",
+          "channelName": "Fry Irish"
+        },
+        "telegram": null
+      },
+      "updatedAt": 1797778495949
     },
     "401884698": {
       "hs": 1,
@@ -1199,7 +1210,7 @@
         },
         "telegram": null
       },
-      "updatedAt": 1797776041639
+      "updatedAt": 1797778495949
     },
     "401937599": {
       "hs": 1,
@@ -1215,7 +1226,7 @@
         },
         "telegram": null
       },
-      "updatedAt": 1797776035111
+      "updatedAt": 1797778480570
     }
   }
 }
