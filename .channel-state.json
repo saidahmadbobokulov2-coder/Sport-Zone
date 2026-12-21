@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-21-v5",
-  "lastHourlySyncKey": "2026-12-21-23",
-  "lastNewsBucketKey": "2026-12-21-23-2",
+  "lastHourlySyncKey": "2026-12-22-0",
+  "lastNewsBucketKey": "2026-12-22-0-1",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -245,7 +245,9 @@
     "2ba92f1c41f44",
     "bbc_https://www.bbc.co.uk/sport/football/articles/c65yylgk5jn7o?at_medium=RSS&amp;at_campaign=rss",
     "sky_https://www.skysports.com/football/news/11095/13626285/arsenal-3-2-man-utd-mauricio-pochettino-says-being-in-bottom-three-at-christmas-a-disaster-as-mikel-arteta-fumes-at-penalty",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o?at_medium=RSS&amp;at_campaign=rss",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/c9m22n6kzz5do?at_medium=RSS&amp;at_campaign=rss",
+    "sky_https://www.skysports.com/football/live-blog/11095/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two"
   ],
   "postedNewsTitles": [
     "arteta odegaard bilan muzokaralarni tasdiqladi va kronkes yangi vinger borasida qaror qabul qilishini aytdi",
@@ -607,7 +609,9 @@
     "poch says bottom three a disaster as arteta fumes at man utd penalty",
     "poch quyi uchlik falokat deb aytdi arteta esa manchester yunayted ning penaltisidan norozi",
     "man utd bottom of the table at christmas what does history tell us",
-    "rojdestvoda manchester yunayted turnir jadvalining pastki qismida tarix bizga nimani aytadi"
+    "rojdestvoda manchester yunayted turnir jadvalining pastki qismida tarix bizga nimani aytadi",
+    "burnley under transfer embargo for late accounts",
+    "byornli kech hisoblar uchun transfer embargosi ostida"
   ],
   "postedMatchResults": [
     "401932187",
@@ -722,7 +726,8 @@
     "401874777",
     "401937580",
     "401885359",
-    "401900900"
+    "401900900",
+    "401900903"
   ],
   "postedDailyResultsDates": [
     "2026-12-19",
@@ -827,7 +832,9 @@
     "401885359",
     "401900900",
     "401900903",
-    "401885360"
+    "401885360",
+    "401879202",
+    "401882765"
   ],
   "postedSquads": [],
   "postedKickoffs": [
@@ -893,7 +900,8 @@
     "401882763",
     "401937580",
     "401900900",
-    "401900903"
+    "401900903",
+    "401885360"
   ],
   "postedGoalVideos": [],
   "postedVideoIds": [
@@ -923,7 +931,8 @@
     "wVR6EL2LYKo",
     "ZLg4cIR94qs",
     "S303ob-AI8g",
-    "eRp9kjtFUKM"
+    "eRp9kjtFUKM",
+    "8vnYVo-dhSc"
   ],
   "postedVideoTitles": [
     "maguire headbutts heaven episode 4 the mockumentary crystal palace 2 1 manchester united",
@@ -946,7 +955,8 @@
     "this season s barca have what it takes to win all four trophies",
     "manchester united s fall to 20th place at the hands of league leaders arsenal",
     "real madrid ended 2026 without winning a single trophy",
-    "adi s apache"
+    "adi s apache",
+    "man utd are bottom episode 5 the mockumentary arsenal 3 2 manchester united highlights"
   ],
   "liveMatchSnapshots": {
     "401874777": {
@@ -1363,6 +1373,22 @@
         "5309:63"
       ],
       "updatedAt": 1797804040988
+    },
+    "401885360": {
+      "hs": 1,
+      "as": 1,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "streamLinks": {
+        "youtube": {
+          "url": "https://www.youtube.com/watch?v=hs4RPemQtaY",
+          "title": "✅ LIVE | RIO AVE VS BENFICA | LIGA PORTUGAL | LIVE SCORE",
+          "channelName": "Fry Irish"
+        },
+        "telegram": null
+      },
+      "updatedAt": 1797880381561
     },
     "401885361": {
       "hs": 0,
