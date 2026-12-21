@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-21-v5",
-  "lastHourlySyncKey": "2026-12-22-2",
-  "lastNewsBucketKey": "2026-12-22-2-3",
+  "lastHourlySyncKey": "2026-12-22-3",
+  "lastNewsBucketKey": "2026-12-22-3-1",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -255,7 +255,9 @@
     "b08aa85cce625",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cm7885gnddp0o?at_medium=RSS&amp;at_campaign=rss",
     "sky_https://www.skysports.com/football/news/11095/13626456/man-city-premier-league-charges-what-happens-now-appeal-hearing-has-come-to-an-end",
-    "sky_https://www.skysports.com/football/live-blog/11095/12507208/football-latest-news-gossip"
+    "sky_https://www.skysports.com/football/live-blog/11095/12507208/football-latest-news-gossip",
+    "03e85ace5bc0e",
+    "bbc_https://www.bbc.co.uk/sport/football/videos/cxr5g11e830do?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
     "arteta odegaard bilan muzokaralarni tasdiqladi va kronkes yangi vinger borasida qaror qabul qilishini aytdi",
@@ -635,7 +637,10 @@
     "man city charges q a what happens now the appeal hearing is done",
     "man siti ayblovlari savol javob endi apellyatsiya muhokamasi tugagach nima bo ladi",
     "vote neville and carra reveal their pl tots so far but who wins",
-    "ovoz bering nevill va karra hozircha o zlarining pl totslarini oshkor qilishdi lekin kim g alaba qozonadi"
+    "ovoz bering nevill va karra hozircha o zlarining pl totslarini oshkor qilishdi lekin kim g alaba qozonadi",
+    "arsenal keep man united bottom of the table at christmas",
+    "arsenal edge five goal contest to leave man utd bottom at christmas",
+    "arsenal beshta gol farqi bilan g alaba qozonib manchester yunayted ni rojdestvoda eng past pog onada qoldirdi"
   ],
   "postedMatchResults": [
     "401932187",
@@ -752,7 +757,9 @@
     "401885359",
     "401900900",
     "401900903",
-    "401885360"
+    "401885360",
+    "401879202",
+    "401882765"
   ],
   "postedDailyResultsDates": [
     "2026-12-19",
@@ -1457,16 +1464,19 @@
       "updatedAt": 1797785103100
     },
     "401885362": {
-      "hs": 1,
-      "as": 2,
+      "hs": 3,
+      "as": 3,
       "halftimePosted": false,
-      "lastAnnouncedScore": "1:2",
+      "lastAnnouncedScore": "3:3",
       "postedGoalKeys": [
         "437:15",
         "12698:26",
-        "437:30"
+        "437:30",
+        "437:45",
+        "12698:50",
+        "12698:60"
       ],
-      "updatedAt": 1797888770911
+      "updatedAt": 1797891195248
     },
     "401885364": {
       "hs": 1,
