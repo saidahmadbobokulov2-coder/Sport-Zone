@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-21-v5",
   "lastHourlySyncKey": "2026-12-22-2",
-  "lastNewsBucketKey": "2026-12-22-2-0",
+  "lastNewsBucketKey": "2026-12-22-2-3",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -253,7 +253,9 @@
     "sky_https://www.skysports.com/football/news/11095/13626611/man-city-charges-appeal-hearing-concludes-as-club-awaits-decision-over-premier-league-rule-breaches",
     "bbc_https://www.bbc.co.uk/sounds/play/p0pvh2t7?at_medium=RSS&amp;at_campaign=rss",
     "b08aa85cce625",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/cm7885gnddp0o?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cm7885gnddp0o?at_medium=RSS&amp;at_campaign=rss",
+    "sky_https://www.skysports.com/football/news/11095/13626456/man-city-premier-league-charges-what-happens-now-appeal-hearing-has-come-to-an-end",
+    "sky_https://www.skysports.com/football/live-blog/11095/12507208/football-latest-news-gossip"
   ],
   "postedNewsTitles": [
     "arteta odegaard bilan muzokaralarni tasdiqladi va kronkes yangi vinger borasida qaror qabul qilishini aytdi",
@@ -629,7 +631,11 @@
     "ollie watkins has no interest in going back to premier league in january",
     "olli uotkins yanvar oyida premer ligaga qaytishdan manfaatdor emas",
     "man utd want espanyol s fernandez tuesday s gossip",
-    "myu espanyol dan fernandesni xohlaydi seshanba kungi g iybat"
+    "myu espanyol dan fernandesni xohlaydi seshanba kungi g iybat",
+    "man city charges q a what happens now the appeal hearing is done",
+    "man siti ayblovlari savol javob endi apellyatsiya muhokamasi tugagach nima bo ladi",
+    "vote neville and carra reveal their pl tots so far but who wins",
+    "ovoz bering nevill va karra hozircha o zlarining pl totslarini oshkor qilishdi lekin kim g alaba qozonadi"
   ],
   "postedMatchResults": [
     "401932187",
@@ -1161,7 +1167,7 @@
         "362:37",
         "362:9"
       ],
-      "updatedAt": 1797886828992
+      "updatedAt": 1797888756314
     },
     "401879203": {
       "hs": 1,
@@ -1297,12 +1303,16 @@
       "updatedAt": 1797785103100
     },
     "401882765": {
-      "hs": 0,
+      "hs": 2,
       "as": 1,
       "halftimePosted": true,
-      "lastAnnouncedScore": "",
-      "postedGoalKeys": [],
-      "updatedAt": 1797886830383
+      "lastAnnouncedScore": "2:1",
+      "postedGoalKeys": [
+        "93:49",
+        "93:66",
+        "244:10"
+      ],
+      "updatedAt": 1797888766164
     },
     "401882766": {
       "hs": 1,
@@ -1447,20 +1457,16 @@
       "updatedAt": 1797785103100
     },
     "401885362": {
-      "hs": 0,
-      "as": 0,
+      "hs": 1,
+      "as": 2,
       "halftimePosted": false,
-      "lastAnnouncedScore": "",
-      "postedGoalKeys": [],
-      "streamLinks": {
-        "youtube": {
-          "url": "https://www.youtube.com/watch?v=9t5zkiir_0I",
-          "title": "FC Porto Vs Famalicao | Round 15 | 2026-27 Liga Portugal | Live Score Update",
-          "channelName": "Sports Updates By Anupam"
-        },
-        "telegram": null
-      },
-      "updatedAt": 1797886830383
+      "lastAnnouncedScore": "1:2",
+      "postedGoalKeys": [
+        "437:15",
+        "12698:26",
+        "437:30"
+      ],
+      "updatedAt": 1797888770911
     },
     "401885364": {
       "hs": 1,
