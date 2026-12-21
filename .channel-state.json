@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-21-v5",
-  "lastHourlySyncKey": "2026-12-22-0",
-  "lastNewsBucketKey": "2026-12-22-0-5",
+  "lastHourlySyncKey": "2026-12-22-1",
+  "lastNewsBucketKey": "2026-12-22-1-2",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -249,7 +249,9 @@
     "bbc_https://www.bbc.co.uk/sport/football/articles/c9m22n6kzz5do?at_medium=RSS&amp;at_campaign=rss",
     "sky_https://www.skysports.com/football/live-blog/11095/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two",
     "sky_https://www.skysports.com/football/chelsea-vs-aston-villa/live/559598",
-    "eb2ca670b09d8"
+    "eb2ca670b09d8",
+    "sky_https://www.skysports.com/football/news/11095/13626611/man-city-charges-appeal-hearing-concludes-as-club-awaits-decision-over-premier-league-rule-breaches",
+    "bbc_https://www.bbc.co.uk/sounds/play/p0pvh2t7?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
     "arteta odegaard bilan muzokaralarni tasdiqladi va kronkes yangi vinger borasida qaror qabul qilishini aytdi",
@@ -617,7 +619,11 @@
     "chelsea vs aston villa live",
     "chelsi aston villa o yini live",
     "man united s arsenal loss leaves them bottom but they can get out of this mess",
-    "myu ning arsenal dagi mag lubiyati ularni eng quyida qoldiradi ammo ular bu tartibsizlikdan chiqib ketishlari mumkin"
+    "myu ning arsenal dagi mag lubiyati ularni eng quyida qoldiradi ammo ular bu tartibsizlikdan chiqib ketishlari mumkin",
+    "man city appeal hearing concludes with decision expected in january",
+    "man siti ustidan apellyatsiya muhokamasi yanvar oyida kutilayotgan qaror bilan yakunlanadi",
+    "bbc women s football weekly",
+    "bbc ayollar futboli haftaligi"
   ],
   "postedMatchResults": [
     "401932187",
@@ -908,7 +914,9 @@
     "401937580",
     "401900900",
     "401900903",
-    "401885360"
+    "401885360",
+    "401879202",
+    "401882765"
   ],
   "postedGoalVideos": [],
   "postedVideoIds": [
@@ -1136,6 +1144,22 @@
       "postedGoalKeys": [],
       "updatedAt": 1797698356031
     },
+    "401879202": {
+      "hs": 0,
+      "as": 1,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "streamLinks": {
+        "youtube": {
+          "url": "https://www.youtube.com/watch?v=cw3hP2IK550",
+          "title": "🔴Chelsea vs Aston Villa LIVE: Chelsea Host Aston Villa in Monday Night Premier League Match | N18G",
+          "channelName": "CNBC-TV18"
+        },
+        "telegram": null
+      },
+      "updatedAt": 1797884606012
+    },
     "401879203": {
       "hs": 1,
       "as": 5,
@@ -1269,6 +1293,22 @@
       ],
       "updatedAt": 1797785103100
     },
+    "401882765": {
+      "hs": 0,
+      "as": 1,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "streamLinks": {
+        "youtube": {
+          "url": "https://www.youtube.com/watch?v=YdRLvPZWaO0",
+          "title": "Matchday Live. Athletic Club - Real Betis I LaLiga 2026/27 J17",
+          "channelName": "Athletic Club"
+        },
+        "telegram": null
+      },
+      "updatedAt": 1797884606012
+    },
     "401882766": {
       "hs": 1,
       "as": 0,
@@ -1383,15 +1423,17 @@
     },
     "401885360": {
       "hs": 1,
-      "as": 2,
+      "as": 4,
       "halftimePosted": false,
-      "lastAnnouncedScore": "1:2",
+      "lastAnnouncedScore": "1:4",
       "postedGoalKeys": [
         "1929:32",
         "3822:11",
-        "1929:19"
+        "1929:19",
+        "1929:58",
+        "1929:65"
       ],
-      "updatedAt": 1797882643137
+      "updatedAt": 1797884609271
     },
     "401885361": {
       "hs": 0,
