@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-21-v5",
-  "lastHourlySyncKey": "2026-12-21-19",
-  "lastNewsBucketKey": "2026-12-21-19-2",
+  "lastHourlySyncKey": "2026-12-21-20",
+  "lastNewsBucketKey": "2026-12-21-20-1",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -233,7 +233,9 @@
     "bbc_https://www.bbc.co.uk/sport/football/articles/c6177gn1ppw9o?at_medium=RSS&amp;at_campaign=rss",
     "d0d3de35ca5b5",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cmvggxz6ve3wo?at_medium=RSS&amp;at_campaign=rss",
-    "sky_https://www.skysports.com/football/news/11095/13626463/man-utd-transfers"
+    "sky_https://www.skysports.com/football/news/11095/13626463/man-utd-transfers",
+    "27ef2ac133122",
+    "sky_https://www.skysports.com/football/news/11095/13626460/man-utds-next-two-games-against-nottingham-forest-and-sunderland-are-their-biggest-in-20-years-says-paul-merson"
   ],
   "postedNewsTitles": [
     "arteta odegaard bilan muzokaralarni tasdiqladi va kronkes yangi vinger borasida qaror qabul qilishini aytdi",
@@ -571,7 +573,11 @@
     "striker centre back and left back rock bottom man utd s january transfer plan",
     "hujumchi markaziy himoyachi va chap qanot himoyachisi manchester yunayted ning yanvar oyidagi transfer rejasining eng yaxshi o yinchisi",
     "man utd s most significant transfer window ever but can they spend",
-    "manchester yunayted ning eng muhim transfer oynasi lekin ular pul sarflay oladimi"
+    "manchester yunayted ning eng muhim transfer oynasi lekin ular pul sarflay oladimi",
+    "enzo maresca insists rayan cherki and enzo fern ndez can play in same team",
+    "enzo mareska rayan cherki va enzo fernandes bir jamoada o ynashlari mumkinligini ta kidlamoqda",
+    "merson man utd s next two games are their biggest in 20 years",
+    "merson manchester yunayted ning keyingi ikkita o yini 20 yil ichidagi eng yirik o yini bo ladi"
   ],
   "postedMatchResults": [
     "401932187",
@@ -852,7 +858,8 @@
     "401884693",
     "401874777",
     "401882763",
-    "401937580"
+    "401937580",
+    "401900900"
   ],
   "postedGoalVideos": [],
   "postedVideoIds": [
@@ -1363,6 +1370,22 @@
       "lastAnnouncedScore": "",
       "postedGoalKeys": [],
       "updatedAt": 1797710210512
+    },
+    "401900900": {
+      "hs": 0,
+      "as": 1,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "streamLinks": {
+        "youtube": {
+          "url": "https://www.youtube.com/watch?v=vOsnBdzZQw0",
+          "title": "🔴🇸🇦 AL-RIYADH - AL HILAL EN VIVO /🚨 ¡EL LÍDER BUSCA EL TRIUNFO! / 🔥LIVE SAUDI PRO LEAGUE 🏆 JORNADA 9",
+          "channelName": "ISnayDeer"
+        },
+        "telegram": null
+      },
+      "updatedAt": 1797866044051
     },
     "401937560": {
       "hs": 0,
