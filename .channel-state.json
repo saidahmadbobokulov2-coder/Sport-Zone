@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-21-v5",
   "lastHourlySyncKey": "2026-12-21-22",
-  "lastNewsBucketKey": "2026-12-21-22-1",
+  "lastNewsBucketKey": "2026-12-21-22-5",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -241,7 +241,9 @@
     "bbc_https://www.bbc.co.uk/sport/football/articles/cqzrrgj3m4k1o?at_medium=RSS&amp;at_campaign=rss",
     "sky_https://www.skysports.com/football/news/11095/13626444/scottish-premiership-rangers-top-for-christmas-kilmarnock-bottom-but-does-that-mean-triumph-and-misery",
     "7c848f4377cb1",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/cvp86877252eo?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cvp86877252eo?at_medium=RSS&amp;at_campaign=rss",
+    "2ba92f1c41f44",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/c65yylgk5jn7o?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
     "arteta odegaard bilan muzokaralarni tasdiqladi va kronkes yangi vinger borasida qaror qabul qilishini aytdi",
@@ -595,7 +597,11 @@
     "man city s j r my doku fined over mercedes speeding incident",
     "man siti futbolchisi jeremi doku mercedes tezlikni oshirgani uchun jarimaga tortildi",
     "martinez confirmed as new usa manager",
-    "martines aqshning yangi bosh murabbiyi sifatida tasdiqlandi"
+    "martines aqshning yangi bosh murabbiyi sifatida tasdiqlandi",
+    "mauricio pochettino bottom three a disaster but man united will survive",
+    "maurisio pochettino 3 o rin falokat ammo myu omon qoladi",
+    "arsenal eye winger nusa as arteta bids to boost attack",
+    "arsenal qanot himoyachisi nusa arteta hujumni kuchaytirishni taklif qilmoqda"
   ],
   "postedMatchResults": [
     "401932187",
@@ -814,7 +820,8 @@
     "401937580",
     "401885359",
     "401900900",
-    "401900903"
+    "401900903",
+    "401885360"
   ],
   "postedSquads": [],
   "postedKickoffs": [
@@ -1408,20 +1415,18 @@
       "updatedAt": 1797870733524
     },
     "401900903": {
-      "hs": 1,
-      "as": 1,
-      "halftimePosted": false,
-      "lastAnnouncedScore": "",
-      "postedGoalKeys": [],
-      "streamLinks": {
-        "youtube": {
-          "url": "https://www.youtube.com/watch?v=dfAMzmwVX_0",
-          "title": "Al Ittihad vs Al Shabab LIVE | Saudi Pro League | LIVE SCORE UPDATE  | LIVE FOOTBALL",
-          "channelName": "NewsX World"
-        },
-        "telegram": null
-      },
-      "updatedAt": 1797873306342
+      "hs": 2,
+      "as": 3,
+      "halftimePosted": true,
+      "lastAnnouncedScore": "2:3",
+      "postedGoalKeys": [
+        "793:29",
+        "2276:32",
+        "793:44",
+        "793:4",
+        "2276:13"
+      ],
+      "updatedAt": 1797875529873
     },
     "401937560": {
       "hs": 0,
