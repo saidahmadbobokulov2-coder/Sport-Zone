@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-21-v5",
-  "lastHourlySyncKey": "2026-12-21-5",
-  "lastNewsBucketKey": "2026-12-21-4-5",
+  "lastHourlySyncKey": "2026-12-21-6",
+  "lastNewsBucketKey": "2026-12-21-6-5",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -215,7 +215,9 @@
     "sky_https://www.skysports.com/football/news/11095/13626330/transfer-news-federico-chiesa-to-leave-liverpool-in-january-as-spurs-outcast-richarlison-nears-move-to-turkey-paper-talk",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cm366new5y0jo?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/videos/cm4ggdll5g5do?at_medium=RSS&amp;at_campaign=rss",
-    "c9900ffe9541b"
+    "c9900ffe9541b",
+    "bbc_https://www.bbc.co.uk/sport/football/videos/cvgll2n49dwyo?at_medium=RSS&amp;at_campaign=rss",
+    "00fffe1d4a925"
   ],
   "postedNewsTitles": [
     "arteta odegaard bilan muzokaralarni tasdiqladi va kronkes yangi vinger borasida qaror qabul qilishini aytdi",
@@ -519,7 +521,11 @@
     "man utd players need to acknowledge relegation battle rooney",
     "runi manchester yunayted futbolchilari ligaga tushib ketish uchun kurashayotganini tan olishlari kerak",
     "mbapp scores twice as real madrid top deportivo to keep pace with barcelona",
-    "mbappe dubl qayd etdi va real deportivo ni ortda qoldirdi va barselona bilan tenglashib oldi"
+    "mbappe dubl qayd etdi va real deportivo ni ortda qoldirdi va barselona bilan tenglashib oldi",
+    "what have we got var for shearer and rooney criticise maguire penalty decision",
+    "var nima uchun kerak shirer va runi maguayrning penalti bo yicha qarorini tanqid qilishdi",
+    "mourinho defends vini jr benching as mbapp brace lifts real madrid",
+    "mourino mbappening dubli real ga g alaba keltirgan vini jr ni zaxira o rindig ida o ynashini himoya qildi"
   ],
   "postedMatchResults": [
     "401932187",
