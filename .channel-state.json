@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-21-v5",
   "lastHourlySyncKey": "2026-12-22-3",
-  "lastNewsBucketKey": "2026-12-22-3-1",
+  "lastNewsBucketKey": "2026-12-22-3-4",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -257,7 +257,9 @@
     "sky_https://www.skysports.com/football/news/11095/13626456/man-city-premier-league-charges-what-happens-now-appeal-hearing-has-come-to-an-end",
     "sky_https://www.skysports.com/football/live-blog/11095/12507208/football-latest-news-gossip",
     "03e85ace5bc0e",
-    "bbc_https://www.bbc.co.uk/sport/football/videos/cxr5g11e830do?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/football/videos/cxr5g11e830do?at_medium=RSS&amp;at_campaign=rss",
+    "sky_https://www.skysports.com/football/chelsea-vs-aston-villa/report/559598",
+    "bbc_https://www.bbc.co.uk/sounds/play/p0pvhhhd?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
     "arteta odegaard bilan muzokaralarni tasdiqladi va kronkes yangi vinger borasida qaror qabul qilishini aytdi",
@@ -640,7 +642,11 @@
     "ovoz bering nevill va karra hozircha o zlarining pl totslarini oshkor qilishdi lekin kim g alaba qozonadi",
     "arsenal keep man united bottom of the table at christmas",
     "arsenal edge five goal contest to leave man utd bottom at christmas",
-    "arsenal beshta gol farqi bilan g alaba qozonib manchester yunayted ni rojdestvoda eng past pog onada qoldirdi"
+    "arsenal beshta gol farqi bilan g alaba qozonib manchester yunayted ni rojdestvoda eng past pog onada qoldirdi",
+    "ten man villa earn win at chelsea as two goal hero alysson escapes red",
+    "o n kishilik villa chelsi ustidan g alaba qozondi ikki golli qahramon alisson esa qizil kartochkadan qutulib qoldi",
+    "football daily",
+    "futbol kundaligi"
   ],
   "postedMatchResults": [
     "401932187",
@@ -759,11 +765,13 @@
     "401900903",
     "401885360",
     "401879202",
-    "401882765"
+    "401882765",
+    "401885362"
   ],
   "postedDailyResultsDates": [
     "2026-12-19",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-21"
   ],
   "postedLineups": [
     "401900848",
