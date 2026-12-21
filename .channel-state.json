@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-21-v5",
-  "lastHourlySyncKey": "2026-12-21-21",
-  "lastNewsBucketKey": "2026-12-21-21-3",
+  "lastHourlySyncKey": "2026-12-21-22",
+  "lastNewsBucketKey": "2026-12-21-22-1",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -239,7 +239,9 @@
     "sky_https://www.skysports.com/football/news/11095/13626422/why-nick-cushing-will-suit-arsenals-style-of-play-as-they-seek-to-turn-failing-womens-super-league-season-around",
     "sky_https://www.skysports.com/football/live-blog/11095/13615719/premier-league-qa-sky-sports-news-kaveh-solhekol-answers-your-questions-on-man-utd-liverpool-arsenal-and-more",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cqzrrgj3m4k1o?at_medium=RSS&amp;at_campaign=rss",
-    "sky_https://www.skysports.com/football/news/11095/13626444/scottish-premiership-rangers-top-for-christmas-kilmarnock-bottom-but-does-that-mean-triumph-and-misery"
+    "sky_https://www.skysports.com/football/news/11095/13626444/scottish-premiership-rangers-top-for-christmas-kilmarnock-bottom-but-does-that-mean-triumph-and-misery",
+    "7c848f4377cb1",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cvp86877252eo?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
     "arteta odegaard bilan muzokaralarni tasdiqladi va kronkes yangi vinger borasida qaror qabul qilishini aytdi",
@@ -589,7 +591,11 @@
     "no doubt celtic still need mcgregor says jackson",
     "jeksonning so zlariga ko ra seltik hali ham makgregorga muhtoj shubhasiz",
     "does being top or bottom of premiership at christmas mean triumph and misery",
-    "rojdestvoda premer ligada yuqori yoki pastki o rinda bo lish g alaba va baxtsizlikni anglatadimi"
+    "rojdestvoda premer ligada yuqori yoki pastki o rinda bo lish g alaba va baxtsizlikni anglatadimi",
+    "man city s j r my doku fined over mercedes speeding incident",
+    "man siti futbolchisi jeremi doku mercedes tezlikni oshirgani uchun jarimaga tortildi",
+    "martinez confirmed as new usa manager",
+    "martines aqshning yangi bosh murabbiyi sifatida tasdiqlandi"
   ],
   "postedMatchResults": [
     "401932187",
@@ -703,7 +709,8 @@
     "401882763",
     "401874777",
     "401937580",
-    "401885359"
+    "401885359",
+    "401900900"
   ],
   "postedDailyResultsDates": [
     "2026-12-19",
@@ -872,7 +879,8 @@
     "401874777",
     "401882763",
     "401937580",
-    "401900900"
+    "401900900",
+    "401900903"
   ],
   "postedGoalVideos": [],
   "postedVideoIds": [
@@ -1398,6 +1406,22 @@
         "929:60"
       ],
       "updatedAt": 1797870733524
+    },
+    "401900903": {
+      "hs": 1,
+      "as": 1,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "streamLinks": {
+        "youtube": {
+          "url": "https://www.youtube.com/watch?v=dfAMzmwVX_0",
+          "title": "Al Ittihad vs Al Shabab LIVE | Saudi Pro League | LIVE SCORE UPDATE  | LIVE FOOTBALL",
+          "channelName": "NewsX World"
+        },
+        "telegram": null
+      },
+      "updatedAt": 1797873306342
     },
     "401937560": {
       "hs": 0,
