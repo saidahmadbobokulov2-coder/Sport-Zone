@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-21-v5",
-  "lastHourlySyncKey": "2026-12-21-18",
-  "lastNewsBucketKey": "2026-12-21-17-3",
+  "lastHourlySyncKey": "2026-12-21-19",
+  "lastNewsBucketKey": "2026-12-21-19-2",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -231,7 +231,9 @@
     "bbc_https://www.bbc.co.uk/sport/football/articles/c62004qqv5z8o?at_medium=RSS&amp;at_campaign=rss",
     "d985ffae31001",
     "bbc_https://www.bbc.co.uk/sport/football/articles/c6177gn1ppw9o?at_medium=RSS&amp;at_campaign=rss",
-    "d0d3de35ca5b5"
+    "d0d3de35ca5b5",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cmvggxz6ve3wo?at_medium=RSS&amp;at_campaign=rss",
+    "sky_https://www.skysports.com/football/news/11095/13626463/man-utd-transfers"
   ],
   "postedNewsTitles": [
     "arteta odegaard bilan muzokaralarni tasdiqladi va kronkes yangi vinger borasida qaror qabul qilishini aytdi",
@@ -565,7 +567,11 @@
     "man united will struggle to attract new players in january wayne rooney",
     "myu yanvar oyida yangi o yinchilarni jalb qilish uchun kurashadi ueyn runi",
     "i block critics on social media kerkez",
-    "men ijtimoiy tarmoqlarda tanqidchilarni bloklayman kerkez"
+    "men ijtimoiy tarmoqlarda tanqidchilarni bloklayman kerkez",
+    "striker centre back and left back rock bottom man utd s january transfer plan",
+    "hujumchi markaziy himoyachi va chap qanot himoyachisi manchester yunayted ning yanvar oyidagi transfer rejasining eng yaxshi o yinchisi",
+    "man utd s most significant transfer window ever but can they spend",
+    "manchester yunayted ning eng muhim transfer oynasi lekin ular pul sarflay oladimi"
   ],
   "postedMatchResults": [
     "401932187",
@@ -781,7 +787,8 @@
     "401882763",
     "401874777",
     "401937580",
-    "401885359"
+    "401885359",
+    "401900900"
   ],
   "postedSquads": [],
   "postedKickoffs": [
