@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-21-v5",
-  "lastHourlySyncKey": "2026-12-22-1",
-  "lastNewsBucketKey": "2026-12-22-1-2",
+  "lastHourlySyncKey": "2026-12-22-2",
+  "lastNewsBucketKey": "2026-12-22-2-0",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -251,7 +251,9 @@
     "sky_https://www.skysports.com/football/chelsea-vs-aston-villa/live/559598",
     "eb2ca670b09d8",
     "sky_https://www.skysports.com/football/news/11095/13626611/man-city-charges-appeal-hearing-concludes-as-club-awaits-decision-over-premier-league-rule-breaches",
-    "bbc_https://www.bbc.co.uk/sounds/play/p0pvh2t7?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sounds/play/p0pvh2t7?at_medium=RSS&amp;at_campaign=rss",
+    "b08aa85cce625",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cm7885gnddp0o?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
     "arteta odegaard bilan muzokaralarni tasdiqladi va kronkes yangi vinger borasida qaror qabul qilishini aytdi",
@@ -623,7 +625,11 @@
     "man city appeal hearing concludes with decision expected in january",
     "man siti ustidan apellyatsiya muhokamasi yanvar oyida kutilayotgan qaror bilan yakunlanadi",
     "bbc women s football weekly",
-    "bbc ayollar futboli haftaligi"
+    "bbc ayollar futboli haftaligi",
+    "ollie watkins has no interest in going back to premier league in january",
+    "olli uotkins yanvar oyida premer ligaga qaytishdan manfaatdor emas",
+    "man utd want espanyol s fernandez tuesday s gossip",
+    "myu espanyol dan fernandesni xohlaydi seshanba kungi g iybat"
   ],
   "postedMatchResults": [
     "401932187",
@@ -739,7 +745,8 @@
     "401937580",
     "401885359",
     "401900900",
-    "401900903"
+    "401900903",
+    "401885360"
   ],
   "postedDailyResultsDates": [
     "2026-12-19",
@@ -916,7 +923,8 @@
     "401900903",
     "401885360",
     "401879202",
-    "401882765"
+    "401882765",
+    "401885362"
   ],
   "postedGoalVideos": [],
   "postedVideoIds": [
@@ -1146,19 +1154,14 @@
     },
     "401879202": {
       "hs": 0,
-      "as": 1,
-      "halftimePosted": false,
-      "lastAnnouncedScore": "",
-      "postedGoalKeys": [],
-      "streamLinks": {
-        "youtube": {
-          "url": "https://www.youtube.com/watch?v=cw3hP2IK550",
-          "title": "🔴Chelsea vs Aston Villa LIVE: Chelsea Host Aston Villa in Monday Night Premier League Match | N18G",
-          "channelName": "CNBC-TV18"
-        },
-        "telegram": null
-      },
-      "updatedAt": 1797884606012
+      "as": 2,
+      "halftimePosted": true,
+      "lastAnnouncedScore": "0:2",
+      "postedGoalKeys": [
+        "362:37",
+        "362:9"
+      ],
+      "updatedAt": 1797886828992
     },
     "401879203": {
       "hs": 1,
@@ -1296,18 +1299,10 @@
     "401882765": {
       "hs": 0,
       "as": 1,
-      "halftimePosted": false,
+      "halftimePosted": true,
       "lastAnnouncedScore": "",
       "postedGoalKeys": [],
-      "streamLinks": {
-        "youtube": {
-          "url": "https://www.youtube.com/watch?v=YdRLvPZWaO0",
-          "title": "Matchday Live. Athletic Club - Real Betis I LaLiga 2026/27 J17",
-          "channelName": "Athletic Club"
-        },
-        "telegram": null
-      },
-      "updatedAt": 1797884606012
+      "updatedAt": 1797886830383
     },
     "401882766": {
       "hs": 1,
@@ -1450,6 +1445,22 @@
         "telegram": null
       },
       "updatedAt": 1797785103100
+    },
+    "401885362": {
+      "hs": 0,
+      "as": 0,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "streamLinks": {
+        "youtube": {
+          "url": "https://www.youtube.com/watch?v=9t5zkiir_0I",
+          "title": "FC Porto Vs Famalicao | Round 15 | 2026-27 Liga Portugal | Live Score Update",
+          "channelName": "Sports Updates By Anupam"
+        },
+        "telegram": null
+      },
+      "updatedAt": 1797886830383
     },
     "401885364": {
       "hs": 1,
