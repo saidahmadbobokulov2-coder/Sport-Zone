@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-22-v5",
   "lastHourlySyncKey": "2026-12-22-20",
-  "lastNewsBucketKey": "2026-12-22-20-0",
+  "lastNewsBucketKey": "2026-12-22-20-4",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -300,7 +300,9 @@
     "sky_https://www.skysports.com/football/news/11095/13616075/johan-manzambi-brings-more-than-assists-to-aston-villa-8211-he-is-one-of-the-most-fun-players-to-watch-in-the-premier-league",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/c9333v514ynyo?at_medium=RSS&amp;at_campaign=rss",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/cmx22lxg55ldo?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cmx22lxg55ldo?at_medium=RSS&amp;at_campaign=rss",
+    "ca_championatasia/238192",
+    "championatasia_championatasia/238192"
   ],
   "postedNewsTitles": [
     "arteta odegaard bilan muzokaralarni tasdiqladi va kronkes yangi vinger borasida qaror qabul qilishini aytdi",
@@ -767,7 +769,8 @@
     "scotland forward davidson to join tottenham",
     "shotlandiyalik hujumchi devidson tottenxem ga o tdi",
     "southampton fined 80k over inflammatory behaviour in boro match",
-    "sautgempton boro o yinidagi yallig lanish harakati uchun 80 ming funt jarimaga tortdi"
+    "sautgempton boro o yinidagi yallig lanish harakati uchun 80 ming funt jarimaga tortdi",
+    "ozarbayjon prezidenti"
   ],
   "postedMatchResults": [
     "401932187",
