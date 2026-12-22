@@ -635,7 +635,13 @@
         28: 'ger.dfb_pokal',
         649: 'ksa.1',
         6164: 'ksa.1',
-        650: 'ksa.1'
+        650: 'ksa.1',
+        7016: 'uefa.nations',
+        571: 'fifa.world',
+        570: 'fifa.friendly',
+        681: 'fifa.friendly',
+        132: 'conmebol.america',
+        167: 'caf.nations'
       };
       var slug = byId[id] || null;
       if (!slug && cid === 1 && /community shield/i.test(lower)) slug = 'eng.charity';
@@ -790,13 +796,15 @@
       if (rng === 'intl') {
         days.push('');
         days.push(shiftYmd(today, -40).replace(/-/g, '') + '-' + today.replace(/-/g, ''));
-        days.push(today.replace(/-/g, '') + '-' + shiftYmd(today, 60).replace(/-/g, ''));
-        days.push(shiftYmd(today, 61).replace(/-/g, '') + '-' + shiftYmd(today, 145).replace(/-/g, ''));
-        days.push(shiftYmd(today, 146).replace(/-/g, '') + '-' + shiftYmd(today, 235).replace(/-/g, ''));
+        days.push(today.replace(/-/g, '') + '-' + shiftYmd(today, 40).replace(/-/g, ''));
+        days.push('20270101-20270131');
+        days.push('20270320-20270403');
+        days.push('20270604-20270618');
       } else if (wideSingle && rng === 'upcoming') {
         days.push('');
-        days.push(today.replace(/-/g, '') + '-' + shiftYmd(today, 60).replace(/-/g, ''));
-        days.push(shiftYmd(today, 61).replace(/-/g, '') + '-' + shiftYmd(today, 145).replace(/-/g, ''));
+        days.push(today.replace(/-/g, '') + '-' + shiftYmd(today, 45).replace(/-/g, ''));
+        days.push('20270320-20270403');
+        days.push('20270604-20270618');
       } else if (wideSingle && rng === 'results') {
         days.push('');
         days.push(startYmd.replace(/-/g, '') + '-' + endYmd.replace(/-/g, ''));
@@ -836,12 +844,25 @@
         });
       });
 
+      var intl365Ids = { 'uefa.nations': '7016', 'fifa.world': '571', 'fifa.friendly': '570,681', 'conmebol.america': '132', 'caf.nations': '167' };
+      var fxCompIds = slugs.map(function (s) { return intl365Ids[s] || ''; }).filter(Boolean).join(',');
+      var fx365Promise = (fxCompIds && (!p.date && (p.range === 'intl' || p.range === 'upcoming')))
+        ? fetchJson('https://webws.365scores.com/web/games/fixtures/?appTypeId=5&langId=1&timezoneName=' + encodeURIComponent(win.tz) + '&competitions=' + fxCompIds)
+            .then(function (data) {
+              return (data && Array.isArray(data.games) ? data.games : []).map(function (g) {
+                var mc = map365Competition({ id: g.competitionId, name: g.competitionDisplayName }) || leagueMeta(slugs[0], g.competitionDisplayName);
+                return norm365Game(g, mc);
+              });
+            }).catch(function () { return []; })
+        : Promise.resolve([]);
+
       return Promise.all([
         Promise.allSettled(espnTasks),
-        fetch365Matches(win.startYmd, win.endYmd, isAllLeagues ? null : slugs, win.tz)
-      ]).then(function (both) {
-        var espnResults = both[0];
-        var extra365 = both[1] || [];
+        fetch365Matches(win.startYmd, win.endYmd, isAllLeagues ? null : slugs, win.tz),
+        fx365Promise
+      ]).then(function (triple) {
+        var espnResults = triple[0];
+        var extra365 = (triple[1] || []).concat(triple[2] || []);
         var seenIds = {};
         var seenMatchKeys = {};
         var out = [];
@@ -4114,20 +4135,38 @@
       .then(function (res) {
         if (getRoute().name !== 'national' || state.nationalLeague !== reqLeague) return;
         var list = (res && res.matches) || [];
-        if (list.length) return { list: list, fallbackAll: false };
-        return apiGet('/matches', { league: 'all', range: 'upcoming', tz: state.timeZone })
-          .then(function (allRes) {
-            var intlOnly = ((allRes && allRes.matches) || []).filter(function (m) {
-              return m.league && INTL_SLUG_SET[m.league.slug];
+        var hasUpcoming = list.some(function (m) { return m.status && (m.status.isLive || m.status.isScheduled); });
+        if (list.length && hasUpcoming) {
+          return { list: list, extraUpcoming: [], fallbackAll: false };
+        }
+        return Promise.allSettled([
+          apiGet('/matches', { league: 'uefa.nations', range: 'upcoming', tz: state.timeZone }),
+          apiGet('/matches', { league: 'fifa.friendly', range: 'upcoming', tz: state.timeZone }),
+          apiGet('/matches', { league: 'fifa.world', range: 'upcoming', tz: state.timeZone })
+        ]).then(function (ups) {
+          var seen = {};
+          var upList = [];
+          ups.forEach(function (r) {
+            if (r.status !== 'fulfilled' || !r.value || !r.value.matches) return;
+            r.value.matches.forEach(function (m) {
+              if (!seen[m.id] && m.status && (m.status.isLive || m.status.isScheduled)) {
+                seen[m.id] = true;
+                upList.push(m);
+              }
             });
-            return { list: intlOnly, fallbackAll: true };
-          })
-          .catch(function () { return { list: [], fallbackAll: false }; });
+          });
+          return { list: list, extraUpcoming: upList, fallbackAll: list.length === 0 };
+        });
       })
       .then(function (payload) {
         if (!payload || getRoute().name !== 'national' || state.nationalLeague !== reqLeague) return;
         var list = payload.list || [];
         var upcomingOrLive = list.filter(function (m) { return m.status && (m.status.isLive || m.status.isScheduled); });
+        var showingOtherUpcoming = false;
+        if (!upcomingOrLive.length && payload.extraUpcoming && payload.extraUpcoming.length) {
+          upcomingOrLive = payload.extraUpcoming;
+          showingOtherUpcoming = true;
+        }
         upcomingOrLive.sort(function (a, b) {
           var liveDiff = Number(Boolean(b.status && b.status.isLive)) - Number(Boolean(a.status && a.status.isLive));
           if (liveDiff !== 0) return liveDiff;
@@ -4137,18 +4176,20 @@
         completed.sort(function (a, b) { return new Date(b.date).getTime() - new Date(a.date).getTime(); });
 
         var html = '';
-        if (payload.fallbackAll && list.length) {
-          var fbNote = state.lang === 'ru'
-            ? 'Матчи выбранного турнира скоро появятся — показаны другие матчи сборных:'
-            : state.lang === 'en'
-              ? 'No fixtures currently scheduled for this competition — showing other national team matches:'
-              : "Ushbu turnirda hozircha yaqin o'yinlar rejalashtirilmagan — boshqa terma jamoalar o'yinlari:";
-          html += '<div class="muted" style="margin-bottom:10px;font-size:0.82rem;">' + esc(fbNote) + '</div>';
-        }
+        var upLbl = showingOtherUpcoming
+          ? (state.lang === 'ru' ? 'Ближайшие матчи сборных' : state.lang === 'en' ? 'Upcoming International Matches' : "Yaqinlashayotgan terma jamoalar o'yinlari")
+          : (state.lang === 'ru' ? 'Предстоящие и Live матчи' : state.lang === 'en' ? 'Upcoming & Live Matches' : "Bo'ladigan va jonli o'yinlar");
         if (upcomingOrLive.length) {
-          var upLbl = state.lang === 'ru' ? 'Предстоящие и Live матчи' : state.lang === 'en' ? 'Upcoming & Live Matches' : "Bo'ladigan va jonli o'yinlar";
           html += '<h3 style="margin:0 0 10px;font-size:0.95rem;color:var(--accent);">' + esc(upLbl) + '</h3>' +
-            '<div class="grid-2" style="margin-bottom:18px;">' + upcomingOrLive.slice(0, 14).map(function (m) { return buildMatchCardHtml(m, true); }).join('') + '</div>';
+            '<div class="grid-2" style="margin-bottom:20px;">' + upcomingOrLive.slice(0, 14).map(function (m) { return buildMatchCardHtml(m, true); }).join('') + '</div>';
+        } else {
+          var noUpMsg = state.lang === 'ru'
+            ? 'Ближайшие международные матчи (окно ФИФА 22–30 марта 2027) появятся здесь сразу после публикации расписания.'
+            : state.lang === 'en'
+              ? 'Upcoming fixtures for the next FIFA international window (22–30 Mar 2027) will appear here once published.'
+              : "Keyingi rasmiy FIFA tanaffusi (2027-yil 22–30 mart) va bo'ladigan xalqaro o'yinlar taqvimi rasman e'lon qilinishi bilan shu bo'limda chiqadi.";
+          html += '<h3 style="margin:0 0 10px;font-size:0.95rem;color:var(--accent);">' + esc(upLbl) + '</h3>' +
+            '<div class="state-box" style="margin-bottom:20px;">' + esc(noUpMsg) + '</div>';
         }
         if (completed.length) {
           var resLbl = state.lang === 'ru' ? 'Недавние результаты' : state.lang === 'en' ? 'Recent Results' : "So'nggi natijalar";

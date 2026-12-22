@@ -800,7 +800,8 @@ async function fetchUzbekistanChannelNews() {
   const channels = [
     { handle: 'UZBEKISTANFA', source: 'UFA', prefix: 'ufa', strictFilter: false },
     { handle: 'pfl_uz', source: 'PFL', prefix: 'pfl', strictFilter: false },
-    { handle: 'championatasia', source: 'Championat.asia', prefix: 'ca', strictFilter: true }
+    { handle: 'championatasia', source: 'Championat.asia', prefix: 'ca', strictFilter: true },
+    { handle: 'tribuna_uz', source: 'Tribuna.uz', prefix: 'tr', strictFilter: true }
   ];
   const out = [];
   const nowMs = Date.now();
@@ -1031,9 +1032,9 @@ async function postLatestNews(state) {
     .sort((a, b) => b.rank - a.rank);
 
   const ranked = candidates.map((x) => x.art);
-  const firstUz = ranked.find((a) => a.category === 'uzbekistan');
-  const others = ranked.filter((a) => a !== firstUz).slice(0, firstUz ? 1 : 2);
-  const fresh = firstUz ? [firstUz, ...others] : others;
+  const uzItems = ranked.filter((a) => a.category === 'uzbekistan').slice(0, 2);
+  const globalItems = ranked.filter((a) => a.category !== 'uzbekistan').slice(0, uzItems.length ? 1 : 2);
+  const fresh = [...uzItems, ...globalItems];
   let count = 0;
 
   for (const rawArt of fresh) {
@@ -1046,14 +1047,20 @@ async function postLatestNews(state) {
     let uzHeadline = '';
     let uzDescRaw = '';
     if (rawArt.alreadyUz) {
-      const aiUz = await curateNewsWithAI(rawArt);
-      if (aiUz && aiUz.keep === false) {
-        state.postedNewsIds.push(rawArt.id);
-        if (rawTitleKey) state.postedNewsTitles.push(rawTitleKey);
-        continue;
+      if (rawArt.category === 'uzbekistan') {
+        const aiUz = await curateNewsWithAI(rawArt).catch(() => null);
+        uzHeadline = (aiUz && aiUz.keep !== false && aiUz.headline) ? aiUz.headline : rawArt.headline;
+        uzDescRaw = (aiUz && aiUz.keep !== false && aiUz.description) ? aiUz.description : rawArt.description;
+      } else {
+        const aiUz = await curateNewsWithAI(rawArt);
+        if (aiUz && aiUz.keep === false) {
+          state.postedNewsIds.push(rawArt.id);
+          if (rawTitleKey) state.postedNewsTitles.push(rawTitleKey);
+          continue;
+        }
+        uzHeadline = (aiUz && aiUz.headline) ? aiUz.headline : rawArt.headline;
+        uzDescRaw = (aiUz && aiUz.description) ? aiUz.description : rawArt.description;
       }
-      uzHeadline = (aiUz && aiUz.headline) ? aiUz.headline : rawArt.headline;
-      uzDescRaw = (aiUz && aiUz.description) ? aiUz.description : rawArt.description;
     } else {
       const aiResult = await curateNewsWithAI(rawArt);
       if (aiResult && aiResult.keep === false) {
