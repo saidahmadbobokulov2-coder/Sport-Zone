@@ -40,20 +40,52 @@
     { slug: 'ksa.kings.cup', name: "King's Cup", shortName: 'KKC', country: 'Saudi Arabia', logo: 'ksa-logo.svg' },
     { slug: 'usa.open', name: 'US Open Cup', shortName: 'USO', country: 'USA', logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/19.png' }
   ];
+  function makeIntlBadge(code, bg1, bg2, accent, shape) {
+    var safeCode = String(code || 'INTL').slice(0, 5);
+    var fs = safeCode.length >= 5 ? 11 : safeCode.length === 4 ? 12.5 : 14;
+    var motif = '';
+    if (shape === 'trophy') {
+      motif = '<path d="M22 14h20v8c0 6-4.5 11-10 11s-10-5-10-11v-8z" fill="' + accent + '"/>' +
+        '<path d="M18 16h4v6c-2.5 0-4-1.8-4-4v-2zm24 0h4v2c0 2.2-1.5 4-4 4v-6z" fill="' + accent + '" opacity="0.85"/>' +
+        '<rect x="29.5" y="32" width="5" height="6" fill="' + accent + '"/>' +
+        '<rect x="25" y="38" width="14" height="3.5" rx="1.5" fill="' + accent + '"/>';
+    } else if (shape === 'stars') {
+      motif = '<circle cx="32" cy="24" r="10.5" fill="none" stroke="' + accent + '" stroke-width="2" stroke-dasharray="3.2 3.5"/>' +
+        '<circle cx="32" cy="24" r="5" fill="' + accent + '" opacity="0.9"/>';
+    } else if (shape === 'ribbon') {
+      motif = '<path d="M16 18l16-6 16 6v9c0 8-16 13-16 13s-16-5-16-13v-9z" fill="none" stroke="' + accent + '" stroke-width="2.5"/>' +
+        '<path d="M20 21l24 8M20 29l24-8" stroke="#ffffff" stroke-width="2.2" opacity="0.85"/>';
+    } else {
+      motif = '<circle cx="32" cy="24" r="10.5" fill="none" stroke="' + accent + '" stroke-width="2.2"/>' +
+        '<ellipse cx="32" cy="24" rx="5" ry="10.5" fill="none" stroke="' + accent + '" stroke-width="1.6"/>' +
+        '<line x1="21.5" y1="24" x2="42.5" y2="24" stroke="' + accent + '" stroke-width="1.6"/>';
+    }
+    var svg = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">' +
+      '<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">' +
+      '<stop offset="0%" stop-color="' + bg1 + '"/><stop offset="100%" stop-color="' + bg2 + '"/>' +
+      '</linearGradient></defs>' +
+      '<rect width="64" height="64" rx="16" fill="url(#g)"/>' +
+      '<rect x="2" y="2" width="60" height="60" rx="14" fill="none" stroke="' + accent + '" stroke-opacity="0.45" stroke-width="1.5"/>' +
+      motif +
+      '<text x="32" y="54" text-anchor="middle" fill="#ffffff" font-family="Arial,sans-serif" font-size="' + fs + '" font-weight="800" letter-spacing="0.4">' + safeCode + '</text>' +
+      '</svg>';
+    return 'data:image/svg+xml;charset=UTF-8,' + encodeURIComponent(svg);
+  }
+
   var INTERNATIONAL_LEAGUES = [
-    { slug: 'uefa.nations', name: 'UEFA Nations League', uzName: 'UEFA Millatlar Ligasi', shortName: 'UNL', country: 'Europe', logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/20312.png' },
+    { slug: 'uefa.nations', name: 'UEFA Nations League', uzName: 'UEFA Millatlar Ligasi', shortName: 'UNL', country: 'Europe', logo: makeIntlBadge('UNL', '#0b2239', '#064e3b', '#38bdf8', 'ribbon') },
     { slug: 'fifa.world', name: 'FIFA World Cup', uzName: 'FIFA Jahon Chempionati', shortName: 'WC', country: 'World', logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/4.png' },
-    { slug: 'fifa.worldq.afc', name: 'WCQ Asia (AFC)', uzName: 'JCh Saralash — Osiyo', shortName: 'WCQ AFC', country: 'Asia', logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/4.png' },
-    { slug: 'fifa.worldq.uefa', name: 'WCQ Europe (UEFA)', uzName: 'JCh Saralash — Yevropa', shortName: 'WCQ UEFA', country: 'Europe', logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/4.png' },
-    { slug: 'fifa.worldq.conmebol', name: 'WCQ South America', uzName: 'JCh Saralash — CONMEBOL', shortName: 'WCQ SA', country: 'South America', logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/4.png' },
-    { slug: 'fifa.worldq.caf', name: 'WCQ Africa (CAF)', uzName: 'JCh Saralash — Afrika', shortName: 'WCQ CAF', country: 'Africa', logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/4.png' },
-    { slug: 'fifa.worldq.concacaf', name: 'WCQ CONCACAF', uzName: 'JCh Saralash — CONCACAF', shortName: 'WCQ NA', country: 'North America', logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/4.png' },
-    { slug: 'uefa.euro', name: 'UEFA Euro', uzName: 'UEFA EURO', shortName: 'EURO', country: 'Europe', logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/43.png' },
-    { slug: 'conmebol.america', name: 'Copa América', uzName: 'Copa América', shortName: 'COPA', country: 'South America', logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/45.png' },
-    { slug: 'afc.asian.cup', name: 'AFC Asian Cup', uzName: 'AFC Osiyo Kubogi', shortName: 'ACUP', country: 'Asia', logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/4.png' },
-    { slug: 'caf.nations', name: 'Africa Cup of Nations', uzName: 'Afrika Kubogi (AFCON)', shortName: 'AFCON', country: 'Africa', logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/4.png' },
-    { slug: 'concacaf.nations', name: 'CONCACAF Nations League', uzName: 'CONCACAF Millatlar Ligasi', shortName: 'CNL', country: 'North America', logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/4.png' },
-    { slug: 'fifa.friendly', name: 'International Friendly', uzName: "Xalqaro o'rtoqlik", shortName: 'INTL', country: 'World', logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/4.png' }
+    { slug: 'fifa.worldq.afc', name: 'WCQ Asia (AFC)', uzName: 'JCh Saralash — Osiyo', shortName: 'WCQ AFC', country: 'Asia', logo: makeIntlBadge('AFC', '#1e293b', '#065f46', '#fbbf24', 'globe') },
+    { slug: 'fifa.worldq.uefa', name: 'WCQ Europe (UEFA)', uzName: 'JCh Saralash — Yevropa', shortName: 'WCQ UEFA', country: 'Europe', logo: makeIntlBadge('UEFA', '#0f172a', '#1e3a8a', '#60a5fa', 'stars') },
+    { slug: 'fifa.worldq.conmebol', name: 'WCQ South America', uzName: 'JCh Saralash — CONMEBOL', shortName: 'WCQ SA', country: 'South America', logo: makeIntlBadge('SA', '#064e3b', '#14532d', '#facc15', 'globe') },
+    { slug: 'fifa.worldq.caf', name: 'WCQ Africa (CAF)', uzName: 'JCh Saralash — Afrika', shortName: 'WCQ CAF', country: 'Africa', logo: makeIntlBadge('CAF', '#14532d', '#7c2d12', '#fbbf24', 'globe') },
+    { slug: 'fifa.worldq.concacaf', name: 'WCQ CONCACAF', uzName: 'JCh Saralash — CONCACAF', shortName: 'WCQ NA', country: 'North America', logo: makeIntlBadge('NA', '#0c4a6e', '#1e293b', '#34d399', 'globe') },
+    { slug: 'uefa.euro', name: 'UEFA Euro', uzName: 'UEFA EURO', shortName: 'EURO', country: 'Europe', logo: makeIntlBadge('EURO', '#172554', '#0284c7', '#e2e8f0', 'trophy') },
+    { slug: 'conmebol.america', name: 'Copa América', uzName: 'Copa América', shortName: 'COPA', country: 'South America', logo: makeIntlBadge('COPA', '#0c4a6e', '#1d4ed8', '#fbbf24', 'trophy') },
+    { slug: 'afc.asian.cup', name: 'AFC Asian Cup', uzName: 'AFC Osiyo Kubogi', shortName: 'ACUP', country: 'Asia', logo: makeIntlBadge('ASIA', '#4c1d95', '#9d174d', '#fbbf24', 'trophy') },
+    { slug: 'caf.nations', name: 'Africa Cup of Nations', uzName: 'Afrika Kubogi (AFCON)', shortName: 'AFCON', country: 'Africa', logo: makeIntlBadge('AFCON', '#064e3b', '#991b1b', '#fbbf24', 'trophy') },
+    { slug: 'concacaf.nations', name: 'CONCACAF Nations League', uzName: 'CONCACAF Millatlar Ligasi', shortName: 'CNL', country: 'North America', logo: makeIntlBadge('CNL', '#0f172a', '#0369a1', '#facc15', 'ribbon') },
+    { slug: 'fifa.friendly', name: 'International Friendly', uzName: "Xalqaro o'rtoqlik", shortName: 'INTL', country: 'World', logo: makeIntlBadge('INTL', '#0f172a', '#115e59', '#34d399', 'globe') }
   ];
   var INTL_SLUG_SET = {};
   INTERNATIONAL_LEAGUES.forEach(function (l) { INTL_SLUG_SET[l.slug] = true; });
@@ -743,26 +775,33 @@
     function buildDateRangeWindow(p) {
       var tz = (p && p.tz) || state.timeZone;
       var today = getYmdInZone(new Date(), tz);
+      var wideSingle = Boolean((!p || !p.date) && p && p.league && p.league !== 'all');
       var startYmd = (p && p.date) || today;
       var endYmd = (p && p.date) || today;
+      var rng = (p && p.range) || 'today';
       if (!p || !p.date) {
-        var rng = (p && p.range) || 'today';
         if (rng === 'yesterday') { startYmd = shiftYmd(today, -1); endYmd = startYmd; }
         else if (rng === 'tomorrow') { startYmd = shiftYmd(today, 1); endYmd = startYmd; }
-        else if (rng === 'upcoming') { startYmd = today; endYmd = shiftYmd(today, 5); }
-        else if (rng === 'results') { startYmd = shiftYmd(today, -5); endYmd = today; }
+        else if (rng === 'upcoming') { startYmd = today; endYmd = shiftYmd(today, wideSingle ? 90 : 7); }
+        else if (rng === 'results') { startYmd = shiftYmd(today, wideSingle ? -45 : -7); endYmd = today; }
+        else if (rng === 'intl') { startYmd = shiftYmd(today, -90); endYmd = shiftYmd(today, 270); }
       }
       var days = [];
-      var cur = shiftYmd(startYmd, -1);
-      while (cur <= endYmd && days.length < 8) {
-        days.push(cur.replace(/-/g, ''));
-        cur = shiftYmd(cur, 1);
+      if (rng === 'intl' || (wideSingle && (rng === 'upcoming' || rng === 'results'))) {
+        days.push('');
+        days.push(startYmd.replace(/-/g, '') + '-' + endYmd.replace(/-/g, ''));
+      } else {
+        var cur = shiftYmd(startYmd, -1);
+        while (cur <= endYmd && days.length < 10) {
+          days.push(cur.replace(/-/g, ''));
+          cur = shiftYmd(cur, 1);
+        }
       }
-      return { tz: tz, startYmd: startYmd, endYmd: endYmd, espnDays: days };
+      return { tz: tz, startYmd: startYmd, endYmd: endYmd, espnDays: days, skipDateCrop: Boolean(rng === 'intl' || (wideSingle && (rng === 'upcoming' || rng === 'results'))) };
     }
 
     if (path === '/leagues') {
-      return Promise.resolve({ leagues: DEFAULT_LEAGUES.slice() });
+      return Promise.resolve({ leagues: DEFAULT_LEAGUES.slice(), internationalLeagues: INTERNATIONAL_LEAGUES.slice() });
     }
 
     if (path === '/matches') {
@@ -774,8 +813,11 @@
       var espnTasks = [];
       slugs.forEach(function (slug) {
         win.espnDays.forEach(function (dq) {
+          var qUrl = dq
+            ? (ESPN_SITE + '/' + encodeURIComponent(slug) + '/scoreboard?dates=' + dq)
+            : (ESPN_SITE + '/' + encodeURIComponent(slug) + '/scoreboard');
           espnTasks.push(
-            fetchJson(ESPN_SITE + '/' + encodeURIComponent(slug) + '/scoreboard?dates=' + dq)
+            fetchJson(qUrl)
               .then(function (d) {
                 var ln = (d.leagues && d.leagues[0] && d.leagues[0].name) || slug;
                 return (d.events || []).map(function (ev) { return normEvent(ev, slug, ln); });
@@ -822,11 +864,13 @@
 
         if (!ok) throw new Error('Failed to fetch');
 
-        out = out.filter(function (m) {
-          if (p.status === 'live' && m.status.isLive) return true;
-          var localDay = getYmdInZone(new Date(m.date), win.tz);
-          return localDay >= win.startYmd && localDay <= win.endYmd;
-        });
+        if (!win.skipDateCrop) {
+          out = out.filter(function (m) {
+            if (p.status === 'live' && m.status.isLive) return true;
+            var localDay = getYmdInZone(new Date(m.date), win.tz);
+            return localDay >= win.startYmd && localDay <= win.endYmd;
+          });
+        }
 
         if (p.status === 'live') out = out.filter(function (m) { return m.status.isLive; });
         else if (p.status === 'scheduled') out = out.filter(function (m) { return m.status.isScheduled; });
@@ -1221,7 +1265,14 @@
       }
       var COMP_365_MAP = {
         'eng.1': 7, 'esp.1': 11, 'ita.1': 17, 'ger.1': 25, 'fra.1': 35,
-        'uefa.champions': 572, 'uefa.europa': 573, 'por.1': 73, 'ksa.1': 649, 'usa.1': 104
+        'uefa.champions': 572, 'uefa.europa': 573, 'por.1': 73, 'ksa.1': 649, 'usa.1': 104,
+        'uefa.nations': 7016
+      };
+      var SOFASCORE_UT_MAP = {
+        'eng.1': 17, 'esp.1': 8, 'ita.1': 23, 'ger.1': 35, 'fra.1': 34,
+        'uefa.champions': 7, 'uefa.europa': 679, 'por.1': 238, 'ksa.1': 955, 'usa.1': 242,
+        'uefa.nations': 10783, 'fifa.world': 16, 'uefa.euro': 1, 'conmebol.america': 133,
+        'afc.asian.cup': 246, 'caf.nations': 270
       };
       var comp365Id = COMP_365_MAP[lSlug];
 
@@ -1380,12 +1431,50 @@
             .catch(function () { return { scorers: [], assists: [] }; })
         : Promise.resolve({ scorers: [], assists: [] });
 
-      return Promise.all([espnPromise, corePromise, s365Promise]).then(function (triple) {
-        var espnRes = triple[0];
-        var coreRes = triple[1];
-        var s365Res = triple[2];
-        var pickScorers = espnRes.scorers.length ? espnRes.scorers : (coreRes.scorers.length ? coreRes.scorers : s365Res.scorers);
-        var pickAssists = espnRes.assists.length ? espnRes.assists : (coreRes.assists.length ? coreRes.assists : s365Res.assists);
+      var sofaUtId = SOFASCORE_UT_MAP[lSlug];
+      var sofaPromise = sofaUtId
+        ? fetchJson('https://api.sofascore.com/api/v1/unique-tournament/' + sofaUtId + '/seasons')
+            .then(function (sd) {
+              var sId = sd && sd.seasons && sd.seasons[0] && sd.seasons[0].id;
+              if (!sId) return { scorers: [], assists: [] };
+              return fetchJson('https://api.sofascore.com/api/v1/unique-tournament/' + sofaUtId + '/season/' + sId + '/top-players/overall/all')
+                .catch(function () { return fetchJson('https://api.sofascore.com/api/v1/unique-tournament/' + sofaUtId + '/season/' + sId + '/top-players/overall'); })
+                .then(function (tp) {
+                  var data = (tp && tp.topPlayers) || {};
+                  function mapSofa(arr, field) {
+                    return (Array.isArray(arr) ? arr : []).slice(0, 10).map(function (it) {
+                      var pl = it.player || {};
+                      var tm = it.team || {};
+                      var st = it.statistics || {};
+                      var val = Number(st[field] != null ? st[field] : (st.value || 0));
+                      return {
+                        id: '',
+                        name: pl.name || pl.shortName || '',
+                        photo: pl.id ? ('https://api.sofascore.app/api/v1/player/' + pl.id + '/image') : '',
+                        teamId: '',
+                        teamName: tm.shortName || tm.name || '',
+                        teamLogo: tm.id ? ('https://api.sofascore.app/api/v1/team/' + tm.id + '/image') : '',
+                        value: isNaN(val) ? 0 : Math.round(val),
+                        leagueSlug: lSlug
+                      };
+                    }).filter(function (x) { return x.name && x.value > 0; });
+                  }
+                  return {
+                    scorers: mapSofa(data.goals, 'goals'),
+                    assists: mapSofa(data.assists, 'assists')
+                  };
+                });
+            })
+            .catch(function () { return { scorers: [], assists: [] }; })
+        : Promise.resolve({ scorers: [], assists: [] });
+
+      return Promise.all([espnPromise, corePromise, s365Promise, sofaPromise]).then(function (quad) {
+        var espnRes = quad[0];
+        var coreRes = quad[1];
+        var s365Res = quad[2];
+        var sofaRes = quad[3];
+        var pickScorers = espnRes.scorers.length ? espnRes.scorers : (sofaRes.scorers.length ? sofaRes.scorers : (coreRes.scorers.length ? coreRes.scorers : s365Res.scorers));
+        var pickAssists = espnRes.assists.length ? espnRes.assists : (sofaRes.assists.length ? sofaRes.assists : (coreRes.assists.length ? coreRes.assists : s365Res.assists));
         var out = {
           league: lSlug,
           scorers: pickScorers.slice(0, 10),
@@ -3812,14 +3901,47 @@
   function loadCalendarMatches() {
     var slot = document.getElementById('matchesSlot');
     if (!slot) return;
+    var reqLeague = state.matchesFilter.league;
+    var reqRange = state.matchesFilter.date ? null : state.matchesFilter.range;
     apiGet('/matches', {
-      league: state.matchesFilter.league,
+      league: reqLeague,
       date: state.matchesFilter.date || null,
-      range: state.matchesFilter.date ? null : state.matchesFilter.range,
+      range: reqRange,
       tz: state.timeZone
     }).then(function (res) {
       if (getRoute().name !== 'matches') return;
       var list = res.matches || [];
+      if (!list.length && !state.matchesFilter.date && reqLeague !== 'all' && reqRange === 'today') {
+        return apiGet('/matches', {
+          league: reqLeague,
+          range: 'intl',
+          tz: state.timeZone
+        }).then(function (wideRes) {
+          if (getRoute().name !== 'matches') return;
+          var wideList = (wideRes && wideRes.matches) || [];
+          var upd = document.getElementById('matchesUpdatedAt');
+          if (upd && wideRes && wideRes.updatedAt) upd.textContent = t('common.lastUpdated') + ': ' + formatTime(wideRes.updatedAt);
+          if (wideList.length) {
+            wideList.sort(function (a, b) {
+              var aSched = a.status && a.status.isScheduled ? 1 : 0;
+              var bSched = b.status && b.status.isScheduled ? 1 : 0;
+              if (aSched !== bSched) return bSched - aSched;
+              return aSched ? (new Date(a.date).getTime() - new Date(b.date).getTime()) : (new Date(b.date).getTime() - new Date(a.date).getTime());
+            });
+            var noticeTxt = state.lang === 'ru'
+              ? 'На сегодня матчей нет — показаны ближайшие и недавние игры:'
+              : state.lang === 'en'
+                ? 'No matches today — showing upcoming and recent fixtures:'
+                : "Bugun o'yinlar yo'q — yaqinlashayotgan va so'nggi o'yinlar ko'rsatilmoqda:";
+            slot.innerHTML =
+              '<div class="muted" style="margin-bottom:10px;font-size:0.82rem;">' + esc(noticeTxt) + '</div>' +
+              '<div class="grid-2">' + wideList.slice(0, 20).map(function (m) { return buildMatchCardHtml(m, true); }).join('') + '</div>';
+            wireMatchCardActions(slot);
+          } else {
+            slot.innerHTML = '<div class="state-box">' + esc(t('common.noMatches')) + '</div>';
+          }
+        });
+      }
       var upd = document.getElementById('matchesUpdatedAt');
       if (upd && res.updatedAt) upd.textContent = t('common.lastUpdated') + ': ' + formatTime(res.updatedAt);
       var showDate = Boolean(state.matchesFilter.date) || state.matchesFilter.range === 'upcoming' || state.matchesFilter.range === 'results';
@@ -3985,40 +4107,40 @@
     var slot = document.getElementById('nationalMatchesSlot');
     if (!slot) return;
     var reqLeague = state.nationalLeague;
-    Promise.allSettled([
-      apiGet('/matches', { league: reqLeague, range: 'today', tz: state.timeZone }),
-      apiGet('/matches', { league: reqLeague, range: 'upcoming', tz: state.timeZone }),
-      apiGet('/matches', { league: reqLeague, range: 'results', tz: state.timeZone })
-    ]).then(function (results) {
-      if (getRoute().name !== 'national' || state.nationalLeague !== reqLeague) return;
-      var seen = {};
-      var merged = [];
-      results.forEach(function (r) {
-        if (r.status !== 'fulfilled' || !r.value || !r.value.matches) return;
-        r.value.matches.forEach(function (m) {
-          if (!seen[m.id]) {
-            seen[m.id] = true;
-            merged.push(m);
-          }
+    apiGet('/matches', { league: reqLeague, range: 'intl', tz: state.timeZone })
+      .then(function (res) {
+        if (getRoute().name !== 'national' || state.nationalLeague !== reqLeague) return;
+        var list = (res && res.matches) || [];
+        if (list.length) return list;
+        return apiGet('/matches', { league: 'all', range: 'upcoming', tz: state.timeZone })
+          .then(function (allRes) {
+            return ((allRes && allRes.matches) || []).filter(function (m) {
+              return m.league && INTL_SLUG_SET[m.league.slug];
+            });
+          })
+          .catch(function () { return []; });
+      })
+      .then(function (list) {
+        if (!list || getRoute().name !== 'national' || state.nationalLeague !== reqLeague) return;
+        list.sort(function (a, b) {
+          var aLive = a.status && a.status.isLive ? 1 : 0;
+          var bLive = b.status && b.status.isLive ? 1 : 0;
+          if (bLive !== aLive) return bLive - aLive;
+          var aSched = a.status && a.status.isScheduled ? 1 : 0;
+          var bSched = b.status && b.status.isScheduled ? 1 : 0;
+          if (bSched !== aSched) return bSched - aSched;
+          if (aSched && bSched) return new Date(a.date).getTime() - new Date(b.date).getTime();
+          return new Date(b.date).getTime() - new Date(a.date).getTime();
         });
+        var finalItems = list.slice(0, 18);
+        slot.innerHTML = finalItems.length
+          ? '<div class="grid-2">' + finalItems.map(function (m) { return buildMatchCardHtml(m, true); }).join('') + '</div>'
+          : '<div class="state-box">' + esc(t('nationalPage.noMatchesNow')) + '</div>';
+        wireMatchCardActions(slot);
+      })
+      .catch(function () {
+        if (slot) slot.innerHTML = '<div class="state-box">' + esc(t('nationalPage.noMatchesNow')) + '</div>';
       });
-      merged.sort(function (a, b) {
-        var aLive = a.status && a.status.isLive ? 1 : 0;
-        var bLive = b.status && b.status.isLive ? 1 : 0;
-        if (bLive !== aLive) return bLive - aLive;
-        var aSched = a.status && a.status.isScheduled ? 1 : 0;
-        var bSched = b.status && b.status.isScheduled ? 1 : 0;
-        if (bSched !== aSched) return bSched - aSched;
-        return new Date(b.date).getTime() - new Date(a.date).getTime();
-      });
-      var list = merged.slice(0, 16);
-      slot.innerHTML = list.length
-        ? '<div class="grid-2">' + list.map(function (m) { return buildMatchCardHtml(m, true); }).join('') + '</div>'
-        : '<div class="state-box">' + esc(t('nationalPage.noMatchesNow')) + '</div>';
-      wireMatchCardActions(slot);
-    }).catch(function () {
-      if (slot) slot.innerHTML = '<div class="state-box">' + esc(t('nationalPage.noMatchesNow')) + '</div>';
-    });
   }
 
   function loadNationalUzNews() {
