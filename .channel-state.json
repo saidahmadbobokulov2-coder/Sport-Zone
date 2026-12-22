@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-22-v5",
-  "lastHourlySyncKey": "2026-12-23-1",
-  "lastNewsBucketKey": "2026-12-23-1-4",
+  "lastHourlySyncKey": "2026-12-23-2",
+  "lastNewsBucketKey": "2026-12-23-2-1",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -316,7 +316,9 @@
     "bbc_https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&amp;at_campaign=rss",
     "982ed826788a0",
     "63cc54603577d",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/cmwyyexr9q8vo?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cmwyyexr9q8vo?at_medium=RSS&amp;at_campaign=rss",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o?at_medium=RSS&amp;at_campaign=rss",
+    "bbc_https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
     "arteta odegaard bilan muzokaralarni tasdiqladi va kronkes yangi vinger borasida qaror qabul qilishini aytdi",
@@ -806,7 +808,11 @@
     "ten man aston villa survive var drama to beat chelsea at stamford bridge",
     "o n kishilik aston villa var dramasidan omon qoldi va stemford brij da chelsi ni mag lub etdi",
     "rangers hit with ticket sanctions over fans pyro use",
-    "reynjers muxlislarning pirodan foydalangani uchun chipta sanktsiyalari bilan urishdi"
+    "reynjers muxlislarning pirodan foydalangani uchun chipta sanktsiyalari bilan urishdi",
+    "richarlison agrees to join trabzonspor from tottenham",
+    "richarlison tottenxem dan trabzonspor ga o tishga rozi bo ldi",
+    "court upholds rubiales conviction over world cup kiss",
+    "sud rubialesning jahon chempionatida o pishi bo yicha ayblovini o z kuchida qoldirdi"
   ],
   "postedMatchResults": [
     "401932187",
@@ -1108,7 +1114,8 @@
     "401885360",
     "401879202",
     "401882765",
-    "401885362"
+    "401885362",
+    "401885358"
   ],
   "postedGoalVideos": [],
   "postedVideoIds": [
@@ -1597,6 +1604,22 @@
         "11420:10"
       ],
       "updatedAt": 1797706916318
+    },
+    "401885358": {
+      "hs": 0,
+      "as": 0,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "streamLinks": {
+        "youtube": {
+          "url": "https://www.youtube.com/watch?v=n8EQ3Q2hLVA",
+          "title": "✅ LIVE | SPORTING CP VS ESTORIL | LIGA PORTUGAL | LIVE SCORE",
+          "channelName": "Fry Irish"
+        },
+        "telegram": null
+      },
+      "updatedAt": 1797974192738
     },
     "401885359": {
       "hs": 0,
