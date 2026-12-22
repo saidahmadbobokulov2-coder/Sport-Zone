@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-22-v5",
   "lastHourlySyncKey": "2026-12-23-3",
-  "lastNewsBucketKey": "2026-12-23-3-2",
+  "lastNewsBucketKey": "2026-12-23-3-5",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -322,11 +322,10 @@
     "bbc_https://www.bbc.co.uk/sport/football/articles/cvgllknrn6ewo?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cmkgg9l83w00o?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cq1md4r181pvo?at_medium=RSS&amp;at_campaign=rss",
-    "9c600b23556f0"
+    "9c600b23556f0",
+    "53389023acc33"
   ],
   "postedNewsTitles": [
-    "arteta odegaard bilan muzokaralarni tasdiqladi va kronkes yangi vinger borasida qaror qabul qilishini aytdi",
-    "poch myu hali ham klublarning 90 foizidan ko ra jozibadorroq",
     "arsenal ayollari kushingni tayinlaydi",
     "nyoni liverpul ni boyligini saqlab qolgan o smir yarim himoyachi",
     "trey nyoni liverpul ning eng yangi mavsumida vaqtdan oldindaman",
@@ -824,7 +823,9 @@
     "it s four years since a winter world cup in qatar what will saudi arabia be like",
     "qatardagi qishki jahon chempionatiga to rt yil bo ldi saudiya arabistoni qanday bo ladi",
     "are premier league referees biased against certain teams data explains",
-    "premer liga hakamlari ayrim jamoalarga nisbatan noxolismi ma lumotlar tushuntiradi"
+    "premer liga hakamlari ayrim jamoalarga nisbatan noxolismi ma lumotlar tushuntiradi",
+    "are arsenal s attacking options worst than last season",
+    "arsenal ning hujumdagi imkoniyatlari o tgan mavsumdagidan yomonmi"
   ],
   "postedMatchResults": [
     "401932187",
@@ -945,12 +946,14 @@
     "401879202",
     "401882765",
     "401885362",
-    "401885363"
+    "401885363",
+    "401885358"
   ],
   "postedDailyResultsDates": [
     "2026-12-19",
     "2026-12-20",
-    "2026-12-21"
+    "2026-12-21",
+    "2026-12-22"
   ],
   "postedLineups": [
     "401900848",
