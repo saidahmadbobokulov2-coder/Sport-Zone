@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-22-v5",
-  "lastHourlySyncKey": "2026-12-22-16",
-  "lastNewsBucketKey": "2026-12-22-16-4",
+  "lastHourlySyncKey": "2026-12-22-17",
+  "lastNewsBucketKey": "2026-12-22-17-2",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -292,7 +292,9 @@
     "a0bafaf57ee5d",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cv622rew623do?at_medium=RSS&amp;at_campaign=rss",
     "sky_https://www.skysports.com/football/news/11095/13626509/mauricio-pochettinos-switch-to-a-back-three-could-tactical-tweak-keep-man-utd-in-premier-league",
-    "be4e277d80ab5"
+    "be4e277d80ab5",
+    "bbc_https://www.bbc.co.uk/news/articles/ckz6qq6je168o?at_medium=RSS&amp;at_campaign=rss",
+    "sky_https://www.skysports.com/football/news/11095/13616687/bobby-copping-interview-forced-to-quit-football-due-to-head-injury-but-now-reinventing-himself-at-lincoln-city"
   ],
   "postedNewsTitles": [
     "arteta odegaard bilan muzokaralarni tasdiqladi va kronkes yangi vinger borasida qaror qabul qilishini aytdi",
@@ -743,7 +745,11 @@
     "the tactical tweak that could save man utd from relegation",
     "myu ni quyi ligaga tushib ketishdan qutqarishi mumkin bo lgan taktik o zgarishlar",
     "chelsea s failing transfer strategy on full display in aston villa loss",
-    "chelsi ning muvaffaqiyatsiz transfer strategiyasi aston villa da mag lubiyatga uchradi"
+    "chelsi ning muvaffaqiyatsiz transfer strategiyasi aston villa da mag lubiyatga uchradi",
+    "legia warsaw fans sentenced over villa clashes",
+    "varshavaning legia muxlislari villadagi to qnashuv uchun hukm qilindi",
+    "i lost my career overnight how copping rebuilt after head injury",
+    "men bir kechada martabaimni yo qotdim kopping bosh jarohatidan keyin qanday tiklandi"
   ],
   "postedMatchResults": [
     "401932187",
