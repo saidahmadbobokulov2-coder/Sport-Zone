@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-23-v5",
   "lastHourlySyncKey": "2026-12-23-4",
-  "lastNewsBucketKey": "2026-12-23-4-2",
+  "lastNewsBucketKey": "2026-12-23-4-5",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -325,11 +325,11 @@
     "9c600b23556f0",
     "53389023acc33",
     "sky_https://www.skysports.com/football/news/11095/13626922/man-utd-make-espanyol-striker-roberto-fernandez-a-leading-transfer-target-in-january-window-paper-talk",
-    "230335883a9fa"
+    "230335883a9fa",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cm0qqzp8yjvdo?at_medium=RSS&amp;at_campaign=rss",
+    "sky_https://www.skysports.com/football/live-blog/11095/13279317/ipswich-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights"
   ],
   "postedNewsTitles": [
-    "amorim really happy at ac milan after difficult time in career at man united",
-    "arsenal chelsea and man city discover wcl knockout opponents",
     "mikel arteta very dangerous man united will avoid premier league relegation",
     "mikel arteta juda xavfli manchester yunayted premer ligadan tushib ketishdan qochadi",
     "arteta manchester united won t be relegated from the premier league",
@@ -827,7 +827,9 @@
     "papers espanyol striker fernandez a leading target for man utd in january",
     "gazetalar espanyol hujumchisi fernandes yanvar oyida manchester yunayted ning asosiy maqsadi",
     "leboeuf believes palmer needs to wake up after chelsea s defeat vs aston villa",
-    "leboeufning fikricha palmer chelsi ning aston villa ga qarshi mag lubiyatidan keyin uyg onishi kerak"
+    "leboeufning fikricha palmer chelsi ning aston villa ga qarshi mag lubiyatidan keyin uyg onishi kerak",
+    "ipswich close to appointing england assistant barry",
+    "ipsvich angliya terma jamoasi yordamchisi barrini tayinlashga yaqin"
   ],
   "postedMatchResults": [
     "401932187",
