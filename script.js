@@ -856,13 +856,41 @@
             }).catch(function () { return []; })
         : Promise.resolve([]);
 
+      var uefaFxPromise = (slugs.indexOf('uefa.nations') !== -1 && !p.date && (p.range === 'intl' || p.range === 'upcoming'))
+        ? fetchJson('https://match.uefa.com/v5/matches?competitionId=2014&seasonYear=2027&status=UPCOMING&offset=0&limit=60&order=ASC')
+            .then(function (raw) {
+              var arr = Array.isArray(raw) ? raw : (raw && Array.isArray(raw.matches) ? raw.matches : []);
+              var meta = leagueMeta('uefa.nations', 'UEFA Nations League');
+              return arr.filter(function (m) { return m && m.homeTeam && m.awayTeam && m.kickOffTime && m.kickOffTime.dateTime; }).map(function (m) {
+                var hN = m.homeTeam.internationalName || m.homeTeam.mediumName || 'Home';
+                var aN = m.awayTeam.internationalName || m.awayTeam.mediumName || 'Away';
+                var hCc = String(m.homeTeam.countryCode || '').toLowerCase();
+                var aCc = String(m.awayTeam.countryCode || '').toLowerCase();
+                var stUp = String(m.status || 'UPCOMING').toUpperCase();
+                var isLive = stUp === 'LIVE';
+                var isDone = stUp === 'FINISHED';
+                var isSched = !isLive && !isDone;
+                return {
+                  id: 'uefa_' + m.id,
+                  date: m.kickOffTime.dateTime,
+                  league: { slug: meta.slug, name: meta.name, shortName: meta.shortName, logo: meta.logo },
+                  venue: null,
+                  status: { isLive: isLive, isHalftime: false, isScheduled: isSched, isCompleted: isDone, displayClock: isDone ? 'FT' : '', code: isLive ? 'live' : isDone ? 'finished' : 'scheduled' },
+                  homeTeam: { id: String(m.homeTeam.id || ''), name: hN, shortName: hN, logo: m.homeTeam.logoUrl || (hCc.length === 2 ? ('https://flagcdn.com/w80/' + hCc + '.png') : ''), score: !isSched && m.score && m.score.total && m.score.total.home != null ? Number(m.score.total.home) : null, winner: false },
+                  awayTeam: { id: String(m.awayTeam.id || ''), name: aN, shortName: aN, logo: m.awayTeam.logoUrl || (aCc.length === 2 ? ('https://flagcdn.com/w80/' + aCc + '.png') : ''), score: !isSched && m.score && m.score.total && m.score.total.away != null ? Number(m.score.total.away) : null, winner: false }
+                };
+              });
+            }).catch(function () { return []; })
+        : Promise.resolve([]);
+
       return Promise.all([
         Promise.allSettled(espnTasks),
         fetch365Matches(win.startYmd, win.endYmd, isAllLeagues ? null : slugs, win.tz),
-        fx365Promise
-      ]).then(function (triple) {
-        var espnResults = triple[0];
-        var extra365 = (triple[1] || []).concat(triple[2] || []);
+        fx365Promise,
+        uefaFxPromise
+      ]).then(function (quad) {
+        var espnResults = quad[0];
+        var extra365 = (quad[1] || []).concat(quad[2] || []).concat(quad[3] || []);
         var seenIds = {};
         var seenMatchKeys = {};
         var out = [];
