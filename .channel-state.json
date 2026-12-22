@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-22-v5",
-  "lastHourlySyncKey": "2026-12-22-10",
-  "lastNewsBucketKey": "2026-12-22-10-2",
+  "lastHourlySyncKey": "2026-12-22-11",
+  "lastNewsBucketKey": "2026-12-22-11-0",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -277,7 +277,9 @@
     "bbc_https://www.bbc.co.uk/sport/football/articles/ck988582qyngo?at_medium=RSS&amp;at_campaign=rss",
     "sky_https://www.skysports.com/football/live-blog/11095/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
     "8c8455e315a15",
-    "431be67bb054b"
+    "431be67bb054b",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cwp99rp8emgzo?at_medium=RSS&amp;at_campaign=rss",
+    "sky_https://www.skysports.com/football/live-blog/11095/13576553/ref-watch-premier-league-weekend-reaction-live-dermot-gallagher-assesses-the-big-refereeing-decisions"
   ],
   "postedNewsTitles": [
     "arteta odegaard bilan muzokaralarni tasdiqladi va kronkes yangi vinger borasida qaror qabul qilishini aytdi",
@@ -699,7 +701,11 @@
     "athletic club vs real betis game highlights",
     "atletik klubi va real betis o yinning asosiy lavhalari",
     "is roberto mart nez the right man for the usmnt",
-    "roberto martines usmnt uchun to g ri odammi"
+    "roberto martines usmnt uchun to g ri odammi",
+    "england assistant barry on ipswich job shortlist",
+    "angliya yordamchisi barri ipswich ish bo yicha qisqa ro yxatda",
+    "ref watch maguire incident not a penalty as sherwood warns over reputation",
+    "ref watch maguayr bilan bo lgan voqea penalti emas chunki shervud obro si haqida ogohlantirmoqda"
   ],
   "postedMatchResults": [
     "401932187",
