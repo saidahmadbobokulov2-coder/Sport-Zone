@@ -787,7 +787,17 @@
         else if (rng === 'intl') { startYmd = shiftYmd(today, -90); endYmd = shiftYmd(today, 270); }
       }
       var days = [];
-      if (rng === 'intl' || (wideSingle && (rng === 'upcoming' || rng === 'results'))) {
+      if (rng === 'intl') {
+        days.push('');
+        days.push(shiftYmd(today, -40).replace(/-/g, '') + '-' + today.replace(/-/g, ''));
+        days.push(today.replace(/-/g, '') + '-' + shiftYmd(today, 60).replace(/-/g, ''));
+        days.push(shiftYmd(today, 61).replace(/-/g, '') + '-' + shiftYmd(today, 145).replace(/-/g, ''));
+        days.push(shiftYmd(today, 146).replace(/-/g, '') + '-' + shiftYmd(today, 235).replace(/-/g, ''));
+      } else if (wideSingle && rng === 'upcoming') {
+        days.push('');
+        days.push(today.replace(/-/g, '') + '-' + shiftYmd(today, 60).replace(/-/g, ''));
+        days.push(shiftYmd(today, 61).replace(/-/g, '') + '-' + shiftYmd(today, 145).replace(/-/g, ''));
+      } else if (wideSingle && rng === 'results') {
         days.push('');
         days.push(startYmd.replace(/-/g, '') + '-' + endYmd.replace(/-/g, ''));
       } else {
@@ -814,8 +824,8 @@
       slugs.forEach(function (slug) {
         win.espnDays.forEach(function (dq) {
           var qUrl = dq
-            ? (ESPN_SITE + '/' + encodeURIComponent(slug) + '/scoreboard?dates=' + dq)
-            : (ESPN_SITE + '/' + encodeURIComponent(slug) + '/scoreboard');
+            ? (ESPN_SITE + '/' + encodeURIComponent(slug) + '/scoreboard?dates=' + dq + '&limit=200')
+            : (ESPN_SITE + '/' + encodeURIComponent(slug) + '/scoreboard?limit=200');
           espnTasks.push(
             fetchJson(qUrl)
               .then(function (d) {
@@ -1271,7 +1281,8 @@
       var SOFASCORE_UT_MAP = {
         'eng.1': 17, 'esp.1': 8, 'ita.1': 23, 'ger.1': 35, 'fra.1': 34,
         'uefa.champions': 7, 'uefa.europa': 679, 'por.1': 238, 'ksa.1': 955, 'usa.1': 242,
-        'uefa.nations': 10783, 'fifa.world': 16, 'uefa.euro': 1, 'conmebol.america': 133,
+        'uefa.nations': 10783, 'concacaf.nations': 14100, 'fifa.worldq.concacaf': 14,
+        'fifa.world': 16, 'uefa.euro': 1, 'conmebol.america': 133,
         'afc.asian.cup': 246, 'caf.nations': 270
       };
       var comp365Id = COMP_365_MAP[lSlug];
@@ -4122,20 +4133,27 @@
       })
       .then(function (list) {
         if (!list || getRoute().name !== 'national' || state.nationalLeague !== reqLeague) return;
-        list.sort(function (a, b) {
-          var aLive = a.status && a.status.isLive ? 1 : 0;
-          var bLive = b.status && b.status.isLive ? 1 : 0;
-          if (bLive !== aLive) return bLive - aLive;
-          var aSched = a.status && a.status.isScheduled ? 1 : 0;
-          var bSched = b.status && b.status.isScheduled ? 1 : 0;
-          if (bSched !== aSched) return bSched - aSched;
-          if (aSched && bSched) return new Date(a.date).getTime() - new Date(b.date).getTime();
-          return new Date(b.date).getTime() - new Date(a.date).getTime();
+        var upcomingOrLive = list.filter(function (m) { return m.status && (m.status.isLive || m.status.isScheduled); });
+        upcomingOrLive.sort(function (a, b) {
+          var liveDiff = Number(Boolean(b.status && b.status.isLive)) - Number(Boolean(a.status && a.status.isLive));
+          if (liveDiff !== 0) return liveDiff;
+          return new Date(a.date).getTime() - new Date(b.date).getTime();
         });
-        var finalItems = list.slice(0, 18);
-        slot.innerHTML = finalItems.length
-          ? '<div class="grid-2">' + finalItems.map(function (m) { return buildMatchCardHtml(m, true); }).join('') + '</div>'
-          : '<div class="state-box">' + esc(t('nationalPage.noMatchesNow')) + '</div>';
+        var completed = list.filter(function (m) { return m.status && m.status.isCompleted; });
+        completed.sort(function (a, b) { return new Date(b.date).getTime() - new Date(a.date).getTime(); });
+
+        var html = '';
+        if (upcomingOrLive.length) {
+          var upLbl = state.lang === 'ru' ? 'Предстоящие и Live матчи' : state.lang === 'en' ? 'Upcoming & Live Matches' : "Bo'ladigan va jonli o'yinlar";
+          html += '<h3 style="margin:0 0 10px;font-size:0.95rem;color:var(--accent);">' + esc(upLbl) + '</h3>' +
+            '<div class="grid-2" style="margin-bottom:18px;">' + upcomingOrLive.slice(0, 14).map(function (m) { return buildMatchCardHtml(m, true); }).join('') + '</div>';
+        }
+        if (completed.length) {
+          var resLbl = state.lang === 'ru' ? 'Недавние результаты' : state.lang === 'en' ? 'Recent Results' : "So'nggi natijalar";
+          html += '<h3 style="margin:0 0 10px;font-size:0.95rem;color:var(--text-secondary);">' + esc(resLbl) + '</h3>' +
+            '<div class="grid-2">' + completed.slice(0, upcomingOrLive.length ? 8 : 16).map(function (m) { return buildMatchCardHtml(m, true); }).join('') + '</div>';
+        }
+        slot.innerHTML = html || '<div class="state-box">' + esc(t('nationalPage.noMatchesNow')) + '</div>';
         wireMatchCardActions(slot);
       })
       .catch(function () {
@@ -4147,18 +4165,16 @@
     var slot = document.getElementById('nationalUzNewsSlot');
     if (!slot) return;
     var reqLang = state.lang;
-    apiGet('/news', { category: 'all', limit: 60, lang: reqLang })
+    apiGet('/news', { category: 'uzbekistan', limit: 6, lang: reqLang })
       .then(function (res) {
         if (getRoute().name !== 'national' || state.lang !== reqLang) return;
-        var all = (res && res.articles) || [];
-        var uzRe = /\b(uzbek|o'zbek|ozbek|ufa|pfl|khusanov|husanov|xusanov|shomurodov|fayzullaev|urunov|masharipov|pakhtakor|paxtakor|nasaf|superliga)\b/i;
-        var uzList = all.filter(function (a) {
-          return a.isUzbekistan || uzRe.test((a.headline || '') + ' ' + (a.description || ''));
-        });
-        var finalItems = (uzList.length ? uzList : all.filter(function (a) { return a.category === 'international'; })).slice(0, 6);
+        var uzRe = /\b(uzbek|o'zbek|ozbek|ufa|o'fa|pfl|khusanov|husanov|xusanov|shomurodov|fayzullaev|urunov|masharipov|pakhtakor|paxtakor|nasaf|neftchi|navbahor|bunyodkor|superliga|terma jamoa)\b/i;
+        var finalItems = ((res && res.articles) || []).filter(function (a) {
+          return a.isUzbekistan || a.category === 'uzbekistan' || uzRe.test((a.headline || '') + ' ' + (a.description || ''));
+        }).slice(0, 6);
         slot.innerHTML = finalItems.length
           ? '<div class="grid-3">' + finalItems.map(buildNewsCardHtml).join('') + '</div>'
-          : '<div class="state-box">' + esc(t('common.noNews')) + '</div>';
+          : '<div class="state-box">' + esc(state.lang === 'ru' ? 'Новости футбола Узбекистана пока не найдены.' : state.lang === 'en' ? 'No Uzbekistan football news found right now.' : "O'zbekiston futboli bo'yicha yangiliklar hozircha topilmadi.") + '</div>';
         slot.querySelectorAll('[data-article-idx]').forEach(function (card) {
           card.addEventListener('click', function () {
             openArticleModal(finalItems[Number(card.getAttribute('data-article-idx'))]);
@@ -4247,10 +4263,12 @@
             '</div>' +
             list.map(function (pl, idx) {
               var rankCls = idx === 0 ? 'top1' : (idx < 3 ? 'top3' : '');
-              var avatarHtml = pl.photo
-                ? '<img src="' + esc(pl.photo) + '" alt="" class="leader-avatar" loading="lazy" onerror="this.style.display=\'none\';if(this.nextElementSibling)this.nextElementSibling.style.display=\'inline-flex\';" />' +
-                  '<span class="leader-avatar-fallback" style="display:none;">' + svgIcon('user', 'ui-icon-sm') + '</span>'
-                : '<span class="leader-avatar-fallback">' + svgIcon('user', 'ui-icon-sm') + '</span>';
+              var pKey = normPlayerKey(pl.name);
+              var resolvedPhoto = pl.photo || clientPlayerPhotoCache[pKey] || '';
+              var avatarHtml = resolvedPhoto
+                ? '<img src="' + esc(resolvedPhoto) + '" alt="" class="leader-avatar" loading="lazy" referrerpolicy="no-referrer" data-leader-avatar="' + esc(pKey) + '" onerror="this.style.display=\'none\';if(this.nextElementSibling)this.nextElementSibling.style.display=\'inline-flex\';" />' +
+                  '<span class="leader-avatar-fallback" data-leader-fb="' + esc(pKey) + '" style="display:none;">' + svgIcon('user', 'ui-icon-sm') + '</span>'
+                : '<span class="leader-avatar-fallback" data-leader-fb="' + esc(pKey) + '">' + svgIcon('user', 'ui-icon-sm') + '</span>';
               var href = pl.teamId
                 ? ('#team/' + encodeURIComponent(pl.teamId) + '?league=' + encodeURIComponent(pl.leagueSlug || state.standingsLeague) + (pl.id ? '&player=' + encodeURIComponent(pl.id) : ''))
                 : ('#teams?league=' + encodeURIComponent(pl.leagueSlug || state.standingsLeague));
@@ -4273,6 +4291,76 @@
     '</div>';
   }
 
+  function hydrateLeaderPhotos(slot, data) {
+    if (!slot || !data) return;
+    var all = ((data.scorers || []).concat(data.assists || [])).filter(function (p) { return p && p.name; });
+    if (!all.length) return;
+    var needNames = [];
+    var seenKeys = {};
+    all.forEach(function (p) {
+      var k = normPlayerKey(p.name);
+      if (seenKeys[k]) return;
+      seenKeys[k] = true;
+      var cached = clientPlayerPhotoCache[k];
+      if (cached) {
+        p.photo = cached;
+        return;
+      }
+      if (!p.photo || /espncdn\.com\/i\/headshots|sofascore\.app/i.test(p.photo)) {
+        needNames.push(p);
+      }
+    });
+
+    function paintPlayerPhoto(pName, url) {
+      var k = normPlayerKey(pName);
+      if (!url) return;
+      clientPlayerPhotoCache[k] = url;
+      all.forEach(function (it) { if (normPlayerKey(it.name) === k) it.photo = url; });
+      slot.querySelectorAll('[data-leader-fb="' + CSS.escape(k) + '"]').forEach(function (fb) {
+        var prevImg = fb.previousElementSibling;
+        if (prevImg && prevImg.tagName === 'IMG') {
+          prevImg.src = url;
+          prevImg.style.display = '';
+          fb.style.display = 'none';
+        } else {
+          var img = document.createElement('img');
+          img.className = 'leader-avatar';
+          img.loading = 'lazy';
+          img.referrerPolicy = 'no-referrer';
+          img.alt = '';
+          img.src = url;
+          img.onerror = function () {
+            img.style.display = 'none';
+            fb.style.display = 'inline-flex';
+          };
+          fb.parentNode.insertBefore(img, fb);
+          fb.style.display = 'none';
+        }
+      });
+    }
+
+    if (needNames.length) {
+      fetchWikiBatchClient(needNames.map(function (p) { return p.name; })).then(function (map1) {
+        var left = [];
+        needNames.forEach(function (p) {
+          if (map1[p.name]) paintPlayerPhoto(p.name, map1[p.name]);
+          else left.push(p);
+        });
+        if (left.length && left.length <= 20) {
+          fetchWikiBatchClient(left.map(function (p) { return p.name + ' (footballer)'; })).then(function (map2) {
+            left.forEach(function (p) {
+              var u = map2[p.name + ' (footballer)'];
+              if (u) paintPlayerPhoto(p.name, u);
+            });
+            saveClientPhotoCache();
+          }).catch(function () {});
+        } else {
+          saveClientPhotoCache();
+        }
+      }).catch(function () {});
+    }
+  }
+
   function loadLeadersInto(slotId, reqLeague, isValidFn) {
     var slot = document.getElementById(slotId);
     if (!slot) return;
@@ -4286,6 +4374,7 @@
         if (isValidFn && !isValidFn(reqLeague)) return;
         function renderPanel() {
           slot.innerHTML = buildLeadersPanelHtml(data);
+          hydrateLeaderPhotos(slot, data);
           slot.querySelectorAll('[data-leaders-tab]').forEach(function (btn) {
             btn.addEventListener('click', function () {
               state.leadersTab = btn.getAttribute('data-leaders-tab');

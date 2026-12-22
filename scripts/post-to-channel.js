@@ -776,7 +776,7 @@ const NEWS_CATEGORY_ICON = {
 };
 
 const NOISE_NEWS_RE = /\b(podcast|quiz|how to watch|tv channel|live stream|betting|odds|best bets|fantasy|power rankings|prediction|predictions|mailbag|brackets)\b/i;
-const UZBEK_TOPIC_RE = /\b(uzbekistan|o'zbekiston|ozbekiston|khusanov|husanov|xusanov|shomurodov|fayzullaev|fayzullayev|urunov|o'runov|masharipov|pakhtakor|paxtakor|nasaf|navbahor|neftchi|bunyodkor|okmk|superliga|terma jamoa)\b/i;
+const UZBEK_TOPIC_RE = /\b(uzbekistan|o'zbekiston|ozbekiston|o'zbek|ozbek|khusanov|husanov|xusanov|shomurodov|fayzullaev|fayzullayev|urunov|o'runov|masharipov|pakhtakor|paxtakor|nasaf|navbahor|neftchi|bunyodkor|okmk|agmk|andijon|superliga|pro liga|terma jamoa|ufa|o'fa|pfl|kapadze|cannavaro|aliqulov|yusupov)\b/i;
 const TOP_CLUB_OR_TOPIC_RE = /\b(real madrid|barcelona|barselona|man city|manchester city|arsenal|liverpool|liverpul|manchester united|man utd|chelsea|chelsi|bayern|bavariya|psg|parij|inter|milan|juventus|yuventus|atletico|atletiko|al-nassr|inter miami|messi|ronaldo|mbappe|yamal|haaland|holand|bellingham|vinicius|khusanov|xusanov|shomurodov|fayzullaev|uzbekistan|o'zbekiston|transfer|rasman|shartnoma|chempionlar ligasi|champions league)\b/i;
 
 function cyrillicToUzLatin(str) {
@@ -797,8 +797,9 @@ function cyrillicToUzLatin(str) {
 
 async function fetchUzbekistanChannelNews() {
   const channels = [
-    { handle: 'UZBEKISTANFA', source: 'UFA', prefix: 'ufa' },
-    { handle: 'pfl_uz', source: 'PFL', prefix: 'pfl' }
+    { handle: 'UZBEKISTANFA', source: 'UFA', prefix: 'ufa', strictFilter: false },
+    { handle: 'pfl_uz', source: 'PFL', prefix: 'pfl', strictFilter: false },
+    { handle: 'championatasia', source: 'Championat.asia', prefix: 'ca', strictFilter: true }
   ];
   const out = [];
   const nowMs = Date.now();
@@ -812,14 +813,17 @@ async function fetchUzbekistanChannelNews() {
       const html = await res.text();
       const blocks = html.split('<div class="tgme_widget_message_wrap');
       const items = [];
-      for (const blk of blocks.slice(-14)) {
+      for (const blk of blocks.slice(-20)) {
         const postIdMatch = blk.match(/data-post="([^"]+)"/);
         const timeMatch = blk.match(/<time[^>]+datetime="([^"]+)"/);
-        const photoMatch = blk.match(/tgme_widget_message_photo_wrap[^>]*style="[^"]*background-image:url\('([^']+)'\)/i);
+        const photoMatch =
+          blk.match(/tgme_widget_message_photo_wrap[^>]*style="[^"]*background-image:url\('([^']+)'\)/i) ||
+          blk.match(/tgme_widget_message_video_thumb[^>]*style="[^"]*background-image:url\('([^']+)'\)/i) ||
+          blk.match(/link_preview_image[^>]*style="[^"]*background-image:url\('([^']+)'\)/i);
         const textMatch = blk.match(/<div class="tgme_widget_message_text[^"]*"[^>]*>([\s\S]*?)<\/div>/);
         if (!postIdMatch || !photoMatch || !textMatch) continue;
         const postMs = timeMatch ? new Date(timeMatch[1]).getTime() : 0;
-        if (postMs && nowMs - postMs > 48 * 3600 * 1000) continue;
+        if (postMs && nowMs - postMs > 72 * 3600 * 1000) continue;
 
         const rawLines = decodeEntities(textMatch[1].replace(/<br\s*\/?>/gi, '\n').replace(/<[^>]+>/g, ' '))
           .split(/\r?\n/)
@@ -833,7 +837,8 @@ async function fetchUzbekistanChannelNews() {
 
         const latinLines = rawLines.map((ln) => cyrillicToUzLatin(ln));
         const fullText = latinLines.join(' ').trim();
-        if (fullText.length < 35) continue;
+        if (fullText.length < 25) continue;
+        if (ch.strictFilter && !UZBEK_TOPIC_RE.test(fullText)) continue;
 
         let headline = latinLines[0].replace(/^[^\w"']+|[\s.,;:!?-]+$/g, '').trim();
         let description = latinLines.slice(1).join(' ').trim();
@@ -847,7 +852,7 @@ async function fetchUzbekistanChannelNews() {
             headline = headline.slice(0, 88).replace(/\s+\S*$/, '') + '...';
           }
         }
-        if (headline.length < 18) continue;
+        if (headline.length < 12) continue;
 
         items.push({
           id: `${ch.prefix}_${postIdMatch[1]}`,
