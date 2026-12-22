@@ -414,7 +414,20 @@ const LEAGUE_UZ_NAME = {
   'fra.coupe_de_france': 'Fransiya Kubogi',
   'por.1': 'Primeira Liga',
   'ksa.1': 'Saudiya Pro Ligasi',
-  'usa.1': 'MLS'
+  'usa.1': 'MLS',
+  'uefa.nations': 'UEFA Millatlar Ligasi',
+  'fifa.world': 'Jahon Chempionati',
+  'fifa.worldq.afc': 'JCh Saralash (Osiyo)',
+  'fifa.worldq.uefa': 'JCh Saralash (Yevropa)',
+  'fifa.worldq.conmebol': 'JCh Saralash (CONMEBOL)',
+  'fifa.worldq.caf': 'JCh Saralash (Afrika)',
+  'fifa.worldq.concacaf': 'JCh Saralash (CONCACAF)',
+  'uefa.euro': 'Yevropa Chempionati',
+  'conmebol.america': 'Amerika Kubogi',
+  'afc.asian.cup': 'Osiyo Kubogi',
+  'caf.nations': 'Afrika Kubogi',
+  'concacaf.nations': 'CONCACAF Millatlar Ligasi',
+  'fifa.friendly': "O'rtoqlik o'yini"
 };
 
 function leagueUz(league) {
@@ -651,8 +664,9 @@ function matchPriorityScore(m) {
   if (BIG_CLUB_RE.test(names)) score += 25;
   const slug = m.league?.slug || '';
   if (slug === 'uefa.champions' || slug === 'eng.1' || slug === 'esp.1') score += 10;
-  else if (['esp.copa_del_rey', 'eng.league_cup', 'eng.fa', 'ita.1', 'ger.1', 'fra.1', 'uefa.europa'].includes(slug)) score += 7;
-  else if (['uefa.europa.conf', 'ita.coppa_italia', 'ger.dfb_pokal', 'fra.coupe_de_france'].includes(slug)) score += 5;
+  else if (['uefa.nations', 'fifa.world', 'uefa.euro', 'conmebol.america', 'afc.asian.cup', 'caf.nations', 'fifa.worldq.afc', 'fifa.worldq.uefa'].includes(slug)) score += 9;
+  else if (['esp.copa_del_rey', 'eng.league_cup', 'eng.fa', 'ita.1', 'ger.1', 'fra.1', 'uefa.europa', 'fifa.worldq.conmebol', 'fifa.worldq.caf', 'concacaf.nations'].includes(slug)) score += 7;
+  else if (['uefa.europa.conf', 'ita.coppa_italia', 'ger.dfb_pokal', 'fra.coupe_de_france', 'fifa.friendly'].includes(slug)) score += 5;
   else if (slug === 'ksa.1') score += 2;
   return score;
 }
@@ -782,67 +796,75 @@ function cyrillicToUzLatin(str) {
 }
 
 async function fetchUzbekistanChannelNews() {
+  const channels = [
+    { handle: 'UZBEKISTANFA', source: 'UFA', prefix: 'ufa' },
+    { handle: 'pfl_uz', source: 'PFL', prefix: 'pfl' }
+  ];
   const out = [];
   const nowMs = Date.now();
-  try {
-    const res = await fetch('https://t.me/s/UZBEKISTANFA', {
-      headers: { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36' },
-      signal: AbortSignal.timeout(8000)
-    });
-    if (!res.ok) return out;
-    const html = await res.text();
-    const blocks = html.split('<div class="tgme_widget_message_wrap');
-    for (const blk of blocks.slice(-14)) {
-      const postIdMatch = blk.match(/data-post="([^"]+)"/);
-      const timeMatch = blk.match(/<time[^>]+datetime="([^"]+)"/);
-      const photoMatch = blk.match(/tgme_widget_message_photo_wrap[^>]*style="[^"]*background-image:url\('([^']+)'\)/i);
-      const textMatch = blk.match(/<div class="tgme_widget_message_text[^"]*"[^>]*>([\s\S]*?)<\/div>/);
-      if (!postIdMatch || !photoMatch || !textMatch) continue;
-      const postMs = timeMatch ? new Date(timeMatch[1]).getTime() : 0;
-      if (postMs && nowMs - postMs > 48 * 3600 * 1000) continue;
-
-      const rawLines = decodeEntities(textMatch[1].replace(/<br\s*\/?>/gi, '\n').replace(/<[^>]+>/g, ' '))
-        .split(/\r?\n/)
-        .map((ln) => ln.replace(/\s+/g, ' ').trim())
-        .filter((ln) => {
-          if (!ln || ln.length < 4) return false;
-          if (/https?:\/\/|t\.me\/|@[a-z0-9_]{3,}|obuna\s*bo['’]?ling|kanalimiz|▶️|📲/i.test(ln)) return false;
-          return true;
-        });
-      if (!rawLines.length) continue;
-
-      const latinLines = rawLines.map((ln) => cyrillicToUzLatin(ln));
-      const fullText = latinLines.join(' ').trim();
-      if (fullText.length < 35) continue;
-
-      let headline = latinLines[0].replace(/^[^\w"']+|[\s.,;:!?-]+$/g, '').trim();
-      let description = latinLines.slice(1).join(' ').trim();
-      if (headline.length > 95) {
-        const splitIdx = headline.indexOf('. ');
-        if (splitIdx >= 22 && splitIdx <= 90) {
-          description = `${headline.slice(splitIdx + 2)} ${description}`.trim();
-          headline = headline.slice(0, splitIdx).trim();
-        } else {
-          description = fullText;
-          headline = headline.slice(0, 88).replace(/\s+\S*$/, '') + '...';
-        }
-      }
-      if (headline.length < 18) continue;
-
-      out.push({
-        id: `ufa_${postIdMatch[1]}`,
-        headline,
-        description: description.slice(0, 420),
-        image: photoMatch[1],
-        category: 'uzbekistan',
-        published: timeMatch ? timeMatch[1] : new Date().toISOString(),
-        source: 'UFA',
-        alreadyUz: true,
-        url: `https://t.me/${postIdMatch[1]}`
+  for (const ch of channels) {
+    try {
+      const res = await fetch(`https://t.me/s/${ch.handle}`, {
+        headers: { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36' },
+        signal: AbortSignal.timeout(8000)
       });
-    }
-  } catch {}
-  return out.reverse();
+      if (!res.ok) continue;
+      const html = await res.text();
+      const blocks = html.split('<div class="tgme_widget_message_wrap');
+      const items = [];
+      for (const blk of blocks.slice(-14)) {
+        const postIdMatch = blk.match(/data-post="([^"]+)"/);
+        const timeMatch = blk.match(/<time[^>]+datetime="([^"]+)"/);
+        const photoMatch = blk.match(/tgme_widget_message_photo_wrap[^>]*style="[^"]*background-image:url\('([^']+)'\)/i);
+        const textMatch = blk.match(/<div class="tgme_widget_message_text[^"]*"[^>]*>([\s\S]*?)<\/div>/);
+        if (!postIdMatch || !photoMatch || !textMatch) continue;
+        const postMs = timeMatch ? new Date(timeMatch[1]).getTime() : 0;
+        if (postMs && nowMs - postMs > 48 * 3600 * 1000) continue;
+
+        const rawLines = decodeEntities(textMatch[1].replace(/<br\s*\/?>/gi, '\n').replace(/<[^>]+>/g, ' '))
+          .split(/\r?\n/)
+          .map((ln) => ln.replace(/\s+/g, ' ').trim())
+          .filter((ln) => {
+            if (!ln || ln.length < 4) return false;
+            if (/https?:\/\/|t\.me\/|@[a-z0-9_]{3,}|obuna\s*bo['’]?ling|kanalimiz|▶️|📲/i.test(ln)) return false;
+            return true;
+          });
+        if (!rawLines.length) continue;
+
+        const latinLines = rawLines.map((ln) => cyrillicToUzLatin(ln));
+        const fullText = latinLines.join(' ').trim();
+        if (fullText.length < 35) continue;
+
+        let headline = latinLines[0].replace(/^[^\w"']+|[\s.,;:!?-]+$/g, '').trim();
+        let description = latinLines.slice(1).join(' ').trim();
+        if (headline.length > 95) {
+          const splitIdx = headline.indexOf('. ');
+          if (splitIdx >= 22 && splitIdx <= 90) {
+            description = `${headline.slice(splitIdx + 2)} ${description}`.trim();
+            headline = headline.slice(0, splitIdx).trim();
+          } else {
+            description = fullText;
+            headline = headline.slice(0, 88).replace(/\s+\S*$/, '') + '...';
+          }
+        }
+        if (headline.length < 18) continue;
+
+        items.push({
+          id: `${ch.prefix}_${postIdMatch[1]}`,
+          headline,
+          description: description.slice(0, 420),
+          image: photoMatch[1],
+          category: 'uzbekistan',
+          published: timeMatch ? timeMatch[1] : new Date().toISOString(),
+          source: ch.source,
+          alreadyUz: true,
+          url: `https://t.me/${postIdMatch[1]}`
+        });
+      }
+      out.push(...items.reverse());
+    } catch {}
+  }
+  return out;
 }
 
 function scoreUsefulNews(art) {
@@ -1137,7 +1159,20 @@ const TOP_RESULT_LEAGUES = new Set([
   'eng.fa',
   'ita.coppa_italia',
   'ger.dfb_pokal',
-  'fra.coupe_de_france'
+  'fra.coupe_de_france',
+  'uefa.nations',
+  'fifa.world',
+  'fifa.worldq.afc',
+  'fifa.worldq.uefa',
+  'fifa.worldq.conmebol',
+  'fifa.worldq.caf',
+  'fifa.worldq.concacaf',
+  'uefa.euro',
+  'conmebol.america',
+  'afc.asian.cup',
+  'caf.nations',
+  'concacaf.nations',
+  'fifa.friendly'
 ]);
 
 function buildResultHeadline(m) {

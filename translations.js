@@ -10,6 +10,7 @@ window.SPORTZONE_TRANSLATIONS = {
       live: 'Jonli natijalar',
       matches: "O'yinlar",
       leagues: 'Ligalar',
+      nationalTeams: 'Terma jamoalar',
       standings: 'Turnir jadvali',
       news: 'Yangiliklar',
       teams: 'Jamoalar',
@@ -188,6 +189,16 @@ window.SPORTZONE_TRANSLATIONS = {
       openMatches: "O'yinlarni ko'rish",
       openTeams: 'Jamoalar'
     },
+    nationalPage: {
+      title: 'Terma jamoalar musobaqalari',
+      subtitle: "UEFA Millatlar Ligasi, Jahon chempionati, saralash bahslari va qit'a kuboklarining jadvallari hamda o'yinlari",
+      competitions: 'Xalqaro turnirlar',
+      standingsTitle: 'Turnir jadvali va to‘purarlar',
+      matchesTitle: "Terma jamoalar o'yinlari",
+      uzbekistanTitle: "O'zbekiston futboli yangiliklari",
+      noMatchesNow: "Hozircha yaqin kunlarda bu turnir bo'yicha o'yinlar topilmadi.",
+      noStandingsYet: "Ushbu turnir jadvali hali shakllanmagan yoki saralash bosqichi yakunlangan."
+    },
     news: {
       title: 'Futbol yangiliklari',
       subtitle: "Ishonchli manbalardan eng so'nggi xabarlar, transferlar va o'yin sharhlari",
@@ -351,6 +362,7 @@ window.SPORTZONE_TRANSLATIONS = {
       live: 'Live-счёт',
       matches: 'Матчи',
       leagues: 'Лиги',
+      nationalTeams: 'Сборные',
       standings: 'Таблицы',
       news: 'Новости',
       teams: 'Команды',
@@ -529,6 +541,16 @@ window.SPORTZONE_TRANSLATIONS = {
       openMatches: 'Смотреть матчи',
       openTeams: 'Команды'
     },
+    nationalPage: {
+      title: 'Турниры национальных сборных',
+      subtitle: 'Лига наций УЕФА, Чемпионат мира, отборочные турниры и континентальные кубки',
+      competitions: 'Международные турниры',
+      standingsTitle: 'Турнирная таблица и бомбардиры',
+      matchesTitle: 'Матчи сборных',
+      uzbekistanTitle: 'Новости футбола Узбекистана',
+      noMatchesNow: 'Ближайших матчей по этому турниру пока не найдено.',
+      noStandingsYet: 'Таблица этого турнира ещё не сформирована или этап завершён.'
+    },
     news: {
       title: 'Новости футбола',
       subtitle: 'Свежие статьи, трансферы и отчёты о матчах из надёжных источников',
@@ -692,6 +714,7 @@ window.SPORTZONE_TRANSLATIONS = {
       live: 'Live Scores',
       matches: 'Matches',
       leagues: 'Leagues',
+      nationalTeams: 'National Teams',
       standings: 'Standings',
       news: 'News',
       teams: 'Teams',
@@ -869,6 +892,16 @@ window.SPORTZONE_TRANSLATIONS = {
       openStandings: 'View Standings',
       openMatches: 'View Matches',
       openTeams: 'View Teams'
+    },
+    nationalPage: {
+      title: 'National Team Competitions',
+      subtitle: 'UEFA Nations League, FIFA World Cup, Qualifiers, and continental championships',
+      competitions: 'International Tournaments',
+      standingsTitle: 'Standings & Top Leaders',
+      matchesTitle: 'National Team Fixtures',
+      uzbekistanTitle: 'Uzbekistan Football News',
+      noMatchesNow: 'No upcoming or live fixtures found for this competition.',
+      noStandingsYet: 'Standings are not currently available for this tournament.'
     },
     news: {
       title: 'Football News',

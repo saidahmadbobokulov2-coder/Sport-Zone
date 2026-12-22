@@ -40,7 +40,28 @@
     { slug: 'ksa.kings.cup', name: "King's Cup", shortName: 'KKC', country: 'Saudi Arabia', logo: 'ksa-logo.svg' },
     { slug: 'usa.open', name: 'US Open Cup', shortName: 'USO', country: 'USA', logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/19.png' }
   ];
-  var ALL_MATCH_COMPETITIONS = DEFAULT_LEAGUES.concat(CUP_COMPETITIONS);
+  var INTERNATIONAL_LEAGUES = [
+    { slug: 'uefa.nations', name: 'UEFA Nations League', uzName: 'UEFA Millatlar Ligasi', shortName: 'UNL', country: 'Europe', logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/20312.png' },
+    { slug: 'fifa.world', name: 'FIFA World Cup', uzName: 'FIFA Jahon Chempionati', shortName: 'WC', country: 'World', logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/4.png' },
+    { slug: 'fifa.worldq.afc', name: 'WCQ Asia (AFC)', uzName: 'JCh Saralash — Osiyo', shortName: 'WCQ AFC', country: 'Asia', logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/4.png' },
+    { slug: 'fifa.worldq.uefa', name: 'WCQ Europe (UEFA)', uzName: 'JCh Saralash — Yevropa', shortName: 'WCQ UEFA', country: 'Europe', logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/4.png' },
+    { slug: 'fifa.worldq.conmebol', name: 'WCQ South America', uzName: 'JCh Saralash — CONMEBOL', shortName: 'WCQ SA', country: 'South America', logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/4.png' },
+    { slug: 'fifa.worldq.caf', name: 'WCQ Africa (CAF)', uzName: 'JCh Saralash — Afrika', shortName: 'WCQ CAF', country: 'Africa', logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/4.png' },
+    { slug: 'fifa.worldq.concacaf', name: 'WCQ CONCACAF', uzName: 'JCh Saralash — CONCACAF', shortName: 'WCQ NA', country: 'North America', logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/4.png' },
+    { slug: 'uefa.euro', name: 'UEFA Euro', uzName: 'UEFA EURO', shortName: 'EURO', country: 'Europe', logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/43.png' },
+    { slug: 'conmebol.america', name: 'Copa América', uzName: 'Copa América', shortName: 'COPA', country: 'South America', logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/45.png' },
+    { slug: 'afc.asian.cup', name: 'AFC Asian Cup', uzName: 'AFC Osiyo Kubogi', shortName: 'ACUP', country: 'Asia', logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/4.png' },
+    { slug: 'caf.nations', name: 'Africa Cup of Nations', uzName: 'Afrika Kubogi (AFCON)', shortName: 'AFCON', country: 'Africa', logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/4.png' },
+    { slug: 'concacaf.nations', name: 'CONCACAF Nations League', uzName: 'CONCACAF Millatlar Ligasi', shortName: 'CNL', country: 'North America', logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/4.png' },
+    { slug: 'fifa.friendly', name: 'International Friendly', uzName: "Xalqaro o'rtoqlik", shortName: 'INTL', country: 'World', logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/4.png' }
+  ];
+  var INTL_SLUG_SET = {};
+  INTERNATIONAL_LEAGUES.forEach(function (l) { INTL_SLUG_SET[l.slug] = true; });
+  function getCompDisplayName(comp) {
+    if (!comp) return '';
+    return state.lang === 'uz' && comp.uzName ? comp.uzName : comp.name;
+  }
+  var ALL_MATCH_COMPETITIONS = DEFAULT_LEAGUES.concat(CUP_COMPETITIONS, INTERNATIONAL_LEAGUES);
 
   var STORAGE = {
     lang: 'sportzone_lang',
@@ -182,6 +203,7 @@
     liveFilter: { league: 'all', status: 'all', date: '', autoRefresh: true },
     matchesFilter: { range: 'today', date: '', league: 'all' },
     standingsLeague: 'eng.1',
+    nationalLeague: 'uefa.nations',
     leadersTab: 'scorers',
     newsFilter: { category: 'all', search: '' },
     teamsFilter: { league: 'all', search: '' },
@@ -591,6 +613,21 @@
       if (!slug && cid === 5 && /troph|super cup/i.test(lower)) slug = 'fra.super_cup';
       if (!slug && cid === 122 && /pro|saudi|super cup|king/i.test(lower)) slug = 'ksa.1';
       if (!slug && cid === 11 && /primeira|liga portugal|taça/i.test(lower)) slug = 'por.1';
+      if (!slug && /concacaf nations league/i.test(lower)) slug = 'concacaf.nations';
+      if (!slug && /nations league/i.test(lower)) slug = 'uefa.nations';
+      if (!slug && /world cup.*qualif|wc.*qualif/i.test(lower)) {
+        slug = /asia|afc/i.test(lower) ? 'fifa.worldq.afc'
+          : /south america|conmebol/i.test(lower) ? 'fifa.worldq.conmebol'
+          : /africa|caf/i.test(lower) ? 'fifa.worldq.caf'
+          : /concacaf|north/i.test(lower) ? 'fifa.worldq.concacaf'
+          : 'fifa.worldq.uefa';
+      }
+      if (!slug && /world cup/i.test(lower)) slug = 'fifa.world';
+      if (!slug && /asian cup/i.test(lower)) slug = 'afc.asian.cup';
+      if (!slug && /copa america/i.test(lower)) slug = 'conmebol.america';
+      if (!slug && /africa cup|afcon/i.test(lower)) slug = 'caf.nations';
+      if (!slug && /\beuro\b|european championship/i.test(lower)) slug = 'uefa.euro';
+      if (!slug && /friendl/i.test(lower)) slug = 'fifa.friendly';
       if (!slug) return null;
       var meta = leagueMeta(slug, nm);
       var displayName = (slug === 'ksa.1' && id === 6164) ? 'Saudi Super Cup' : meta.name;
@@ -1265,13 +1302,15 @@
         return { scorers: scorers, assists: assists };
       }
 
-      var espnPromise = fetchJson(ESPN_SITE + '/' + encodeURIComponent(lSlug) + '/leaders')
+      var espnPromise = fetchJson('https://site.web.api.espn.com/apis/common/v3/sports/soccer/' + encodeURIComponent(lSlug) + '/statistics/leaders')
+        .catch(function () { return fetchJson('https://site.web.api.espn.com/apis/common/v3/sports/soccer/' + encodeURIComponent(lSlug) + '/leaders'); })
+        .catch(function () { return fetchJson(ESPN_SITE + '/' + encodeURIComponent(lSlug) + '/leaders'); })
         .catch(function () { return fetchJson(ESPN_V2_ALT + '/' + encodeURIComponent(lSlug) + '/leaders'); })
         .then(parseEspnLeaders)
         .catch(function () { return { scorers: [], assists: [] }; });
 
       var s365Promise = comp365Id
-        ? fetchJson('https://webws.365scores.com/web/stats/?appTypeId=5&langId=1&competitions=' + comp365Id)
+        ? fetchJson('https://webws.365scores.com/web/stats/?appTypeId=5&langId=1&timezoneName=Asia/Tashkent&userCountryId=1&withSeasons=true&competitions=' + comp365Id)
             .then(parse365Leaders)
             .catch(function () { return { scorers: [], assists: [] }; })
         : Promise.resolve({ scorers: [], assists: [] });
@@ -2415,6 +2454,7 @@
       { id: 'live', href: '#live', label: t('nav.live'), live: true },
       { id: 'matches', href: '#matches', label: t('nav.matches') },
       { id: 'leagues', href: '#leagues', label: t('nav.leagues') },
+      { id: 'national', href: '#national', label: t('nav.nationalTeams') },
       { id: 'standings', href: '#standings', label: t('nav.standings') },
       { id: 'news', href: '#news', label: t('nav.news') },
       { id: 'teams', href: '#teams', label: t('nav.teams') },
@@ -3447,7 +3487,19 @@
         var list = res.matches || [];
         checkScoreNotifications(list);
         var live = list.filter(function (m) { return m.status && m.status.isLive; });
-        var featured = live.concat(list.filter(function (m) { return !m.status || !m.status.isLive; })).slice(0, 8);
+        var nonLive = list.filter(function (m) { return !m.status || !m.status.isLive; });
+        var intlNonLive = nonLive.filter(function (m) { return m.league && INTL_SLUG_SET[m.league.slug]; });
+        var clubNonLive = nonLive.filter(function (m) { return !m.league || !INTL_SLUG_SET[m.league.slug]; });
+        var combined = live.concat(intlNonLive.slice(0, 3)).concat(clubNonLive);
+        var seenFeat = {};
+        var featured = [];
+        for (var fi = 0; fi < combined.length && featured.length < 8; fi++) {
+          var fm = combined[fi];
+          if (!seenFeat[fm.id]) {
+            seenFeat[fm.id] = true;
+            featured.push(fm);
+          }
+        }
 
         var pill = document.getElementById('heroLivePill');
         var liveTxt = document.getElementById('heroLiveText');
@@ -3542,9 +3594,16 @@
             '<input type="date" id="liveDateInput" class="input-control" value="' + esc(state.liveFilter.date) + '" />' +
             '<select id="liveLeagueSelect" class="select-control">' +
               '<option value="all">' + esc(t('common.allLeagues')) + '</option>' +
-              state.leagues.map(function (l) {
-                return '<option value="' + esc(l.slug) + '" ' + (state.liveFilter.league === l.slug ? 'selected' : '') + '>' + esc(l.name) + '</option>';
-              }).join('') +
+              '<optgroup label="' + esc(t('nav.leagues')) + '">' +
+                state.leagues.map(function (l) {
+                  return '<option value="' + esc(l.slug) + '" ' + (state.liveFilter.league === l.slug ? 'selected' : '') + '>' + esc(l.name) + '</option>';
+                }).join('') +
+              '</optgroup>' +
+              '<optgroup label="' + esc(t('nav.nationalTeams')) + '">' +
+                INTERNATIONAL_LEAGUES.map(function (l) {
+                  return '<option value="' + esc(l.slug) + '" ' + (state.liveFilter.league === l.slug ? 'selected' : '') + '>' + esc(getCompDisplayName(l)) + '</option>';
+                }).join('') +
+              '</optgroup>' +
             '</select>' +
           '</div>' +
         '</div></div>' +
@@ -3616,7 +3675,9 @@
   }
 
   // --- Matches Calendar Page ---
-  function renderMatchesPage() {
+  function renderMatchesPage(route) {
+    var qLeague = route && route.params ? route.params.get('league') : '';
+    if (qLeague) state.matchesFilter.league = qLeague;
     var main = document.getElementById('appMain');
     var ranges = ['yesterday', 'today', 'tomorrow', 'upcoming', 'results'];
     main.innerHTML =
@@ -3649,6 +3710,10 @@
             state.leagues.map(function (l) {
               return '<button type="button" class="league-chip ' + (state.matchesFilter.league === l.slug ? 'active' : '') + '" data-m-league="' + esc(l.slug) + '">' +
                 '<img src="' + esc(l.logo) + '" alt="" /><span>' + esc(l.name) + '</span></button>';
+            }).join('') +
+            INTERNATIONAL_LEAGUES.slice(0, 8).map(function (l) {
+              return '<button type="button" class="league-chip ' + (state.matchesFilter.league === l.slug ? 'active' : '') + '" data-m-league="' + esc(l.slug) + '">' +
+                '<img src="' + esc(l.logo) + '" alt="" onerror="this.style.display=\'none\'" /><span>' + esc(getCompDisplayName(l)) + '</span></button>';
             }).join('') +
           '</div>' +
         '</div>' +
@@ -3741,6 +3806,178 @@
         renderLeaguesPage();
       });
     });
+  }
+
+  // --- National Teams Page ---
+  function renderNationalTeamsPage(route) {
+    var qLeague = route && route.params ? route.params.get('league') : '';
+    if (qLeague && INTL_SLUG_SET[qLeague]) state.nationalLeague = qLeague;
+
+    var main = document.getElementById('appMain');
+    main.innerHTML =
+      '<div class="container page-wrap">' +
+        '<div class="section-head">' +
+          '<div>' +
+            '<h1 class="page-title">' + svgIcon('globe', 'ui-icon-lg accent') + ' ' + esc(t('nationalPage.title')) + '</h1>' +
+            '<p class="page-subtitle">' + esc(t('nationalPage.subtitle')) + '</p>' +
+          '</div>' +
+          '<div class="toolbar-meta">' +
+            '<span id="nationalUpdatedAt" class="muted"></span>' +
+            '<button type="button" class="btn btn-primary btn-sm" id="nationalRefreshBtn">' + svgIcon('refresh', 'ui-icon-sm') + ' ' + esc(t('common.refresh')) + '</button>' +
+          '</div>' +
+        '</div>' +
+        '<div class="league-strip" id="nationalLeagueTabs" style="margin-top:0;margin-bottom:16px;">' +
+          INTERNATIONAL_LEAGUES.map(function (l) {
+            return '<button type="button" class="league-chip ' + (state.nationalLeague === l.slug ? 'active' : '') + '" data-nat-league="' + esc(l.slug) + '">' +
+              '<img src="' + esc(l.logo) + '" alt="" onerror="this.style.display=\'none\'" /><span>' + esc(getCompDisplayName(l)) + '</span></button>';
+          }).join('') +
+        '</div>' +
+        '<div id="nationalSeasonMeta" class="muted" style="margin-bottom:12px;"></div>' +
+        '<section class="section-block">' +
+          '<div class="section-head"><h2 class="section-title">' + svgIcon('trophy', 'ui-icon-lg accent') + ' ' + esc(t('nationalPage.standingsTitle')) + '</h2></div>' +
+          '<div class="standings-layout">' +
+            '<div id="nationalStandingsSlot"><div class="skeleton" style="height:360px;"></div></div>' +
+            '<div id="nationalLeadersSlot"><div class="skeleton" style="height:360px;"></div></div>' +
+          '</div>' +
+        '</section>' +
+        '<section class="section-block">' +
+          '<div class="section-head">' +
+            '<h2 class="section-title"><span class="live-dot"></span> ' + esc(t('nationalPage.matchesTitle')) + '</h2>' +
+            '<a href="#matches?league=' + encodeURIComponent(state.nationalLeague) + '" class="link-more">' + esc(t('common.viewAll')) + svgIcon('arrowRight', 'ui-icon-sm arrow-right-icon') + '</a>' +
+          '</div>' +
+          '<div id="nationalMatchesSlot">' + renderMatchSkeletons(4) + '</div>' +
+        '</section>' +
+        '<section class="section-block">' +
+          '<div class="section-head">' +
+            '<h2 class="section-title">' + svgIcon('news', 'ui-icon-lg accent') + ' ' + esc(t('nationalPage.uzbekistanTitle')) + '</h2>' +
+            '<a href="#news" class="link-more">' + esc(t('common.viewAll')) + svgIcon('arrowRight', 'ui-icon-sm arrow-right-icon') + '</a>' +
+          '</div>' +
+          '<div id="nationalUzNewsSlot"><div class="grid-3"><div class="skeleton" style="height:260px;"></div><div class="skeleton" style="height:260px;"></div><div class="skeleton" style="height:260px;"></div></div></div>' +
+        '</section>' +
+      '</div>';
+
+    document.querySelectorAll('[data-nat-league]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var slug = btn.getAttribute('data-nat-league');
+        state.nationalLeague = slug;
+        window.location.hash = '#national?league=' + encodeURIComponent(slug);
+      });
+    });
+    document.getElementById('nationalRefreshBtn').addEventListener('click', function () {
+      loadNationalStandings();
+      loadLeadersInto('nationalLeadersSlot', state.nationalLeague, function (reqLeague) {
+        return getRoute().name === 'national' && state.nationalLeague === reqLeague;
+      });
+      loadNationalMatches();
+    });
+
+    loadNationalStandings();
+    loadLeadersInto('nationalLeadersSlot', state.nationalLeague, function (reqLeague) {
+      return getRoute().name === 'national' && state.nationalLeague === reqLeague;
+    });
+    loadNationalMatches();
+    loadNationalUzNews();
+
+    state.pollTimer = setInterval(function () {
+      if (document.visibilityState === 'visible' && getRoute().name === 'national') {
+        loadNationalMatches();
+      }
+    }, 60000);
+  }
+
+  function loadNationalStandings() {
+    var slot = document.getElementById('nationalStandingsSlot');
+    if (!slot) return;
+    var reqLeague = state.nationalLeague;
+    apiGet('/standings', { league: reqLeague })
+      .then(function (res) {
+        if (getRoute().name !== 'national' || state.nationalLeague !== reqLeague) return;
+        var meta = document.getElementById('nationalSeasonMeta');
+        var compObj = INTERNATIONAL_LEAGUES.find(function (l) { return l.slug === reqLeague; });
+        var lTitle = getCompDisplayName(compObj) || (res.league && res.league.name) || reqLeague;
+        if (meta) meta.textContent = lTitle + (res.season ? (' • ' + res.season) : '');
+        var upd = document.getElementById('nationalUpdatedAt');
+        if (upd && res.updatedAt) upd.textContent = t('common.lastUpdated') + ': ' + formatTime(res.updatedAt);
+        var tables = Array.isArray(res.tables) ? res.tables.filter(function (tb) { return tb.rows && tb.rows.length; }) : [];
+        if (tables.length) {
+          slot.innerHTML = buildStandingsHtml(tables, reqLeague, false);
+          wireFavoriteTeamButtons(slot);
+        } else {
+          slot.innerHTML = '<div class="state-box">' + esc(t('nationalPage.noStandingsYet')) + '</div>';
+        }
+      })
+      .catch(function () {
+        if (slot && state.nationalLeague === reqLeague) {
+          slot.innerHTML = '<div class="state-box">' + esc(t('nationalPage.noStandingsYet')) + '</div>';
+        }
+      });
+  }
+
+  function loadNationalMatches() {
+    var slot = document.getElementById('nationalMatchesSlot');
+    if (!slot) return;
+    var reqLeague = state.nationalLeague;
+    Promise.allSettled([
+      apiGet('/matches', { league: reqLeague, range: 'today', tz: state.timeZone }),
+      apiGet('/matches', { league: reqLeague, range: 'upcoming', tz: state.timeZone }),
+      apiGet('/matches', { league: reqLeague, range: 'results', tz: state.timeZone })
+    ]).then(function (results) {
+      if (getRoute().name !== 'national' || state.nationalLeague !== reqLeague) return;
+      var seen = {};
+      var merged = [];
+      results.forEach(function (r) {
+        if (r.status !== 'fulfilled' || !r.value || !r.value.matches) return;
+        r.value.matches.forEach(function (m) {
+          if (!seen[m.id]) {
+            seen[m.id] = true;
+            merged.push(m);
+          }
+        });
+      });
+      merged.sort(function (a, b) {
+        var aLive = a.status && a.status.isLive ? 1 : 0;
+        var bLive = b.status && b.status.isLive ? 1 : 0;
+        if (bLive !== aLive) return bLive - aLive;
+        var aSched = a.status && a.status.isScheduled ? 1 : 0;
+        var bSched = b.status && b.status.isScheduled ? 1 : 0;
+        if (bSched !== aSched) return bSched - aSched;
+        return new Date(b.date).getTime() - new Date(a.date).getTime();
+      });
+      var list = merged.slice(0, 16);
+      slot.innerHTML = list.length
+        ? '<div class="grid-2">' + list.map(function (m) { return buildMatchCardHtml(m, true); }).join('') + '</div>'
+        : '<div class="state-box">' + esc(t('nationalPage.noMatchesNow')) + '</div>';
+      wireMatchCardActions(slot);
+    }).catch(function () {
+      if (slot) slot.innerHTML = '<div class="state-box">' + esc(t('nationalPage.noMatchesNow')) + '</div>';
+    });
+  }
+
+  function loadNationalUzNews() {
+    var slot = document.getElementById('nationalUzNewsSlot');
+    if (!slot) return;
+    var reqLang = state.lang;
+    apiGet('/news', { category: 'all', limit: 60, lang: reqLang })
+      .then(function (res) {
+        if (getRoute().name !== 'national' || state.lang !== reqLang) return;
+        var all = (res && res.articles) || [];
+        var uzRe = /\b(uzbek|o'zbek|ozbek|ufa|pfl|khusanov|husanov|xusanov|shomurodov|fayzullaev|urunov|masharipov|pakhtakor|paxtakor|nasaf|superliga)\b/i;
+        var uzList = all.filter(function (a) {
+          return a.isUzbekistan || uzRe.test((a.headline || '') + ' ' + (a.description || ''));
+        });
+        var finalItems = (uzList.length ? uzList : all.filter(function (a) { return a.category === 'international'; })).slice(0, 6);
+        slot.innerHTML = finalItems.length
+          ? '<div class="grid-3">' + finalItems.map(buildNewsCardHtml).join('') + '</div>'
+          : '<div class="state-box">' + esc(t('common.noNews')) + '</div>';
+        slot.querySelectorAll('[data-article-idx]').forEach(function (card) {
+          card.addEventListener('click', function () {
+            openArticleModal(finalItems[Number(card.getAttribute('data-article-idx'))]);
+          });
+        });
+      })
+      .catch(function () {
+        if (slot) slot.innerHTML = '<div class="state-box">' + esc(t('common.noNews')) + '</div>';
+      });
   }
 
   // --- Standings Page ---
@@ -3846,13 +4083,17 @@
     '</div>';
   }
 
-  function loadStandingsLeaders() {
-    var slot = document.getElementById('leadersSlot');
+  function loadLeadersInto(slotId, reqLeague, isValidFn) {
+    var slot = document.getElementById(slotId);
     if (!slot) return;
-    var reqLeague = state.standingsLeague;
-    directEspnFallback('/leaders', { league: reqLeague })
+    apiGet('/leaders', { league: reqLeague })
       .then(function (data) {
-        if (getRoute().name !== 'standings' || state.standingsLeague !== reqLeague) return;
+        var hasData = data && ((data.scorers && data.scorers.length) || (data.assists && data.assists.length));
+        if (hasData) return data;
+        return directEspnFallback('/leaders', { league: reqLeague }).catch(function () { return data || { scorers: [], assists: [] }; });
+      })
+      .then(function (data) {
+        if (isValidFn && !isValidFn(reqLeague)) return;
         function renderPanel() {
           slot.innerHTML = buildLeadersPanelHtml(data);
           slot.querySelectorAll('[data-leaders-tab]').forEach(function (btn) {
@@ -3865,10 +4106,16 @@
         renderPanel();
       })
       .catch(function () {
-        if (slot && state.standingsLeague === reqLeague) {
+        if (slot && (!isValidFn || isValidFn(reqLeague))) {
           slot.innerHTML = buildLeadersPanelHtml({ scorers: [], assists: [] });
         }
       });
+  }
+
+  function loadStandingsLeaders() {
+    loadLeadersInto('leadersSlot', state.standingsLeague, function (reqLeague) {
+      return getRoute().name === 'standings' && state.standingsLeague === reqLeague;
+    });
   }
 
   function loadStandingsData() {
@@ -5005,8 +5252,9 @@
     }
     switch (route.name) {
       case 'live': renderLivePage(); break;
-      case 'matches': renderMatchesPage(); break;
+      case 'matches': renderMatchesPage(route); break;
       case 'leagues': renderLeaguesPage(); break;
+      case 'national': renderNationalTeamsPage(route); break;
       case 'standings': renderStandingsPage(route); break;
       case 'news': renderNewsPage(route); break;
       case 'teams': renderTeamsPage(route); break;

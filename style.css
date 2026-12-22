@@ -143,7 +143,7 @@ html.dark .navbar {
 }
 
 .navbar .container {
-  max-width: 1580px;
+  max-width: 1640px;
 }
 
 .navbar-inner {
@@ -151,7 +151,7 @@ html.dark .navbar {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 24px;
+  gap: 16px;
 }
 
 .brand-link {
@@ -181,10 +181,10 @@ html.dark .navbar {
   display: none;
   align-items: center;
   justify-content: center;
-  gap: clamp(3px, 0.45vw, 10px);
+  gap: clamp(2px, 0.35vw, 8px);
   flex: 1;
   min-width: 0;
-  padding: 0 18px;
+  padding: 0 10px;
 }
 
 @media (min-width: 1240px) {
@@ -195,10 +195,10 @@ html.dark .navbar {
   position: relative;
   display: inline-flex;
   align-items: center;
-  gap: 6px;
-  padding: 6px 7px;
+  gap: 5px;
+  padding: 6px 6px;
   border-radius: 10px;
-  font-size: 0.75rem;
+  font-size: 0.72rem;
   font-weight: 600;
   white-space: nowrap;
   flex-shrink: 0;
@@ -206,17 +206,17 @@ html.dark .navbar {
   transition: color 180ms ease, background-color 180ms ease;
 }
 
-@media (min-width: 1400px) {
+@media (min-width: 1420px) {
   .nav-item {
-    padding: 6px 9px;
-    font-size: 0.79rem;
+    padding: 6px 8px;
+    font-size: 0.76rem;
   }
 }
 
-@media (min-width: 1560px) {
+@media (min-width: 1580px) {
   .nav-item {
-    padding: 7px 11px;
-    font-size: 0.83rem;
+    padding: 7px 10px;
+    font-size: 0.81rem;
   }
 }
 
@@ -480,7 +480,7 @@ html.dark .navbar {
 @media (min-width: 640px) { .hide-xs { display: block; } }
 @media (min-width: 768px) { .hide-sm { display: inline; } }
 
-@media (min-width: 1240px) and (max-width: 1559px) {
+@media (min-width: 1240px) and (max-width: 1619px) {
   #tzLabelShort { display: none; }
 }
 
