@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-22-v5",
-  "lastHourlySyncKey": "2026-12-22-14",
-  "lastNewsBucketKey": "2026-12-22-14-3",
+  "lastHourlySyncKey": "2026-12-22-15",
+  "lastNewsBucketKey": "2026-12-22-15-2",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -286,7 +286,9 @@
     "388c28e960a26",
     "8dccf4f39d0e7",
     "bbc_https://www.bbc.co.uk/sport/football/articles/c3vggw4rvwz7o?at_medium=RSS&amp;at_campaign=rss",
-    "48225d1f4f32b"
+    "48225d1f4f32b",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/c64gnnegex0lo?at_medium=RSS&amp;at_campaign=rss",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cmd9982k58nwo?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
     "arteta odegaard bilan muzokaralarni tasdiqladi va kronkes yangi vinger borasida qaror qabul qilishini aytdi",
@@ -725,7 +727,11 @@
     "neymar extends contract with santos",
     "neymar santos bilan shartnomasini uzaytirdi",
     "the world s smallest soccer league isles of scilly s two teams play every week",
-    "dunyodagi eng kichik futbol ligasi ssilli orollarining ikkita jamoasi har hafta o ynaydi"
+    "dunyodagi eng kichik futbol ligasi ssilli orollarining ikkita jamoasi har hafta o ynaydi",
+    "the arsenal youngster stepping out of his comfort zone to make a name for himself",
+    "arsenal ning yosh yigiti o z nomini yaratish uchun o zining konfor zonasidan chiqib ketdi",
+    "imps lost 1 9m in league one title winning season",
+    "imps liga birinchi chempionlik mavsumida 1 9 million funt sterling yo qotdi"
   ],
   "postedMatchResults": [
     "401932187",
