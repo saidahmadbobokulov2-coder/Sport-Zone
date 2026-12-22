@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-22-v5",
-  "lastHourlySyncKey": "2026-12-23-0",
-  "lastNewsBucketKey": "2026-12-23-0-2",
+  "lastHourlySyncKey": "2026-12-23-1",
+  "lastNewsBucketKey": "2026-12-23-1-0",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -312,7 +312,9 @@
     "championatasia_championatasia/238210",
     "sky_https://www.skysports.com/football/news/11095/13626854/man-utd-transfer-news-ivan-toney-among-striker-targets-as-united-consider-january-move-for-al-ahli-forward",
     "7bd2996e21d00",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/cw8ddj7810j0o?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cw8ddj7810j0o?at_medium=RSS&amp;at_campaign=rss",
+    "bbc_https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&amp;at_campaign=rss",
+    "982ed826788a0"
   ],
   "postedNewsTitles": [
     "arteta odegaard bilan muzokaralarni tasdiqladi va kronkes yangi vinger borasida qaror qabul qilishini aytdi",
@@ -794,7 +796,11 @@
     "emotional jude bellingham humbled to receive freedom of dudley",
     "hissiyotli jude bellingham dadli erkinligini qabul qilish uchun kamtar bo ldi",
     "ruiz leaves brighton after only four months",
-    "ruiz atigi to rt oydan keyin braytonni tark etadi"
+    "ruiz atigi to rt oydan keyin braytonni tark etadi",
+    "six members of maradona s medical team guilty of contributing to his death",
+    "maradona tibbiy guruhining olti a zosi uning o limiga hissa qo shganlikda aybdor",
+    "unai emery aston villa s win at chelsea is my christmas",
+    "unai emeri aston villa ning chelsi dagi g alabasi bu mening rojdestvom"
   ],
   "postedMatchResults": [
     "401932187",
@@ -1024,7 +1030,8 @@
     "401879202",
     "401882765",
     "401885362",
-    "401885363"
+    "401885363",
+    "401885358"
   ],
   "postedSquads": [],
   "postedKickoffs": [
@@ -1126,7 +1133,8 @@
     "S303ob-AI8g",
     "eRp9kjtFUKM",
     "8vnYVo-dhSc",
-    "0ZUQDQE7KJQ"
+    "0ZUQDQE7KJQ",
+    "Y1frgH1RgEw"
   ],
   "postedVideoTitles": [
     "maguire headbutts heaven episode 4 the mockumentary crystal palace 2 1 manchester united",
@@ -1151,7 +1159,8 @@
     "real madrid ended 2026 without winning a single trophy",
     "adi s apache",
     "man utd are bottom episode 5 the mockumentary arsenal 3 2 manchester united highlights",
-    "who is the most handsome footballer of all time"
+    "who is the most handsome footballer of all time",
+    "man utd are bottom the charity song premierleague football manchesterunited"
   ],
   "liveMatchSnapshots": {
     "401874777": {
@@ -1638,12 +1647,14 @@
       "updatedAt": 1797891195248
     },
     "401885363": {
-      "hs": 0,
+      "hs": 1,
       "as": 0,
       "halftimePosted": false,
-      "lastAnnouncedScore": "",
-      "postedGoalKeys": [],
-      "updatedAt": 1797967356037
+      "lastAnnouncedScore": "1:0",
+      "postedGoalKeys": [
+        "2994:44"
+      ],
+      "updatedAt": 1797969924032
     },
     "401885364": {
       "hs": 1,
