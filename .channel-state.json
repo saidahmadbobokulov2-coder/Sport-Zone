@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-22-v5",
-  "lastHourlySyncKey": "2026-12-22-20",
-  "lastNewsBucketKey": "2026-12-22-20-4",
+  "lastHourlySyncKey": "2026-12-22-21",
+  "lastNewsBucketKey": "2026-12-22-21-3",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -302,7 +302,10 @@
     "bbc_https://www.bbc.co.uk/sport/football/articles/c9333v514ynyo?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cmx22lxg55ldo?at_medium=RSS&amp;at_campaign=rss",
     "ca_championatasia/238192",
-    "championatasia_championatasia/238192"
+    "championatasia_championatasia/238192",
+    "ca_championatasia/238195",
+    "championatasia_championatasia/238195",
+    "sky_https://www.skysports.com/football/news/11095/13626432/premier-league-fixtures-on-sky-sports-arsenal-vs-liverpool-and-man-utd-vs-arsenal-among-live-games"
   ],
   "postedNewsTitles": [
     "arteta odegaard bilan muzokaralarni tasdiqladi va kronkes yangi vinger borasida qaror qabul qilishini aytdi",
@@ -770,7 +773,10 @@
     "shotlandiyalik hujumchi devidson tottenxem ga o tdi",
     "southampton fined 80k over inflammatory behaviour in boro match",
     "sautgempton boro o yinidagi yallig lanish harakati uchun 80 ming funt jarimaga tortdi",
-    "ozarbayjon prezidenti"
+    "ozarbayjon prezidenti",
+    "futbol klubi shunchaki maydondagi 90 daqiqalik o yin degani emas",
+    "arsenal s clashes with man utd and liverpool among games live on sky in february",
+    "fevral oyida sky telekanalida jonli efirda arsenal ning manchester yunayted va liverpul bilan o yinlarini tomosha qiling"
   ],
   "postedMatchResults": [
     "401932187",
