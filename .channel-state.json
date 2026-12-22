@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-22-v5",
   "lastHourlySyncKey": "2026-12-22-8",
-  "lastNewsBucketKey": "2026-12-22-8-0",
+  "lastNewsBucketKey": "2026-12-22-8-5",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -271,7 +271,9 @@
     "bbc_https://www.bbc.co.uk/sport/football/articles/ck0jjpj3d238o?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cx7vv5vzr7reo?at_medium=RSS&amp;at_campaign=rss",
     "sky_https://www.skysports.com/football/news/11095/13626649/chelsea-0-2-aston-villa-inconsistent-chelsea-once-again-pay-the-price-for-defensive-immaturity-in-home-defeat",
-    "sky_https://www.skysports.com/watch/video/13626646/chelsea-0-2-aston-villa-premier-league-highlights"
+    "sky_https://www.skysports.com/watch/video/13626646/chelsea-0-2-aston-villa-premier-league-highlights",
+    "e98f77248fe1e",
+    "sky_https://www.skysports.com/football/live-blog/11095/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
   ],
   "postedNewsTitles": [
     "arteta odegaard bilan muzokaralarni tasdiqladi va kronkes yangi vinger borasida qaror qabul qilishini aytdi",
@@ -681,7 +683,11 @@
     "biri yugurib ketdi biri ag darildi aston villa ning qizil kartochkasi betartiblikda qoldi",
     "erratic immature and inconsistent chelsea s issues laid bare after villa loss",
     "beqaror yetuk bo lmagan va nomuvofiq villa mag lubiyatidan keyin chelsi ning muammolari oshkor bo ldi",
-    "alysson scores twice as 10 man villa beat chelsea in chaotic contest"
+    "alysson scores twice as 10 man villa beat chelsea in chaotic contest",
+    "recap carlos tevez s farewell as lionel messi leads star studded tribute at la bombonera",
+    "karlos tevesning xayrlashuvi haqida qisqacha ma lumot lionel messi la bombonera stadionida yulduzlarga bag ishlangan marosimga boshchilik qildi",
+    "chelsea latest carra says chavarria too small to be premier league full back",
+    "chelsi dagi so nggi yangiliklar karra chavarriya premer liga himoyachisi bo lish uchun juda kichikligini aytdi"
   ],
   "postedMatchResults": [
     "401932187",
