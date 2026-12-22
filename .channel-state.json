@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-22-v5",
   "lastHourlySyncKey": "2026-12-23-2",
-  "lastNewsBucketKey": "2026-12-23-2-1",
+  "lastNewsBucketKey": "2026-12-23-2-5",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -318,7 +318,9 @@
     "63cc54603577d",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cmwyyexr9q8vo?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o?at_medium=RSS&amp;at_campaign=rss",
-    "bbc_https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&amp;at_campaign=rss",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cvgllknrn6ewo?at_medium=RSS&amp;at_campaign=rss",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cmkgg9l83w00o?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
     "arteta odegaard bilan muzokaralarni tasdiqladi va kronkes yangi vinger borasida qaror qabul qilishini aytdi",
@@ -812,7 +814,11 @@
     "richarlison agrees to join trabzonspor from tottenham",
     "richarlison tottenxem dan trabzonspor ga o tishga rozi bo ldi",
     "court upholds rubiales conviction over world cup kiss",
-    "sud rubialesning jahon chempionatida o pishi bo yicha ayblovini o z kuchida qoldirdi"
+    "sud rubialesning jahon chempionatida o pishi bo yicha ayblovini o z kuchida qoldirdi",
+    "arsenal and palace last u21 sides to exit efl trophy",
+    "arsenal va plass efl trophydan chiqish uchun oxirgi u21 jamoalari",
+    "sunderland want amad return wednesday s gossip",
+    "sanderlend amadning qaytishini istaydi chorshanba kungi g iybat"
   ],
   "postedMatchResults": [
     "401932187",
@@ -1607,19 +1613,13 @@
     },
     "401885358": {
       "hs": 0,
-      "as": 0,
-      "halftimePosted": false,
-      "lastAnnouncedScore": "",
-      "postedGoalKeys": [],
-      "streamLinks": {
-        "youtube": {
-          "url": "https://www.youtube.com/watch?v=n8EQ3Q2hLVA",
-          "title": "✅ LIVE | SPORTING CP VS ESTORIL | LIGA PORTUGAL | LIVE SCORE",
-          "channelName": "Fry Irish"
-        },
-        "telegram": null
-      },
-      "updatedAt": 1797974192738
+      "as": 1,
+      "halftimePosted": true,
+      "lastAnnouncedScore": "0:1",
+      "postedGoalKeys": [
+        "12216:36"
+      ],
+      "updatedAt": 1797976235944
     },
     "401885359": {
       "hs": 0,
