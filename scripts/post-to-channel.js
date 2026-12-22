@@ -426,6 +426,7 @@ const LEAGUE_UZ_NAME = {
   'conmebol.america': 'Amerika Kubogi',
   'afc.asian.cup': 'Osiyo Kubogi',
   'caf.nations': 'Afrika Kubogi',
+  'concacaf.nations.league': 'CONCACAF Millatlar Ligasi',
   'concacaf.nations': 'CONCACAF Millatlar Ligasi',
   'fifa.friendly': "O'rtoqlik o'yini"
 };
@@ -665,7 +666,7 @@ function matchPriorityScore(m) {
   const slug = m.league?.slug || '';
   if (slug === 'uefa.champions' || slug === 'eng.1' || slug === 'esp.1') score += 10;
   else if (['uefa.nations', 'fifa.world', 'uefa.euro', 'conmebol.america', 'afc.asian.cup', 'caf.nations', 'fifa.worldq.afc', 'fifa.worldq.uefa'].includes(slug)) score += 9;
-  else if (['esp.copa_del_rey', 'eng.league_cup', 'eng.fa', 'ita.1', 'ger.1', 'fra.1', 'uefa.europa', 'fifa.worldq.conmebol', 'fifa.worldq.caf', 'concacaf.nations'].includes(slug)) score += 7;
+  else if (['esp.copa_del_rey', 'eng.league_cup', 'eng.fa', 'ita.1', 'ger.1', 'fra.1', 'uefa.europa', 'fifa.worldq.conmebol', 'fifa.worldq.caf', 'concacaf.nations.league'].includes(slug)) score += 7;
   else if (['uefa.europa.conf', 'ita.coppa_italia', 'ger.dfb_pokal', 'fra.coupe_de_france', 'fifa.friendly'].includes(slug)) score += 5;
   else if (slug === 'ksa.1') score += 2;
   return score;
@@ -1176,6 +1177,7 @@ const TOP_RESULT_LEAGUES = new Set([
   'conmebol.america',
   'afc.asian.cup',
   'caf.nations',
+  'concacaf.nations.league',
   'concacaf.nations',
   'fifa.friendly'
 ]);

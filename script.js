@@ -84,7 +84,7 @@
     { slug: 'conmebol.america', name: 'Copa América', uzName: 'Copa América', shortName: 'COPA', country: 'South America', logo: makeIntlBadge('COPA', '#0c4a6e', '#1d4ed8', '#fbbf24', 'trophy') },
     { slug: 'afc.asian.cup', name: 'AFC Asian Cup', uzName: 'AFC Osiyo Kubogi', shortName: 'ACUP', country: 'Asia', logo: makeIntlBadge('ASIA', '#4c1d95', '#9d174d', '#fbbf24', 'trophy') },
     { slug: 'caf.nations', name: 'Africa Cup of Nations', uzName: 'Afrika Kubogi (AFCON)', shortName: 'AFCON', country: 'Africa', logo: makeIntlBadge('AFCON', '#064e3b', '#991b1b', '#fbbf24', 'trophy') },
-    { slug: 'concacaf.nations', name: 'CONCACAF Nations League', uzName: 'CONCACAF Millatlar Ligasi', shortName: 'CNL', country: 'North America', logo: makeIntlBadge('CNL', '#0f172a', '#0369a1', '#facc15', 'ribbon') },
+    { slug: 'concacaf.nations.league', name: 'CONCACAF Nations League', uzName: 'CONCACAF Millatlar Ligasi', shortName: 'CNL', country: 'North America', logo: makeIntlBadge('CNL', '#0f172a', '#0369a1', '#facc15', 'ribbon') },
     { slug: 'fifa.friendly', name: 'International Friendly', uzName: "Xalqaro o'rtoqlik", shortName: 'INTL', country: 'World', logo: makeIntlBadge('INTL', '#0f172a', '#115e59', '#34d399', 'globe') }
   ];
   var INTL_SLUG_SET = {};
@@ -645,7 +645,7 @@
       if (!slug && cid === 5 && /troph|super cup/i.test(lower)) slug = 'fra.super_cup';
       if (!slug && cid === 122 && /pro|saudi|super cup|king/i.test(lower)) slug = 'ksa.1';
       if (!slug && cid === 11 && /primeira|liga portugal|taça/i.test(lower)) slug = 'por.1';
-      if (!slug && /concacaf nations league/i.test(lower)) slug = 'concacaf.nations';
+      if (!slug && /concacaf nations league/i.test(lower)) slug = 'concacaf.nations.league';
       if (!slug && /nations league/i.test(lower)) slug = 'uefa.nations';
       if (!slug && /world cup.*qualif|wc.*qualif/i.test(lower)) {
         slug = /asia|afc/i.test(lower) ? 'fifa.worldq.afc'
@@ -872,7 +872,7 @@
           }
         });
 
-        if (!ok) throw new Error('Failed to fetch');
+        if (!ok && isAllLeagues) throw new Error('Failed to fetch');
 
         if (!win.skipDateCrop) {
           out = out.filter(function (m) {
@@ -1281,7 +1281,7 @@
       var SOFASCORE_UT_MAP = {
         'eng.1': 17, 'esp.1': 8, 'ita.1': 23, 'ger.1': 35, 'fra.1': 34,
         'uefa.champions': 7, 'uefa.europa': 679, 'por.1': 238, 'ksa.1': 955, 'usa.1': 242,
-        'uefa.nations': 10783, 'concacaf.nations': 14100, 'fifa.worldq.concacaf': 14,
+        'uefa.nations': 10783, 'concacaf.nations.league': 14100, 'concacaf.nations': 14100, 'fifa.worldq.concacaf': 14,
         'fifa.world': 16, 'uefa.euro': 1, 'conmebol.america': 133,
         'afc.asian.cup': 246, 'caf.nations': 270
       };
@@ -4048,13 +4048,6 @@
           '</div>' +
           '<div id="nationalMatchesSlot">' + renderMatchSkeletons(4) + '</div>' +
         '</section>' +
-        '<section class="section-block">' +
-          '<div class="section-head">' +
-            '<h2 class="section-title">' + svgIcon('news', 'ui-icon-lg accent') + ' ' + esc(t('nationalPage.uzbekistanTitle')) + '</h2>' +
-            '<a href="#news" class="link-more">' + esc(t('common.viewAll')) + svgIcon('arrowRight', 'ui-icon-sm arrow-right-icon') + '</a>' +
-          '</div>' +
-          '<div id="nationalUzNewsSlot"><div class="grid-3"><div class="skeleton" style="height:260px;"></div><div class="skeleton" style="height:260px;"></div><div class="skeleton" style="height:260px;"></div></div></div>' +
-        '</section>' +
       '</div>';
 
     document.querySelectorAll('[data-nat-league]').forEach(function (btn) {
@@ -4077,7 +4070,6 @@
       return getRoute().name === 'national' && state.nationalLeague === reqLeague;
     });
     loadNationalMatches();
-    loadNationalUzNews();
 
     state.pollTimer = setInterval(function () {
       if (document.visibilityState === 'visible' && getRoute().name === 'national') {
@@ -4122,17 +4114,19 @@
       .then(function (res) {
         if (getRoute().name !== 'national' || state.nationalLeague !== reqLeague) return;
         var list = (res && res.matches) || [];
-        if (list.length) return list;
+        if (list.length) return { list: list, fallbackAll: false };
         return apiGet('/matches', { league: 'all', range: 'upcoming', tz: state.timeZone })
           .then(function (allRes) {
-            return ((allRes && allRes.matches) || []).filter(function (m) {
+            var intlOnly = ((allRes && allRes.matches) || []).filter(function (m) {
               return m.league && INTL_SLUG_SET[m.league.slug];
             });
+            return { list: intlOnly, fallbackAll: true };
           })
-          .catch(function () { return []; });
+          .catch(function () { return { list: [], fallbackAll: false }; });
       })
-      .then(function (list) {
-        if (!list || getRoute().name !== 'national' || state.nationalLeague !== reqLeague) return;
+      .then(function (payload) {
+        if (!payload || getRoute().name !== 'national' || state.nationalLeague !== reqLeague) return;
+        var list = payload.list || [];
         var upcomingOrLive = list.filter(function (m) { return m.status && (m.status.isLive || m.status.isScheduled); });
         upcomingOrLive.sort(function (a, b) {
           var liveDiff = Number(Boolean(b.status && b.status.isLive)) - Number(Boolean(a.status && a.status.isLive));
@@ -4143,6 +4137,14 @@
         completed.sort(function (a, b) { return new Date(b.date).getTime() - new Date(a.date).getTime(); });
 
         var html = '';
+        if (payload.fallbackAll && list.length) {
+          var fbNote = state.lang === 'ru'
+            ? 'Матчи выбранного турнира скоро появятся — показаны другие матчи сборных:'
+            : state.lang === 'en'
+              ? 'No fixtures currently scheduled for this competition — showing other national team matches:'
+              : "Ushbu turnirda hozircha yaqin o'yinlar rejalashtirilmagan — boshqa terma jamoalar o'yinlari:";
+          html += '<div class="muted" style="margin-bottom:10px;font-size:0.82rem;">' + esc(fbNote) + '</div>';
+        }
         if (upcomingOrLive.length) {
           var upLbl = state.lang === 'ru' ? 'Предстоящие и Live матчи' : state.lang === 'en' ? 'Upcoming & Live Matches' : "Bo'ladigan va jonli o'yinlar";
           html += '<h3 style="margin:0 0 10px;font-size:0.95rem;color:var(--accent);">' + esc(upLbl) + '</h3>' +
@@ -4158,31 +4160,6 @@
       })
       .catch(function () {
         if (slot) slot.innerHTML = '<div class="state-box">' + esc(t('nationalPage.noMatchesNow')) + '</div>';
-      });
-  }
-
-  function loadNationalUzNews() {
-    var slot = document.getElementById('nationalUzNewsSlot');
-    if (!slot) return;
-    var reqLang = state.lang;
-    apiGet('/news', { category: 'uzbekistan', limit: 6, lang: reqLang })
-      .then(function (res) {
-        if (getRoute().name !== 'national' || state.lang !== reqLang) return;
-        var uzRe = /\b(uzbek|o'zbek|ozbek|ufa|o'fa|pfl|khusanov|husanov|xusanov|shomurodov|fayzullaev|urunov|masharipov|pakhtakor|paxtakor|nasaf|neftchi|navbahor|bunyodkor|superliga|terma jamoa)\b/i;
-        var finalItems = ((res && res.articles) || []).filter(function (a) {
-          return a.isUzbekistan || a.category === 'uzbekistan' || uzRe.test((a.headline || '') + ' ' + (a.description || ''));
-        }).slice(0, 6);
-        slot.innerHTML = finalItems.length
-          ? '<div class="grid-3">' + finalItems.map(buildNewsCardHtml).join('') + '</div>'
-          : '<div class="state-box">' + esc(state.lang === 'ru' ? 'Новости футбола Узбекистана пока не найдены.' : state.lang === 'en' ? 'No Uzbekistan football news found right now.' : "O'zbekiston futboli bo'yicha yangiliklar hozircha topilmadi.") + '</div>';
-        slot.querySelectorAll('[data-article-idx]').forEach(function (card) {
-          card.addEventListener('click', function () {
-            openArticleModal(finalItems[Number(card.getAttribute('data-article-idx'))]);
-          });
-        });
-      })
-      .catch(function () {
-        if (slot) slot.innerHTML = '<div class="state-box">' + esc(t('common.noNews')) + '</div>';
       });
   }
 
