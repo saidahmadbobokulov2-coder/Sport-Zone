@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-22-v5",
   "lastHourlySyncKey": "2026-12-22-16",
-  "lastNewsBucketKey": "2026-12-22-16-0",
+  "lastNewsBucketKey": "2026-12-22-16-4",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -290,7 +290,9 @@
     "bbc_https://www.bbc.co.uk/sport/football/articles/c64gnnegex0lo?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cmd9982k58nwo?at_medium=RSS&amp;at_campaign=rss",
     "a0bafaf57ee5d",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/cv622rew623do?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cv622rew623do?at_medium=RSS&amp;at_campaign=rss",
+    "sky_https://www.skysports.com/football/news/11095/13626509/mauricio-pochettinos-switch-to-a-back-three-could-tactical-tweak-keep-man-utd-in-premier-league",
+    "be4e277d80ab5"
   ],
   "postedNewsTitles": [
     "arteta odegaard bilan muzokaralarni tasdiqladi va kronkes yangi vinger borasida qaror qabul qilishini aytdi",
@@ -737,7 +739,11 @@
     "alonso chelsea are conceding too many goals from small chances",
     "alonso chelsi kichik imkoniyatlardan juda ko p gol o tkazib yubormoqda",
     "top for christmas but will 2027 deliver for boro",
-    "rojdestvo uchun eng yaxshi lekin 2027 boro uchun beradi"
+    "rojdestvo uchun eng yaxshi lekin 2027 boro uchun beradi",
+    "the tactical tweak that could save man utd from relegation",
+    "myu ni quyi ligaga tushib ketishdan qutqarishi mumkin bo lgan taktik o zgarishlar",
+    "chelsea s failing transfer strategy on full display in aston villa loss",
+    "chelsi ning muvaffaqiyatsiz transfer strategiyasi aston villa da mag lubiyatga uchradi"
   ],
   "postedMatchResults": [
     "401932187",
