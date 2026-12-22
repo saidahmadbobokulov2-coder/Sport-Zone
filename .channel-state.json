@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-22-v5",
-  "lastHourlySyncKey": "2026-12-22-18",
-  "lastNewsBucketKey": "2026-12-22-18-2",
+  "lastHourlySyncKey": "2026-12-22-19",
+  "lastNewsBucketKey": "2026-12-22-19-1",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -296,7 +296,9 @@
     "bbc_https://www.bbc.co.uk/news/articles/ckz6qq6je168o?at_medium=RSS&amp;at_campaign=rss",
     "sky_https://www.skysports.com/football/news/11095/13616687/bobby-copping-interview-forced-to-quit-football-due-to-head-injury-but-now-reinventing-himself-at-lincoln-city",
     "bbc_https://www.bbc.co.uk/news/articles/ck0jjwgley8do?at_medium=RSS&amp;at_campaign=rss",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/cmdxxr2yzkj9o?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cmdxxr2yzkj9o?at_medium=RSS&amp;at_campaign=rss",
+    "sky_https://www.skysports.com/football/news/11095/13616075/johan-manzambi-brings-more-than-assists-to-aston-villa-8211-he-is-one-of-the-most-fun-players-to-watch-in-the-premier-league",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
     "arteta odegaard bilan muzokaralarni tasdiqladi va kronkes yangi vinger borasida qaror qabul qilishini aytdi",
@@ -755,7 +757,11 @@
     "england superstar bellingham honoured by hometown",
     "angliya terma jamoasi yulduzi bellingemni tug ilgan shahri taqdirladi",
     "man utd target watkins has no interest in premier league return",
-    "myu ning maqsadli maqsadi uotkinsning premer ligaga qaytishiga qiziqishi yo q"
+    "myu ning maqsadli maqsadi uotkinsning premer ligaga qaytishiga qiziqishi yo q",
+    "why manzambi is such a fun addition to the premier league",
+    "nima uchun manzambi premer ligaga juda qiziqarli qo shimcha",
+    "man city appeal hearing concludes this is what happens now",
+    "man siti apellyatsiyasi yakunlandi hozir shunday bo ladi"
   ],
   "postedMatchResults": [
     "401932187",
