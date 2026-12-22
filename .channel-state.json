@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-22-v5",
   "lastHourlySyncKey": "2026-12-23-1",
-  "lastNewsBucketKey": "2026-12-23-1-0",
+  "lastNewsBucketKey": "2026-12-23-1-4",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -314,7 +314,9 @@
     "7bd2996e21d00",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cw8ddj7810j0o?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&amp;at_campaign=rss",
-    "982ed826788a0"
+    "982ed826788a0",
+    "63cc54603577d",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cmwyyexr9q8vo?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
     "arteta odegaard bilan muzokaralarni tasdiqladi va kronkes yangi vinger borasida qaror qabul qilishini aytdi",
@@ -800,7 +802,11 @@
     "six members of maradona s medical team guilty of contributing to his death",
     "maradona tibbiy guruhining olti a zosi uning o limiga hissa qo shganlikda aybdor",
     "unai emery aston villa s win at chelsea is my christmas",
-    "unai emeri aston villa ning chelsi dagi g alabasi bu mening rojdestvom"
+    "unai emeri aston villa ning chelsi dagi g alabasi bu mening rojdestvom",
+    "ten man aston villa survive var drama to beat chelsea at stamford bridge",
+    "o n kishilik aston villa var dramasidan omon qoldi va stemford brij da chelsi ni mag lub etdi",
+    "rangers hit with ticket sanctions over fans pyro use",
+    "reynjers muxlislarning pirodan foydalangani uchun chipta sanktsiyalari bilan urishdi"
   ],
   "postedMatchResults": [
     "401932187",
@@ -920,7 +926,8 @@
     "401885360",
     "401879202",
     "401882765",
-    "401885362"
+    "401885362",
+    "401885363"
   ],
   "postedDailyResultsDates": [
     "2026-12-19",
