@@ -1309,19 +1309,87 @@
         .then(parseEspnLeaders)
         .catch(function () { return { scorers: [], assists: [] }; });
 
+      var coreBase = 'https://sports.core.api.espn.com/v2/sports/soccer/leagues/' + encodeURIComponent(lSlug);
+      var corePromise = fetchJson(coreBase)
+        .then(function (lg) {
+          var sRef = lg && lg.season && lg.season.$ref;
+          if (!sRef) return fetchJson(coreBase + '/leaders');
+          return fetchJson(sRef).then(function (season) {
+            var directRef = (season && season.leaders && season.leaders.$ref) ||
+              (season && season.types && season.types.items && season.types.items[0] && season.types.items[0].leaders && season.types.items[0].leaders.$ref);
+            if (directRef) return fetchJson(directRef);
+            var yr = season && season.year;
+            return yr
+              ? fetchJson(coreBase + '/seasons/' + yr + '/types/1/leaders')
+                  .catch(function () { return fetchJson(coreBase + '/seasons/' + yr + '/types/2/leaders'); })
+              : fetchJson(coreBase + '/leaders');
+          });
+        })
+        .then(function (coreData) {
+          var cats = (coreData && coreData.categories) || [];
+          if (!cats.length) return { scorers: [], assists: [] };
+          var scorers = [];
+          var assists = [];
+          var tasks = cats.map(function (rawCat) {
+            var catP = (!rawCat.leaders && rawCat.$ref) ? fetchJson(rawCat.$ref) : Promise.resolve(rawCat);
+            return catP.then(function (cat) {
+              var cname = String((cat && (cat.name || cat.shortDisplayName || cat.displayName)) || '').toLowerCase();
+              var isGoal = (cname === 'goals' || cname === 'scoring' || (cname.indexOf('goal') !== -1 && cname.indexOf('against') === -1 && cname.indexOf('own') === -1));
+              var isAssist = cname.indexOf('assist') !== -1;
+              if (!isGoal && !isAssist) return;
+              var entries = (Array.isArray(cat.leaders) ? cat.leaders : []).slice(0, 10);
+              return Promise.all(entries.map(function (en) {
+                var athP = (en.athlete && !en.athlete.displayName && en.athlete.$ref)
+                  ? fetchJson(en.athlete.$ref).catch(function () { return en.athlete || {}; })
+                  : Promise.resolve(en.athlete || {});
+                var tmObj = en.team || (en.athlete && en.athlete.team) || {};
+                var tmP = (!tmObj.displayName && !tmObj.name && tmObj.$ref)
+                  ? fetchJson(tmObj.$ref).catch(function () { return tmObj; })
+                  : Promise.resolve(tmObj);
+                return Promise.all([athP, tmP]).then(function (pair) {
+                  var ath = pair[0] || {};
+                  var tm = pair[1] || {};
+                  var pid = String(ath.id || '');
+                  var tid = String(tm.id || '');
+                  var val = Number(en.value != null ? en.value : en.displayValue);
+                  return {
+                    id: pid,
+                    name: ath.displayName || ath.shortName || '',
+                    photo: (ath.headshot && ath.headshot.href) || (pid ? ('https://a.espncdn.com/i/headshots/soccer/players/full/' + pid + '.png') : ''),
+                    teamId: tid,
+                    teamName: tm.shortDisplayName || tm.abbreviation || tm.displayName || tm.name || '',
+                    teamLogo: pickLogo(tm) || (tid ? ('https://a.espncdn.com/i/teamlogos/soccer/500/' + tid + '.png') : ''),
+                    value: isNaN(val) ? 0 : Math.round(val),
+                    leagueSlug: lSlug
+                  };
+                });
+              })).then(function (resolved) {
+                var clean = resolved.filter(function (x) { return x.name && x.value > 0; });
+                if (isGoal && !scorers.length && clean.length) scorers = clean;
+                if (isAssist && !assists.length && clean.length) assists = clean;
+              });
+            }).catch(function () {});
+          });
+          return Promise.all(tasks).then(function () { return { scorers: scorers, assists: assists }; });
+        })
+        .catch(function () { return { scorers: [], assists: [] }; });
+
       var s365Promise = comp365Id
         ? fetchJson('https://webws.365scores.com/web/stats/?appTypeId=5&langId=1&timezoneName=Asia/Tashkent&userCountryId=1&withSeasons=true&competitions=' + comp365Id)
             .then(parse365Leaders)
             .catch(function () { return { scorers: [], assists: [] }; })
         : Promise.resolve({ scorers: [], assists: [] });
 
-      return Promise.all([espnPromise, s365Promise]).then(function (pair) {
-        var espnRes = pair[0];
-        var s365Res = pair[1];
+      return Promise.all([espnPromise, corePromise, s365Promise]).then(function (triple) {
+        var espnRes = triple[0];
+        var coreRes = triple[1];
+        var s365Res = triple[2];
+        var pickScorers = espnRes.scorers.length ? espnRes.scorers : (coreRes.scorers.length ? coreRes.scorers : s365Res.scorers);
+        var pickAssists = espnRes.assists.length ? espnRes.assists : (coreRes.assists.length ? coreRes.assists : s365Res.assists);
         var out = {
           league: lSlug,
-          scorers: (espnRes.scorers.length ? espnRes.scorers : s365Res.scorers).slice(0, 10),
-          assists: (espnRes.assists.length ? espnRes.assists : s365Res.assists).slice(0, 10)
+          scorers: pickScorers.slice(0, 10),
+          assists: pickAssists.slice(0, 10)
         };
         if (out.scorers.length || out.assists.length) {
           clientLeadersCache[lSlug] = out;
