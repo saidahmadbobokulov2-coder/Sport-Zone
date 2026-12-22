@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-22-v5",
-  "lastHourlySyncKey": "2026-12-22-7",
-  "lastNewsBucketKey": "2026-12-22-7-1",
+  "lastHourlySyncKey": "2026-12-22-8",
+  "lastNewsBucketKey": "2026-12-22-8-0",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -269,7 +269,9 @@
     "b90f43788f0d5",
     "cc082e9aa0945",
     "bbc_https://www.bbc.co.uk/sport/football/articles/ck0jjpj3d238o?at_medium=RSS&amp;at_campaign=rss",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/cx7vv5vzr7reo?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cx7vv5vzr7reo?at_medium=RSS&amp;at_campaign=rss",
+    "sky_https://www.skysports.com/football/news/11095/13626649/chelsea-0-2-aston-villa-inconsistent-chelsea-once-again-pay-the-price-for-defensive-immaturity-in-home-defeat",
+    "sky_https://www.skysports.com/watch/video/13626646/chelsea-0-2-aston-villa-premier-league-highlights"
   ],
   "postedNewsTitles": [
     "arteta odegaard bilan muzokaralarni tasdiqladi va kronkes yangi vinger borasida qaror qabul qilishini aytdi",
@@ -676,7 +678,10 @@
     "alysson outshines estevao as villa s 10m brazilian find impresses again",
     "alysson estevaodan ustun keldi villaning 10 million funt sterlinglik braziliyalik topilishi yana bir bor taassurot qoldirdi",
     "one rushed and one overturned aston villa s red card chaos",
-    "biri yugurib ketdi biri ag darildi aston villa ning qizil kartochkasi betartiblikda qoldi"
+    "biri yugurib ketdi biri ag darildi aston villa ning qizil kartochkasi betartiblikda qoldi",
+    "erratic immature and inconsistent chelsea s issues laid bare after villa loss",
+    "beqaror yetuk bo lmagan va nomuvofiq villa mag lubiyatidan keyin chelsi ning muammolari oshkor bo ldi",
+    "alysson scores twice as 10 man villa beat chelsea in chaotic contest"
   ],
   "postedMatchResults": [
     "401932187",
