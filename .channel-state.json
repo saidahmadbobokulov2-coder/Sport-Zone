@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-22-v5",
   "lastHourlySyncKey": "2026-12-22-22",
-  "lastNewsBucketKey": "2026-12-22-22-1",
+  "lastNewsBucketKey": "2026-12-22-22-5",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -307,7 +307,10 @@
     "championatasia_championatasia/238195",
     "sky_https://www.skysports.com/football/news/11095/13626432/premier-league-fixtures-on-sky-sports-arsenal-vs-liverpool-and-man-utd-vs-arsenal-among-live-games",
     "bbc_https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo?at_medium=RSS&amp;at_campaign=rss",
-    "sky_https://www.skysports.com/football/news/11095/13626862/sam-kerr-chelseas-joint-record-womens-goalscorer-rejoins-on-three-and-a-half-year-deal"
+    "sky_https://www.skysports.com/football/news/11095/13626862/sam-kerr-chelseas-joint-record-womens-goalscorer-rejoins-on-three-and-a-half-year-deal",
+    "ca_championatasia/238210",
+    "championatasia_championatasia/238210",
+    "sky_https://www.skysports.com/football/news/11095/13626854/man-utd-transfer-news-ivan-toney-among-striker-targets-as-united-consider-january-move-for-al-ahli-forward"
   ],
   "postedNewsTitles": [
     "arteta odegaard bilan muzokaralarni tasdiqladi va kronkes yangi vinger borasida qaror qabul qilishini aytdi",
@@ -782,7 +785,10 @@
     "kerr to rejoin chelsea just six months after leaving",
     "kerr chelsi ga qaytdi ketganidan atigi olti oy o tgach",
     "club legend kerr to rejoin chelsea women",
-    "klub afsonasi kerr chelsi ayollar jamoasiga qaytdi"
+    "klub afsonasi kerr chelsi ayollar jamoasiga qaytdi",
+    "eldor shomurodovdan navbatdagi gol",
+    "man utd consider toney move as january striker search intensifies",
+    "myu yanvar oyida hujumchi qidirish kuchayib borayotgani sababli tonining o tishi haqida o ylamoqda"
   ],
   "postedMatchResults": [
     "401932187",
