@@ -1,7 +1,7 @@
 {
-  "lastScheduleDate": "2026-12-22-v5",
-  "lastHourlySyncKey": "2026-12-23-3",
-  "lastNewsBucketKey": "2026-12-23-3-5",
+  "lastScheduleDate": "2026-12-23-v5",
+  "lastHourlySyncKey": "2026-12-23-4",
+  "lastNewsBucketKey": "2026-12-23-4-2",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -323,13 +323,11 @@
     "bbc_https://www.bbc.co.uk/sport/football/articles/cmkgg9l83w00o?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cq1md4r181pvo?at_medium=RSS&amp;at_campaign=rss",
     "9c600b23556f0",
-    "53389023acc33"
+    "53389023acc33",
+    "sky_https://www.skysports.com/football/news/11095/13626922/man-utd-make-espanyol-striker-roberto-fernandez-a-leading-transfer-target-in-january-window-paper-talk",
+    "230335883a9fa"
   ],
   "postedNewsTitles": [
-    "arsenal ayollari kushingni tayinlaydi",
-    "nyoni liverpul ni boyligini saqlab qolgan o smir yarim himoyachi",
-    "trey nyoni liverpul ning eng yangi mavsumida vaqtdan oldindaman",
-    "nima uchun arsenal kushingni bosh murabbiy qilish uchun 850 ming funt sarfladi",
     "amorim really happy at ac milan after difficult time in career at man united",
     "arsenal chelsea and man city discover wcl knockout opponents",
     "mikel arteta very dangerous man united will avoid premier league relegation",
@@ -825,7 +823,11 @@
     "are premier league referees biased against certain teams data explains",
     "premer liga hakamlari ayrim jamoalarga nisbatan noxolismi ma lumotlar tushuntiradi",
     "are arsenal s attacking options worst than last season",
-    "arsenal ning hujumdagi imkoniyatlari o tgan mavsumdagidan yomonmi"
+    "arsenal ning hujumdagi imkoniyatlari o tgan mavsumdagidan yomonmi",
+    "papers espanyol striker fernandez a leading target for man utd in january",
+    "gazetalar espanyol hujumchisi fernandes yanvar oyida manchester yunayted ning asosiy maqsadi",
+    "leboeuf believes palmer needs to wake up after chelsea s defeat vs aston villa",
+    "leboeufning fikricha palmer chelsi ning aston villa ga qarshi mag lubiyatidan keyin uyg onishi kerak"
   ],
   "postedMatchResults": [
     "401932187",
