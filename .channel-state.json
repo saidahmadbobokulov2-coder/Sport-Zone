@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-23-v7",
-  "lastHourlySyncKey": "2026-12-24-1",
-  "lastNewsBucketKey": "2026-12-24-1-4",
+  "lastHourlySyncKey": "2026-12-24-2",
+  "lastNewsBucketKey": "2026-12-24-2-1",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -366,13 +366,11 @@
     "bbc_https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cqm22yl2gp78o?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cmx2240r5p43o?at_medium=RSS&amp;at_campaign=rss",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/c6x2w93xw0lro?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/football/articles/c6x2w93xw0lro?at_medium=RSS&amp;at_campaign=rss",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cv5yy3ye4z0wo?at_medium=RSS&amp;at_campaign=rss",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/c6j99jmnlx8vo?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
-    "fernandes cherki man siti ning 10 raqamdagi aylanuvchi eshigi",
-    "muller helps vancouver whitecaps win first mls cup",
-    "myuller vancouver whitecapsga mls kubogini yutishda yordam beradi",
-    "who am i plus today s other quizzes",
     "men kimman bundan tashqari bugungi boshqa viktorinalar",
     "m ller celebrates 36th career title with vancouver s mls cup",
     "myuller vankuverning mls kubogi bilan faoliyatidagi 36 chempionligini nishonladi",
@@ -868,7 +866,11 @@
     "man utd consider move for england striker toney",
     "manchester yunayted angliya terma jamoasi hujumchisi tonini sotib olishni ko rib chiqmoqda",
     "who is in ballon d or contention at halfway point",
-    "oltin to p uchun kurashda yarim yo lda kim bor"
+    "oltin to p uchun kurashda yarim yo lda kim bor",
+    "sunderland s brobbey suffers significant injury setback",
+    "sanderlend futbolchisi brobbey jiddiy jarohat oldi",
+    "celtic to robustly defend o neill over misjudged sfa charge",
+    "seltik o nilni noto g ri baholangan sfa ayblovi bo yicha qat iy himoya qiladi"
   ],
   "postedMatchResults": [
     "401932187",
@@ -2093,7 +2095,7 @@
       "halftimePosted": true,
       "lastAnnouncedScore": "1:1",
       "postedGoalKeys": [],
-      "updatedAt": 1798058469202
+      "updatedAt": 1798060557675
     }
   }
 }
