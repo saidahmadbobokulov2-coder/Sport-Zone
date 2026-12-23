@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-23-v5",
-  "lastHourlySyncKey": "2026-12-23-15",
-  "lastNewsBucketKey": "2026-12-23-15-2",
+  "lastHourlySyncKey": "2026-12-23-16",
+  "lastNewsBucketKey": "2026-12-23-16-0",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -344,11 +344,10 @@
     "c3cc84bc63a8d",
     "a88a27c99b527",
     "bbc_https://www.bbc.co.uk/news/articles/cq4gg04z20xyo?at_medium=RSS&amp;at_campaign=rss",
-    "e4fbfac04312c"
+    "e4fbfac04312c",
+    "da9b595f2bc1b"
   ],
   "postedNewsTitles": [
-    "futbolning eng xunuk rojdestvo sviterlari reytingi arsenal liverpul manchester yunayted va boshqalar",
-    "will nusa end up at arsenal or psg",
     "nusa arsenal da qoladimi yoki psj",
     "cristiano ronaldo 9 goals away from 1 000 after scoring brace in al nassr win",
     "krishtianu ronaldu al nassr dagi dubldan so ng 1000 tadan 9 ta gol urdi",
@@ -846,7 +845,9 @@
     "palmer s mansion burgled as chelsea played villa",
     "chelsi villa o ynagan paytda palmerning uyi o g irlab ketilgan",
     "arsenal are worse off than last year theo walcott",
-    "arsenal o tgan yilgidan ham yomonroq teo uolkott"
+    "arsenal o tgan yilgidan ham yomonroq teo uolkott",
+    "how real madrid look six months into jos mourinho s new reign at laliga giants",
+    "real madrid joze mourinoning laliga gigantlaridagi yangi hukmronligining olti oyiga qanday qaraydi"
   ],
   "postedMatchResults": [
     "401932187",
