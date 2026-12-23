@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-23-v7",
-  "lastHourlySyncKey": "2026-12-23-18",
-  "lastNewsBucketKey": "2026-12-23-18-2",
+  "lastHourlySyncKey": "2026-12-23-19",
+  "lastNewsBucketKey": "2026-12-23-19-1",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -349,13 +349,11 @@
     "5442aa21c5440",
     "sky_https://www.skysports.com/football/news/11095/13627042/man-citys-nico-oreilly-agrees-contract-extension-as-appeal-verdict-looms-in-case-against-premier-league",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cmg44q77zw4yo?at_medium=RSS&amp;at_campaign=rss",
-    "2c726cd0f3a40"
+    "2c726cd0f3a40",
+    "dfcaaf31c2726",
+    "6e95aa375688f"
   ],
   "postedNewsTitles": [
-    "mourino madridning ajoyib golidan so ng muxlislardan vini tinch qo yishni so radi",
-    "jos mourinho breaks laliga record previously held by pep guardiola after real madrid win",
-    "joze mourino real g alabasidan so ng laliga rekordini yangiladi",
-    "vin cius j nior stunner in real madrid s big win over osasuna",
     "vinisius junior real madrid ning osasuna ustidan yirik hisobdagi g alabasini hayratda qoldirdi",
     "burley real madrid need to be flawless to catch barcelona",
     "burley real madrid barselona ni ortda qoldirish uchun benuqson bo lishi kerak",
@@ -851,7 +849,11 @@
     "maresca happy with donnarumma despite mistakes",
     "mareska xatolarga qaramay donnarumma bilan xursand",
     "maresca admits man city need to rest haaland",
-    "mareska man siti xalandga dam berish kerakligini tan oldi"
+    "mareska man siti xalandga dam berish kerakligini tan oldi",
+    "piero hincapi signs new long term arsenal contract",
+    "pero xinkapi arsenal bilan uzoq muddatli shartnoma imzoladi",
+    "man united s bryan mbeumo leny yoro fail to beat youtuber in free kick challenge",
+    "manchester yunayted futbolchilari brayan mbeumo va leni yoro jarima zarbalari bo yicha youtuberni mag lub eta olishmadi"
   ],
   "postedMatchResults": [
     "401932187",
