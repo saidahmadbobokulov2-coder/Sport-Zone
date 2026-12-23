@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-23-v7",
-  "lastHourlySyncKey": "2026-12-23-17",
-  "lastNewsBucketKey": "2026-12-23-17-2",
+  "lastHourlySyncKey": "2026-12-23-18",
+  "lastNewsBucketKey": "2026-12-23-18-2",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -347,13 +347,11 @@
     "e4fbfac04312c",
     "da9b595f2bc1b",
     "5442aa21c5440",
-    "sky_https://www.skysports.com/football/news/11095/13627042/man-citys-nico-oreilly-agrees-contract-extension-as-appeal-verdict-looms-in-case-against-premier-league"
+    "sky_https://www.skysports.com/football/news/11095/13627042/man-citys-nico-oreilly-agrees-contract-extension-as-appeal-verdict-looms-in-case-against-premier-league",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cmg44q77zw4yo?at_medium=RSS&amp;at_campaign=rss",
+    "2c726cd0f3a40"
   ],
   "postedNewsTitles": [
-    "gabriel jezusning eng katta muammosi rafinya barselona bosh murabbiyi flik",
-    "messi sends big hug and thank you after winning record 3rd straight mvp award",
-    "messi ketma ket uchinchi marta rekord darajadagi mvp mukofotini qo lga kiritganidan so ng katta quchoqlash va rahmat dedi",
-    "mourinho asks fans to leave vini in peace after stunning madrid goal",
     "mourino madridning ajoyib golidan so ng muxlislardan vini tinch qo yishni so radi",
     "jos mourinho breaks laliga record previously held by pep guardiola after real madrid win",
     "joze mourino real g alabasidan so ng laliga rekordini yangiladi",
@@ -849,7 +847,11 @@
     "nico o reilly deal proves man city attractive despite charges enzo maresca",
     "niko o reyli shartnomasi ayblovlarga qaramay man siti jozibadorligini isbotlaydi enzo mareska",
     "o reilly agrees contract extension as man city appeal verdict looms",
-    "o reyli man siti ustidan apellyatsiya hukmi yaqinlashar ekan shartnomani uzaytirishga rozi"
+    "o reyli man siti ustidan apellyatsiya hukmi yaqinlashar ekan shartnomani uzaytirishga rozi",
+    "maresca happy with donnarumma despite mistakes",
+    "mareska xatolarga qaramay donnarumma bilan xursand",
+    "maresca admits man city need to rest haaland",
+    "mareska man siti xalandga dam berish kerakligini tan oldi"
   ],
   "postedMatchResults": [
     "401932187",
