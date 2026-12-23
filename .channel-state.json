@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-23-v7",
-  "lastHourlySyncKey": "2026-12-23-22",
-  "lastNewsBucketKey": "2026-12-23-22-5",
+  "lastHourlySyncKey": "2026-12-23-23",
+  "lastNewsBucketKey": "2026-12-23-23-3",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -358,13 +358,11 @@
     "bbc_https://www.bbc.co.uk/sport/football/articles/cwzdd19mz66vo?at_medium=RSS&amp;at_campaign=rss",
     "4a8e8445364a1",
     "5c9b48cec2145",
-    "cde21caa731e2"
+    "cde21caa731e2",
+    "064096a3703c3",
+    "fe79a540c1861"
   ],
   "postedNewsTitles": [
-    "ramosning ajoyib goli sanderlend ning yevropa ligasidagi umidlarini milanda ro yobga chiqardi",
-    "tevez reveals how special messi told him he would play at farewell match",
-    "teves messi unga xayrlashuv o yinida o ynashini qanday qilib maxsus aytganini aytib berdi",
-    "police rush to bayern munich s training ground after masked man climbs floodlight",
     "niqob taqqan erkak projektorga chiqib olganidan keyin politsiya bavariya mashg ulot maydoniga yugurib kirdi",
     "vancouver wins 1st mls cup title as new england loses 6th straight final",
     "vankuver birinchi mls kubogini qo lga kiritdi yangi angliya esa ketma ket 6 finalda mag lub bo ldi",
@@ -860,7 +858,11 @@
     "reporters teach alonso about mick mccarthy s iconic it can line",
     "muxbirlar alonsoga mik makkartining mashhur bu mumkin she ri haqida ma lumot berishdi",
     "arteta won t rush bukayo saka back into arsenal action",
-    "arteta bukayo sakani arsenal ga qaytarishga shoshilmaydi"
+    "arteta bukayo sakani arsenal ga qaytarishga shoshilmaydi",
+    "liverpool s iraola hails ngumoha impact sidesteps questions over future",
+    "liverpul futbolchisi iraola ngumoha ta sirini olqishlaydi va kelajak haqidagi savollarni chetlab o tadi",
+    "iraola wary of hull s unbeaten home record",
+    "iraola xall ning uydagi mag lubiyatsiz rekordidan ehtiyot bo ldi"
   ],
   "postedMatchResults": [
     "401932187",
@@ -1205,7 +1207,8 @@
     "8vnYVo-dhSc",
     "0ZUQDQE7KJQ",
     "Y1frgH1RgEw",
-    "IcUQiiRc5Mw"
+    "IcUQiiRc5Mw",
+    "FHNMb4Ao74Q"
   ],
   "postedVideoTitles": [
     "maguire headbutts heaven episode 4 the mockumentary crystal palace 2 1 manchester united",
@@ -1232,7 +1235,8 @@
     "man utd are bottom episode 5 the mockumentary arsenal 3 2 manchester united highlights",
     "who is the most handsome footballer of all time",
     "man utd are bottom the charity song premierleague football manchesterunited",
-    "lazio 2 1 inter gattuso wins the italian super cup"
+    "lazio 2 1 inter gattuso wins the italian super cup",
+    "goal no 992 and trophy no 38 for cristiano ronaldo"
   ],
   "liveMatchSnapshots": {
     "401874777": {
