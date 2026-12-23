@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-23-v5",
-  "lastHourlySyncKey": "2026-12-23-8",
-  "lastNewsBucketKey": "2026-12-23-8-4",
+  "lastHourlySyncKey": "2026-12-23-9",
+  "lastNewsBucketKey": "2026-12-23-9-3",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -333,10 +333,11 @@
     "fd4568624608c",
     "sky_https://www.skysports.com/football/live-blog/11095/13279316/nottingham-forest-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cx30gggeg1p0o?at_medium=RSS&amp;at_campaign=rss",
-    "3f3d5da9b13bf"
+    "3f3d5da9b13bf",
+    "ca_championatasia/238222",
+    "championatasia_championatasia/238222"
   ],
   "postedNewsTitles": [
-    "chiesa seeking liverpool exit saturday s gossip",
     "kyeza liverpul dan ketishni istamoqda shanba kuni e lon qilingan mish mishlar",
     "man city put three past austria vienna but miss out on top four",
     "man siti avstriya darvozasiga uchta gol urdi ammo kuchli to rtlikka kira olmadi",
@@ -835,7 +836,8 @@
     "the teenager capped by three countries and tipped to replace kane",
     "o smir uchta mamlakat terma jamoasi safida to p surdi va keynning o rnini egallashi kutilmoqda",
     "getafe vs levante game highlights",
-    "getafe va levante o yinning asosiy voqealari"
+    "getafe va levante o yinning asosiy voqealari",
+    "murod xolmuhammedovni tabriklaymiz"
   ],
   "postedMatchResults": [
     "401932187",
