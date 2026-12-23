@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-23-v7",
-  "lastHourlySyncKey": "2026-12-23-23",
-  "lastNewsBucketKey": "2026-12-23-23-3",
+  "lastHourlySyncKey": "2026-12-24-0",
+  "lastNewsBucketKey": "2026-12-24-0-2",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -360,11 +360,11 @@
     "5c9b48cec2145",
     "cde21caa731e2",
     "064096a3703c3",
-    "fe79a540c1861"
+    "fe79a540c1861",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cwdrrdlv1z56o?at_medium=RSS&amp;at_campaign=rss",
+    "08d607d00bb8d"
   ],
   "postedNewsTitles": [
-    "niqob taqqan erkak projektorga chiqib olganidan keyin politsiya bavariya mashg ulot maydoniga yugurib kirdi",
-    "vancouver wins 1st mls cup title as new england loses 6th straight final",
     "vankuver birinchi mls kubogini qo lga kiritdi yangi angliya esa ketma ket 6 finalda mag lub bo ldi",
     "amid relocation threat whitecaps win vancouver an emotional mls cup",
     "ko chib o tish xavfi ostida whitecaps vankuverda mls kubogida g alaba qozondi",
@@ -862,7 +862,9 @@
     "liverpool s iraola hails ngumoha impact sidesteps questions over future",
     "liverpul futbolchisi iraola ngumoha ta sirini olqishlaydi va kelajak haqidagi savollarni chetlab o tadi",
     "iraola wary of hull s unbeaten home record",
-    "iraola xall ning uydagi mag lubiyatsiz rekordidan ehtiyot bo ldi"
+    "iraola xall ning uydagi mag lubiyatsiz rekordidan ehtiyot bo ldi",
+    "ronaldo scores 992nd goal as al nassr win super cup",
+    "ronaldu al nassr ga superkubokni qo lga kiritishda 992 golini urdi"
   ],
   "postedMatchResults": [
     "401932187",
