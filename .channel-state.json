@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-23-v5",
-  "lastHourlySyncKey": "2026-12-23-14",
-  "lastNewsBucketKey": "2026-12-23-14-3",
+  "lastHourlySyncKey": "2026-12-23-15",
+  "lastNewsBucketKey": "2026-12-23-15-2",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -342,13 +342,11 @@
     "34a66473420f7",
     "42c89543aad0a",
     "c3cc84bc63a8d",
-    "a88a27c99b527"
+    "a88a27c99b527",
+    "bbc_https://www.bbc.co.uk/news/articles/cq4gg04z20xyo?at_medium=RSS&amp;at_campaign=rss",
+    "e4fbfac04312c"
   ],
   "postedNewsTitles": [
-    "quyi ligaga tushib ketish nima uchun ba zi manchester yunayted muxlislari tushishni xohlashadi",
-    "brazil striker endrick wants to leave real madrid",
-    "braziliyalik hujumchi endrick real ni tark etmoqchi",
-    "rating soccer s ugliest christmas sweaters arsenal liverpool man united more",
     "futbolning eng xunuk rojdestvo sviterlari reytingi arsenal liverpul manchester yunayted va boshqalar",
     "will nusa end up at arsenal or psg",
     "nusa arsenal da qoladimi yoki psj",
@@ -844,7 +842,11 @@
     "man united should sign robert lewandowski to avoid relegation paul scholes",
     "myu tushib ketmaslik uchun robert levandovskini sotib olishi kerak pol skoulz",
     "transfer rumors news monaco open to exit for man united target folarin balogun",
-    "transfer mish mishlari yangiliklar monako myu ning maqsadi folarin balogun uchun ketishga tayyor"
+    "transfer mish mishlari yangiliklar monako myu ning maqsadi folarin balogun uchun ketishga tayyor",
+    "palmer s mansion burgled as chelsea played villa",
+    "chelsi villa o ynagan paytda palmerning uyi o g irlab ketilgan",
+    "arsenal are worse off than last year theo walcott",
+    "arsenal o tgan yilgidan ham yomonroq teo uolkott"
   ],
   "postedMatchResults": [
     "401932187",
