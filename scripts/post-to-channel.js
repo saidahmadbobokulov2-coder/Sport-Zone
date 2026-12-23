@@ -673,7 +673,7 @@ function matchPriorityScore(m) {
 }
 
 async function postScheduleIfDue(state, tashkent) {
-  const scheduleKey = `${tashkent.ymd}-v5`;
+  const scheduleKey = `${tashkent.ymd}-v6`;
   if (state.lastScheduleDate === scheduleKey) return false;
   if (tashkent.hour < 4) return false;
 
@@ -689,17 +689,32 @@ async function postScheduleIfDue(state, tashkent) {
       return new Date(a.date).getTime() - new Date(b.date).getTime();
     });
 
+  const INTL_SCHEDULE_SLUGS = new Set([
+    'uefa.nations', 'fifa.world', 'fifa.worldq.afc', 'fifa.worldq.uefa',
+    'fifa.worldq.conmebol', 'fifa.worldq.caf', 'fifa.worldq.concacaf',
+    'uefa.euro', 'conmebol.america', 'afc.asian.cup', 'caf.nations',
+    'concacaf.nations.league', 'concacaf.nations', 'fifa.friendly'
+  ]);
+
   const todayAll = sortMatches(
     (todayRes.matches || []).filter((m) => m.status?.isScheduled || m.status?.isLive)
   );
   const todayPick = todayAll.slice(0, 12);
   const usedIds = new Set(todayPick.map((m) => m.id));
 
-  const nextTop = sortMatches(
-    (upcomingRes.matches || []).filter(
-      (m) => (m.status?.isScheduled || m.status?.isLive) && TOP_RESULT_LEAGUES.has(m.league?.slug) && !usedIds.has(m.id)
-    )
-  ).slice(0, Math.max(0, 14 - todayPick.length));
+  const todayMs = Date.parse(`${tashkent.ymd}T00:00:00+05:00`);
+  const nextTop = todayPick.length >= 4
+    ? []
+    : sortMatches(
+        (upcomingRes.matches || []).filter((m) => {
+          if (!m.status?.isScheduled && !m.status?.isLive) return false;
+          if (!TOP_RESULT_LEAGUES.has(m.league?.slug) || usedIds.has(m.id)) return false;
+          if (INTL_SCHEDULE_SLUGS.has(m.league?.slug)) return false;
+          const mMs = new Date(m.date).getTime();
+          const diffDays = (mMs - todayMs) / (24 * 3600 * 1000);
+          return diffDays >= 0 && diffDays <= 3.5;
+        })
+      ).slice(0, Math.max(0, 10 - todayPick.length));
 
   const combined = [...todayPick, ...nextTop];
   if (!combined.length) {
