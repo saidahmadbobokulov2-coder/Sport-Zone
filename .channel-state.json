@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-23-v7",
   "lastHourlySyncKey": "2026-12-24-3",
-  "lastNewsBucketKey": "2026-12-24-3-2",
+  "lastNewsBucketKey": "2026-12-24-3-5",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -372,13 +372,11 @@
     "bbc_https://www.bbc.co.uk/sport/football/articles/c6x22ywd0p9mo?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cwm22zzy3yj8o?at_medium=RSS&amp;at_campaign=rss",
     "edf1bc97558f2",
-    "sky_https://www.skysports.com/football/news/11095/13627151/man-utd-among-clubs-eyeing-move-for-boca-juniors-youngster-likened-to-mick-jagger-paper-talk"
+    "sky_https://www.skysports.com/football/news/11095/13627151/man-utd-among-clubs-eyeing-move-for-boca-juniors-youngster-likened-to-mick-jagger-paper-talk",
+    "3882f5290dc0d",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cqdrrj76y1n1o?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
-    "transfer mish mishlari yangiliklar arsenal myu olli uotkinsni jamoadoshlari orasidan so ng ko rmoqda",
-    "transfer centre live de zerbi says richarlison decides everything",
-    "transfer markazi live de zerbining aytishicha richarlison hamma narsani hal qiladi",
-    "not many places better than villa mcginn ahead of rogers martinez reunion",
     "villadan ko ra yaxshiroq joy yo q rojers va martines uchrashuvi oldidan makginn",
     "spurs latest williams barnett to miss liverpool game with fatigue",
     "shporlar so nggi uilyams barnett charchoq tufayli liverpul o yinini o tkazib yuboradi",
@@ -874,7 +872,11 @@
     "ogden lewandowski would be a transformative signing for man utd",
     "ogden levandovski manchester yunayted uchun o zgartiruvchi transfer bo lardi",
     "papers man utd linked with mick jagger lookalike",
-    "hujjatlar manchester yunayted mick jaggerga o xshash bilan bog liq"
+    "hujjatlar manchester yunayted mick jaggerga o xshash bilan bog liq",
+    "from vancouver s glory to messi s mvp three peat 2026 mls season in review",
+    "vankuver shon shuhratidan messining mvp uch karra g alabasigacha 2026 yilgi mls mavsumi sharhi",
+    "mcinnes pretty sure of penrice deal hints at bouanani talks",
+    "makinnes penris bilan kelishuvga deyarli ishonadi va bouanani bilan muzokaralar olib borishga ishora qilmoqda"
   ],
   "postedMatchResults": [
     "401932187",
