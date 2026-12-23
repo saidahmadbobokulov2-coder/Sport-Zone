@@ -797,6 +797,9 @@
         days.push('');
         days.push(shiftYmd(today, -40).replace(/-/g, '') + '-' + today.replace(/-/g, ''));
         days.push(today.replace(/-/g, '') + '-' + shiftYmd(today, 40).replace(/-/g, ''));
+        days.push('20261006-20261016');
+        days.push('20261110-20261120');
+        days.push('20261215-20261231');
         days.push('20270101-20270131');
         days.push('20270320-20270403');
         days.push('20270604-20270618');
@@ -808,6 +811,7 @@
       } else if (wideSingle && rng === 'results') {
         days.push('');
         days.push(startYmd.replace(/-/g, '') + '-' + endYmd.replace(/-/g, ''));
+        days.push('20261110-20261120');
       } else {
         var cur = shiftYmd(startYmd, -1);
         while (cur <= endYmd && days.length < 10) {
@@ -846,14 +850,27 @@
 
       var intl365Ids = { 'uefa.nations': '7016', 'fifa.world': '571', 'fifa.friendly': '570,681', 'conmebol.america': '132', 'caf.nations': '167' };
       var fxCompIds = slugs.map(function (s) { return intl365Ids[s] || ''; }).filter(Boolean).join(',');
-      var fx365Promise = (fxCompIds && (!p.date && (p.range === 'intl' || p.range === 'upcoming')))
-        ? fetchJson('https://webws.365scores.com/web/games/fixtures/?appTypeId=5&langId=1&timezoneName=' + encodeURIComponent(win.tz) + '&competitions=' + fxCompIds)
-            .then(function (data) {
-              return (data && Array.isArray(data.games) ? data.games : []).map(function (g) {
+      var fxEndpoints = [];
+      if (fxCompIds && !p.date) {
+        if (p.range === 'intl' || p.range === 'upcoming') {
+          fxEndpoints.push('https://webws.365scores.com/web/games/fixtures/?appTypeId=5&langId=1&timezoneName=' + encodeURIComponent(win.tz) + '&userCountryId=1&competitions=' + fxCompIds);
+        }
+        if (p.range === 'intl' || p.range === 'results') {
+          fxEndpoints.push('https://webws.365scores.com/web/games/results/?appTypeId=5&langId=1&timezoneName=' + encodeURIComponent(win.tz) + '&userCountryId=1&competitions=' + fxCompIds);
+        }
+      }
+      var fx365Promise = fxEndpoints.length
+        ? Promise.allSettled(fxEndpoints.map(fetchJson)).then(function (rList) {
+            var games = [];
+            rList.forEach(function (res) {
+              if (res.status !== 'fulfilled' || !res.value || !Array.isArray(res.value.games)) return;
+              res.value.games.forEach(function (g) {
                 var mc = map365Competition({ id: g.competitionId, name: g.competitionDisplayName }) || leagueMeta(slugs[0], g.competitionDisplayName);
-                return norm365Game(g, mc);
+                games.push(norm365Game(g, mc));
               });
-            }).catch(function () { return []; })
+            });
+            return games;
+          }).catch(function () { return []; })
         : Promise.resolve([]);
 
       var uefaFxPromise = (slugs.indexOf('uefa.nations') !== -1 && !p.date && (p.range === 'intl' || p.range === 'upcoming'))
@@ -4119,20 +4136,31 @@
           }).join('') +
         '</div>' +
         '<div id="nationalSeasonMeta" class="muted" style="margin-bottom:12px;"></div>' +
-        '<section class="section-block">' +
-          '<div class="section-head"><h2 class="section-title">' + svgIcon('trophy', 'ui-icon-lg accent') + ' ' + esc(t('nationalPage.standingsTitle')) + '</h2></div>' +
-          '<div class="standings-layout">' +
-            '<div id="nationalStandingsSlot"><div class="skeleton" style="height:360px;"></div></div>' +
-            '<div id="nationalLeadersSlot"><div class="skeleton" style="height:360px;"></div></div>' +
-          '</div>' +
-        '</section>' +
-        '<section class="section-block">' +
-          '<div class="section-head">' +
-            '<h2 class="section-title"><span class="live-dot"></span> ' + esc(t('nationalPage.matchesTitle')) + '</h2>' +
-            '<a href="#matches?league=' + encodeURIComponent(state.nationalLeague) + '" class="link-more">' + esc(t('common.viewAll')) + svgIcon('arrowRight', 'ui-icon-sm arrow-right-icon') + '</a>' +
-          '</div>' +
-          '<div id="nationalMatchesSlot">' + renderMatchSkeletons(4) + '</div>' +
-        '</section>' +
+        (state.nationalLeague === 'fifa.friendly'
+          ? '<section class="section-block">' +
+              '<div class="section-head">' +
+                '<h2 class="section-title"><span class="live-dot"></span> ' + esc(t('nationalPage.matchesTitle')) + '</h2>' +
+                '<a href="#matches?league=' + encodeURIComponent(state.nationalLeague) + '" class="link-more">' + esc(t('common.viewAll')) + svgIcon('arrowRight', 'ui-icon-sm arrow-right-icon') + '</a>' +
+              '</div>' +
+              '<div class="standings-layout">' +
+                '<div id="nationalMatchesSlot">' + renderMatchSkeletons(4) + '</div>' +
+                '<div id="nationalLeadersSlot"><div class="skeleton" style="height:360px;"></div></div>' +
+              '</div>' +
+            '</section>'
+          : '<section class="section-block">' +
+              '<div class="section-head"><h2 class="section-title">' + svgIcon('trophy', 'ui-icon-lg accent') + ' ' + esc(t('nationalPage.standingsTitle')) + '</h2></div>' +
+              '<div class="standings-layout">' +
+                '<div id="nationalStandingsSlot"><div class="skeleton" style="height:360px;"></div></div>' +
+                '<div id="nationalLeadersSlot"><div class="skeleton" style="height:360px;"></div></div>' +
+              '</div>' +
+            '</section>' +
+            '<section class="section-block">' +
+              '<div class="section-head">' +
+                '<h2 class="section-title"><span class="live-dot"></span> ' + esc(t('nationalPage.matchesTitle')) + '</h2>' +
+                '<a href="#matches?league=' + encodeURIComponent(state.nationalLeague) + '" class="link-more">' + esc(t('common.viewAll')) + svgIcon('arrowRight', 'ui-icon-sm arrow-right-icon') + '</a>' +
+              '</div>' +
+              '<div id="nationalMatchesSlot">' + renderMatchSkeletons(4) + '</div>' +
+            '</section>') +
       '</div>';
 
     document.querySelectorAll('[data-nat-league]').forEach(function (btn) {
