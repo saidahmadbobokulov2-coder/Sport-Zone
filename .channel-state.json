@@ -1,6 +1,6 @@
 {
   "lastScheduleDate": "2026-12-23-v7",
-  "lastHourlySyncKey": "2026-12-23-20",
+  "lastHourlySyncKey": "2026-12-23-21",
   "lastNewsBucketKey": "2026-12-23-20-5",
   "postedNewsIds": [
     "8195657ba4fa1",
@@ -1165,7 +1165,8 @@
     "401879202",
     "401882765",
     "401885362",
-    "401885358"
+    "401885358",
+    "365_4927320"
   ],
   "postedGoalVideos": [],
   "postedVideoIds": [
@@ -2060,6 +2061,14 @@
         "272:52"
       ],
       "updatedAt": 1797780368008
+    },
+    "365_4927320": {
+      "hs": 0,
+      "as": 1,
+      "halftimePosted": true,
+      "lastAnnouncedScore": "0:1",
+      "postedGoalKeys": [],
+      "updatedAt": 1798043610106
     }
   }
 }
