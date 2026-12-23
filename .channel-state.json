@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-23-v7",
-  "lastHourlySyncKey": "2026-12-23-21",
-  "lastNewsBucketKey": "2026-12-23-20-5",
+  "lastHourlySyncKey": "2026-12-23-22",
+  "lastNewsBucketKey": "2026-12-23-22-2",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -354,13 +354,11 @@
     "6e95aa375688f",
     "999d871ecfe70",
     "0af930aeec547",
-    "sky_https://www.skysports.com/football/news/11095/13627103/arsenal-transfer-news-mikel-arteta-gives-updates-on-futures-of-kai-havertz-cristhian-mosquera-and-ethan-nwaneri-as-january-window-beckons"
+    "sky_https://www.skysports.com/football/news/11095/13627103/arsenal-transfer-news-mikel-arteta-gives-updates-on-futures-of-kai-havertz-cristhian-mosquera-and-ethan-nwaneri-as-january-window-beckons",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cwzdd19mz66vo?at_medium=RSS&amp;at_campaign=rss",
+    "4a8e8445364a1"
   ],
   "postedNewsTitles": [
-    "real madrid beshta gol bilan osasuna ni mag lub etdi",
-    "real madrid vs osasuna game highlights",
-    "real madrid va osasuna o yinning eng yaxshi o yinlari",
-    "bayern munich lose again to sink to third in bundesliga",
     "bavariya yana mag lubiyatga uchradi va bundesligada uchinchi o ringa tushib ketdi",
     "sunderland suffer painful thrashing at ac milan to dent europa league hopes",
     "sanderlend milan ustidan og riqli mag lubiyatga uchradi va yevropa ligasiga chiqish umidlariga putur yetkazdi",
@@ -856,7 +854,11 @@
     "jude bellingham receives freedom of home borough",
     "jude bellingham uy joy makonini erkinlik bilan qo lga kiritdi",
     "havertz to stay nwaneri to return arteta gives arsenal transfer updates",
-    "havertz qoladimi nvaneri qaytib keladimi arteta arsenal ga transfer yangiliklarini taqdim etadi"
+    "havertz qoladimi nvaneri qaytib keladimi arteta arsenal ga transfer yangiliklarini taqdim etadi",
+    "oxford given january transfer fee restriction",
+    "oksford yanvar oyida transfer narxiga cheklov qo ydi",
+    "xabi alonso channels mick mccarthy as he warns chelsea position could get worse",
+    "xabi alonso mik makkartiga chelsi ning ahvoli yomonlashishi mumkinligi haqida ogohlantirdi"
   ],
   "postedMatchResults": [
     "401932187",
@@ -2063,12 +2065,12 @@
       "updatedAt": 1797780368008
     },
     "365_4927320": {
-      "hs": 0,
+      "hs": 1,
       "as": 1,
       "halftimePosted": true,
-      "lastAnnouncedScore": "0:1",
+      "lastAnnouncedScore": "1:1",
       "postedGoalKeys": [],
-      "updatedAt": 1798043610106
+      "updatedAt": 1798046456426
     }
   }
 }
