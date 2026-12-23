@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-23-v5",
-  "lastHourlySyncKey": "2026-12-23-6",
-  "lastNewsBucketKey": "2026-12-23-6-2",
+  "lastHourlySyncKey": "2026-12-23-7",
+  "lastNewsBucketKey": "2026-12-23-7-1",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -331,11 +331,10 @@
     "sky_https://www.skysports.com/football/news/11095/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window",
     "sky_https://www.skysports.com/football/news/11095/13626758/chelsea-and-tottenham-excel-with-arsenal-bottom-of-the-pile-in-sky-sports-wsl-mid-season-grades",
     "fd4568624608c",
-    "sky_https://www.skysports.com/football/live-blog/11095/13279316/nottingham-forest-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights"
+    "sky_https://www.skysports.com/football/live-blog/11095/13279316/nottingham-forest-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cx30gggeg1p0o?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
-    "are man united right to target simakan in january",
-    "manchester yunayted yanvar oyida simakanni nishonga olishi to g rimi",
     "russo scores hat trick as arsenal thrash inter",
     "russo xet trik qayd etdi arsenal esa inter ni mag lub etdi",
     "chiesa seeking liverpool exit saturday s gossip",
@@ -833,7 +832,9 @@
     "whitecaps win in mls cup nears 1 3m viewers biggest audience in 4 years",
     "mls kubogidagi whitecaps g alabasi so nggi 4 yil ichidagi eng katta auditoriyaga aylandi bu 1 3 millionga yaqin tomoshabin",
     "forest latest norwich loan offer for goalkeeper turned down",
-    "forestdagi so nggi yangiliklar norvich darvozaboni ijaraga olish taklifi rad etildi"
+    "forestdagi so nggi yangiliklar norvich darvozaboni ijaraga olish taklifi rad etildi",
+    "the teenager capped by three countries and tipped to replace kane",
+    "o smir uchta mamlakat terma jamoasi safida to p surdi va keynning o rnini egallashi kutilmoqda"
   ],
   "postedMatchResults": [
     "401932187",
