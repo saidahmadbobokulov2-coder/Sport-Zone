@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-23-v5",
-  "lastHourlySyncKey": "2026-12-23-9",
-  "lastNewsBucketKey": "2026-12-23-9-3",
+  "lastHourlySyncKey": "2026-12-23-10",
+  "lastNewsBucketKey": "2026-12-23-10-2",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -335,11 +335,10 @@
     "bbc_https://www.bbc.co.uk/sport/football/articles/cx30gggeg1p0o?at_medium=RSS&amp;at_campaign=rss",
     "3f3d5da9b13bf",
     "ca_championatasia/238222",
-    "championatasia_championatasia/238222"
+    "championatasia_championatasia/238222",
+    "fdae1b8478aad"
   ],
   "postedNewsTitles": [
-    "kyeza liverpul dan ketishni istamoqda shanba kuni e lon qilingan mish mishlar",
-    "man city put three past austria vienna but miss out on top four",
     "man siti avstriya darvozasiga uchta gol urdi ammo kuchli to rtlikka kira olmadi",
     "jos mourinho real madrid able to exploit the arsenal dna",
     "joze mourino real madrid arsenal dnksidan foydalanishga qodir",
@@ -837,7 +836,9 @@
     "o smir uchta mamlakat terma jamoasi safida to p surdi va keynning o rnini egallashi kutilmoqda",
     "getafe vs levante game highlights",
     "getafe va levante o yinning asosiy voqealari",
-    "murod xolmuhammedovni tabriklaymiz"
+    "murod xolmuhammedovni tabriklaymiz",
+    "alav s vs elche game highlights",
+    "alaves elche o yinning asosiy lavhalari"
   ],
   "postedMatchResults": [
     "401932187",
