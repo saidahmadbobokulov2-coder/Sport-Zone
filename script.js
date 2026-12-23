@@ -237,6 +237,7 @@
     standingsLeague: 'eng.1',
     nationalLeague: 'uefa.nations',
     leadersTab: 'scorers',
+    leadersSeason: '',
     newsFilter: { category: 'all', search: '' },
     teamsFilter: { league: 'all', search: '' },
     matchDetailTab: 'events',
@@ -1336,9 +1337,14 @@
 
     if (path === '/leaders') {
       var lSlug = (params && params.league) || 'eng.1';
-      if (clientLeadersCache[lSlug]) {
-        return Promise.resolve(clientLeadersCache[lSlug]);
+      var lSeason = (params && params.season) || '';
+      var cacheKeyL = lSlug + ':' + (lSeason || 'current');
+      var cachedL = clientLeadersCache[cacheKeyL];
+      if (cachedL && cachedL.expiresAt > Date.now() && !(params && params.force)) {
+        return Promise.resolve(cachedL.data);
       }
+      var espnYr = (String(lSeason).match(/\b((?:19|20)\d{2})\b/) || [])[1]
+        || (String(lSeason).match(/\b(\d{2})\/\d{2}\b/) ? ('20' + String(lSeason).match(/\b(\d{2})\/\d{2}\b/)[1]) : '');
       var COMP_365_MAP = {
         'eng.1': 7, 'esp.1': 11, 'ita.1': 17, 'ger.1': 25, 'fra.1': 35,
         'uefa.champions': 572, 'uefa.europa': 573, 'por.1': 73, 'ksa.1': 649, 'usa.1': 104,
@@ -1430,27 +1436,52 @@
         return { scorers: scorers, assists: assists };
       }
 
-      var espnPromise = fetchJson('https://site.web.api.espn.com/apis/common/v3/sports/soccer/' + encodeURIComponent(lSlug) + '/statistics/leaders')
-        .catch(function () { return fetchJson('https://site.web.api.espn.com/apis/common/v3/sports/soccer/' + encodeURIComponent(lSlug) + '/leaders'); })
+      var espnPromise = fetchJson('https://site.web.api.espn.com/apis/common/v3/sports/soccer/' + encodeURIComponent(lSlug) + '/statistics/leaders' + (espnYr ? ('?season=' + espnYr) : ''))
+        .catch(function () { return fetchJson('https://site.web.api.espn.com/apis/common/v3/sports/soccer/' + encodeURIComponent(lSlug) + '/leaders' + (espnYr ? ('?season=' + espnYr) : '')); })
         .catch(function () { return fetchJson(ESPN_SITE + '/' + encodeURIComponent(lSlug) + '/leaders'); })
         .catch(function () { return fetchJson(ESPN_V2_ALT + '/' + encodeURIComponent(lSlug) + '/leaders'); })
         .then(parseEspnLeaders)
         .catch(function () { return { scorers: [], assists: [] }; });
 
       var coreBase = 'https://sports.core.api.espn.com/v2/sports/soccer/leagues/' + encodeURIComponent(lSlug);
+      var coreSeasonsList = [];
+      var coreSeasonLabel = '';
       var corePromise = fetchJson(coreBase)
         .then(function (lg) {
-          var sRef = lg && lg.season && lg.season.$ref;
-          if (!sRef) return fetchJson(coreBase + '/leaders');
-          return fetchJson(sRef).then(function (season) {
-            var directRef = (season && season.leaders && season.leaders.$ref) ||
-              (season && season.types && season.types.items && season.types.items[0] && season.types.items[0].leaders && season.types.items[0].leaders.$ref);
-            if (directRef) return fetchJson(directRef);
-            var yr = season && season.year;
-            return yr
-              ? fetchJson(coreBase + '/seasons/' + yr + '/types/1/leaders')
-                  .catch(function () { return fetchJson(coreBase + '/seasons/' + yr + '/types/2/leaders'); })
-              : fetchJson(coreBase + '/leaders');
+          var listP = (lg && lg.seasons && lg.seasons.$ref)
+            ? fetchJson(lg.seasons.$ref).then(function (sl) {
+                var items = (sl && Array.isArray(sl.items) ? sl.items : []).slice(0, 5);
+                return Promise.all(items.map(function (si) {
+                  return si && si.$ref ? fetchJson(si.$ref).catch(function () { return null; }) : Promise.resolve(null);
+                })).then(function (objs) {
+                  coreSeasonsList = objs.filter(function (s) { return s && s.year; }).map(function (s) {
+                    return { key: 'espn:' + s.year, year: String(s.year), label: s.displayName || String(s.year) };
+                  });
+                  return objs;
+                });
+              }).catch(function () { return []; })
+            : Promise.resolve([]);
+
+          return listP.then(function (objs) {
+            if (espnYr) {
+              var picked = objs.find(function (s) { return s && String(s.year) === espnYr; });
+              coreSeasonLabel = (picked && (picked.displayName || String(picked.year))) || espnYr;
+              return fetchJson(coreBase + '/seasons/' + espnYr + '/types/1/leaders')
+                .catch(function () { return fetchJson(coreBase + '/seasons/' + espnYr + '/types/2/leaders'); });
+            }
+            var sRef = lg && lg.season && lg.season.$ref;
+            if (!sRef) return fetchJson(coreBase + '/leaders');
+            return fetchJson(sRef).then(function (season) {
+              coreSeasonLabel = (season && (season.displayName || (season.year ? String(season.year) : ''))) || '';
+              var directRef = (season && season.leaders && season.leaders.$ref) ||
+                (season && season.types && season.types.items && season.types.items[0] && season.types.items[0].leaders && season.types.items[0].leaders.$ref);
+              if (directRef) return fetchJson(directRef);
+              var yr = season && season.year;
+              return yr
+                ? fetchJson(coreBase + '/seasons/' + yr + '/types/1/leaders')
+                    .catch(function () { return fetchJson(coreBase + '/seasons/' + yr + '/types/2/leaders'); })
+                : fetchJson(coreBase + '/leaders');
+            });
           });
         })
         .then(function (coreData) {
@@ -1509,10 +1540,22 @@
         : Promise.resolve({ scorers: [], assists: [] });
 
       var sofaUtId = SOFASCORE_UT_MAP[lSlug];
+      var sofaSeasonsList = [];
+      var sofaActiveLabel = '';
       var sofaPromise = sofaUtId
         ? fetchJson('https://api.sofascore.com/api/v1/unique-tournament/' + sofaUtId + '/seasons')
             .then(function (sd) {
-              var sId = sd && sd.seasons && sd.seasons[0] && sd.seasons[0].id;
+              var allS = (sd && Array.isArray(sd.seasons) ? sd.seasons : []).slice(0, 6);
+              sofaSeasonsList = allS.filter(function (s) { return s && s.id; }).map(function (s) {
+                return { key: 'sofa:' + s.id, year: String(s.year || s.name || ''), label: String(s.year || s.name || s.id) };
+              });
+              var targetS = allS[0];
+              if (lSeason) {
+                var cleanS = String(lSeason).replace(/^sofa:/, '');
+                targetS = allS.find(function (s) { return String(s.id) === cleanS || String(s.year || '').indexOf(cleanS) !== -1; }) || allS[0];
+              }
+              var sId = targetS && targetS.id;
+              sofaActiveLabel = (targetS && (targetS.year || targetS.name)) || '';
               if (!sId) return { scorers: [], assists: [] };
               return fetchJson('https://api.sofascore.com/api/v1/unique-tournament/' + sofaUtId + '/season/' + sId + '/top-players/overall/all')
                 .catch(function () { return fetchJson('https://api.sofascore.com/api/v1/unique-tournament/' + sofaUtId + '/season/' + sId + '/top-players/overall'); })
@@ -1550,15 +1593,22 @@
         var coreRes = quad[1];
         var s365Res = quad[2];
         var sofaRes = quad[3];
+        var useEspn = espnRes.scorers.length > 0;
+        var useSofa = !useEspn && sofaRes.scorers.length > 0;
+        var useCore = !useEspn && !useSofa && coreRes.scorers.length > 0;
         var pickScorers = espnRes.scorers.length ? espnRes.scorers : (sofaRes.scorers.length ? sofaRes.scorers : (coreRes.scorers.length ? coreRes.scorers : s365Res.scorers));
         var pickAssists = espnRes.assists.length ? espnRes.assists : (sofaRes.assists.length ? sofaRes.assists : (coreRes.assists.length ? coreRes.assists : s365Res.assists));
+        var mergedS = sofaSeasonsList.length ? sofaSeasonsList : coreSeasonsList;
+        var resolvedLbl = useSofa ? sofaActiveLabel : (useCore ? coreSeasonLabel : (mergedS[0] ? mergedS[0].label : lSeason));
         var out = {
           league: lSlug,
+          season: resolvedLbl,
+          seasons: mergedS,
           scorers: pickScorers.slice(0, 10),
           assists: pickAssists.slice(0, 10)
         };
         if (out.scorers.length || out.assists.length) {
-          clientLeadersCache[lSlug] = out;
+          clientLeadersCache[cacheKeyL] = { data: out, expiresAt: Date.now() + 60000 };
         }
         return out;
       });
@@ -3836,6 +3886,167 @@
       });
   }
 
+  var activeDatePickerDocHandler = null;
+
+  function mountCustomDatePicker(hostEl, opts) {
+    if (!hostEl) return;
+    var allowClear = Boolean(opts && opts.allowClear);
+    var curVal = (opts && opts.value) || '';
+    var todayYmd = getYmdInZone(new Date(), state.timeZone);
+    var monthsMap = {
+      uz: ['Yanvar', 'Fevral', 'Mart', 'Aprel', 'May', 'Iyun', 'Iyul', 'Avgust', 'Sentabr', 'Oktabr', 'Noyabr', 'Dekabr'],
+      ru: ['Январь', 'Февраль', 'Март', 'Апрель', 'Май', 'Июнь', 'Июль', 'Август', 'Сентябрь', 'Октябрь', 'Ноябрь', 'Декабрь'],
+      en: ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
+    };
+    var monthsShort = {
+      uz: ['yan', 'fev', 'mar', 'apr', 'may', 'iyn', 'iyl', 'avg', 'sen', 'okt', 'noy', 'dek'],
+      ru: ['янв', 'фев', 'мар', 'апр', 'май', 'июн', 'июл', 'авг', 'сен', 'окт', 'ноя', 'дек'],
+      en: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec']
+    };
+    var weekdaysMap = {
+      uz: ['Du', 'Se', 'Ch', 'Pa', 'Ju', 'Sh', 'Ya'],
+      ru: ['Пн', 'Вт', 'Ср', 'Чт', 'Пт', 'Сб', 'Вс'],
+      en: ['Mo', 'Tu', 'We', 'Th', 'Fr', 'Sa', 'Su']
+    };
+
+    function shiftYmdLocal(ymd, delta) {
+      var p = (ymd || todayYmd).split('-').map(Number);
+      var dt = new Date(Date.UTC(p[0], p[1] - 1, p[2] + delta));
+      return dt.toISOString().slice(0, 10);
+    }
+
+    function fmtPill(ymd) {
+      if (!ymd) return t('matchesPage.pickDate');
+      var p = ymd.split('-').map(Number);
+      var mArr = monthsShort[state.lang] || monthsShort.uz;
+      return p[2] + ' ' + (mArr[p[1] - 1] || '') + ' ' + p[0];
+    }
+
+    var refParts = (curVal || todayYmd).split('-').map(Number);
+    var viewYear = refParts[0];
+    var viewMonth = refParts[1] - 1;
+    var isOpen = false;
+
+    function selectDate(ymd) {
+      curVal = ymd;
+      isOpen = false;
+      renderPicker();
+      if (opts && typeof opts.onChange === 'function') opts.onChange(ymd);
+    }
+
+    function onDocClick(ev) {
+      if (!hostEl.contains(ev.target) && isOpen) {
+        isOpen = false;
+        renderPicker();
+      }
+    }
+
+    function renderPicker() {
+      var mNames = monthsMap[state.lang] || monthsMap.uz;
+      var wNames = weekdaysMap[state.lang] || weekdaysMap.uz;
+      var firstOfMonth = new Date(Date.UTC(viewYear, viewMonth, 1));
+      var startDow = (firstOfMonth.getUTCDay() + 6) % 7;
+      var startGrid = new Date(Date.UTC(viewYear, viewMonth, 1 - startDow));
+      var dayButtons = '';
+      for (var i = 0; i < 42; i++) {
+        var dObj = new Date(startGrid.getTime() + i * 86400000);
+        var ymd = dObj.toISOString().slice(0, 10);
+        var outCls = dObj.getUTCMonth() !== viewMonth ? ' is-out' : '';
+        var todayCls = ymd === todayYmd ? ' is-today' : '';
+        var selCls = curVal && ymd === curVal ? ' is-selected' : '';
+        dayButtons += '<button type="button" class="sz-dp-day' + outCls + todayCls + selCls + '" data-dp-day="' + ymd + '">' + dObj.getUTCDate() + '</button>';
+      }
+
+      var todayLbl = t('common.today');
+      var clearLbl = state.lang === 'ru' ? 'Сбросить' : state.lang === 'en' ? 'Clear' : 'Tozalash';
+
+      hostEl.innerHTML =
+        '<div class="sz-datepicker">' +
+          '<div class="sz-dp-pill' + (isOpen ? ' is-open' : '') + '">' +
+            '<button type="button" class="sz-dp-step" data-dp-step="-1" aria-label="Previous day">&#8249;</button>' +
+            '<button type="button" class="sz-dp-trigger" data-dp-toggle>' +
+              svgIcon('calendar', 'ui-icon-sm accent') +
+              '<span>' + esc(fmtPill(curVal)) + '</span>' +
+              svgIcon('chevronDown', 'caret-svg') +
+            '</button>' +
+            '<button type="button" class="sz-dp-step" data-dp-step="1" aria-label="Next day">&#8250;</button>' +
+          '</div>' +
+          (isOpen
+            ? '<div class="sz-dp-popover">' +
+                '<div class="sz-dp-head">' +
+                  '<button type="button" class="sz-dp-nav-btn" data-dp-m="-1">&#8249;</button>' +
+                  '<span class="sz-dp-month-title">' + esc(mNames[viewMonth] + ' ' + viewYear) + '</span>' +
+                  '<button type="button" class="sz-dp-nav-btn" data-dp-m="1">&#8250;</button>' +
+                '</div>' +
+                '<div class="sz-dp-weekdays">' + wNames.map(function (w) { return '<span>' + esc(w) + '</span>'; }).join('') + '</div>' +
+                '<div class="sz-dp-days">' + dayButtons + '</div>' +
+                '<div class="sz-dp-foot">' +
+                  '<button type="button" class="sz-dp-foot-btn primary" data-dp-today>' + esc(todayLbl) + '</button>' +
+                  (allowClear ? '<button type="button" class="sz-dp-foot-btn" data-dp-clear>' + esc(clearLbl) + '</button>' : '') +
+                '</div>' +
+              '</div>'
+            : '') +
+        '</div>';
+
+      hostEl.querySelectorAll('[data-dp-step]').forEach(function (b) {
+        b.addEventListener('click', function (e) {
+          e.stopPropagation();
+          var base = curVal || todayYmd;
+          var next = shiftYmdLocal(base, Number(b.getAttribute('data-dp-step')));
+          var pts = next.split('-').map(Number);
+          viewYear = pts[0]; viewMonth = pts[1] - 1;
+          selectDate(next);
+        });
+      });
+      var trig = hostEl.querySelector('[data-dp-toggle]');
+      if (trig) {
+        trig.addEventListener('click', function (e) {
+          e.stopPropagation();
+          isOpen = !isOpen;
+          renderPicker();
+        });
+      }
+      hostEl.querySelectorAll('[data-dp-m]').forEach(function (b) {
+        b.addEventListener('click', function (e) {
+          e.stopPropagation();
+          viewMonth += Number(b.getAttribute('data-dp-m'));
+          if (viewMonth < 0) { viewMonth = 11; viewYear--; }
+          else if (viewMonth > 11) { viewMonth = 0; viewYear++; }
+          renderPicker();
+        });
+      });
+      hostEl.querySelectorAll('[data-dp-day]').forEach(function (b) {
+        b.addEventListener('click', function (e) {
+          e.stopPropagation();
+          selectDate(b.getAttribute('data-dp-day'));
+        });
+      });
+      var tBtn = hostEl.querySelector('[data-dp-today]');
+      if (tBtn) {
+        tBtn.addEventListener('click', function (e) {
+          e.stopPropagation();
+          var pts = todayYmd.split('-').map(Number);
+          viewYear = pts[0]; viewMonth = pts[1] - 1;
+          selectDate(todayYmd);
+        });
+      }
+      var cBtn = hostEl.querySelector('[data-dp-clear]');
+      if (cBtn) {
+        cBtn.addEventListener('click', function (e) {
+          e.stopPropagation();
+          selectDate('');
+        });
+      }
+    }
+
+    if (activeDatePickerDocHandler) {
+      document.removeEventListener('click', activeDatePickerDocHandler);
+    }
+    activeDatePickerDocHandler = onDocClick;
+    document.addEventListener('click', onDocClick);
+    renderPicker();
+  }
+
   // --- Live Scores Page ---
   function renderLivePage() {
     if (!state.liveFilter.date) state.liveFilter.date = getYmdInZone(new Date(), state.timeZone);
@@ -3861,7 +4072,7 @@
             }).join('') +
           '</div>' +
           '<div class="toolbar-meta">' +
-            '<input type="date" id="liveDateInput" class="input-control" value="' + esc(state.liveFilter.date) + '" />' +
+            '<div id="liveDatePickerHost"></div>' +
             '<select id="liveLeagueSelect" class="select-control">' +
               '<option value="all">' + esc(t('common.allLeagues')) + '</option>' +
               '<optgroup label="' + esc(t('nav.leagues')) + '">' +
@@ -3886,10 +4097,14 @@
         renderLivePage();
       });
     });
-    document.getElementById('liveDateInput').addEventListener('change', function (e) {
-      if (e.target.value) {
-        state.liveFilter.date = e.target.value;
-        loadLiveMatches();
+    mountCustomDatePicker(document.getElementById('liveDatePickerHost'), {
+      value: state.liveFilter.date,
+      allowClear: false,
+      onChange: function (val) {
+        if (val) {
+          state.liveFilter.date = val;
+          loadLiveMatches();
+        }
       }
     });
     document.getElementById('liveLeagueSelect').addEventListener('change', function (e) {
@@ -3970,10 +4185,7 @@
                 return '<button type="button" class="tab-btn ' + (active ? 'active' : '') + '" data-m-range="' + r + '">' + esc(t('common.' + r)) + '</button>';
               }).join('') +
             '</div>' +
-            '<label style="display:flex;align-items:center;gap:8px;font-size:0.8rem;font-weight:600;">' +
-              '<span>' + esc(t('matchesPage.pickDate')) + ':</span>' +
-              '<input type="date" id="matchesDateInput" class="input-control" value="' + esc(state.matchesFilter.date) + '" />' +
-            '</label>' +
+            '<div id="matchesDatePickerHost"></div>' +
           '</div>' +
           '<div class="league-strip" style="margin-top:0;">' +
             '<button type="button" class="league-chip ' + (state.matchesFilter.league === 'all' ? 'active' : '') + '" data-m-league="all">' + esc(t('common.allLeagues')) + '</button>' +
@@ -3997,9 +4209,13 @@
         renderMatchesPage();
       });
     });
-    document.getElementById('matchesDateInput').addEventListener('change', function (e) {
-      state.matchesFilter.date = e.target.value;
-      renderMatchesPage();
+    mountCustomDatePicker(document.getElementById('matchesDatePickerHost'), {
+      value: state.matchesFilter.date,
+      allowClear: true,
+      onChange: function (val) {
+        state.matchesFilter.date = val;
+        renderMatchesPage();
+      }
     });
     document.querySelectorAll('[data-m-league]').forEach(function (btn) {
       btn.addEventListener('click', function () {
@@ -4167,6 +4383,7 @@
       btn.addEventListener('click', function () {
         var slug = btn.getAttribute('data-nat-league');
         state.nationalLeague = slug;
+        state.leadersSeason = '';
         window.location.hash = '#national?league=' + encodeURIComponent(slug);
       });
     });
@@ -4174,7 +4391,7 @@
       loadNationalStandings();
       loadLeadersInto('nationalLeadersSlot', state.nationalLeague, function (reqLeague) {
         return getRoute().name === 'national' && state.nationalLeague === reqLeague;
-      });
+      }, { force: true });
       loadNationalMatches();
     });
 
@@ -4187,8 +4404,12 @@
     state.pollTimer = setInterval(function () {
       if (document.visibilityState === 'visible' && getRoute().name === 'national') {
         loadNationalMatches();
+        loadNationalStandings();
+        loadLeadersInto('nationalLeadersSlot', state.nationalLeague, function (reqLeague) {
+          return getRoute().name === 'national' && state.nationalLeague === reqLeague;
+        }, { force: true, keepExisting: true });
       }
-    }, 60000);
+    }, 45000);
   }
 
   function loadNationalStandings() {
@@ -4331,18 +4552,22 @@
       btn.addEventListener('click', function () {
         var slug = btn.getAttribute('data-st-league');
         state.standingsLeague = slug;
+        state.leadersSeason = '';
         window.location.hash = '#standings?league=' + encodeURIComponent(slug);
       });
     });
-    document.getElementById('standingsRefreshBtn').addEventListener('click', loadStandingsData);
+    document.getElementById('standingsRefreshBtn').addEventListener('click', function () {
+      loadStandingsData();
+      loadStandingsLeaders({ force: true });
+    });
     loadStandingsData();
     loadStandingsLeaders();
     state.pollTimer = setInterval(function () {
       if (document.visibilityState === 'visible') {
         loadStandingsData();
-        loadStandingsLeaders();
+        loadStandingsLeaders({ force: true, keepExisting: true });
       }
-    }, 120000);
+    }, 45000);
   }
 
   function buildLeadersPanelHtml(data) {
@@ -4353,10 +4578,22 @@
     }
     var list = state.leadersTab === 'assists' ? assists : scorers;
     var statHeader = state.leadersTab === 'assists' ? t('standings.assistsShort') : t('standings.goalsShort');
+    var seasons = (data && Array.isArray(data.seasons)) ? data.seasons : [];
+    var curSeason = (data && data.season) || state.leadersSeason || '';
+    var seasonControlHtml = seasons.length > 1
+      ? '<select class="leaders-season-select" data-leaders-season aria-label="Season">' +
+          seasons.map(function (s) {
+            var sel = (state.leadersSeason && (state.leadersSeason === s.key || state.leadersSeason === s.label || state.leadersSeason === s.year))
+              || (!state.leadersSeason && curSeason && (curSeason === s.label || curSeason === s.year));
+            return '<option value="' + esc(s.key || s.label) + '" ' + (sel ? 'selected' : '') + '>' + esc(s.label) + '</option>';
+          }).join('') +
+        '</select>'
+      : (curSeason ? '<span class="leaders-season-pill">' + esc(curSeason) + '</span>' : '');
 
     return '<div class="table-card leaders-card">' +
       '<div class="table-card-header leaders-card-head">' +
         '<span class="inline-icon-wrap">' + svgIcon('zap', 'ui-icon-sm accent') + ' ' + esc(t('standings.leadersTitle')) + '</span>' +
+        seasonControlHtml +
       '</div>' +
       '<div class="leaders-tabs">' +
         '<button type="button" class="tab-btn ' + (state.leadersTab === 'scorers' ? 'active' : '') + '" data-leaders-tab="scorers">' +
@@ -4493,14 +4730,24 @@
     }
   }
 
-  function loadLeadersInto(slotId, reqLeague, isValidFn) {
+  function loadLeadersInto(slotId, reqLeague, isValidFn, opts) {
     var slot = document.getElementById(slotId);
     if (!slot) return;
-    apiGet('/leaders', { league: reqLeague })
+    var force = Boolean(opts && opts.force);
+    var reqSeason = (opts && opts.season !== undefined) ? opts.season : state.leadersSeason;
+    var reqParams = { league: reqLeague };
+    if (reqSeason) reqParams.season = reqSeason;
+    if (force) reqParams.force = '1';
+
+    if (!(opts && opts.keepExisting)) {
+      slot.innerHTML = '<div class="skeleton" style="height:360px;"></div>';
+    }
+
+    apiGet('/leaders', reqParams)
       .then(function (data) {
         var hasData = data && ((data.scorers && data.scorers.length) || (data.assists && data.assists.length));
-        if (hasData) return data;
-        return directEspnFallback('/leaders', { league: reqLeague }).catch(function () { return data || { scorers: [], assists: [] }; });
+        if (hasData || reqSeason) return data;
+        return directEspnFallback('/leaders', reqParams).catch(function () { return data || { scorers: [], assists: [] }; });
       })
       .then(function (data) {
         if (isValidFn && !isValidFn(reqLeague)) return;
@@ -4513,20 +4760,27 @@
               renderPanel();
             });
           });
+          var seasonSel = slot.querySelector('[data-leaders-season]');
+          if (seasonSel) {
+            seasonSel.addEventListener('change', function (e) {
+              state.leadersSeason = e.target.value;
+              loadLeadersInto(slotId, reqLeague, isValidFn, { season: state.leadersSeason, force: false });
+            });
+          }
         }
         renderPanel();
       })
       .catch(function () {
-        if (slot && (!isValidFn || isValidFn(reqLeague))) {
+        if (slot && (!isValidFn || isValidFn(reqLeague)) && !(opts && opts.keepExisting)) {
           slot.innerHTML = buildLeadersPanelHtml({ scorers: [], assists: [] });
         }
       });
   }
 
-  function loadStandingsLeaders() {
+  function loadStandingsLeaders(opts) {
     loadLeadersInto('leadersSlot', state.standingsLeague, function (reqLeague) {
       return getRoute().name === 'standings' && state.standingsLeague === reqLeague;
-    });
+    }, opts);
   }
 
   function loadStandingsData() {
