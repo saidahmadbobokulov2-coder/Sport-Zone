@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-23-v7",
   "lastHourlySyncKey": "2026-12-24-1",
-  "lastNewsBucketKey": "2026-12-24-1-0",
+  "lastNewsBucketKey": "2026-12-24-1-4",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -364,13 +364,11 @@
     "bbc_https://www.bbc.co.uk/sport/football/articles/cwdrrdlv1z56o?at_medium=RSS&amp;at_campaign=rss",
     "08d607d00bb8d",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o?at_medium=RSS&amp;at_campaign=rss",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/cqm22yl2gp78o?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cqm22yl2gp78o?at_medium=RSS&amp;at_campaign=rss",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cmx2240r5p43o?at_medium=RSS&amp;at_campaign=rss",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/c6x2w93xw0lro?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
-    "whitecaps birinchi mls kubogini qo lga kiritish uchun vs revs osilgan",
-    "mls cup all time winners list mvp and more stats to know",
-    "mls kubogi barcha vaqtlar g oliblari ro yxati mvp va bilish uchun boshqa statistika",
-    "fernandez v cherki man city s revolving door at number 10",
     "fernandes cherki man siti ning 10 raqamdagi aylanuvchi eshigi",
     "muller helps vancouver whitecaps win first mls cup",
     "myuller vancouver whitecapsga mls kubogini yutishda yordam beradi",
@@ -866,7 +864,11 @@
     "arsenal must minimise risk to saka arteta",
     "arteta arsenal saka uchun xavfni minimallashtirishi kerak",
     "ekitike bradley recovery slower than expected iraola",
-    "ekitike va bredlining tiklanishi kutilganidan sekinroq iraola"
+    "ekitike va bredlining tiklanishi kutilganidan sekinroq iraola",
+    "man utd consider move for england striker toney",
+    "manchester yunayted angliya terma jamoasi hujumchisi tonini sotib olishni ko rib chiqmoqda",
+    "who is in ballon d or contention at halfway point",
+    "oltin to p uchun kurashda yarim yo lda kim bor"
   ],
   "postedMatchResults": [
     "401932187",
@@ -1178,7 +1180,8 @@
     "401882765",
     "401885362",
     "401885358",
-    "365_4927320"
+    "365_4927320",
+    "365_4757886"
   ],
   "postedGoalVideos": [],
   "postedVideoIds": [
@@ -2083,6 +2086,14 @@
       "lastAnnouncedScore": "1:1",
       "postedGoalKeys": [],
       "updatedAt": 1798046456426
+    },
+    "365_4757886": {
+      "hs": 1,
+      "as": 1,
+      "halftimePosted": true,
+      "lastAnnouncedScore": "1:1",
+      "postedGoalKeys": [],
+      "updatedAt": 1798058469202
     }
   }
 }
