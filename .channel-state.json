@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-23-v7",
   "lastHourlySyncKey": "2026-12-23-22",
-  "lastNewsBucketKey": "2026-12-23-22-2",
+  "lastNewsBucketKey": "2026-12-23-22-5",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -356,13 +356,11 @@
     "0af930aeec547",
     "sky_https://www.skysports.com/football/news/11095/13627103/arsenal-transfer-news-mikel-arteta-gives-updates-on-futures-of-kai-havertz-cristhian-mosquera-and-ethan-nwaneri-as-january-window-beckons",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cwzdd19mz66vo?at_medium=RSS&amp;at_campaign=rss",
-    "4a8e8445364a1"
+    "4a8e8445364a1",
+    "5c9b48cec2145",
+    "cde21caa731e2"
   ],
   "postedNewsTitles": [
-    "bavariya yana mag lubiyatga uchradi va bundesligada uchinchi o ringa tushib ketdi",
-    "sunderland suffer painful thrashing at ac milan to dent europa league hopes",
-    "sanderlend milan ustidan og riqli mag lubiyatga uchradi va yevropa ligasiga chiqish umidlariga putur yetkazdi",
-    "ramos nets beauty as sunderland s europa league hopes hit in milan",
     "ramosning ajoyib goli sanderlend ning yevropa ligasidagi umidlarini milanda ro yobga chiqardi",
     "tevez reveals how special messi told him he would play at farewell match",
     "teves messi unga xayrlashuv o yinida o ynashini qanday qilib maxsus aytganini aytib berdi",
@@ -858,7 +856,11 @@
     "oxford given january transfer fee restriction",
     "oksford yanvar oyida transfer narxiga cheklov qo ydi",
     "xabi alonso channels mick mccarthy as he warns chelsea position could get worse",
-    "xabi alonso mik makkartiga chelsi ning ahvoli yomonlashishi mumkinligi haqida ogohlantirdi"
+    "xabi alonso mik makkartiga chelsi ning ahvoli yomonlashishi mumkinligi haqida ogohlantirdi",
+    "reporters teach alonso about mick mccarthy s iconic it can line",
+    "muxbirlar alonsoga mik makkartining mashhur bu mumkin she ri haqida ma lumot berishdi",
+    "arteta won t rush bukayo saka back into arsenal action",
+    "arteta bukayo sakani arsenal ga qaytarishga shoshilmaydi"
   ],
   "postedMatchResults": [
     "401932187",
@@ -984,7 +986,8 @@
     "365_4869616",
     "365_4757240",
     "365_4757888",
-    "365_4757236"
+    "365_4757236",
+    "365_4927320"
   ],
   "postedDailyResultsDates": [
     "2026-12-19",
