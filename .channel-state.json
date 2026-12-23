@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-23-v7",
   "lastHourlySyncKey": "2026-12-24-2",
-  "lastNewsBucketKey": "2026-12-24-2-1",
+  "lastNewsBucketKey": "2026-12-24-2-5",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -368,13 +368,11 @@
     "bbc_https://www.bbc.co.uk/sport/football/articles/cmx2240r5p43o?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/c6x2w93xw0lro?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cv5yy3ye4z0wo?at_medium=RSS&amp;at_campaign=rss",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/c6j99jmnlx8vo?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/football/articles/c6j99jmnlx8vo?at_medium=RSS&amp;at_campaign=rss",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/c6x22ywd0p9mo?at_medium=RSS&amp;at_campaign=rss",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cwm22zzy3yj8o?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
-    "men kimman bundan tashqari bugungi boshqa viktorinalar",
-    "m ller celebrates 36th career title with vancouver s mls cup",
-    "myuller vankuverning mls kubogi bilan faoliyatidagi 36 chempionligini nishonladi",
-    "the people in football with a mission to save lives",
     "hayotni saqlab qolish missiyasi bilan futboldagi odamlar",
     "world cup hero torres leads psg past sundowns to win intercontinental cup",
     "jahon chempionati qahramoni torres psjni sundowns ustidan g alaba qozonishga undadi va qit alararo kubokni qo lga kiritdi",
@@ -870,7 +868,11 @@
     "sunderland s brobbey suffers significant injury setback",
     "sanderlend futbolchisi brobbey jiddiy jarohat oldi",
     "celtic to robustly defend o neill over misjudged sfa charge",
-    "seltik o nilni noto g ri baholangan sfa ayblovi bo yicha qat iy himoya qiladi"
+    "seltik o nilni noto g ri baholangan sfa ayblovi bo yicha qat iy himoya qiladi",
+    "man utd push for january nunez deal thursday s gossip",
+    "manchester yunayted yanvar oyida nunez bilan shartnoma imzolashga harakat qilmoqda payshanba kungi mish mishlar",
+    "west brom great escape hero hoult dies aged 54",
+    "vest bromvich ning buyuk qochish qahramoni xoult 54 yoshida vafot etdi"
   ],
   "postedMatchResults": [
     "401932187",
@@ -2090,12 +2092,12 @@
       "updatedAt": 1798046456426
     },
     "365_4757886": {
-      "hs": 1,
+      "hs": 2,
       "as": 1,
       "halftimePosted": true,
-      "lastAnnouncedScore": "1:1",
+      "lastAnnouncedScore": "2:1",
       "postedGoalKeys": [],
-      "updatedAt": 1798060557675
+      "updatedAt": 1798062687469
     }
   }
 }
