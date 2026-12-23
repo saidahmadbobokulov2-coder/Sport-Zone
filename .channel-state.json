@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-23-v5",
-  "lastHourlySyncKey": "2026-12-23-4",
-  "lastNewsBucketKey": "2026-12-23-4-5",
+  "lastHourlySyncKey": "2026-12-23-5",
+  "lastNewsBucketKey": "2026-12-23-5-2",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -327,13 +327,11 @@
     "sky_https://www.skysports.com/football/news/11095/13626922/man-utd-make-espanyol-striker-roberto-fernandez-a-leading-transfer-target-in-january-window-paper-talk",
     "230335883a9fa",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cm0qqzp8yjvdo?at_medium=RSS&amp;at_campaign=rss",
-    "sky_https://www.skysports.com/football/live-blog/11095/13279317/ipswich-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights"
+    "sky_https://www.skysports.com/football/live-blog/11095/13279317/ipswich-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+    "sky_https://www.skysports.com/football/news/11095/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window",
+    "sky_https://www.skysports.com/football/news/11095/13626758/chelsea-and-tottenham-excel-with-arsenal-bottom-of-the-pile-in-sky-sports-wsl-mid-season-grades"
   ],
   "postedNewsTitles": [
-    "mikel arteta very dangerous man united will avoid premier league relegation",
-    "mikel arteta juda xavfli manchester yunayted premer ligadan tushib ketishdan qochadi",
-    "arteta manchester united won t be relegated from the premier league",
-    "arteta manchester yunayted premer ligadan tushib ketmaydi",
     "marcus rashford talks to mauricio pochettino about rules after night out",
     "markus rashford tungi dam olishdan keyin maurisio pochettino bilan qoidalar haqida gapiradi",
     "man utd boss pochettino happy with rashford talks",
@@ -829,7 +827,11 @@
     "leboeuf believes palmer needs to wake up after chelsea s defeat vs aston villa",
     "leboeufning fikricha palmer chelsi ning aston villa ga qarshi mag lubiyatidan keyin uyg onishi kerak",
     "ipswich close to appointing england assistant barry",
-    "ipsvich angliya terma jamoasi yordamchisi barrini tayinlashga yaqin"
+    "ipsvich angliya terma jamoasi yordamchisi barrini tayinlashga yaqin",
+    "every premier league club s january transfer plans revealed",
+    "premer liga klublarining yanvar oyidagi transfer rejalari ma lum bo ldi",
+    "arsenal bottom of the class wsl mid season grades",
+    "arsenal klassning eng quyi pog onasidami wsl mavsum o rtalaridagi baholari"
   ],
   "postedMatchResults": [
     "401932187",
