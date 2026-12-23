@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-24-v7",
   "lastHourlySyncKey": "2026-12-24-4",
-  "lastNewsBucketKey": "2026-12-24-3-5",
+  "lastNewsBucketKey": "2026-12-24-4-5",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -374,13 +374,11 @@
     "edf1bc97558f2",
     "sky_https://www.skysports.com/football/news/11095/13627151/man-utd-among-clubs-eyeing-move-for-boca-juniors-youngster-likened-to-mick-jagger-paper-talk",
     "3882f5290dc0d",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/cqdrrj76y1n1o?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cqdrrj76y1n1o?at_medium=RSS&amp;at_campaign=rss",
+    "bbc_https://www.bbc.co.uk/news/articles/cx988e1vrjreo?at_medium=RSS&amp;at_campaign=rss",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cwj335gmke2xo?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
-    "villadan ko ra yaxshiroq joy yo q rojers va martines uchrashuvi oldidan makginn",
-    "spurs latest williams barnett to miss liverpool game with fatigue",
-    "shporlar so nggi uilyams barnett charchoq tufayli liverpul o yinini o tkazib yuboradi",
-    "kirby would i celebrate against chelsea we ve got to get past them first",
     "kirbi chelsi ga qarshi o yinni nishonlaymanmi biz birinchi navbatda ulardan o tishimiz kerak",
     "birmingham vs west ham team news live",
     "birmingem vest xem o yini jonli efirda",
@@ -876,7 +874,11 @@
     "from vancouver s glory to messi s mvp three peat 2026 mls season in review",
     "vankuver shon shuhratidan messining mvp uch karra g alabasigacha 2026 yilgi mls mavsumi sharhi",
     "mcinnes pretty sure of penrice deal hints at bouanani talks",
-    "makinnes penris bilan kelishuvga deyarli ishonadi va bouanani bilan muzokaralar olib borishga ishora qilmoqda"
+    "makinnes penris bilan kelishuvga deyarli ishonadi va bouanani bilan muzokaralar olib borishga ishora qilmoqda",
+    "rogers joins bellingham in receiving council s highest honour",
+    "rojers bellinghamga qo shilib kengashning eng yuqori mukofotini oldi",
+    "i won t be a grinch will struggling sides be able to enjoy christmas",
+    "men grinch bo lmayman qiynalayotgan tomonlar rojdestvodan bahramand bo la oladimi"
   ],
   "postedMatchResults": [
     "401932187",
