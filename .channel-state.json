@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-23-v7",
-  "lastHourlySyncKey": "2026-12-23-16",
-  "lastNewsBucketKey": "2026-12-23-16-0",
+  "lastHourlySyncKey": "2026-12-23-17",
+  "lastNewsBucketKey": "2026-12-23-17-2",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -345,13 +345,11 @@
     "a88a27c99b527",
     "bbc_https://www.bbc.co.uk/news/articles/cq4gg04z20xyo?at_medium=RSS&amp;at_campaign=rss",
     "e4fbfac04312c",
-    "da9b595f2bc1b"
+    "da9b595f2bc1b",
+    "5442aa21c5440",
+    "sky_https://www.skysports.com/football/news/11095/13627042/man-citys-nico-oreilly-agrees-contract-extension-as-appeal-verdict-looms-in-case-against-premier-league"
   ],
   "postedNewsTitles": [
-    "nusa arsenal da qoladimi yoki psj",
-    "cristiano ronaldo 9 goals away from 1 000 after scoring brace in al nassr win",
-    "krishtianu ronaldu al nassr dagi dubldan so ng 1000 tadan 9 ta gol urdi",
-    "gabriel jesus biggest problem is raphinha barcelona boss flick",
     "gabriel jezusning eng katta muammosi rafinya barselona bosh murabbiyi flik",
     "messi sends big hug and thank you after winning record 3rd straight mvp award",
     "messi ketma ket uchinchi marta rekord darajadagi mvp mukofotini qo lga kiritganidan so ng katta quchoqlash va rahmat dedi",
@@ -847,7 +845,11 @@
     "arsenal are worse off than last year theo walcott",
     "arsenal o tgan yilgidan ham yomonroq teo uolkott",
     "how real madrid look six months into jos mourinho s new reign at laliga giants",
-    "real madrid joze mourinoning laliga gigantlaridagi yangi hukmronligining olti oyiga qanday qaraydi"
+    "real madrid joze mourinoning laliga gigantlaridagi yangi hukmronligining olti oyiga qanday qaraydi",
+    "nico o reilly deal proves man city attractive despite charges enzo maresca",
+    "niko o reyli shartnomasi ayblovlarga qaramay man siti jozibadorligini isbotlaydi enzo mareska",
+    "o reilly agrees contract extension as man city appeal verdict looms",
+    "o reyli man siti ustidan apellyatsiya hukmi yaqinlashar ekan shartnomani uzaytirishga rozi"
   ],
   "postedMatchResults": [
     "401932187",
