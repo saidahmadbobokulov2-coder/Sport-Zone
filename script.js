@@ -3698,16 +3698,52 @@
   function loadHomeMatches() {
     var slot = document.getElementById('homeMatchesSlot');
     if (!slot) return;
+    var todayYmd = getYmdInZone(new Date(), state.timeZone);
     apiGet('/matches', { league: 'all', range: 'today', tz: state.timeZone })
       .then(function (res) {
         if (getRoute().name !== 'home') return;
-        var list = res.matches || [];
+        var list = (res && res.matches) || [];
         checkScoreNotifications(list);
+        if (list.length >= 4) {
+          return { matches: list, updatedAt: res.updatedAt, usedUpcoming: false };
+        }
+        return apiGet('/matches', { league: 'all', range: 'upcoming', tz: state.timeZone })
+          .then(function (upRes) {
+            var upList = (upRes && upRes.matches) || [];
+            var nowMs = Date.now();
+            var filteredUp = upList.filter(function (m) {
+              var mMs = new Date(m.date).getTime();
+              var diffDays = (mMs - nowMs) / (24 * 3600 * 1000);
+              return diffDays >= -0.5 && diffDays <= 8;
+            });
+            var seen = {};
+            var merged = [];
+            list.concat(filteredUp).forEach(function (m) {
+              if (!seen[m.id]) {
+                seen[m.id] = true;
+                merged.push(m);
+              }
+            });
+            return {
+              matches: merged,
+              updatedAt: (upRes && upRes.updatedAt) || (res && res.updatedAt),
+              usedUpcoming: merged.some(function (m) { return getYmdInZone(new Date(m.date), state.timeZone) !== todayYmd; })
+            };
+          })
+          .catch(function () {
+            return { matches: list, updatedAt: res && res.updatedAt, usedUpcoming: false };
+          });
+      })
+      .then(function (payload) {
+        if (!payload || getRoute().name !== 'home') return;
+        var list = payload.matches || [];
         var live = list.filter(function (m) { return m.status && m.status.isLive; });
         var nonLive = list.filter(function (m) { return !m.status || !m.status.isLive; });
-        var intlNonLive = nonLive.filter(function (m) { return m.league && INTL_SLUG_SET[m.league.slug]; });
-        var clubNonLive = nonLive.filter(function (m) { return !m.league || !INTL_SLUG_SET[m.league.slug]; });
-        var combined = live.concat(intlNonLive.slice(0, 3)).concat(clubNonLive);
+        var todayGames = nonLive.filter(function (m) { return getYmdInZone(new Date(m.date), state.timeZone) === todayYmd; });
+        var laterGames = nonLive.filter(function (m) { return getYmdInZone(new Date(m.date), state.timeZone) !== todayYmd; });
+        var intlLater = laterGames.filter(function (m) { return m.league && INTL_SLUG_SET[m.league.slug]; });
+        var clubLater = laterGames.filter(function (m) { return !m.league || !INTL_SLUG_SET[m.league.slug]; });
+        var combined = live.concat(todayGames).concat(intlLater.slice(0, 2)).concat(clubLater);
         var seenFeat = {};
         var featured = [];
         for (var fi = 0; fi < combined.length && featured.length < 8; fi++) {
@@ -3728,10 +3764,10 @@
           liveTxt.textContent = live.length > 0 ? t('hero.liveNowCount', { count: live.length }) : t('hero.noLiveBanner');
         }
         var upd = document.getElementById('homeMatchesUpdated');
-        if (upd && res.updatedAt) upd.textContent = t('common.lastUpdated') + ': ' + formatTime(res.updatedAt);
+        if (upd && payload.updatedAt) upd.textContent = t('common.lastUpdated') + ': ' + formatTime(payload.updatedAt);
 
         slot.innerHTML = featured.length
-          ? '<div class="grid-2">' + featured.map(function (m) { return buildMatchCardHtml(m, false); }).join('') + '</div>'
+          ? '<div class="grid-2">' + featured.map(function (m) { return buildMatchCardHtml(m, Boolean(payload.usedUpcoming)); }).join('') + '</div>'
           : '<div class="state-box">' + esc(t('common.noMatches')) + '</div>';
         wireMatchCardActions(slot);
       })

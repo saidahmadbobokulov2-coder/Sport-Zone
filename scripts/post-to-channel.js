@@ -657,7 +657,7 @@ async function buildMatchResultCard(match, homeGoals, awayGoals, statusLabel = "
   return resvg.render().asPng();
 }
 
-const BIG_CLUB_RE = /\b(real madrid|barcelona|atletico|athletic|man city|manchester city|arsenal|liverpool|liverpul|manchester united|man utd|chelsea|tottenham|everton|newcastle|aston villa|bayern|dortmund|leverkusen|psg|paris|inter|milan|juventus|napoli|roma|lazio|al hilal|al-hilal|al nassr|al-nassr|al ittihad|al-ittihad|inter miami|ajax|porto|benfica|sporting cp|sporting lisbon|uzbekistan|o'zbekiston)\b/i;
+const BIG_CLUB_RE = /\b(real madrid|barcelona|atletico|athletic|man city|manchester city|arsenal|liverpool|liverpul|manchester united|man utd|chelsea|tottenham|everton|newcastle|aston villa|bayern|dortmund|leverkusen|psg|paris|inter|milan|juventus|napoli|roma|lazio|al hilal|al-hilal|al nassr|al-nassr|al ahli|al-ahli|al ittihad|al-ittihad|inter miami|ajax|porto|benfica|sporting cp|sporting lisbon|uzbekistan|o'zbekiston)\b/i;
 
 function matchPriorityScore(m) {
   const names = `${m.homeTeam?.name || ''} ${m.homeTeam?.shortName || ''} ${m.awayTeam?.name || ''} ${m.awayTeam?.shortName || ''}`;
@@ -673,7 +673,7 @@ function matchPriorityScore(m) {
 }
 
 async function postScheduleIfDue(state, tashkent) {
-  const scheduleKey = `${tashkent.ymd}-v6`;
+  const scheduleKey = `${tashkent.ymd}-v7`;
   if (state.lastScheduleDate === scheduleKey) return false;
   if (tashkent.hour < 4) return false;
 
