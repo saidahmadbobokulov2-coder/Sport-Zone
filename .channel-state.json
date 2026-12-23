@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-23-v7",
-  "lastHourlySyncKey": "2026-12-24-0",
-  "lastNewsBucketKey": "2026-12-24-0-2",
+  "lastHourlySyncKey": "2026-12-24-1",
+  "lastNewsBucketKey": "2026-12-24-1-0",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -362,13 +362,11 @@
     "064096a3703c3",
     "fe79a540c1861",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cwdrrdlv1z56o?at_medium=RSS&amp;at_campaign=rss",
-    "08d607d00bb8d"
+    "08d607d00bb8d",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o?at_medium=RSS&amp;at_campaign=rss",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cqm22yl2gp78o?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
-    "vankuver birinchi mls kubogini qo lga kiritdi yangi angliya esa ketma ket 6 finalda mag lub bo ldi",
-    "amid relocation threat whitecaps win vancouver an emotional mls cup",
-    "ko chib o tish xavfi ostida whitecaps vankuverda mls kubogida g alaba qozondi",
-    "whitecaps hang on vs revs to win first mls cup",
     "whitecaps birinchi mls kubogini qo lga kiritish uchun vs revs osilgan",
     "mls cup all time winners list mvp and more stats to know",
     "mls kubogi barcha vaqtlar g oliblari ro yxati mvp va bilish uchun boshqa statistika",
@@ -864,7 +862,11 @@
     "iraola wary of hull s unbeaten home record",
     "iraola xall ning uydagi mag lubiyatsiz rekordidan ehtiyot bo ldi",
     "ronaldo scores 992nd goal as al nassr win super cup",
-    "ronaldu al nassr ga superkubokni qo lga kiritishda 992 golini urdi"
+    "ronaldu al nassr ga superkubokni qo lga kiritishda 992 golini urdi",
+    "arsenal must minimise risk to saka arteta",
+    "arteta arsenal saka uchun xavfni minimallashtirishi kerak",
+    "ekitike bradley recovery slower than expected iraola",
+    "ekitike va bredlining tiklanishi kutilganidan sekinroq iraola"
   ],
   "postedMatchResults": [
     "401932187",
@@ -991,7 +993,8 @@
     "365_4757240",
     "365_4757888",
     "365_4757236",
-    "365_4927320"
+    "365_4927320",
+    "365_4757887"
   ],
   "postedDailyResultsDates": [
     "2026-12-19",
