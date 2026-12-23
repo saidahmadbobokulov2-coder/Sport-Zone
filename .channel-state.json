@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-23-v5",
   "lastHourlySyncKey": "2026-12-23-8",
-  "lastNewsBucketKey": "2026-12-23-7-1",
+  "lastNewsBucketKey": "2026-12-23-8-4",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -332,11 +332,10 @@
     "sky_https://www.skysports.com/football/news/11095/13626758/chelsea-and-tottenham-excel-with-arsenal-bottom-of-the-pile-in-sky-sports-wsl-mid-season-grades",
     "fd4568624608c",
     "sky_https://www.skysports.com/football/live-blog/11095/13279316/nottingham-forest-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/cx30gggeg1p0o?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cx30gggeg1p0o?at_medium=RSS&amp;at_campaign=rss",
+    "3f3d5da9b13bf"
   ],
   "postedNewsTitles": [
-    "russo scores hat trick as arsenal thrash inter",
-    "russo xet trik qayd etdi arsenal esa inter ni mag lub etdi",
     "chiesa seeking liverpool exit saturday s gossip",
     "kyeza liverpul dan ketishni istamoqda shanba kuni e lon qilingan mish mishlar",
     "man city put three past austria vienna but miss out on top four",
@@ -834,7 +833,9 @@
     "forest latest norwich loan offer for goalkeeper turned down",
     "forestdagi so nggi yangiliklar norvich darvozaboni ijaraga olish taklifi rad etildi",
     "the teenager capped by three countries and tipped to replace kane",
-    "o smir uchta mamlakat terma jamoasi safida to p surdi va keynning o rnini egallashi kutilmoqda"
+    "o smir uchta mamlakat terma jamoasi safida to p surdi va keynning o rnini egallashi kutilmoqda",
+    "getafe vs levante game highlights",
+    "getafe va levante o yinning asosiy voqealari"
   ],
   "postedMatchResults": [
     "401932187",
