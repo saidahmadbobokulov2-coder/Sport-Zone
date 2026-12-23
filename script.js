@@ -4570,6 +4570,23 @@
     }, 45000);
   }
 
+  var activeSeasonMenuDocHandler = null;
+
+  function formatShortSeasonLabel(rawLabel, rawYear) {
+    var s = String(rawLabel || rawYear || '').trim();
+    if (!s) return '';
+    var range4 = s.match(/((?:19|20)\d{2})\s*[-\/]\s*(\d{2,4})/);
+    if (range4) return range4[1] + '/' + range4[2].slice(-2);
+    var range2 = s.match(/\b(\d{2})\/(\d{2})\b/);
+    if (range2) return '20' + range2[1] + '/' + range2[2];
+    var yr4 = s.match(/\b((?:19|20)\d{2})\b/);
+    if (yr4) {
+      if (/qualifying|saralash/i.test(s)) return yr4[1] + ' ' + (state.lang === 'ru' ? 'отбор' : (state.lang === 'en' ? 'Qual.' : 'saralash'));
+      return yr4[1];
+    }
+    return s.length > 18 ? (s.slice(0, 17) + '…') : s;
+  }
+
   function buildLeadersPanelHtml(data) {
     var scorers = (data && data.scorers) || [];
     var assists = (data && data.assists) || [];
@@ -4580,15 +4597,43 @@
     var statHeader = state.leadersTab === 'assists' ? t('standings.assistsShort') : t('standings.goalsShort');
     var seasons = (data && Array.isArray(data.seasons)) ? data.seasons : [];
     var curSeason = (data && data.season) || state.leadersSeason || '';
+    var curShort = formatShortSeasonLabel(curSeason);
+    var seasonWord = state.lang === 'ru' ? 'Сезон' : (state.lang === 'en' ? 'Season' : 'Mavsum');
+
+    var activeSeasonItem = null;
+    if (seasons.length) {
+      activeSeasonItem = seasons.find(function (s) {
+        return (state.leadersSeason && (state.leadersSeason === s.key || state.leadersSeason === s.label || state.leadersSeason === s.year))
+          || (!state.leadersSeason && curSeason && (curSeason === s.label || curSeason === s.year || formatShortSeasonLabel(s.label, s.year) === curShort));
+      }) || seasons[0];
+    }
+
+    var activeBtnLabel = activeSeasonItem
+      ? formatShortSeasonLabel(activeSeasonItem.label, activeSeasonItem.year)
+      : curShort;
+
     var seasonControlHtml = seasons.length > 1
-      ? '<select class="leaders-season-select" data-leaders-season aria-label="Season">' +
-          seasons.map(function (s) {
-            var sel = (state.leadersSeason && (state.leadersSeason === s.key || state.leadersSeason === s.label || state.leadersSeason === s.year))
-              || (!state.leadersSeason && curSeason && (curSeason === s.label || curSeason === s.year));
-            return '<option value="' + esc(s.key || s.label) + '" ' + (sel ? 'selected' : '') + '>' + esc(s.label) + '</option>';
-          }).join('') +
-        '</select>'
-      : (curSeason ? '<span class="leaders-season-pill">' + esc(curSeason) + '</span>' : '');
+      ? '<div class="leaders-season-wrap" data-season-wrap>' +
+          '<button type="button" class="leaders-season-btn" data-season-toggle aria-haspopup="listbox" aria-expanded="false">' +
+            svgIcon('calendar', 'ui-icon-sm') +
+            '<span>' + esc(activeBtnLabel) + '</span>' +
+            '<svg class="leaders-season-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>' +
+          '</button>' +
+          '<div class="leaders-season-menu" role="listbox">' +
+            seasons.map(function (s) {
+              var sKey = s.key || s.label;
+              var isSel = activeSeasonItem && (activeSeasonItem.key || activeSeasonItem.label) === sKey;
+              var shortLbl = formatShortSeasonLabel(s.label, s.year);
+              return '<button type="button" class="leaders-season-opt ' + (isSel ? 'active' : '') + '" data-season-opt="' + esc(sKey) + '" role="option" aria-selected="' + (isSel ? 'true' : 'false') + '">' +
+                '<span>' + esc(shortLbl) + '</span>' +
+                '<span style="font-size:11px;opacity:0.75;">' + (isSel ? '✓' : esc(seasonWord)) + '</span>' +
+              '</button>';
+            }).join('') +
+          '</div>' +
+        '</div>'
+      : (activeBtnLabel
+          ? '<span class="leaders-season-pill">' + svgIcon('calendar', 'ui-icon-sm') + ' <span>' + esc(activeBtnLabel) + '</span></span>'
+          : '');
 
     return '<div class="table-card leaders-card">' +
       '<div class="table-card-header leaders-card-head">' +
@@ -4760,12 +4805,37 @@
               renderPanel();
             });
           });
-          var seasonSel = slot.querySelector('[data-leaders-season]');
-          if (seasonSel) {
-            seasonSel.addEventListener('change', function (e) {
-              state.leadersSeason = e.target.value;
-              loadLeadersInto(slotId, reqLeague, isValidFn, { season: state.leadersSeason, force: false });
+          if (activeSeasonMenuDocHandler) {
+            document.removeEventListener('click', activeSeasonMenuDocHandler);
+            activeSeasonMenuDocHandler = null;
+          }
+          var seasonWrap = slot.querySelector('[data-season-wrap]');
+          var seasonToggle = slot.querySelector('[data-season-toggle]');
+          if (seasonWrap && seasonToggle) {
+            seasonToggle.addEventListener('click', function (e) {
+              e.stopPropagation();
+              var nextOpen = !seasonWrap.classList.contains('is-open');
+              seasonWrap.classList.toggle('is-open', nextOpen);
+              seasonToggle.setAttribute('aria-expanded', nextOpen ? 'true' : 'false');
             });
+            slot.querySelectorAll('[data-season-opt]').forEach(function (optBtn) {
+              optBtn.addEventListener('click', function (e) {
+                e.stopPropagation();
+                var chosenKey = optBtn.getAttribute('data-season-opt');
+                seasonWrap.classList.remove('is-open');
+                if (chosenKey && !optBtn.classList.contains('active')) {
+                  state.leadersSeason = chosenKey;
+                  loadLeadersInto(slotId, reqLeague, isValidFn, { season: state.leadersSeason, force: false });
+                }
+              });
+            });
+            activeSeasonMenuDocHandler = function (e) {
+              if (!seasonWrap.contains(e.target)) {
+                seasonWrap.classList.remove('is-open');
+                seasonToggle.setAttribute('aria-expanded', 'false');
+              }
+            };
+            document.addEventListener('click', activeSeasonMenuDocHandler);
           }
         }
         renderPanel();
