@@ -1394,11 +1394,11 @@
             var cInfo = compById[cid] || {};
             var ver = ent.imageVersion || 1;
             var photo = ent.id
-              ? ('https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,d_Athletes:default1.png/v' + ver + '/Athletes/' + ent.id)
+              ? ('https://imagecache.365scores.com/image/upload/f_png,w_128,h_128,c_thumb,g_face,q_auto:eco/v' + ver + '/Athletes/' + ent.id)
               : '';
             return {
               id: String(ent.id || ''),
-              name: ent.name || ent.shortName || 'Player',
+              name: ent.fullName || ent.longName || ent.name || ent.shortName || 'Player',
               photo: photo,
               teamId: cid,
               teamName: cInfo.name || '',
@@ -4373,25 +4373,28 @@
     '</div>';
   }
 
+  function fetchWikiSearchPhotoClient(playerName, teamName) {
+    if (!playerName) return Promise.resolve('');
+    function runQ(q) {
+      var u = 'https://en.wikipedia.org/w/api.php?action=query&origin=*&format=json&formatversion=2&generator=search&gsrsearch=' +
+        encodeURIComponent(q) + '&gsrlimit=1&prop=pageimages&piprop=thumbnail&pithumbsize=220';
+      return fetchWithTimeout(u, 4000).then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
+        var pg = d && d.query && d.query.pages && d.query.pages[0];
+        return (pg && pg.thumbnail && pg.thumbnail.source) || '';
+      }).catch(function () { return ''; });
+    }
+    return runQ(playerName + (teamName ? (' ' + teamName) : '') + ' footballer').then(function (img1) {
+      if (img1) return img1;
+      return teamName ? runQ(playerName + ' footballer') : '';
+    });
+  }
+
   function hydrateLeaderPhotos(slot, data) {
     if (!slot || !data) return;
     var all = ((data.scorers || []).concat(data.assists || [])).filter(function (p) { return p && p.name; });
     if (!all.length) return;
     var needNames = [];
     var seenKeys = {};
-    all.forEach(function (p) {
-      var k = normPlayerKey(p.name);
-      if (seenKeys[k]) return;
-      seenKeys[k] = true;
-      var cached = clientPlayerPhotoCache[k];
-      if (cached) {
-        p.photo = cached;
-        return;
-      }
-      if (!p.photo || /espncdn\.com\/i\/headshots|sofascore\.app/i.test(p.photo)) {
-        needNames.push(p);
-      }
-    });
 
     function paintPlayerPhoto(pName, url) {
       var k = normPlayerKey(pName);
@@ -4421,25 +4424,44 @@
       });
     }
 
-    if (needNames.length) {
-      fetchWikiBatchClient(needNames.map(function (p) { return p.name; })).then(function (map1) {
-        var left = [];
-        needNames.forEach(function (p) {
-          if (map1[p.name]) paintPlayerPhoto(p.name, map1[p.name]);
-          else left.push(p);
-        });
-        if (left.length && left.length <= 20) {
-          fetchWikiBatchClient(left.map(function (p) { return p.name + ' (footballer)'; })).then(function (map2) {
-            left.forEach(function (p) {
-              var u = map2[p.name + ' (footballer)'];
-              if (u) paintPlayerPhoto(p.name, u);
-            });
-            saveClientPhotoCache();
-          }).catch(function () {});
-        } else {
-          saveClientPhotoCache();
+    all.forEach(function (p) {
+      var k = normPlayerKey(p.name);
+      if (seenKeys[k]) return;
+      seenKeys[k] = true;
+      var cached = clientPlayerPhotoCache[k];
+      if (cached && !/365scores\.com|espncdn\.com\/i\/headshots|sofascore\.app/i.test(cached)) {
+        p.photo = cached;
+        paintPlayerPhoto(p.name, cached);
+        return;
+      }
+      if (!p.photo || /365scores\.com|espncdn\.com\/i\/headshots|sofascore\.app/i.test(p.photo) || /^[A-Z\u00C0-\u00DE]\.\s/.test(p.name)) {
+        needNames.push(p);
+      }
+    });
+
+    slot.querySelectorAll('img[data-leader-avatar]').forEach(function (imgEl) {
+      imgEl.addEventListener('error', function () {
+        var k = imgEl.getAttribute('data-leader-avatar');
+        var found = all.find(function (p) { return normPlayerKey(p.name) === k; });
+        if (found) {
+          fetchWikiSearchPhotoClient(found.name, found.teamName).then(function (u) {
+            if (u) {
+              paintPlayerPhoto(found.name, u);
+              saveClientPhotoCache();
+            }
+          });
         }
-      }).catch(function () {});
+      }, { once: true });
+    });
+
+    if (needNames.length) {
+      Promise.allSettled(
+        needNames.map(function (p) {
+          return fetchWikiSearchPhotoClient(p.name, p.teamName).then(function (u) {
+            if (u) paintPlayerPhoto(p.name, u);
+          });
+        })
+      ).then(saveClientPhotoCache);
     }
   }
 

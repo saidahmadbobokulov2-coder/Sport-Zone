@@ -2752,8 +2752,8 @@ html:not(.dark) .floating-feedback-btn {
 
 .leader-avatar,
 .leader-avatar-fallback {
-  width: 34px;
-  height: 34px;
+  width: 40px;
+  height: 40px;
   border-radius: 50%;
   object-fit: cover;
   object-position: top center;
