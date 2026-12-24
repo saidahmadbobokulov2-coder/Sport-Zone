@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-24-v7",
   "lastHourlySyncKey": "2026-12-25-0",
-  "lastNewsBucketKey": "2026-12-24-23-3",
+  "lastNewsBucketKey": "2026-12-25-0-5",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -416,13 +416,11 @@
     "1507332abf021",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cm755l410g30o?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cqx228j43021o?at_medium=RSS&amp;at_campaign=rss",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/c674480gm220o?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/football/articles/c674480gm220o?at_medium=RSS&amp;at_campaign=rss",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cr5yy34dxx78o?at_medium=RSS&amp;at_campaign=rss",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/crlyygdxql3do?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
-    "iraola heaps praise on gakpo after he comes back to haunt spurs again",
-    "iraola gakpo yana tottenxem ga qaytganidan keyin uni maqtadi",
-    "papers man utd and arsenal in race to sign watkins",
-    "gazetalar manchester yunayted va arsenal uotkins bilan shartnoma imzolash uchun kurashmoqda",
     "match of the day",
     "kunning eng yaxshi o yini",
     "barcelona keeper joan garc a suffers broken nose after collision with cubars",
@@ -918,7 +916,11 @@
     "southampton have done enough talking scienza",
     "sautgempton yetarlicha gapirdi scienza",
     "barry to remain with england as ipswich move off",
-    "barri ipsvich ni tark etar ekan angliya terma jamoasida qoladi"
+    "barri ipsvich ni tark etar ekan angliya terma jamoasida qoladi",
+    "arsenal back in for vinicius jr friday s gossip",
+    "arsenal kichik vinisiusga qaytdi juma kungi g iybat",
+    "norwich appoint tomasson head coach in clement s absence",
+    "norvich klement yo qligida tomassonni bosh murabbiy etib tayinladi"
   ],
   "postedMatchResults": [
     "401932187",
