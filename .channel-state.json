@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-24-v7",
-  "lastHourlySyncKey": "2026-12-24-16",
-  "lastNewsBucketKey": "2026-12-24-16-3",
+  "lastHourlySyncKey": "2026-12-24-17",
+  "lastNewsBucketKey": "2026-12-24-17-0",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -395,13 +395,11 @@
     "championatasia_championatasia/238279",
     "d9a490abd615b",
     "114ffa2004a5e",
-    "sky_https://www.skysports.com/football/news/11095/13626705/premier-league-boxing-day-games-hull-vs-liverpool-newcastle-vs-man-city-man-utd-vs-nottingham-forest-and-crystal-palace-vs-arsenal-talking-points"
+    "sky_https://www.skysports.com/football/news/11095/13626705/premier-league-boxing-day-games-hull-vs-liverpool-newcastle-vs-man-city-man-utd-vs-nottingham-forest-and-crystal-palace-vs-arsenal-talking-points",
+    "c0543acc21f86",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cmwyyxrj9g3wo?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
-    "liverpool latest iraola provides van dijk injury update",
-    "liverpul so nggi iraola van deykning jarohati haqida ma lumot beradi",
-    "haaland sees off hull despite scare after donnarumma error",
-    "xoland donnarumma xatosidan keyin qo rqib ketganiga qaramay xallni tark etadi",
     "solanke misses great chance for spurs at liverpool live",
     "solanke liverpulga qarshi o yinda tottenxem uchun ajoyib imkoniyatni boy berdi jonli ijro",
     "gianluigi donnarumma backed by man city boss despite leaving him shaking",
@@ -897,7 +895,11 @@
     "has hansi flick created the perfect winning culture at barcelona",
     "xansi flik barselonada mukammal g alaba qozonish madaniyatini yaratdimi",
     "boxing day talking points gakpo key for liverpool is this solanke s moment",
-    "boks kuni haqida gap ketganda gakpo liverpul uchun kalit bu solankening lahzasimi"
+    "boks kuni haqida gap ketganda gakpo liverpul uchun kalit bu solankening lahzasimi",
+    "richarlison completes transfer to trabzonspor from tottenham",
+    "richarlison tottenxem dan trabzonspor ga o tdi",
+    "liverpool favour fajardo as new technical director",
+    "liverpul yangi texnik direktor sifatida fajardoni qo llab quvvatlamoqda"
   ],
   "postedMatchResults": [
     "401932187",
