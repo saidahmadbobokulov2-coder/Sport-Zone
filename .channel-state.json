@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-24-v7",
-  "lastHourlySyncKey": "2026-12-25-1",
-  "lastNewsBucketKey": "2026-12-25-0-5",
+  "lastHourlySyncKey": "2026-12-25-2",
+  "lastNewsBucketKey": "2026-12-25-2-0",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -418,11 +418,10 @@
     "bbc_https://www.bbc.co.uk/sport/football/articles/cqx228j43021o?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/c674480gm220o?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cr5yy34dxx78o?at_medium=RSS&amp;at_campaign=rss",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/crlyygdxql3do?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/football/articles/crlyygdxql3do?at_medium=RSS&amp;at_campaign=rss",
+    "2ca1a2b525dbd"
   ],
   "postedNewsTitles": [
-    "match of the day",
-    "kunning eng yaxshi o yini",
     "barcelona keeper joan garc a suffers broken nose after collision with cubars",
     "barselona darvozaboni joan garsiya kubarsi bilan to qnashuvdan so ng burnini sindirib oldi",
     "leboeuf maresca is to blame for donnarumma s mistakes",
@@ -920,7 +919,9 @@
     "arsenal back in for vinicius jr friday s gossip",
     "arsenal kichik vinisiusga qaytdi juma kungi g iybat",
     "norwich appoint tomasson head coach in clement s absence",
-    "norvich klement yo qligida tomassonni bosh murabbiy etib tayinladi"
+    "norvich klement yo qligida tomassonni bosh murabbiy etib tayinladi",
+    "crystal palace s jean philippe mateta out for some weeks with injury frank",
+    "kristal pelas futbolchisi jan filipp mateta jarohati tufayli bir necha haftaga safdan chiqdi frank"
   ],
   "postedMatchResults": [
     "401932187",
