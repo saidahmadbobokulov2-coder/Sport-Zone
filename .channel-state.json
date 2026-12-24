@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-24-v7",
-  "lastHourlySyncKey": "2026-12-24-17",
-  "lastNewsBucketKey": "2026-12-24-17-5",
+  "lastHourlySyncKey": "2026-12-24-18",
+  "lastNewsBucketKey": "2026-12-24-18-4",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -399,13 +399,11 @@
     "c0543acc21f86",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cmwyyxrj9g3wo?at_medium=RSS&amp;at_campaign=rss",
     "ae61a42826470",
-    "c42ee3b0ada7e"
+    "c42ee3b0ada7e",
+    "34125c51f1e0a",
+    "sky_https://www.skysports.com/football/news/11095/13626472/man-utd-bottom-of-the-premier-league-at-christmas-a-reverse-leicester-where-bad-decisions-made-the-impossible-possible"
   ],
   "postedNewsTitles": [
-    "man city deserved to win against complicated hull maresca",
-    "mareska man siti murakkab hullga qarshi g alaba qozonishga haqli edi",
-    "donnarumma slips up again to leave questions over man city keeper",
-    "donnarumma yana man siti darvozaboni borasida savollar tug dirish uchun xato qildi",
     "wsl leaders chelsea beat gutsy brighton to extend unbeaten run",
     "wsl peshqadami chelsi mag lubiyatsiz seriyasini uzaytirish uchun kuchli brayton ni mag lub etdi",
     "cody gakpo scores twice against tottenham sends liverpool third",
@@ -901,7 +899,11 @@
     "chelsea goalkeeper mike penders re signs until 2033",
     "chelsi darvozaboni mayk penders 2033 yilgacha shartnoma imzoladi",
     "ogden no credible player will join man city",
-    "ogden hech bir ishonchli o yinchi man siti ga o tmaydi"
+    "ogden hech bir ishonchli o yinchi man siti ga o tmaydi",
+    "mauricio pochettino demands warriors in man united january transfer push",
+    "maurisio pochettino myu dagi jangchilar ni yanvar oyida transfer qilishni talab qilmoqda",
+    "bottom at christmas how man utd are pulling off the reverse leicester",
+    "rojdestvoda pastki qism myu qanday qilib lester ni teskari o yinga tortmoqda"
   ],
   "postedMatchResults": [
     "401932187",
@@ -1251,7 +1253,8 @@
     "0ZUQDQE7KJQ",
     "Y1frgH1RgEw",
     "IcUQiiRc5Mw",
-    "FHNMb4Ao74Q"
+    "FHNMb4Ao74Q",
+    "nI_oBcFXer0"
   ],
   "postedVideoTitles": [
     "maguire headbutts heaven episode 4 the mockumentary crystal palace 2 1 manchester united",
@@ -1279,7 +1282,8 @@
     "who is the most handsome footballer of all time",
     "man utd are bottom the charity song premierleague football manchesterunited",
     "lazio 2 1 inter gattuso wins the italian super cup",
-    "goal no 992 and trophy no 38 for cristiano ronaldo"
+    "goal no 992 and trophy no 38 for cristiano ronaldo",
+    "these days whenever you turn on the tv"
   ],
   "liveMatchSnapshots": {
     "401874777": {
