@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-24-v7",
-  "lastHourlySyncKey": "2026-12-24-22",
-  "lastNewsBucketKey": "2026-12-24-22-5",
+  "lastHourlySyncKey": "2026-12-24-23",
+  "lastNewsBucketKey": "2026-12-24-23-3",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -414,13 +414,11 @@
     "bbc_https://www.bbc.co.uk/sport/football/articles/cq39g92mypero?at_medium=RSS&amp;at_campaign=rss",
     "sky_https://www.skysports.com/football/live-blog/11095/13620025/sky-sports-top-videos-of-2026-world-cup-premier-league-rory-mcilory-luke-littler-and-other-thrilling-moments-of-the-year",
     "1507332abf021",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/cm755l410g30o?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cm755l410g30o?at_medium=RSS&amp;at_campaign=rss",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cqx228j43021o?at_medium=RSS&amp;at_campaign=rss",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/c674480gm220o?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
-    "tottenham s de zerbi slams officials in defeat we re waiting for another excuse",
-    "tottenxem futbolchisi de zerbi mag lubiyatda rasmiylarni tanqid qildi biz boshqa bahona kutmoqdamiz",
-    "two goal gakpo offers liverpool timely reminder of quality",
-    "ikki golli gakpo liverpul ga sifatni o z vaqtida eslatadi",
     "iraola heaps praise on gakpo after he comes back to haunt spurs again",
     "iraola gakpo yana tottenxem ga qaytganidan keyin uni maqtadi",
     "papers man utd and arsenal in race to sign watkins",
@@ -916,7 +914,11 @@
     "sam allardyce hits back at jamie carragher i would keep man united up",
     "sem ellardays jeymi karragerga javob qaytardi men myu ni saqlab qolgan bo lardim",
     "right place for me winger gassama extends rangers stay",
-    "men uchun to g ri joy qanot himoyachisi gassama reynjers da qolishini uzaytirdi"
+    "men uchun to g ri joy qanot himoyachisi gassama reynjers da qolishini uzaytirdi",
+    "southampton have done enough talking scienza",
+    "sautgempton yetarlicha gapirdi scienza",
+    "barry to remain with england as ipswich move off",
+    "barri ipsvich ni tark etar ekan angliya terma jamoasida qoladi"
   ],
   "postedMatchResults": [
     "401932187",
