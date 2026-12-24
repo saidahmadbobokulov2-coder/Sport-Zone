@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-24-v7",
-  "lastHourlySyncKey": "2026-12-24-13",
-  "lastNewsBucketKey": "2026-12-24-13-3",
+  "lastHourlySyncKey": "2026-12-24-14",
+  "lastNewsBucketKey": "2026-12-24-14-1",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -388,13 +388,11 @@
     "9479bdeee800e",
     "bbc_https://www.bbc.co.uk/sport/football/articles/c5vg21m8emlro?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cmdxx9xkz5d9o?at_medium=RSS&amp;at_campaign=rss",
-    "d2f066d08fef5"
+    "d2f066d08fef5",
+    "a949e37f04b7b",
+    "676ee47d69222"
   ],
   "postedNewsTitles": [
-    "sevilya va racing santander o yinning asosiy voqealari",
-    "usmnt s antonee robinson sent off for fulham vs leeds",
-    "usmnt himoyachisi antonee robinson fulxem va lids o rtasidagi o yinda maydondan chetlatildi",
-    "earps saves another penalty in london city win at villa",
     "earps london sitining villa ustidan qozongan g alabasida yana bir penaltini qaytarib oldi",
     "ten man brentford thumped at home by newcastle",
     "o n kishilik brentford o z uyida nyukasl ni mag lub etdi",
@@ -890,7 +888,11 @@
     "chasing messi and solving no 9 issue inside raphinha s brilliant season",
     "messini ta qib qilish va 9 raqamli muammoni hal qilish rafinaning ajoyib mavsumida",
     "morgan rogers follows jude bellingham by receiving freedom of dudley",
-    "morgan rojers jude bellinghamdan keyin dadlining ozodligini oldi"
+    "morgan rojers jude bellinghamdan keyin dadlining ozodligini oldi",
+    "transfer rumors news pochettino wants man united to sign darwin n ez",
+    "transfer mish mishlari yangiliklar pochettino myu dan darvin nunesni sotib olishni istamoqda",
+    "senne lammens man united must view forest game as most important of our lives",
+    "senne lammens myu forest o yinini hayotimizdagi eng muhimi deb bilishi kerak"
   ],
   "postedMatchResults": [
     "401932187",
