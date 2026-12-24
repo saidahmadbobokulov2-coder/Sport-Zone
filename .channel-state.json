@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-24-v7",
-  "lastHourlySyncKey": "2026-12-24-10",
-  "lastNewsBucketKey": "2026-12-24-10-3",
+  "lastHourlySyncKey": "2026-12-24-11",
+  "lastNewsBucketKey": "2026-12-24-11-2",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -384,11 +384,10 @@
     "bbc_https://www.bbc.co.uk/sport/football/articles/ck987n03gqyvo?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/c5n4eez0xprpo?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cj622gp11xqzo?at_medium=RSS&amp;at_campaign=rss",
-    "6976bc63cfd5c"
+    "6976bc63cfd5c",
+    "9479bdeee800e"
   ],
   "postedNewsTitles": [
-    "bornmut rayan o rniga adlini olib keldi koventri esa jonli efirda ikkita o yinchini almashtirdi",
-    "chelsea edge past brighton to extend wsl lead ahead of winter break",
     "chelsi qishki ta til oldidan wsl peshqadamligini uzaytirish uchun brayton ni mag lub etdi",
     "man city seeking breakthrough against hull live",
     "man siti hall ga qarshi o yinda g alaba qozonishga harakat qilmoqda jonli efir",
@@ -886,7 +885,9 @@
     "promes drug smuggling sentence extended",
     "promesning giyohvand moddalar kontrabandasi bo yicha jazo muddati uzaytirildi",
     "how new usmnt boss roberto mart nez will be different from mauricio pochettino",
-    "usmntning yangi bosh murabbiyi roberto martines maurisio pochettinodan qanday farq qiladi"
+    "usmntning yangi bosh murabbiyi roberto martines maurisio pochettinodan qanday farq qiladi",
+    "why usmnt wants roberto mart nez as manager attacking play and talent development",
+    "nima uchun usmnt roberto martinesni menejer sifatida xohlaydi hujumkor o yin va iste dodlarni rivojlantirish"
   ],
   "postedMatchResults": [
     "401932187",
