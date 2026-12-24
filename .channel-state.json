@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-24-v7",
-  "lastHourlySyncKey": "2026-12-24-4",
-  "lastNewsBucketKey": "2026-12-24-4-5",
+  "lastHourlySyncKey": "2026-12-24-5",
+  "lastNewsBucketKey": "2026-12-24-5-3",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -376,13 +376,11 @@
     "3882f5290dc0d",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cqdrrj76y1n1o?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/news/articles/cx988e1vrjreo?at_medium=RSS&amp;at_campaign=rss",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/cwj335gmke2xo?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cwj335gmke2xo?at_medium=RSS&amp;at_campaign=rss",
+    "bbc_https://www.bbc.co.uk/news/articles/cmdxx93wrx37o?at_medium=RSS&amp;at_campaign=rss",
+    "bbc_https://www.bbc.co.uk/news/articles/cmn88je29wv5o?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
-    "kirbi chelsi ga qarshi o yinni nishonlaymanmi biz birinchi navbatda ulardan o tishimiz kerak",
-    "birmingham vs west ham team news live",
-    "birmingem vest xem o yini jonli efirda",
-    "door even more closed on endrick exit mourinho",
     "endrikning chiqishida eshik bundan ham yopiq mourino",
     "jos mourinho door even more firmly shut to endrick exiting real madrid",
     "joze mourino endrikning real dan ketishi uchun eshik yanada qattiqroq yopilgan",
@@ -878,7 +876,11 @@
     "rogers joins bellingham in receiving council s highest honour",
     "rojers bellinghamga qo shilib kengashning eng yuqori mukofotini oldi",
     "i won t be a grinch will struggling sides be able to enjoy christmas",
-    "men grinch bo lmayman qiynalayotgan tomonlar rojdestvodan bahramand bo la oladimi"
+    "men grinch bo lmayman qiynalayotgan tomonlar rojdestvodan bahramand bo la oladimi",
+    "bolton defender taylor charged with rape",
+    "bolton himoyachisi teylor zo rlashda ayblanmoqda",
+    "ex midfielder barton in prison for christmas as bail refused",
+    "sobiq yarim himoyachi barton garov puli rad etilgani sababli rojdestvo uchun qamoqda"
   ],
   "postedMatchResults": [
     "401932187",
