@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-24-v7",
   "lastHourlySyncKey": "2026-12-24-17",
-  "lastNewsBucketKey": "2026-12-24-17-0",
+  "lastNewsBucketKey": "2026-12-24-17-5",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -397,13 +397,11 @@
     "114ffa2004a5e",
     "sky_https://www.skysports.com/football/news/11095/13626705/premier-league-boxing-day-games-hull-vs-liverpool-newcastle-vs-man-city-man-utd-vs-nottingham-forest-and-crystal-palace-vs-arsenal-talking-points",
     "c0543acc21f86",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/cmwyyxrj9g3wo?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cmwyyxrj9g3wo?at_medium=RSS&amp;at_campaign=rss",
+    "ae61a42826470",
+    "c42ee3b0ada7e"
   ],
   "postedNewsTitles": [
-    "solanke misses great chance for spurs at liverpool live",
-    "solanke liverpulga qarshi o yinda tottenxem uchun ajoyib imkoniyatni boy berdi jonli ijro",
-    "gianluigi donnarumma backed by man city boss despite leaving him shaking",
-    "janluiji donnarumma man siti bosh murabbiyi tomonidan qo llab quvvatlandi garchi u titrab qolsa ham",
     "man city deserved to win against complicated hull maresca",
     "mareska man siti murakkab hullga qarshi g alaba qozonishga haqli edi",
     "donnarumma slips up again to leave questions over man city keeper",
@@ -899,7 +897,11 @@
     "richarlison completes transfer to trabzonspor from tottenham",
     "richarlison tottenxem dan trabzonspor ga o tdi",
     "liverpool favour fajardo as new technical director",
-    "liverpul yangi texnik direktor sifatida fajardoni qo llab quvvatlamoqda"
+    "liverpul yangi texnik direktor sifatida fajardoni qo llab quvvatlamoqda",
+    "chelsea goalkeeper mike penders re signs until 2033",
+    "chelsi darvozaboni mayk penders 2033 yilgacha shartnoma imzoladi",
+    "ogden no credible player will join man city",
+    "ogden hech bir ishonchli o yinchi man siti ga o tmaydi"
   ],
   "postedMatchResults": [
     "401932187",
