@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-24-v7",
-  "lastHourlySyncKey": "2026-12-24-19",
-  "lastNewsBucketKey": "2026-12-24-19-3",
+  "lastHourlySyncKey": "2026-12-24-20",
+  "lastNewsBucketKey": "2026-12-24-20-1",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -403,12 +403,12 @@
     "34125c51f1e0a",
     "sky_https://www.skysports.com/football/news/11095/13626472/man-utd-bottom-of-the-premier-league-at-christmas-a-reverse-leicester-where-bad-decisions-made-the-impossible-possible",
     "sky_https://www.skysports.com/football/news/11095/13627209/arsenal-transfer-news-real-madrid-forward-vinicius-jr-could-be-targeted-again-in-january",
-    "sky_https://www.skysports.com/football/news/11095/13627017/arsenal-have-a-midfield-dilemma-so-who-should-play-alongside-declan-rice-and-martin-odegaard-in-the-middle"
+    "sky_https://www.skysports.com/football/news/11095/13627017/arsenal-have-a-midfield-dilemma-so-who-should-play-alongside-declan-rice-and-martin-odegaard-in-the-middle",
+    "ca_championatasia/238293",
+    "championatasia_championatasia/238293",
+    "sky_https://www.skysports.com/football/news/11095/13626785/gianluigi-donnarumma-should-man-city-goalkeeper-be-replaced-after-several-high-profile-mistakes"
   ],
   "postedNewsTitles": [
-    "gakpo stars while solanke flops player ratings for liverpool v spurs",
-    "gakpo yulduz bo ldi solanke esa muvaffaqiyatsizlikka uchradi liverpul tottenxem o rtasidagi o yin uchun o yinchilar reytingi",
-    "silky gakpo double downs spurs as liverpool remain in title picture",
     "silky gakpo tottenxem ning dublini nishonga oldi liverpul esa chempionlik poygasida o z o rnini saqlab qoldi",
     "gakpo double sees liverpool jump to third in pl table",
     "gakpo dubli liverpul ga apl turnir jadvalida uchinchi o ringa ko tarilish imkonini berdi",
@@ -905,7 +905,10 @@
     "arsenal may reignite vinicius jr interest in january",
     "arsenal yanvar oyida kichik vinisiusga yana qiziqish bildirishi mumkin",
     "do arsenal have a midfield dilemma",
-    "arsenal da yarim himoya muammosi bormi"
+    "arsenal da yarim himoya muammosi bormi",
+    "navbahor yangi mavsumda nike liboslaridan foydalanmaydi",
+    "is it time for donnarumma to be replaced as man city no 1",
+    "donnarummani man siti 1 raqamiga almashtirish vaqti keldimi"
   ],
   "postedMatchResults": [
     "401932187",
