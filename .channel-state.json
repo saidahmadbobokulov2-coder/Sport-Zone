@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-24-v7",
-  "lastHourlySyncKey": "2026-12-24-9",
-  "lastNewsBucketKey": "2026-12-24-9-4",
+  "lastHourlySyncKey": "2026-12-24-10",
+  "lastNewsBucketKey": "2026-12-24-10-3",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -383,11 +383,10 @@
     "8bb1a48ee3ce7",
     "bbc_https://www.bbc.co.uk/sport/football/articles/ck987n03gqyvo?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/c5n4eez0xprpo?at_medium=RSS&amp;at_campaign=rss",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/cj622gp11xqzo?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cj622gp11xqzo?at_medium=RSS&amp;at_campaign=rss",
+    "6976bc63cfd5c"
   ],
   "postedNewsTitles": [
-    "hujjatlar manchester yunayted jj gabriel uchun yetti xonali transfer narxini to lashi kutilmoqda",
-    "bournemouth bring in adli for rayan as coventry change two live",
     "bornmut rayan o rniga adlini olib keldi koventri esa jonli efirda ikkita o yinchini almashtirdi",
     "chelsea edge past brighton to extend wsl lead ahead of winter break",
     "chelsi qishki ta til oldidan wsl peshqadamligini uzaytirish uchun brayton ni mag lub etdi",
@@ -885,7 +884,9 @@
     "who am i plus today s other quizzes",
     "men kimman bundan tashqari bugungi boshqa viktorinalar",
     "promes drug smuggling sentence extended",
-    "promesning giyohvand moddalar kontrabandasi bo yicha jazo muddati uzaytirildi"
+    "promesning giyohvand moddalar kontrabandasi bo yicha jazo muddati uzaytirildi",
+    "how new usmnt boss roberto mart nez will be different from mauricio pochettino",
+    "usmntning yangi bosh murabbiyi roberto martines maurisio pochettinodan qanday farq qiladi"
   ],
   "postedMatchResults": [
     "401932187",
