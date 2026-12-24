@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-24-v7",
   "lastHourlySyncKey": "2026-12-24-21",
-  "lastNewsBucketKey": "2026-12-24-21-0",
+  "lastNewsBucketKey": "2026-12-24-21-4",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -408,13 +408,11 @@
     "championatasia_championatasia/238293",
     "sky_https://www.skysports.com/football/news/11095/13626785/gianluigi-donnarumma-should-man-city-goalkeeper-be-replaced-after-several-high-profile-mistakes",
     "ca_championatasia/238294",
-    "championatasia_championatasia/238294"
+    "championatasia_championatasia/238294",
+    "3b8bcc5b5ac83",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
-    "gakpo double sees liverpool jump to third in pl table",
-    "gakpo dubli liverpul ga apl turnir jadvalida uchinchi o ringa ko tarilish imkonini berdi",
-    "nicol unhappy with liverpool s forwards despite victory vs tottenham",
-    "nikol tottenxem ustidan qozonilgan g alabaga qaramay liverpul hujumchilaridan norozi",
     "gakpo nets twice as liverpool beat spurs to keep pressure on top two",
     "gakpo ikkita gol urib liverpul kuchli ikkilikka bosimni saqlab qolish uchun tottenxem ni mag lub etdi",
     "spurs denied clear penalty in liverpool defeat de zerbi",
@@ -910,7 +908,11 @@
     "navbahor yangi mavsumda nike liboslaridan foydalanmaydi",
     "is it time for donnarumma to be replaced as man city no 1",
     "donnarummani man siti 1 raqamiga almashtirish vaqti keldimi",
-    "faqatgina yaxshi murabbiylarning o zi kamlik qiladi"
+    "faqatgina yaxshi murabbiylarning o zi kamlik qiladi",
+    "soccer s hottest teams at end of 2026 can anyone stop real madrid or barcelona",
+    "2026 yil oxiridagi futbolning eng mashhur jamoalari real madrid yoki barselona ni kimdir to xtata oladimi",
+    "four years of highs and lows richarlison leaves spurs in 10m deal",
+    "to rt yillik yuqori va pastliklar richarlison tottenxem ni 10 million funt sterlingga tark etdi"
   ],
   "postedMatchResults": [
     "401932187",
