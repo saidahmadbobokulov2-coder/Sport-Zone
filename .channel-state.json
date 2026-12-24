@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-24-v7",
-  "lastHourlySyncKey": "2026-12-24-6",
-  "lastNewsBucketKey": "2026-12-24-6-4",
+  "lastHourlySyncKey": "2026-12-24-7",
+  "lastNewsBucketKey": "2026-12-24-7-2",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -379,13 +379,11 @@
     "bbc_https://www.bbc.co.uk/sport/football/articles/cwj335gmke2xo?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/news/articles/cmdxx93wrx37o?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/news/articles/cmn88je29wv5o?at_medium=RSS&amp;at_campaign=rss",
-    "9729106bd48b4"
+    "9729106bd48b4",
+    "8bb1a48ee3ce7",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/ck987n03gqyvo?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
-    "joze mourino endrikning real dan ketishi uchun eshik yanada qattiqroq yopilgan",
-    "leeds vs fulham live",
-    "lids fulxem o yini live",
-    "premier league live updates man city host high flying hull liverpool vs spurs",
     "premer liga jonli efiridagi yangiliklar man siti o z maydonida hall ni qabul qiladi liverpul esa tottenxem ga qarshi o ynaydi",
     "mauricio pochettino vows not to punish man united players like schoolchildren",
     "maurisio pochettino manchester yunayted futbolchilarini maktab o quvchilari kabi jazolamaslikka va da berdi",
@@ -881,7 +879,11 @@
     "ex midfielder barton in prison for christmas as bail refused",
     "sobiq yarim himoyachi barton garov puli rad etilgani sababli rojdestvo uchun qamoqda",
     "cristiano ronaldo goal tracker road to 1 000 career goals",
-    "krishtianu ronalduning gol kuzatuvchisi 1000 martaba maqsadlari sari yo l"
+    "krishtianu ronalduning gol kuzatuvchisi 1000 martaba maqsadlari sari yo l",
+    "is the english premier league still the best league in the world",
+    "angliya premer ligasi hali ham dunyodagi eng yaxshi ligami",
+    "the lost art of nicknames and why brazilians are dropping them",
+    "taxalluslarning yo qolgan san ati va nima uchun braziliyaliklar ularni tashlab yuborishmoqda"
   ],
   "postedMatchResults": [
     "401932187",
