@@ -37,7 +37,10 @@
     { slug: 'fra.coupe_de_france', name: 'Coupe de France', shortName: 'CDF', country: 'France', logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/182.png' },
     { slug: 'fra.super_cup', name: 'Trophée des Champions', shortName: 'TDC', country: 'France', logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/183.png' },
     { slug: 'por.taca.portugal', name: 'Taça de Portugal', shortName: 'TDP', country: 'Portugal', logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/14.png' },
+    { slug: 'por.league_cup', name: 'Taça da Liga', shortName: 'TDL', country: 'Portugal', logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/14.png' },
+    { slug: 'por.super_cup', name: 'Supertaça Cândido de Oliveira', shortName: 'STP', country: 'Portugal', logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/14.png' },
     { slug: 'ksa.kings.cup', name: "King's Cup", shortName: 'KKC', country: 'Saudi Arabia', logo: 'ksa-logo.svg' },
+    { slug: 'ksa.super_cup', name: 'Saudi Super Cup', shortName: 'SSC', country: 'Saudi Arabia', logo: 'ksa-logo.svg' },
     { slug: 'usa.open', name: 'US Open Cup', shortName: 'USO', country: 'USA', logo: 'https://a.espncdn.com/i/leaguelogos/soccer/500/19.png' }
   ];
   function makeIntlBadge(code, bg1, bg2, accent, shape) {
@@ -627,7 +630,7 @@
         7082: 'uefa.europa.conf',
         104: 'usa.1',
         73: 'por.1',
-        75: 'por.1',
+        75: 'por.taca.portugal',
         37: 'fra.coupe_de_france',
         10: 'eng.fa',
         14: 'eng.league_cup',
@@ -635,8 +638,8 @@
         20: 'ita.coppa_italia',
         28: 'ger.dfb_pokal',
         649: 'ksa.1',
-        6164: 'ksa.1',
-        650: 'ksa.1',
+        6164: 'ksa.super_cup',
+        650: 'ksa.kings.cup',
         7016: 'uefa.nations',
         571: 'fifa.world',
         570: 'fifa.friendly',
@@ -645,13 +648,26 @@
         167: 'caf.nations'
       };
       var slug = byId[id] || null;
-      if (!slug && cid === 1 && /community shield/i.test(lower)) slug = 'eng.charity';
-      if (!slug && cid === 2 && /super cup|supercopa/i.test(lower)) slug = 'esp.super_cup';
-      if (!slug && cid === 3 && /super cup|supercoppa/i.test(lower)) slug = 'ita.super_cup';
-      if (!slug && cid === 4 && /super cup|supercup/i.test(lower)) slug = 'ger.super_cup';
-      if (!slug && cid === 5 && /troph|super cup/i.test(lower)) slug = 'fra.super_cup';
-      if (!slug && cid === 122 && /pro|saudi|super cup|king/i.test(lower)) slug = 'ksa.1';
-      if (!slug && cid === 11 && /primeira|liga portugal|taça/i.test(lower)) slug = 'por.1';
+      if (/super\s*cup|supercop|superta/i.test(lower)) {
+        if (cid === 122 || /saudi/i.test(lower) || slug === 'ksa.1') slug = 'ksa.super_cup';
+        else if (cid === 2 || /span|espa/i.test(lower)) slug = 'esp.super_cup';
+        else if (cid === 3 || /ital/i.test(lower)) slug = 'ita.super_cup';
+        else if (cid === 4 || /germ/i.test(lower)) slug = 'ger.super_cup';
+        else if (cid === 5 || /fran/i.test(lower)) slug = 'fra.super_cup';
+        else if (cid === 11 || /portug|superta/i.test(lower)) slug = 'por.super_cup';
+        else if (/uefa/i.test(lower)) slug = 'uefa.super_cup';
+      }
+      if (!slug && cid === 1 && /community\s*shield/i.test(lower)) slug = 'eng.charity';
+      if (!slug && cid === 5 && /troph/i.test(lower)) slug = 'fra.super_cup';
+      if (!slug && cid === 122) {
+        if (/king/i.test(lower)) slug = 'ksa.kings.cup';
+        else if (/pro/i.test(lower)) slug = 'ksa.1';
+      }
+      if (!slug && cid === 11) {
+        if (/ta[çc]a da liga|allianz|league cup/i.test(lower)) slug = 'por.league_cup';
+        else if (/ta[çc]a|cup/i.test(lower)) slug = 'por.taca.portugal';
+        else if (/primeira|liga portugal/i.test(lower)) slug = 'por.1';
+      }
       if (!slug && /concacaf nations league/i.test(lower)) slug = 'concacaf.nations.league';
       if (!slug && /nations league/i.test(lower)) slug = 'uefa.nations';
       if (!slug && /world cup.*qualif|wc.*qualif/i.test(lower)) {

@@ -414,6 +414,17 @@ const LEAGUE_UZ_NAME = {
   'fra.coupe_de_france': 'Fransiya Kubogi',
   'por.1': 'Primeira Liga',
   'ksa.1': 'Saudiya Pro Ligasi',
+  'ksa.super_cup': 'Saudiya Superkubogi',
+  'ksa.kings.cup': 'Saudiya Qirol Kubogi',
+  'ita.super_cup': 'Italiya Superkubogi',
+  'esp.super_cup': 'Ispaniya Superkubogi',
+  'ger.super_cup': 'Germaniya Superkubogi',
+  'fra.super_cup': 'Fransiya Superkubogi',
+  'eng.charity': 'Angliya Superkubogi',
+  'por.taca.portugal': 'Portugaliya Kubogi',
+  'por.league_cup': 'Portugaliya Liga Kubogi',
+  'por.super_cup': 'Portugaliya Superkubogi',
+  'uefa.super_cup': 'UEFA Superkubogi',
   'usa.1': 'MLS',
   'uefa.nations': 'UEFA Millatlar Ligasi',
   'fifa.world': 'Jahon Chempionati',
@@ -432,24 +443,52 @@ const LEAGUE_UZ_NAME = {
 };
 
 function leagueUz(league) {
-  return LEAGUE_UZ_NAME[league?.slug] || league?.shortName || league?.name || 'Futbol';
+  const rawName = String(league?.name || '').trim();
+  const lower = rawName.toLowerCase();
+  if (/super\s*cup|supercoppa|supercopa|superta/i.test(lower)) {
+    if (/saudi/i.test(lower)) return 'Saudiya Superkubogi';
+    if (/ital/i.test(lower)) return 'Italiya Superkubogi';
+    if (/span|espa/i.test(lower)) return 'Ispaniya Superkubogi';
+    if (/germ|dfl/i.test(lower)) return 'Germaniya Superkubogi';
+    if (/fran|troph/i.test(lower)) return 'Fransiya Superkubogi';
+    if (/portug/i.test(lower)) return 'Portugaliya Superkubogi';
+    if (/uefa/i.test(lower)) return 'UEFA Superkubogi';
+  }
+  if (/king'?s\s*cup|king cup/i.test(lower) && /saudi|ksa/i.test(String(league?.slug || '') + ' ' + lower)) {
+    return 'Saudiya Qirol Kubogi';
+  }
+  if (/community\s*shield/i.test(lower)) return 'Angliya Superkubogi';
+  if (/ta[çc]a de portugal/i.test(lower)) return 'Portugaliya Kubogi';
+  if (/ta[çc]a da liga/i.test(lower)) return 'Portugaliya Liga Kubogi';
+  return LEAGUE_UZ_NAME[league?.slug] || rawName || league?.shortName || 'Futbol';
 }
 
-function groupGoalTexts(goals) {
+function formatScorerDisplayName(rawName, compact = false) {
+  const clean = decodeEntities(rawName || '').trim();
+  if (!clean) return '';
+  if (!compact) return clean;
+  if (clean.length <= 16) return clean;
+  const parts = clean.split(/\s+/);
+  if (parts.length > 1 && parts[0].length > 1) {
+    return `${parts[0][0]}. ${parts.slice(1).join(' ')}`.slice(0, 20);
+  }
+  return clean.slice(0, 20);
+}
+
+function groupGoalTexts(goals, { compact = false } = {}) {
   const byPlayer = new Map();
   for (const g of goals) {
     const rawName = decodeEntities(g.player || '').trim();
     if (!rawName) continue;
-    const parts = rawName.split(/\s+/);
-    const shortPlayer = parts.length > 1 ? parts[parts.length - 1] : rawName;
+    const displayName = formatScorerDisplayName(rawName, compact);
     const suffix = g.isPenalty ? ' (p)' : g.isOwnGoal ? ' (avtogol)' : '';
     const timeStr = `${g.clock || ''}${suffix}`.trim();
-    if (!byPlayer.has(shortPlayer)) byPlayer.set(shortPlayer, []);
-    if (timeStr) byPlayer.get(shortPlayer).push(timeStr);
+    if (!byPlayer.has(displayName)) byPlayer.set(displayName, []);
+    if (timeStr) byPlayer.get(displayName).push(timeStr);
   }
   const out = [];
   for (const [player, times] of byPlayer.entries()) {
-    out.push(times.length ? `${player} ${times.join(', ')}` : player);
+    out.push(times.length ? `${player} (${times.join(', ')})` : player);
   }
   return out;
 }
@@ -593,11 +632,11 @@ async function buildMatchResultCard(match, homeGoals, awayGoals, statusLabel = "
   const homeName = escXml((match.homeTeam.shortName || match.homeTeam.name || '').slice(0, 20));
   const awayName = escXml((match.awayTeam.shortName || match.awayTeam.name || '').slice(0, 20));
 
-  const homeGoalLines = homeGoals.slice(0, 4).map(
-    (g, i) => `<text x="275" y="${540 + i * 32}" text-anchor="middle" fill="#cbd5e1" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="20" font-weight="600">${escXml(g)}</text>`
+  const homeGoalLines = homeGoals.slice(0, 6).map(
+    (g, i) => `<text x="275" y="${524 + i * 28}" text-anchor="middle" fill="#cbd5e1" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="18.5" font-weight="600">${escXml(g)}</text>`
   ).join('\n');
-  const awayGoalLines = awayGoals.slice(0, 4).map(
-    (g, i) => `<text x="925" y="${540 + i * 32}" text-anchor="middle" fill="#cbd5e1" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="20" font-weight="600">${escXml(g)}</text>`
+  const awayGoalLines = awayGoals.slice(0, 6).map(
+    (g, i) => `<text x="925" y="${524 + i * 28}" text-anchor="middle" fill="#cbd5e1" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="18.5" font-weight="600">${escXml(g)}</text>`
   ).join('\n');
 
   const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750">
@@ -667,7 +706,7 @@ function matchPriorityScore(m) {
   if (slug === 'uefa.champions' || slug === 'eng.1' || slug === 'esp.1') score += 10;
   else if (['uefa.nations', 'fifa.world', 'uefa.euro', 'conmebol.america', 'afc.asian.cup', 'caf.nations', 'fifa.worldq.afc', 'fifa.worldq.uefa'].includes(slug)) score += 9;
   else if (['esp.copa_del_rey', 'eng.league_cup', 'eng.fa', 'ita.1', 'ger.1', 'fra.1', 'uefa.europa', 'fifa.worldq.conmebol', 'fifa.worldq.caf', 'concacaf.nations.league'].includes(slug)) score += 7;
-  else if (['uefa.europa.conf', 'ita.coppa_italia', 'ger.dfb_pokal', 'fra.coupe_de_france', 'fifa.friendly'].includes(slug)) score += 5;
+  else if (['uefa.europa.conf', 'ita.coppa_italia', 'ger.dfb_pokal', 'fra.coupe_de_france', 'fifa.friendly', 'ksa.super_cup', 'ita.super_cup', 'esp.super_cup', 'ger.super_cup', 'fra.super_cup', 'eng.charity', 'ksa.kings.cup', 'por.taca.portugal', 'por.league_cup', 'por.super_cup', 'uefa.super_cup'].includes(slug)) score += 8;
   else if (slug === 'ksa.1') score += 2;
   return score;
 }
@@ -1188,6 +1227,17 @@ const TOP_RESULT_LEAGUES = new Set([
   'ita.coppa_italia',
   'ger.dfb_pokal',
   'fra.coupe_de_france',
+  'ksa.super_cup',
+  'ksa.kings.cup',
+  'ita.super_cup',
+  'esp.super_cup',
+  'ger.super_cup',
+  'fra.super_cup',
+  'eng.charity',
+  'por.taca.portugal',
+  'por.league_cup',
+  'por.super_cup',
+  'uefa.super_cup',
   'uefa.nations',
   'fifa.world',
   'fifa.worldq.afc',
@@ -1209,10 +1259,27 @@ function buildResultHeadline(m) {
   const as = Number(m.awayTeam.score ?? 0);
   const home = m.homeTeam.shortName || m.homeTeam.name;
   const away = m.awayTeam.shortName || m.awayTeam.name;
+  const lgSlug = String(m.league?.slug || '').toLowerCase();
+  const lgName = String(m.league?.name || '').toLowerCase();
+  const isSuperCup = /super_cup|charity/.test(lgSlug) || /super\s*cup|supercop|superta|community shield/.test(lgName);
+  const isCupOrIntl = isSuperCup || /copa|pokal|cup|taca|kings|fa|world|euro|america|nations|friendly/.test(lgSlug);
+
   if (hs === as) {
+    if (isSuperCup) return `🤝 "${home}" — "${away}" Superkubok bahsida durang o'ynadi`;
     return hs >= 2 ? `🤝 "${home}" va "${away}" jangovar durang o'ynadi` : `🤝 "${home}" — "${away}" uchrashuvida durang`;
   }
   const diff = Math.abs(hs - as);
+  const winner = hs > as ? home : away;
+  if (isSuperCup) {
+    return diff >= 3
+      ? `🏆 "${winner}" Superkubok bahsida yirik g'alabaga erishdi`
+      : `🏆 "${winner}" Superkubok uchrashuvida g'alaba qozondi`;
+  }
+  if (isCupOrIntl) {
+    return diff >= 3
+      ? `✅ "${winner}" yirik hisobda g'alabaga erishdi`
+      : `✅ "${winner}" muhim g'alabani qo'lga kiritdi`;
+  }
   if (hs > as) {
     return diff >= 3
       ? `✅ "${home}"dan o'z uyida yirik va ishonchli g'alaba`
@@ -1624,8 +1691,10 @@ async function postLiveUpdates(state) {
       ...sbGoals.filter((g) => !seenGoalSignatures.has(buildGoalDedupKey(g)))
     ].sort((a, b) => parseClockMinutes(a.clock) - parseClockMinutes(b.clock));
 
-    const homeGoalsAll = groupGoalTexts(goalEvents.filter((g) => String(g.teamId) === String(m.homeTeam.id)));
-    const awayGoalsAll = groupGoalTexts(goalEvents.filter((g) => String(g.teamId) === String(m.awayTeam.id)));
+    const homeGoalsAll = groupGoalTexts(goalEvents.filter((g) => String(g.teamId) === String(m.homeTeam.id)), { compact: true });
+    const awayGoalsAll = groupGoalTexts(goalEvents.filter((g) => String(g.teamId) === String(m.awayTeam.id)), { compact: true });
+    const homeGoalsFull = groupGoalTexts(goalEvents.filter((g) => String(g.teamId) === String(m.homeTeam.id)), { compact: false });
+    const awayGoalsFull = groupGoalTexts(goalEvents.filter((g) => String(g.teamId) === String(m.awayTeam.id)), { compact: false });
 
     const postedKeys = new Set(prev.postedGoalKeys || []);
 
@@ -1668,8 +1737,8 @@ async function postLiveUpdates(state) {
             awayTeam: { ...m.awayTeam, score: stepAs }
           };
           const stepEvents = goalEvents.slice(0, idx + 1);
-          const stepHomeGoals = groupGoalTexts(stepEvents.filter((ev) => String(ev.teamId) === String(m.homeTeam.id)));
-          const stepAwayGoals = groupGoalTexts(stepEvents.filter((ev) => String(ev.teamId) === String(m.awayTeam.id)));
+          const stepHomeGoals = groupGoalTexts(stepEvents.filter((ev) => String(ev.teamId) === String(m.homeTeam.id)), { compact: true });
+          const stepAwayGoals = groupGoalTexts(stepEvents.filter((ev) => String(ev.teamId) === String(m.awayTeam.id)), { compact: true });
 
           const scorer = decodeEntities(g.player || 'Gol').trim();
           const clock = g.clock ? `${g.clock}` : m.status?.displayClock || 'JONLI';
@@ -1777,10 +1846,10 @@ async function postLiveUpdates(state) {
     }
 
     if (shouldCheckHalftime && totalAlerts < 12) {
-      const scorersBlock =
-        homeGoalsAll.length || awayGoalsAll.length
-          ? `⚽ Gollar: ${escHtml(homeGoalsAll.join(', ') || '—')} — ${escHtml(awayGoalsAll.join(', ') || '—')}`
-          : '';
+      const htLines = [];
+      if (homeGoalsFull.length) htLines.push(`🔹 ${escHtml(m.homeTeam.shortName)}: ${escHtml(homeGoalsFull.join(', '))}`);
+      if (awayGoalsFull.length) htLines.push(`🔸 ${escHtml(m.awayTeam.shortName)}: ${escHtml(awayGoalsFull.join(', '))}`);
+      const scorersBlock = htLines.length ? `⚽ <b>Gollar:</b>\n${htLines.join('\n')}` : '';
       const caption = [
         `⏱ <b>1-TAYM YAKUNLANDI (Tanaffus)</b>`,
         '',
@@ -1859,41 +1928,48 @@ async function postFinishedResults(state) {
   for (const m of fresh) {
     let detailGoals = [];
     let matchVideos = [];
+    let resolvedMatch = m;
     try {
       const detail = await getMatchDetail(m.id, m.league?.slug);
+      if (detail?.match?.league?.slug) {
+        resolvedMatch = { ...m, league: detail.match.league };
+      }
       detailGoals = (detail?.events || []).filter((e) => e.category === 'goal');
       matchVideos = Array.isArray(detail?.videos) ? detail.videos : [];
     } catch {}
-    const sbGoals = Array.isArray(m.goals) ? m.goals : [];
+    const sbGoals = Array.isArray(resolvedMatch.goals) ? resolvedMatch.goals : [];
     const seenSig = new Set(detailGoals.map((g) => `${g.teamId || ''}:${g.clock || ''}`));
     const mergedGoals = [
       ...detailGoals,
       ...sbGoals.filter((g) => !seenSig.has(`${g.teamId || ''}:${g.clock || ''}`))
     ];
-    const homeGoals = groupGoalTexts(mergedGoals.filter((g) => String(g.teamId) === String(m.homeTeam.id)));
-    const awayGoals = groupGoalTexts(mergedGoals.filter((g) => String(g.teamId) === String(m.awayTeam.id)));
+    const homeGoalEvents = mergedGoals.filter((g) => String(g.teamId) === String(resolvedMatch.homeTeam.id));
+    const awayGoalEvents = mergedGoals.filter((g) => String(g.teamId) === String(resolvedMatch.awayTeam.id));
+    const homeGoalsCard = groupGoalTexts(homeGoalEvents, { compact: true });
+    const awayGoalsCard = groupGoalTexts(awayGoalEvents, { compact: true });
+    const homeGoalsFull = groupGoalTexts(homeGoalEvents, { compact: false });
+    const awayGoalsFull = groupGoalTexts(awayGoalEvents, { compact: false });
 
-    const hs = m.homeTeam.score ?? 0;
-    const as = m.awayTeam.score ?? 0;
-    const allScorers = [...homeGoals, ...awayGoals];
-    const scorersBlock =
-      homeGoals.length || awayGoals.length
-        ? `⚽ Gollar: ${escHtml(homeGoals.join(', ') || '—')} — ${escHtml(awayGoals.join(', ') || '—')}`
-        : '';
+    const hs = resolvedMatch.homeTeam.score ?? 0;
+    const as = resolvedMatch.awayTeam.score ?? 0;
+    const scorerLines = [];
+    if (homeGoalsFull.length) scorerLines.push(`🔹 ${escHtml(resolvedMatch.homeTeam.shortName)}: ${escHtml(homeGoalsFull.join(', '))}`);
+    if (awayGoalsFull.length) scorerLines.push(`🔸 ${escHtml(resolvedMatch.awayTeam.shortName)}: ${escHtml(awayGoalsFull.join(', '))}`);
+    const scorersBlock = scorerLines.length ? `⚽ <b>Gollar:</b>\n${scorerLines.join('\n')}` : '';
 
     const text = [
-      `<b>${escHtml(buildResultHeadline(m))}</b>`,
+      `<b>${escHtml(buildResultHeadline(resolvedMatch))}</b>`,
       '',
-      `🏆 ${escHtml(leagueUz(m.league))}`,
-      `🏟 "${escHtml(m.homeTeam.shortName)}" ${hs}:${as} "${escHtml(m.awayTeam.shortName)}"`,
-      ...(allScorers.length ? ['', scorersBlock] : []),
+      `🏆 ${escHtml(leagueUz(resolvedMatch.league))}`,
+      `🏟 "${escHtml(resolvedMatch.homeTeam.shortName)}" ${hs}:${as} "${escHtml(resolvedMatch.awayTeam.shortName)}"`,
+      ...(scorersBlock ? ['', scorersBlock] : []),
       '',
       `📲 <a href="${CHANNEL_LINK}">SPORTZONE | Futbol</a> • <a href="${SITE_URL}">Sayt</a>`
     ].join('\n');
 
     let sent = false;
     try {
-      const png = await buildMatchResultCard(m, homeGoals, awayGoals);
+      const png = await buildMatchResultCard(resolvedMatch, homeGoalsCard, awayGoalsCard);
       if (png) {
         await tgSendPhotoBuffer(png, text);
         sent = true;
