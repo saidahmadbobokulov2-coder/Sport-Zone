@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-24-v7",
-  "lastHourlySyncKey": "2026-12-24-7",
-  "lastNewsBucketKey": "2026-12-24-7-2",
+  "lastHourlySyncKey": "2026-12-24-8",
+  "lastNewsBucketKey": "2026-12-24-8-1",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -381,11 +381,10 @@
     "bbc_https://www.bbc.co.uk/news/articles/cmn88je29wv5o?at_medium=RSS&amp;at_campaign=rss",
     "9729106bd48b4",
     "8bb1a48ee3ce7",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/ck987n03gqyvo?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/football/articles/ck987n03gqyvo?at_medium=RSS&amp;at_campaign=rss",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/c5n4eez0xprpo?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
-    "premer liga jonli efiridagi yangiliklar man siti o z maydonida hall ni qabul qiladi liverpul esa tottenxem ga qarshi o ynaydi",
-    "mauricio pochettino vows not to punish man united players like schoolchildren",
     "maurisio pochettino manchester yunayted futbolchilarini maktab o quvchilari kabi jazolamaslikka va da berdi",
     "papers man utd expected to bank seven figure transfer fee for jj gabriel",
     "hujjatlar manchester yunayted jj gabriel uchun yetti xonali transfer narxini to lashi kutilmoqda",
@@ -883,7 +882,9 @@
     "is the english premier league still the best league in the world",
     "angliya premer ligasi hali ham dunyodagi eng yaxshi ligami",
     "the lost art of nicknames and why brazilians are dropping them",
-    "taxalluslarning yo qolgan san ati va nima uchun braziliyaliklar ularni tashlab yuborishmoqda"
+    "taxalluslarning yo qolgan san ati va nima uchun braziliyaliklar ularni tashlab yuborishmoqda",
+    "who am i plus today s other quizzes",
+    "men kimman bundan tashqari bugungi boshqa viktorinalar"
   ],
   "postedMatchResults": [
     "401932187",
