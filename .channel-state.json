@@ -1,7 +1,7 @@
 {
-  "lastScheduleDate": "2026-12-24-v7",
-  "lastHourlySyncKey": "2026-12-25-3",
-  "lastNewsBucketKey": "2026-12-25-3-5",
+  "lastScheduleDate": "2026-12-25-v7",
+  "lastHourlySyncKey": "2026-12-25-4",
+  "lastNewsBucketKey": "2026-12-25-4-2",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -421,11 +421,10 @@
     "bbc_https://www.bbc.co.uk/sport/football/articles/crlyygdxql3do?at_medium=RSS&amp;at_campaign=rss",
     "2ca1a2b525dbd",
     "a14f8250cdcf2",
-    "2ca1bc6cc292d"
+    "2ca1bc6cc292d",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cwzdd16yy4r3o?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
-    "spurs crying out for a goalscorer and a penalty",
-    "tottenxem gol muallifi va penalti talab qilmoqda",
     "raphinha scores quick fire double as 10 man barcelona win",
     "rafinya tezkor dubl qayd etdi va barselona ning 10 kishilik g alabasini ta minladi",
     "he s forcing it what went wrong with donnarumma blunder",
@@ -923,7 +922,9 @@
     "enzo maresca man city need to recover early season form to challenge for trophies",
     "enzo mareska manchester siti sovrinlar uchun kurashish uchun mavsum boshida formasini tiklashi kerak",
     "roberto de zerbi explains luca williams barnett role as tottenham prepare to rotate",
-    "roberto de zerbi tottenxem rotatsiya qilishga tayyorlanayotgan bir paytda luka uilyams barnettning rolini tushuntirdi"
+    "roberto de zerbi tottenxem rotatsiya qilishga tayyorlanayotgan bir paytda luka uilyams barnettning rolini tushuntirdi",
+    "efl preview boro going up mcclaren going down",
+    "efl sharhi boro ko tariladimi mcclaren tushadimi"
   ],
   "postedMatchResults": [
     "401932187",
