@@ -34,7 +34,7 @@ jobs:
           TELEGRAM_LIVE_SOURCES: ${{ secrets.TELEGRAM_LIVE_SOURCES }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
-        run: node scripts/post-to-channel.js
+        run: node scripts/post-to-channel.js --watch
 
       - name: Commit updated channel state
         run: |

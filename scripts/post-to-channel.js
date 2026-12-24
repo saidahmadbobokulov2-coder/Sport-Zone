@@ -4,7 +4,7 @@ import path from 'node:path';
 import { execFile } from 'node:child_process';
 import { promisify } from 'node:util';
 import { fileURLToPath } from 'node:url';
-import { getMatches, getMatchDetail, getNews } from '../lib/sport-api.js';
+import { getMatches, getMatchDetail, getNews, clearApiCache } from '../lib/sport-api.js';
 
 const execFileAsync = promisify(execFile);
 
@@ -424,6 +424,7 @@ const LEAGUE_UZ_NAME = {
   'por.taca.portugal': 'Portugaliya Kubogi',
   'por.league_cup': 'Portugaliya Liga Kubogi',
   'por.super_cup': 'Portugaliya Superkubogi',
+  'por.2': 'Liga Portugal 2',
   'uefa.super_cup': 'UEFA Superkubogi',
   'usa.1': 'MLS',
   'uefa.nations': 'UEFA Millatlar Ligasi',
@@ -1479,9 +1480,21 @@ function formatStreamLinksBlock(streams) {
   return lines.join('\n');
 }
 
+const RESERVE_TEAM_RE = /\b(b|ii|iii|u19|u20|u21|u23|castilla|atl[eè]tic|reserves?|women|femenino|femminile)\s*$/i;
+
+function isBigClubMatch(m) {
+  const hName = String(m.homeTeam?.name || '').trim();
+  const hShort = String(m.homeTeam?.shortName || '').trim();
+  const aName = String(m.awayTeam?.name || '').trim();
+  const aShort = String(m.awayTeam?.shortName || '').trim();
+  const hOk = !RESERVE_TEAM_RE.test(hName) && BIG_CLUB_RE.test(`${hName} ${hShort}`);
+  const aOk = !RESERVE_TEAM_RE.test(aName) && BIG_CLUB_RE.test(`${aName} ${aShort}`);
+  return hOk || aOk;
+}
+
 function isImportantChannelMatch(m) {
-  const names = `${m.homeTeam?.name || ''} ${m.homeTeam?.shortName || ''} ${m.awayTeam?.name || ''} ${m.awayTeam?.shortName || ''}`;
-  if (BIG_CLUB_RE.test(names)) return true;
+  if (m.league?.slug === 'por.2') return false;
+  if (isBigClubMatch(m)) return true;
   if (m.league?.slug === 'uefa.europa.conf' || m.league?.slug === 'ksa.1') return false;
   return TOP_RESULT_LEAGUES.has(m.league?.slug);
 }
@@ -1656,51 +1669,110 @@ async function postLiveUpdates(state) {
       halftimePosted: false,
       lastAnnouncedScore: '',
       postedGoalKeys: [],
+      pendingGoalEdits: [],
       updatedAt: Date.now()
     };
+    const pendingEdits = Array.isArray(prev.pendingGoalEdits)
+      ? prev.pendingGoalEdits.filter((e) => Date.now() - (e.createdAt || 0) <= 20 * 60 * 1000)
+      : [];
 
     const scoreIncreased = hs + as > prev.hs + prev.as && prev.lastAnnouncedScore !== scoreSig;
     const shouldCheckHalftime = Boolean(m.status?.isHalftime) && !prev.halftimePosted;
+
+    if (!scoreIncreased && !shouldCheckHalftime && !pendingEdits.length) {
+      state.liveMatchSnapshots[m.id] = {
+        ...prev,
+        hs,
+        as,
+        pendingGoalEdits: [],
+        updatedAt: Date.now()
+      };
+      continue;
+    }
+
+    if (totalAlerts >= 10 && !pendingEdits.length) continue;
+
+    async function loadGoalDetails(bypassCache = false) {
+      let dEvents = [];
+      let mVideos = [];
+      try {
+        const detail = await getMatchDetail(m.id, m.league?.slug, bypassCache);
+        dEvents = (detail?.events || []).filter((e) => e.category === 'goal');
+        mVideos = Array.isArray(detail?.videos) ? detail.videos : [];
+      } catch {}
+      const sbGoals = Array.isArray(m.goals) ? m.goals : [];
+      const seenSig = new Set(dEvents.map((g) => buildGoalDedupKey(g)));
+      const combined = [
+        ...dEvents,
+        ...sbGoals.filter((g) => !seenSig.has(buildGoalDedupKey(g)))
+      ].sort((a, b) => parseClockMinutes(a.clock) - parseClockMinutes(b.clock));
+      return { goalEvents: combined, matchVideos: mVideos };
+    }
+
+    let { goalEvents, matchVideos } = await loadGoalDetails(false);
+
+    // Resolve any earlier goal message that lacked scorer name when initially posted
+    const remainingPending = [];
+    for (const pEdit of pendingEdits) {
+      const targetMin = parseClockMinutes(pEdit.clock);
+      const matched = goalEvents.find((g) => {
+        if (!decodeEntities(g.player || '').trim()) return false;
+        if (pEdit.teamId && String(g.teamId) !== String(pEdit.teamId)) return false;
+        const gMin = parseClockMinutes(g.clock);
+        if (targetMin > 0 && gMin > 0 && Math.abs(gMin - targetMin) <= 3) return true;
+        return !targetMin;
+      });
+      if (matched && pEdit.messageId) {
+        const scorer = decodeEntities(matched.player || '').trim();
+        const clock = matched.clock || pEdit.clock || 'JONLI';
+        const tag = matched.isPenalty ? ' (penalti)' : matched.isOwnGoal ? ' (avtogol)' : '';
+        const assistLine = matched.assist ? `\n🎯 Pas: ${escHtml(decodeEntities(matched.assist))}` : '';
+        const updatedCaption = [
+          `⚽️ <b>GOOOL! ${escHtml(scorer)}${tag} (${escHtml(clock)})</b>`,
+          '',
+          `🏆 ${escHtml(leagueUz(m.league))}`,
+          `🏟 "${escHtml(m.homeTeam.shortName)}" <b>${pEdit.hs} : ${pEdit.as}</b> "${escHtml(m.awayTeam.shortName)}"${assistLine}`,
+          '',
+          `📲 <a href="${CHANNEL_LINK}">SPORTZONE | Futbol</a> • <a href="${SITE_URL}">Sayt</a>`
+        ].join('\n');
+        try {
+          if (pEdit.isPhoto) {
+            await tgCall('editMessageCaption', {
+              chat_id: CHANNEL_ID,
+              message_id: pEdit.messageId,
+              caption: updatedCaption,
+              parse_mode: 'HTML'
+            });
+          } else {
+            await tgCall('editMessageText', {
+              chat_id: CHANNEL_ID,
+              message_id: pEdit.messageId,
+              text: updatedCaption,
+              parse_mode: 'HTML',
+              disable_web_page_preview: true
+            });
+          }
+          continue;
+        } catch {}
+      }
+      remainingPending.push(pEdit);
+    }
 
     if (!scoreIncreased && !shouldCheckHalftime) {
       state.liveMatchSnapshots[m.id] = {
         ...prev,
         hs,
         as,
+        pendingGoalEdits: remainingPending,
         updatedAt: Date.now()
       };
       continue;
     }
 
-    if (totalAlerts >= 10) continue;
-
-    let detailEvents = [];
-    let matchVideos = [];
-    try {
-      const detail = await getMatchDetail(m.id, m.league?.slug);
-      detailEvents = (detail?.events || []).filter((e) => e.category === 'goal');
-      matchVideos = Array.isArray(detail?.videos) ? detail.videos : [];
-    } catch {}
-
-    const sbGoals = Array.isArray(m.goals) ? m.goals : [];
-    const seenGoalSignatures = new Set(
-      detailEvents.map((g) => buildGoalDedupKey(g))
-    );
-    const goalEvents = [
-      ...detailEvents,
-      ...sbGoals.filter((g) => !seenGoalSignatures.has(buildGoalDedupKey(g)))
-    ].sort((a, b) => parseClockMinutes(a.clock) - parseClockMinutes(b.clock));
-
-    const homeGoalsAll = groupGoalTexts(goalEvents.filter((g) => String(g.teamId) === String(m.homeTeam.id)), { compact: true });
-    const awayGoalsAll = groupGoalTexts(goalEvents.filter((g) => String(g.teamId) === String(m.awayTeam.id)), { compact: true });
-    const homeGoalsFull = groupGoalTexts(goalEvents.filter((g) => String(g.teamId) === String(m.homeTeam.id)), { compact: false });
-    const awayGoalsFull = groupGoalTexts(goalEvents.filter((g) => String(g.teamId) === String(m.awayTeam.id)), { compact: false });
-
     const postedKeys = new Set(prev.postedGoalKeys || []);
-
-    if (scoreIncreased) {
+    const computeNewGoals = (evList) => {
       const isLateMidGameJoin = !hasPrevSnap && (hs + as > 3 || currentClockMin > 45);
-      const indexedNewGoals = goalEvents
+      const indexed = evList
         .map((g, idx) => ({
           g,
           idx,
@@ -1712,11 +1784,36 @@ async function postLiveUpdates(state) {
           if (isLateMidGameJoin && x.min > 0 && currentClockMin - x.min > 12) return false;
           return true;
         });
-
       const scoreDiff = Math.max(1, (hs + as) - (prev.hs + prev.as));
       const maxBatch = isLateMidGameJoin ? 1 : Math.min(3, scoreDiff);
-      const goalsToAnnounce = indexedNewGoals.slice(-maxBatch);
+      return { isLateMidGameJoin, goalsToAnnounce: indexed.slice(-maxBatch) };
+    };
 
+    let { isLateMidGameJoin, goalsToAnnounce } = scoreIncreased
+      ? computeNewGoals(goalEvents)
+      : { isLateMidGameJoin: false, goalsToAnnounce: [] };
+
+    // Wait briefly if score changed right now and feed hasn't attached player name yet
+    if (
+      scoreIncreased &&
+      !isLateMidGameJoin &&
+      (!goalsToAnnounce.length || goalsToAnnounce.some((x) => !decodeEntities(x.g.player || '').trim()))
+    ) {
+      await new Promise((r) => setTimeout(r, 14000));
+      clearApiCache();
+      const refreshed = await loadGoalDetails(true);
+      goalEvents = refreshed.goalEvents;
+      if (refreshed.matchVideos.length) matchVideos = refreshed.matchVideos;
+      const retried = computeNewGoals(goalEvents);
+      goalsToAnnounce = retried.goalsToAnnounce;
+    }
+
+    const homeGoalsAll = groupGoalTexts(goalEvents.filter((g) => String(g.teamId) === String(m.homeTeam.id)), { compact: true });
+    const awayGoalsAll = groupGoalTexts(goalEvents.filter((g) => String(g.teamId) === String(m.awayTeam.id)), { compact: true });
+    const homeGoalsFull = groupGoalTexts(goalEvents.filter((g) => String(g.teamId) === String(m.homeTeam.id)), { compact: false });
+    const awayGoalsFull = groupGoalTexts(goalEvents.filter((g) => String(g.teamId) === String(m.awayTeam.id)), { compact: false });
+
+    if (scoreIncreased && totalAlerts < 10) {
       if (goalsToAnnounce.length) {
         let newHomeCount = 0;
         let newAwayCount = 0;
@@ -1740,12 +1837,16 @@ async function postLiveUpdates(state) {
           const stepHomeGoals = groupGoalTexts(stepEvents.filter((ev) => String(ev.teamId) === String(m.homeTeam.id)), { compact: true });
           const stepAwayGoals = groupGoalTexts(stepEvents.filter((ev) => String(ev.teamId) === String(m.awayTeam.id)), { compact: true });
 
-          const scorer = decodeEntities(g.player || 'Gol').trim();
+          const rawPlayer = decodeEntities(g.player || '').trim();
+          const scoringTeam = String(g.teamId) === String(m.homeTeam.id) ? m.homeTeam : m.awayTeam;
           const clock = g.clock ? `${g.clock}` : m.status?.displayClock || 'JONLI';
           const tag = g.isPenalty ? ' (penalti)' : g.isOwnGoal ? ' (avtogol)' : '';
           const assistLine = g.assist ? `\n🎯 Pas: ${escHtml(decodeEntities(g.assist))}` : '';
+          const headline = rawPlayer
+            ? `⚽️ <b>GOOOL! ${escHtml(rawPlayer)}${tag} (${escHtml(clock)})</b>`
+            : `⚽️ <b>GOOOL! "${escHtml(scoringTeam.shortName)}" gol urdi (${escHtml(clock)})</b>`;
           const caption = [
-            `⚽️ <b>GOOOL! ${escHtml(scorer)}${tag} (${escHtml(clock)})</b>`,
+            headline,
             '',
             `🏆 ${escHtml(leagueUz(m.league))}`,
             `🏟 "${escHtml(m.homeTeam.shortName)}" <b>${stepHs} : ${stepAs}</b> "${escHtml(m.awayTeam.shortName)}"${assistLine}`,
@@ -1754,6 +1855,7 @@ async function postLiveUpdates(state) {
           ].join('\n');
 
           let sent = false;
+          let msgRes = null;
           try {
             const png = await buildMatchResultCard(
               stepMatch,
@@ -1763,32 +1865,43 @@ async function postLiveUpdates(state) {
               '#10b981'
             );
             if (png) {
-              await tgSendPhotoBuffer(png, caption);
+              msgRes = await tgSendPhotoBuffer(png, caption);
               sent = true;
             }
           } catch {
             sent = false;
           }
           if (!sent) {
-            await tgCall('sendMessage', {
+            msgRes = await tgCall('sendMessage', {
               chat_id: CHANNEL_ID,
               text: caption,
               parse_mode: 'HTML',
               disable_web_page_preview: true
             });
           }
-          const matchingVideo = matchVideos.find(
+          if (!rawPlayer && msgRes?.result?.message_id) {
+            remainingPending.push({
+              messageId: msgRes.result.message_id,
+              isPhoto: sent,
+              hs: stepHs,
+              as: stepAs,
+              clock,
+              teamId: String(g.teamId || ''),
+              createdAt: Date.now()
+            });
+          }
+          const matchingVideo = rawPlayer && matchVideos.find(
             (v) =>
               v.mp4 &&
               !state.postedGoalVideos.includes(v.id || v.mp4) &&
-              (!scorer || v.headline.toLowerCase().includes(scorer.split(/\s+/).pop().toLowerCase()))
+              v.headline.toLowerCase().includes(rawPlayer.split(/\s+/).pop().toLowerCase())
           );
           if (matchingVideo) {
             try {
               await tgCall('sendVideo', {
                 chat_id: CHANNEL_ID,
                 video: matchingVideo.mp4,
-                caption: `🎥 <b>${escHtml(scorer)} goli videosi!</b>\n\n📲 <a href="${CHANNEL_LINK}">SPORTZONE | Futbol</a> • <a href="${SITE_URL}">Sayt</a>`,
+                caption: `🎥 <b>${escHtml(rawPlayer)} goli videosi!</b>\n\n📲 <a href="${CHANNEL_LINK}">SPORTZONE | Futbol</a> • <a href="${SITE_URL}">Sayt</a>`,
                 parse_mode: 'HTML',
                 supports_streaming: true
               });
@@ -1802,8 +1915,15 @@ async function postLiveUpdates(state) {
         }
       } else if (!isLateMidGameJoin) {
         const liveClock = m.status?.displayClock || 'JONLI';
+        const scoredTeam =
+          hs > prev.hs && as === prev.as ? m.homeTeam
+            : as > prev.as && hs === prev.hs ? m.awayTeam
+              : null;
+        const headline = scoredTeam
+          ? `⚽️ <b>GOOOL! "${escHtml(scoredTeam.shortName)}" gol urdi (${escHtml(liveClock)})</b>`
+          : `⚽️ <b>GOOOL! Hisob o'zgardi (${escHtml(liveClock)})</b>`;
         const caption = [
-          `⚽️ <b>GOOOL! Hisob o'zgardi (${escHtml(liveClock)})</b>`,
+          headline,
           '',
           `🏆 ${escHtml(leagueUz(m.league))}`,
           `🏟 "${escHtml(m.homeTeam.shortName)}" <b>${hs} : ${as}</b> "${escHtml(m.awayTeam.shortName)}"`,
@@ -1811,6 +1931,7 @@ async function postLiveUpdates(state) {
           `📲 <a href="${CHANNEL_LINK}">SPORTZONE | Futbol</a> • <a href="${SITE_URL}">Sayt</a>`
         ].join('\n');
         let sent = false;
+        let msgRes = null;
         try {
           const png = await buildMatchResultCard(
             m,
@@ -1820,18 +1941,29 @@ async function postLiveUpdates(state) {
             '#10b981'
           );
           if (png) {
-            await tgSendPhotoBuffer(png, caption);
+            msgRes = await tgSendPhotoBuffer(png, caption);
             sent = true;
           }
         } catch {
           sent = false;
         }
         if (!sent) {
-          await tgCall('sendMessage', {
+          msgRes = await tgCall('sendMessage', {
             chat_id: CHANNEL_ID,
             text: caption,
             parse_mode: 'HTML',
             disable_web_page_preview: true
+          });
+        }
+        if (msgRes?.result?.message_id) {
+          remainingPending.push({
+            messageId: msgRes.result.message_id,
+            isPhoto: sent,
+            hs,
+            as,
+            clock: liveClock,
+            teamId: scoredTeam ? String(scoredTeam.id || '') : '',
+            createdAt: Date.now()
           });
         }
         goalsPosted++;
@@ -1896,6 +2028,7 @@ async function postLiveUpdates(state) {
       halftimePosted: Boolean(prev.halftimePosted),
       lastAnnouncedScore: prev.lastAnnouncedScore || '',
       postedGoalKeys: Array.from(postedKeys).slice(-25),
+      pendingGoalEdits: remainingPending.slice(-5),
       updatedAt: Date.now()
     };
   }
@@ -2702,13 +2835,29 @@ async function postMatchLineups(state) {
   return posted;
 }
 
+async function hasLiveOrImminentMatches(state) {
+  try {
+    const res = await getMatches({ league: 'all', range: 'today', tz: 'Asia/Tashkent' });
+    const nowMs = Date.now();
+    return (res.matches || []).some((m) => {
+      if (!isImportantChannelMatch(m) && !state.postedLineups.includes(m.id)) return false;
+      if (m.status?.isLive) return true;
+      const diffMs = new Date(m.date).getTime() - nowMs;
+      return !m.status?.isCompleted && diffMs >= -4 * 60 * 1000 && diffMs <= 4 * 60 * 1000;
+    });
+  } catch {
+    return false;
+  }
+}
+
 async function main() {
+  const startTime = Date.now();
+  const watchMode = process.argv.includes('--watch') && !DRY_RUN;
   const state = loadState();
   const tashkent = getTashkentInfo();
   const hourlyKey = `${tashkent.ymd}-${tashkent.hour}`;
   const newsBucketKey = `${tashkent.ymd}-${tashkent.hour}-${Math.floor(tashkent.minute / 10)}`;
   const runHourly = state.lastHourlySyncKey !== hourlyKey;
-  const runNewsBucket = state.lastNewsBucketKey !== newsBucketKey;
 
   const postedKickoffs = await postMatchKickoffs(state);
   const liveStats = await postLiveUpdates(state);
@@ -2741,6 +2890,23 @@ async function main() {
     postedNews,
     postedVideos
   });
+
+  if (watchMode && (await hasLiveOrImminentMatches(state))) {
+    for (let cycle = 1; cycle <= 5; cycle++) {
+      if (Date.now() - startTime > 200000) break;
+      await new Promise((r) => setTimeout(r, 35000));
+      if (Date.now() - startTime > 215000) break;
+      clearApiCache();
+      const wkKickoffs = await postMatchKickoffs(state);
+      const wkLive = await postLiveUpdates(state);
+      const wkResults = await postFinishedResults(state);
+      saveState(state);
+      if (wkKickoffs || wkLive.goalsPosted || wkLive.halftimesPosted || wkResults) {
+        console.log(`Watch cycle #${cycle}:`, { wkKickoffs, ...wkLive, wkResults });
+      }
+      if (!(await hasLiveOrImminentMatches(state))) break;
+    }
+  }
 }
 
 main().catch((err) => {

@@ -630,7 +630,7 @@
         7082: 'uefa.europa.conf',
         104: 'usa.1',
         73: 'por.1',
-        75: 'por.taca.portugal',
+        75: 'por.2',
         37: 'fra.coupe_de_france',
         10: 'eng.fa',
         14: 'eng.league_cup',
