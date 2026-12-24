@@ -2048,6 +2048,7 @@ async function postFinishedResults(state) {
     .filter((m) => {
       if (seen.has(m.id)) return false;
       seen.add(m.id);
+      if (m.league?.slug === 'por.2') return false;
       if (!m.status?.isCompleted || state.postedMatchResults.includes(m.id)) return false;
       const ageMs = nowMs - new Date(m.date).getTime();
       return ageMs <= 22 * 3600 * 1000;
@@ -2071,6 +2072,21 @@ async function postFinishedResults(state) {
       matchVideos = Array.isArray(detail?.videos) ? detail.videos : [];
     } catch {}
     const sbGoals = Array.isArray(resolvedMatch.goals) ? resolvedMatch.goals : [];
+    const totalGoals = Number(resolvedMatch.homeTeam.score ?? 0) + Number(resolvedMatch.awayTeam.score ?? 0);
+    if (totalGoals > 0 && !detailGoals.length && !sbGoals.length) {
+      await new Promise((r) => setTimeout(r, 10000));
+      try {
+        clearApiCache();
+        const retryDetail = await getMatchDetail(m.id, m.league?.slug, true);
+        if (retryDetail?.match?.league?.slug) {
+          resolvedMatch = { ...m, league: retryDetail.match.league };
+        }
+        detailGoals = (retryDetail?.events || []).filter((e) => e.category === 'goal');
+        if (!matchVideos.length && Array.isArray(retryDetail?.videos)) {
+          matchVideos = retryDetail.videos;
+        }
+      } catch {}
+    }
     const seenSig = new Set(detailGoals.map((g) => `${g.teamId || ''}:${g.clock || ''}`));
     const mergedGoals = [
       ...detailGoals,
