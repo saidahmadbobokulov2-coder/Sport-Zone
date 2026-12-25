@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-25-v7",
-  "lastHourlySyncKey": "2026-12-25-18",
-  "lastNewsBucketKey": "2026-12-25-18-5",
+  "lastHourlySyncKey": "2026-12-25-19",
+  "lastNewsBucketKey": "2026-12-25-19-3",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -445,13 +445,11 @@
     "bbc_https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo?at_medium=RSS&amp;at_campaign=rss",
     "17681e5299e44",
     "d19347f654349",
-    "0c957c6e99ff2"
+    "0c957c6e99ff2",
+    "4a0474f436515",
+    "ccfda8822ace1"
   ],
   "postedNewsTitles": [
-    "manchester yunayted omon qolish futboli o ynashi kerak ammo bu arsenal ga qarshi ish beradimi",
-    "fernandes sums up man utd s shot problem as white unlocks arsenal",
-    "fernandes uayt arsenal ni mag lub etganida manchester yunayted ning zarba muammosini umumlashtirdi",
-    "transfer rumors news real madrid eye liverpool s szoboszlai",
     "transfer mish mishlari yangiliklar real madrid liverpul futbolchisi szoboslaiga ko z tikmoqda",
     "former fifa nba execs real madrid external advisor unite to fight stadium decay in africa",
     "fifa nba va real madrid ning sobiq tashqi maslahatchisi afrikadagi stadionlarning buzilishiga qarshi kurashish uchun birlashdi",
@@ -947,7 +945,11 @@
     "ollie watkins in bust up with crysencio summerville dragged away by manager",
     "olli uotkins krisensio sammervil bilan janjallashdi uni menejer sudrab olib ketdi",
     "fifa confirms netflix u s broadcast rights for 2030 34 world cups",
-    "fifa netflix ning 2030 yil 34 jahon chempionatlari uchun aqshda translyatsiya huquqini tasdiqladi"
+    "fifa netflix ning 2030 yil 34 jahon chempionatlari uchun aqshda translyatsiya huquqini tasdiqladi",
+    "fifa surprised by belgium weighing legal action over balogun case",
+    "fifa belgiyaning balogun ishi bo yicha sudga murojaat qilishidan hayratda qoldi",
+    "fifa to refocus peace prize after backlash to awarding it to president trump",
+    "fifa tinchlik mukofotini prezident trampga berishdan keyin e tiborni qayta yo naltiradi"
   ],
   "postedMatchResults": [
     "401932187",
@@ -1298,7 +1300,8 @@
     "Y1frgH1RgEw",
     "IcUQiiRc5Mw",
     "FHNMb4Ao74Q",
-    "nI_oBcFXer0"
+    "nI_oBcFXer0",
+    "5dUx-dYO7bw"
   ],
   "postedVideoTitles": [
     "maguire headbutts heaven episode 4 the mockumentary crystal palace 2 1 manchester united",
@@ -1327,7 +1330,8 @@
     "man utd are bottom the charity song premierleague football manchesterunited",
     "lazio 2 1 inter gattuso wins the italian super cup",
     "goal no 992 and trophy no 38 for cristiano ronaldo",
-    "these days whenever you turn on the tv"
+    "these days whenever you turn on the tv",
+    "the football stars wishes for 2027"
   ],
   "liveMatchSnapshots": {
     "401874777": {
