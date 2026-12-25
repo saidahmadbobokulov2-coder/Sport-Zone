@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-25-v7",
   "lastHourlySyncKey": "2026-12-25-14",
-  "lastNewsBucketKey": "2026-12-25-14-1",
+  "lastNewsBucketKey": "2026-12-25-14-5",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -437,13 +437,11 @@
     "2d567ef117e0d",
     "sky_https://www.skysports.com/football/news/11095/13619995/englands-familiar-failings-rory-mcilroy-goes-back-to-back-luke-littler-makes-more-history-the-stories-that-defined-sport-in-2026",
     "d8edc8a2c08c8",
-    "02b9dba193583"
+    "02b9dba193583",
+    "39bbaeedeaaf6",
+    "6f1035d322a45"
   ],
   "postedNewsTitles": [
-    "xolandning dubl qayd etishi man siti ga arsenal ustidan bosimni saqlab qolishga yordam berdi",
-    "maresca backs donnarumma after howler against hull",
-    "mareska xallga qarshi o yinda donnarummani qo llab quvvatladi",
-    "man utd s january signings need mentality for a relegation battle",
     "manchester yunayted ning yanvar oyidagi transferlari qulash uchun kurash uchun mentalitetga muhtoj",
     "donnarumma howler gifts hull late goal",
     "donnarumma howler xallga so nggi daqiqalardagi golni sovg a qildi",
@@ -939,7 +937,11 @@
     "espn fc s favorite home away and third kits from premier league clubs",
     "espn fcning premer liga klublarining uy safar va uchinchi formalarining sevimlisi",
     "roberto mart nez is a risky usmnt coach hire for these three reasons",
-    "roberto martines quyidagi uchta sababga ko ra xavfli usmnt murabbiyi yollashidir"
+    "roberto martines quyidagi uchta sababga ko ra xavfli usmnt murabbiyi yollashidir",
+    "francesco totti rather have a prostate exam every day than lazio win serie a",
+    "franchesko totti latsio a seriyada g alaba qozonganidan ko ra har kuni prostata tekshiruvidan o tish yaxshiroq",
+    "unbeaten lazio extend serie a lead with derby win as roma coach sent off",
+    "roma murabbiyi qizil kartochka oldi va mag lubiyatsiz latsio derbida g alaba qozonib a seriya peshqadamligini oshirdi"
   ],
   "postedMatchResults": [
     "401932187",
