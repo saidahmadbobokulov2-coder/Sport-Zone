@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-25-v7",
-  "lastHourlySyncKey": "2026-12-25-16",
-  "lastNewsBucketKey": "2026-12-25-16-0",
+  "lastHourlySyncKey": "2026-12-25-17",
+  "lastNewsBucketKey": "2026-12-25-17-1",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -441,13 +441,11 @@
     "39bbaeedeaaf6",
     "6f1035d322a45",
     "sky_https://www.skysports.com/football/live-blog/11095/13025496/newcastle-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-    "c013337ffca57"
+    "c013337ffca57",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo?at_medium=RSS&amp;at_campaign=rss",
+    "17681e5299e44"
   ],
   "postedNewsTitles": [
-    "nima uchun real madrid yevropada gullab yashnayapti lekin la ligada qoqilyapti",
-    "matheus cunha relegation a worry we forgot what man united is",
-    "mateus kunya chiqib ketish xavotirli biz manchester yunayted nima ekanligini unutib qo ydik",
-    "mikel arteta premier league standard best by far in last 20 years",
     "mikel arteta premer liga standartlari so nggi 20 yil ichida eng yaxshisi",
     "massimiliano allegri fumes after waiting for ruben amorim interview to finish",
     "massimiliano allegri ruben amorim bilan intervyu tugashini kutganidan keyin jahli chiqdi",
@@ -943,7 +941,11 @@
     "newcastle latest jaissle says toon must stop haaland on boxing day",
     "nyukasldagi so nggi yangiliklar jaisslning aytishicha toon haalandni boxing dayda to xtatishi kerak",
     "marseille to appeal europa league home stadium ban for fan violence",
-    "marsel muxlislar zo ravonligi uchun evropa ligasi uy stadioni taqiqiga shikoyat qiladi"
+    "marsel muxlislar zo ravonligi uchun evropa ligasi uy stadioni taqiqiga shikoyat qiladi",
+    "66 goals in 10 games the most remarkable day in english football history",
+    "10 o yinda 66 gol angliya futboli tarixidagi eng ajoyib kunmi",
+    "marseille docked one point in financial watchdog ruling",
+    "marsel moliyaviy kuzatuv qarorida bir nuqtani qo ydi"
   ],
   "postedMatchResults": [
     "401932187",
