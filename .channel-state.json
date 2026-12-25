@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-25-v7",
   "lastHourlySyncKey": "2026-12-25-8",
-  "lastNewsBucketKey": "2026-12-25-8-1",
+  "lastNewsBucketKey": "2026-12-25-8-5",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -428,11 +428,10 @@
     "1465004ae0325",
     "a5675da3a9e07",
     "651e178f433ec",
-    "3acc7653e2e75"
+    "3acc7653e2e75",
+    "1da0d258cd255"
   ],
   "postedNewsTitles": [
-    "luis garcia can t see barcelona faltering in laliga title race",
-    "luis garsiya barselona la liga chempionligi uchun kurashda muvaffaqiyatsizlikka uchrashini tasavvur qila olmayman",
     "pochettino was once his protection now arteta is the benchmark",
     "pochettino bir vaqtlar uning himoyachisi edi endi esa arteta etalonga aylandi",
     "raphinha scores 2 early goals as bar a cruise to win over real sociedad",
@@ -930,7 +929,9 @@
     "cristiano ronaldo scores goal no 989 adds assist as al nassr go level at the top",
     "krishtianu ronaldu 989 golini urdi va golli uzatmani amalga oshirdi al nasr esa hisobni tenglashtirdi",
     "inter milan drop yann bisseck from squad after reported car crash",
-    "inter yann bissekni avtohalokat tufayli tarkibdan chiqarib yubordi"
+    "inter yann bissekni avtohalokat tufayli tarkibdan chiqarib yubordi",
+    "thomas m ller says some mls players wouldn t play here if they worked harder",
+    "tomas myullerning aytishicha ba zi mls o yinchilari ko proq harakat qilishganda bu yerda o ynamas edilar"
   ],
   "postedMatchResults": [
     "401932187",
