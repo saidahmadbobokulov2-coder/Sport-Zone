@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-25-v7",
-  "lastHourlySyncKey": "2026-12-25-8",
-  "lastNewsBucketKey": "2026-12-25-8-5",
+  "lastHourlySyncKey": "2026-12-25-9",
+  "lastNewsBucketKey": "2026-12-25-9-4",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -429,11 +429,10 @@
     "a5675da3a9e07",
     "651e178f433ec",
     "3acc7653e2e75",
-    "1da0d258cd255"
+    "1da0d258cd255",
+    "2b7d7d7616af7"
   ],
   "postedNewsTitles": [
-    "pochettino was once his protection now arteta is the benchmark",
-    "pochettino bir vaqtlar uning himoyachisi edi endi esa arteta etalonga aylandi",
     "raphinha scores 2 early goals as bar a cruise to win over real sociedad",
     "rafinya barselona ga real sosedad ustidan g alaba keltirgan dastlabki 2 ta golni urdi",
     "barcelona cruises 3 0 over real sociedad",
@@ -931,7 +930,9 @@
     "inter milan drop yann bisseck from squad after reported car crash",
     "inter yann bissekni avtohalokat tufayli tarkibdan chiqarib yubordi",
     "thomas m ller says some mls players wouldn t play here if they worked harder",
-    "tomas myullerning aytishicha ba zi mls o yinchilari ko proq harakat qilishganda bu yerda o ynamas edilar"
+    "tomas myullerning aytishicha ba zi mls o yinchilari ko proq harakat qilishganda bu yerda o ynamas edilar",
+    "amazing matt turner can t save new england from latest mls cup heartbreak",
+    "ajoyib matt tyorner nyu englandni mls kubogidagi so nggi qayg udan qutqara olmadi"
   ],
   "postedMatchResults": [
     "401932187",
