@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-25-v7",
-  "lastHourlySyncKey": "2026-12-25-19",
-  "lastNewsBucketKey": "2026-12-25-19-3",
+  "lastHourlySyncKey": "2026-12-25-20",
+  "lastNewsBucketKey": "2026-12-25-20-1",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -447,11 +447,10 @@
     "d19347f654349",
     "0c957c6e99ff2",
     "4a0474f436515",
-    "ccfda8822ace1"
+    "ccfda8822ace1",
+    "17291257f4522"
   ],
   "postedNewsTitles": [
-    "transfer mish mishlari yangiliklar real madrid liverpul futbolchisi szoboslaiga ko z tikmoqda",
-    "former fifa nba execs real madrid external advisor unite to fight stadium decay in africa",
     "fifa nba va real madrid ning sobiq tashqi maslahatchisi afrikadagi stadionlarning buzilishiga qarshi kurashish uchun birlashdi",
     "cody gakpo s silky double lifts liverpool over spurs",
     "kodi gakponing dubli liverpul ga tottenxem ustidan g alaba keltirdi",
@@ -949,7 +948,9 @@
     "fifa surprised by belgium weighing legal action over balogun case",
     "fifa belgiyaning balogun ishi bo yicha sudga murojaat qilishidan hayratda qoldi",
     "fifa to refocus peace prize after backlash to awarding it to president trump",
-    "fifa tinchlik mukofotini prezident trampga berishdan keyin e tiborni qayta yo naltiradi"
+    "fifa tinchlik mukofotini prezident trampga berishdan keyin e tiborni qayta yo naltiradi",
+    "fifa shuts down plan for 64 team world cup in 2030 entry quotas agreed for 48",
+    "fifa 2030 yilda 64 ta jahon chempionati o tkazish rejasini to xtatdi 48 taga kirish kvotalari kelishib olindi"
   ],
   "postedMatchResults": [
     "401932187",
