@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-26-v7",
   "lastHourlySyncKey": "2026-12-26-21",
-  "lastNewsBucketKey": "2026-12-26-20-3",
+  "lastNewsBucketKey": "2026-12-26-21-3",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -477,12 +477,12 @@
     "championatasia_championatasia/238374",
     "dfe671ac7d231",
     "478d8bd9fbbb5",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/cm4gg503g18yo?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cm4gg503g18yo?at_medium=RSS&amp;at_campaign=rss",
+    "ca_championatasia/238383",
+    "championatasia_championatasia/238383",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/c6800v9kz447o?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
-    "palas liverpul bilan durang o ynadi ammo pley offga yo llanma oldi",
-    "man utd hit rock bottom but pochettino sure disaster only temporary",
-    "manchester yunayted eng past cho qqiga chiqdi ammo pochettino vaqtinchalik falokat ga duch keldi",
     "arsenal hold on to leave man united bottom at christmas",
     "mbapp s birthday double powers real madrid past deportivo",
     "mbappening tug ilgan kuni real madrid ni deportivo ustidan qozongan g alabadan keyin dubl qayd etdi",
@@ -979,7 +979,10 @@
     "aston villa beat leeds as ilia gruev own goal extends unbeaten run to 13 games",
     "aston villa lids ni mag lub etdi chunki ilia gruevning avtogoli mag lubiyatsiz seriyasini 13 o yinga yetkazdi",
     "why donnarumma is struggling and what man city should do",
-    "donnarumma nima uchun qiynalmoqda va man siti nima qilishi kerak"
+    "donnarumma nima uchun qiynalmoqda va man siti nima qilishi kerak",
+    "andijon sobiq legioneri",
+    "pochettino wants man utd players to ignore transfer rumours",
+    "pochettino manchester yunayted futbolchilaridan transfer mish mishlariga e tibor bermasliklarini so radi"
   ],
   "postedMatchResults": [
     "401932187",
@@ -1229,7 +1232,8 @@
     "401879197",
     "401878731",
     "401878734",
-    "401879196"
+    "401879196",
+    "401878733"
   ],
   "postedSquads": [],
   "postedKickoffs": [
@@ -1486,19 +1490,20 @@
         "367:12"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798301445132
+      "updatedAt": 1798303337872
     },
     "401878734": {
       "hs": 0,
-      "as": 2,
+      "as": 3,
       "halftimePosted": false,
-      "lastAnnouncedScore": "0:2",
+      "lastAnnouncedScore": "0:3",
       "postedGoalKeys": [
         "331:50",
-        "331:6"
+        "331:6",
+        "331:57"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798301445132
+      "updatedAt": 1798303337872
     },
     "401878737": {
       "hs": 2,
@@ -1559,19 +1564,20 @@
         },
         "telegram": null
       },
-      "updatedAt": 1798301445132,
+      "updatedAt": 1798303337872,
       "pendingGoalEdits": []
     },
     "401879197": {
       "hs": 0,
-      "as": 1,
+      "as": 2,
       "halftimePosted": false,
-      "lastAnnouncedScore": "0:1",
+      "lastAnnouncedScore": "0:2",
       "postedGoalKeys": [
-        "366:41"
+        "366:41",
+        "366:70"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798301445132
+      "updatedAt": 1798303337872
     },
     "401879198": {
       "hs": 2,
@@ -2301,7 +2307,7 @@
         "114:12"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798301445132
+      "updatedAt": 1798303337872
     },
     "365_4741935": {
       "hs": 0,
@@ -2310,7 +2316,7 @@
       "lastAnnouncedScore": "",
       "postedGoalKeys": [],
       "pendingGoalEdits": [],
-      "updatedAt": 1798301445132
+      "updatedAt": 1798303337872
     }
   }
 }
