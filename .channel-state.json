@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-26-v7",
-  "lastHourlySyncKey": "2026-12-26-13",
-  "lastNewsBucketKey": "2026-12-26-13-1",
+  "lastHourlySyncKey": "2026-12-26-14",
+  "lastNewsBucketKey": "2026-12-26-14-2",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -455,13 +455,11 @@
     "27c9adc66ea02",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cx8ddj6vj82no?at_medium=RSS&amp;at_campaign=rss",
     "sky_https://www.skysports.com/football/news/11095/13627141/frank-lampard-lends-support-to-xabi-alonso-and-says-chelsea-will-return-to-top-in-future",
-    "sky_https://www.skysports.com/football/news/11095/13627031/how-will-promotion-race-unfold-over-christmas-championship-catch-up"
+    "sky_https://www.skysports.com/football/news/11095/13627031/how-will-promotion-race-unfold-over-christmas-championship-catch-up",
+    "5ace808494705",
+    "ec22865a710ba"
   ],
   "postedNewsTitles": [
-    "wsl siti everton ni beshta golga tor mor qildi arsenal g alaba qozondi lavhalar",
-    "duran stars as celtic cruise to win at aberdeen",
-    "duran seltik safida aberdin ustidan g alaba qozondi",
-    "erling haaland service is man city duty enzo maresca",
     "erling xoland xizmati man siti vazifasi enzo mareska",
     "wsl man city thrash everton as russo nets in arsenal win",
     "wsl manchester siti everton ni mag lub etdi russo esa arsenal ga g alaba keltirdi",
@@ -957,7 +955,11 @@
     "lampard offers alonso backing ahead of chelsea reunion",
     "lempard chelsi bilan uchrashuvdan oldin alonsoga yordam taklif qildi",
     "how will promotion race unfold over christmas championship catch up",
-    "rojdestvoda reklama poygasi qanday bo ladi chempionatga tayyorgarlik"
+    "rojdestvoda reklama poygasi qanday bo ladi chempionatga tayyorgarlik",
+    "transfer rumors news liverpool make move for barcelona s alejandro balde",
+    "transfer mish mishlari va yangiliklar liverpul barselona futbolchisi alexandro baldeni sotib olmoqchi",
+    "espn scoutcenter who could liverpool sign to replace mo salah is pulisic the answer",
+    "espn scoutcenter liverpul mo salohning o rnini kim egallashi mumkin pulisich yechimmi"
   ],
   "postedMatchResults": [
     "401932187",
