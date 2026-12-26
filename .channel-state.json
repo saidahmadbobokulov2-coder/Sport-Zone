@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-26-v7",
-  "lastHourlySyncKey": "2026-12-26-23",
-  "lastNewsBucketKey": "2026-12-26-23-0",
+  "lastHourlySyncKey": "2026-12-27-0",
+  "lastNewsBucketKey": "2026-12-27-0-1",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -487,13 +487,11 @@
     "championatasia_championatasia/238386",
     "2d8ddc72a5b9a",
     "bbc_https://www.bbc.co.uk/sport/football/videos/cr7885g9p498o?at_medium=RSS&amp;at_campaign=rss",
-    "4c687fca75d55"
+    "4c687fca75d55",
+    "1a821ecbb5b7e",
+    "fbd19dc808c2b"
   ],
   "postedNewsTitles": [
-    "mbapp scores twice as real madrid top deportivo to keep pace with barcelona",
-    "mbappe dubl qayd etdi va real deportivo ni ortda qoldirdi va barselona bilan tenglashib oldi",
-    "what have we got var for shearer and rooney criticise maguire penalty decision",
-    "var nima uchun kerak shirer va runi maguayrning penalti bo yicha qarorini tanqid qilishdi",
     "mourinho defends vini jr benching as mbapp brace lifts real madrid",
     "mourino mbappening dubli real ga g alaba keltirgan vini jr ni zaxira o rindig ida o ynashini himoya qildi",
     "carlos tevez lionel messi score hat tricks in farewell match",
@@ -989,7 +987,11 @@
     "everton need to find way out of run we re in moyes",
     "moyes everton biz duch kelgan vaziyatdan chiqish yo lini topishi kerak",
     "ipswich secure first clean sheet in goalless draw with brentford",
-    "ipsvich brentford bilan durang o ynadi va o z darvozasini daxlsiz qo lga kiritdi"
+    "ipsvich brentford bilan durang o ynadi va o z darvozasini daxlsiz qo lga kiritdi",
+    "pochettino forest clash is a must win game",
+    "pochettino forest ga qarshi o yin g alaba qozonish shart",
+    "roberto de zerbi on dropped omar marmoush what he is doing so far is not enough",
+    "roberto de zerbi omar marmoushning iste foga chiqarilishi haqida uning hozircha qilayotgan ishlari yetarli emas"
   ],
   "postedMatchResults": [
     "401932187",
@@ -1125,7 +1127,8 @@
     "365_4741932",
     "401878734",
     "401879196",
-    "365_4741935"
+    "365_4741935",
+    "401931475"
   ],
   "postedDailyResultsDates": [
     "2026-12-19",
@@ -1246,7 +1249,9 @@
     "401878731",
     "401878734",
     "401879196",
-    "401878733"
+    "401878733",
+    "365_4741933",
+    "401878732"
   ],
   "postedSquads": [],
   "postedKickoffs": [
@@ -1507,15 +1512,16 @@
       "updatedAt": 1798303337872
     },
     "401878733": {
-      "hs": 0,
+      "hs": 1,
       "as": 1,
       "halftimePosted": false,
-      "lastAnnouncedScore": "0:1",
+      "lastAnnouncedScore": "1:1",
       "postedGoalKeys": [
-        "364:45"
+        "364:45",
+        "306:60"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798310375922
+      "updatedAt": 1798312530083
     },
     "401878734": {
       "hs": 0,
