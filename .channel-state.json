@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-26-v7",
-  "lastHourlySyncKey": "2026-12-27-0",
-  "lastNewsBucketKey": "2026-12-27-0-4",
+  "lastHourlySyncKey": "2026-12-27-1",
+  "lastNewsBucketKey": "2026-12-27-1-1",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -491,13 +491,11 @@
     "1a821ecbb5b7e",
     "fbd19dc808c2b",
     "4618f6270a213",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo?at_medium=RSS&amp;at_campaign=rss",
+    "4e7fdda8a02de",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/c6vgg70ejvjlo?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
-    "lionel messi assists his inter miami manager in tevez farewell",
-    "lionel messi tevesning xayrlashuv marosimida inter mayami murabbiyiga yordam berdi",
-    "real madrid cruises 3 0 on the road",
-    "real madrid safarda 3 0 hisobida g alaba qozondi",
     "transfer rumors news bayern eye man united s joshua zirkzee to replace harry kane",
     "transfer mish mishlari va yangiliklar bavariya garri keynning o rnini bosuvchi manchester yunayted futbolchisi joshua zirkzini ko rib chiqmoqda",
     "laliga 2026 27 midseason awards jos mourinho lamine yamal among winners",
@@ -993,7 +991,11 @@
     "hull maintain unbeaten home record hold liverpool to 1 1 draw",
     "hall o z maydonida mag lubiyatsiz seriyasini davom ettirdi va liverpul ni 1 1 hisobida mag lub etdi",
     "ngumoha shines but isak poor player ratings for hull v liverpool",
-    "ngumoha porlaydi ammo isak yomon hull liverpul o rtasidagi o yinda o yinchilarning baholari"
+    "ngumoha porlaydi ammo isak yomon hull liverpul o rtasidagi o yinda o yinchilarning baholari",
+    "scott parker takes positives from norwich draw as west ham extend unbeaten run",
+    "skott parker norvich dagi durangdan so ng ijobiy natijalarga erishdi vest xem esa mag lubiyatsiz seriyasini davom ettirmoqda",
+    "rotherham apologise after music played as fan treated",
+    "rotherham muxlislarga nisbatan muomala qilingan musiqa ijro etilganidan keyin uzr so radi"
   ],
   "postedMatchResults": [
     "401932187",
@@ -1335,7 +1337,9 @@
     "401878734",
     "401879196",
     "365_4741935",
-    "401878733"
+    "401878733",
+    "365_4741933",
+    "401878732"
   ],
   "postedGoalVideos": [],
   "postedVideoIds": [
@@ -1513,6 +1517,23 @@
       ],
       "pendingGoalEdits": [],
       "updatedAt": 1798303337872
+    },
+    "401878732": {
+      "hs": 0,
+      "as": 0,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "streamLinks": {
+        "youtube": {
+          "url": "https://www.youtube.com/watch?v=TMrr7rJpZP0",
+          "title": "✅ NEWCASTLE vs MANCHESTER CITY en (VIVO) PREMIER LEAGUE - BOXING DAY",
+          "channelName": "La Secta Deportiva"
+        },
+        "telegram": null
+      },
+      "updatedAt": 1798316032347,
+      "pendingGoalEdits": []
     },
     "401878733": {
       "hs": 1,
@@ -2351,6 +2372,15 @@
       "postedGoalKeys": [],
       "pendingGoalEdits": [],
       "updatedAt": 1798303337872
+    },
+    "365_4741933": {
+      "hs": 0,
+      "as": 0,
+      "halftimePosted": true,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "pendingGoalEdits": [],
+      "updatedAt": 1798316032347
     }
   }
 }
