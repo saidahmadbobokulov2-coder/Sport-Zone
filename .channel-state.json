@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-26-v7",
-  "lastHourlySyncKey": "2026-12-26-14",
-  "lastNewsBucketKey": "2026-12-26-14-5",
+  "lastHourlySyncKey": "2026-12-26-15",
+  "lastNewsBucketKey": "2026-12-26-15-2",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -459,13 +459,11 @@
     "5ace808494705",
     "ec22865a710ba",
     "0ef916bf5c132",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/cp30ggvqj0do?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cp30ggvqj0do?at_medium=RSS&amp;at_campaign=rss",
+    "8fc917717a513",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cmdx1w7r5p7wo?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
-    "arsenal manchester yunayted jamoalari haqidagi yangiliklar tarkiblar markus reshford asosiy tarkibda maydonga tushadi",
-    "premier league live updates can arsenal send man united to foot of the table",
-    "premer liga jonli efirlari arsenal manchester yunayted ni turnir jadvalining pastki qismiga tushira oladimi",
-    "rashford starts and pochettino shuffles defence at arsenal live",
     "rashford arsenal ga qarshi o yinda maydonga tushadi va pochettino himoyani o zgartiradi jonli ijro",
     "rayo vallecano vs m laga game highlights",
     "rayo valyekano malaga o yinning asosiy lavhalari",
@@ -961,7 +959,11 @@
     "how usmnt s jack mcglynn bounced back after worst day of my life world cup snub",
     "usmnt vakili jek makglinn hayotimdagi eng yomon kun bo lgan jahon chempionatidan chetlatilganidan keyin qanday qilib o zini tikladi",
     "how to follow the premier league on the bbc this weekend",
-    "bu hafta oxiri bbcda premer ligani qanday kuzatib borish mumkin"
+    "bu hafta oxiri bbcda premer ligani qanday kuzatib borish mumkin",
+    "premier league live updates spurs host bournemouth for boxing day bash",
+    "premer liganing jonli yangilanishlari spurs boxing day jangi uchun bornmut ni qabul qiladi",
+    "now it looks a bit spicy hart on keepers tears and trophies",
+    "endi biroz achchiq ko rinadi xart posbonlar ko z yoshlar va sovrinlar haqida"
   ],
   "postedMatchResults": [
     "401932187",
@@ -1315,7 +1317,8 @@
     "IcUQiiRc5Mw",
     "FHNMb4Ao74Q",
     "nI_oBcFXer0",
-    "5dUx-dYO7bw"
+    "5dUx-dYO7bw",
+    "vnujbJdzcLM"
   ],
   "postedVideoTitles": [
     "maguire headbutts heaven episode 4 the mockumentary crystal palace 2 1 manchester united",
@@ -1345,7 +1348,8 @@
     "lazio 2 1 inter gattuso wins the italian super cup",
     "goal no 992 and trophy no 38 for cristiano ronaldo",
     "these days whenever you turn on the tv",
-    "the football stars wishes for 2027"
+    "the football stars wishes for 2027",
+    "hamid sahari s 20 most viewed shorts of 2026"
   ],
   "liveMatchSnapshots": {
     "401874777": {
