@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-26-v7",
-  "lastHourlySyncKey": "2026-12-26-22",
-  "lastNewsBucketKey": "2026-12-26-22-3",
+  "lastHourlySyncKey": "2026-12-26-23",
+  "lastNewsBucketKey": "2026-12-26-23-0",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -485,13 +485,11 @@
     "290dd5db99aa6",
     "ca_championatasia/238386",
     "championatasia_championatasia/238386",
-    "2d8ddc72a5b9a"
+    "2d8ddc72a5b9a",
+    "bbc_https://www.bbc.co.uk/sport/football/videos/cr7885g9p498o?at_medium=RSS&amp;at_campaign=rss",
+    "4c687fca75d55"
   ],
   "postedNewsTitles": [
-    "bayern confident of ngumoha deal monday s gossip",
-    "bavariya ngumohaning transferiga ishonadi dushanba kuni e lon qilingan mish mishlar",
-    "man utd players need to acknowledge relegation battle rooney",
-    "runi manchester yunayted futbolchilari ligaga tushib ketish uchun kurashayotganini tan olishlari kerak",
     "mbapp scores twice as real madrid top deportivo to keep pace with barcelona",
     "mbappe dubl qayd etdi va real deportivo ni ortda qoldirdi va barselona bilan tenglashib oldi",
     "what have we got var for shearer and rooney criticise maguire penalty decision",
@@ -987,7 +985,11 @@
     "everton ning o z uyida sanderlend dan 2 0 hisobida mag lub bo lganidan keyin ham muammolari davom etmoqda",
     "adnan oraxovats",
     "james maddison on target again as spurs get crucial win against bournemouth",
-    "jeyms maddison yana bir bor gol urdi tottenxem bornmut ustidan muhim g alabaga erishdi"
+    "jeyms maddison yana bir bor gol urdi tottenxem bornmut ustidan muhim g alabaga erishdi",
+    "everton need to find way out of run we re in moyes",
+    "moyes everton biz duch kelgan vaziyatdan chiqish yo lini topishi kerak",
+    "ipswich secure first clean sheet in goalless draw with brentford",
+    "ipsvich brentford bilan durang o ynadi va o z darvozasini daxlsiz qo lga kiritdi"
   ],
   "postedMatchResults": [
     "401932187",
@@ -1518,7 +1520,7 @@
         },
         "telegram": null
       },
-      "updatedAt": 1798306850916,
+      "updatedAt": 1798308335729,
       "pendingGoalEdits": []
     },
     "401878734": {
