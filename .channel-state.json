@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-26-v7",
-  "lastHourlySyncKey": "2026-12-26-17",
-  "lastNewsBucketKey": "2026-12-26-17-5",
+  "lastHourlySyncKey": "2026-12-26-18",
+  "lastNewsBucketKey": "2026-12-26-18-3",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -468,13 +468,11 @@
     "sky_https://www.skysports.com/football/news/11095/13618815/jack-moylan-cardiff-city-forwards-rise-from-irish-league-to-championship-star",
     "ca_championatasia/238367",
     "championatasia_championatasia/238367",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/cmgrrwdljenno?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cmgrrwdljenno?at_medium=RSS&amp;at_campaign=rss",
+    "8baf6cc554bae",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cx300n90d6p0o?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
-    "hincapie diving header puts arsenal two up vs man utd",
-    "xinkapi boshi bilan urilgan gol arsenal ni manchester yunayted ga qarshi o yinda ikkinchi o ringa olib chiqdi",
-    "man utd bottom at christmas all the key relegation stats",
-    "manchester yunayted rojdestvoda eng past ko rsatkichga yetdi barcha asosiy pasayish statistikasi",
     "hislop man united will feel hard done by in arsenal defeat",
     "hislop manchester yunayted arsenal ga qarshi o yinda o zini qiyin his qiladi",
     "stale lacking control and disrespectful what pundits said about arsenal win",
@@ -970,7 +968,11 @@
     "irlandiya ligasidan chempionat yulduziga jek moylanning yuksalishi",
     "odil hamrobekov traktor dan ketishi uchun tovon pulini o zi to lamoqchi",
     "alexander arnold linked with bayern move saturday s gossip",
-    "aleksandr arnold bavariya ga o tishi mumkin shanba kungi g iybat"
+    "aleksandr arnold bavariya ga o tishi mumkin shanba kungi g iybat",
+    "alysson misses aston villa s clash against leeds due to personal issue",
+    "alisson shaxsiy muammo tufayli aston villa ning lids ga qarshi o yinini o tkazib yuboradi",
+    "bristol city hold talks with oxford boss ramsey",
+    "bristol siti oksford bosh murabbiyi remsi bilan muzokara olib bormoqda"
   ],
   "postedMatchResults": [
     "401932187",
@@ -1467,7 +1469,7 @@
         "362:16"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798290051869
+      "updatedAt": 1798292376635
     },
     "401878738": {
       "hs": 1,
