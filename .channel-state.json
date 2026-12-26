@@ -1,10 +1,8 @@
 {
-  "lastScheduleDate": "2026-12-26-v7",
-  "lastHourlySyncKey": "2026-12-27-3",
-  "lastNewsBucketKey": "2026-12-27-3-3",
+  "lastScheduleDate": "2026-12-27-v7",
+  "lastHourlySyncKey": "2026-12-27-4",
+  "lastNewsBucketKey": "2026-12-27-4-0",
   "postedNewsIds": [
-    "3e76353a45f99",
-    "f85c79c4228a9",
     "f38ff27f73679",
     "106eb154a244d",
     "c8b8531fc3b6e",
@@ -502,13 +500,11 @@
     "598d72dc63e20",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cmzxxd5jvzkxo?at_medium=RSS&amp;at_campaign=rss",
     "febb64e0b7c5c",
-    "4347c8ff52ed1"
+    "4347c8ff52ed1",
+    "2c0ce5c4f8fe1",
+    "443781556cb93"
   ],
   "postedNewsTitles": [
-    "striker centre back and left back rock bottom man utd s january transfer plan",
-    "hujumchi markaziy himoyachi va chap qanot himoyachisi manchester yunayted ning yanvar oyidagi transfer rejasining eng yaxshi o yinchisi",
-    "man utd s most significant transfer window ever but can they spend",
-    "manchester yunayted ning eng muhim transfer oynasi lekin ular pul sarflay oladimi",
     "enzo maresca insists rayan cherki and enzo fern ndez can play in same team",
     "enzo mareska rayan cherki va enzo fernandes bir jamoada o ynashlari mumkinligini ta kidlamoqda",
     "merson man utd s next two games are their biggest in 20 years",
@@ -1004,7 +1000,11 @@
     "iraola i was very disappointed on liverpool s draw against hull",
     "iraola liverpul ning hall ga qarshi durang o yinidan juda xafa bo ldim",
     "liverpool s joe gomez on controversial hull goal don t know the rules at this point",
-    "liverpul futbolchisi jo gomes hall ga qarshi bahsli gol haqida hozircha qoidalarni bilmayman"
+    "liverpul futbolchisi jo gomes hall ga qarshi bahsli gol haqida hozircha qoidalarni bilmayman",
+    "no beef with frank lampard over 05 ankle break in chelsea liverpool clash xabi alonso",
+    "xabi alonso chelsi va liverpul o rtasidagi o yinda frenk lempardning to pig idan olgan jarohati muammo emas",
+    "arsenal s mikel arteta wary of very dangerous crystal palace clash",
+    "arsenal yarim himoyachisi mikel arteta kristal pelas ga qarshi o yin juda xavfli bo lishi mumkinligidan xavotirda"
   ],
   "postedMatchResults": [
     "401932187",
@@ -1389,7 +1389,8 @@
     "FHNMb4Ao74Q",
     "nI_oBcFXer0",
     "5dUx-dYO7bw",
-    "vnujbJdzcLM"
+    "vnujbJdzcLM",
+    "DK_X-lkAfFw"
   ],
   "postedVideoTitles": [
     "maguire headbutts heaven episode 4 the mockumentary crystal palace 2 1 manchester united",
@@ -1420,7 +1421,8 @@
     "goal no 992 and trophy no 38 for cristiano ronaldo",
     "these days whenever you turn on the tv",
     "the football stars wishes for 2027",
-    "hamid sahari s 20 most viewed shorts of 2026"
+    "hamid sahari s 20 most viewed shorts of 2026",
+    "donnana pro max the best sale of the century"
   ],
   "liveMatchSnapshots": {
     "401874777": {
