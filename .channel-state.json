@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-26-v7",
-  "lastHourlySyncKey": "2026-12-27-2",
-  "lastNewsBucketKey": "2026-12-27-2-3",
+  "lastHourlySyncKey": "2026-12-27-3",
+  "lastNewsBucketKey": "2026-12-27-3-0",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -499,13 +499,11 @@
     "bbc_https://www.bbc.co.uk/sport/football/videos/c6lyygm9drw9o?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/videos/c6dxx90npvvdo?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo?at_medium=RSS&amp;at_campaign=rss",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/c5evvgmkw97zo?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/football/articles/c5evvgmkw97zo?at_medium=RSS&amp;at_campaign=rss",
+    "598d72dc63e20",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cmzxxd5jvzkxo?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
-    "which premier league players are banned for boxing day",
-    "premer liganing qaysi o yinchilari boxing day uchun diskvalifikatsiya qilindi",
-    "winning bears donkey derbies how burton warmed up for blackpool win",
-    "g alaba qozongan ayiqlar va eshak derbilari burton blekpul g alabasiga qanday tayyorgarlik ko rdi",
     "man united will struggle to attract new players in january wayne rooney",
     "myu yanvar oyida yangi o yinchilarni jalb qilish uchun kurashadi ueyn runi",
     "i block critics on social media kerkez",
@@ -1001,7 +999,11 @@
     "referee made lot of mistakes in a row liverpool angry at hull goal",
     "hakam ketma ket ko p xatolarga yo l qo ydi liverpul xallning golidan g azablandi",
     "wide open title race ramsey decision aaron mclean s efl takeaways",
-    "keng qamrovli chempionlik poygasi va remzi bo yicha qaror aaron maklinning efl xulosalari"
+    "keng qamrovli chempionlik poygasi va remzi bo yicha qaror aaron maklinning efl xulosalari",
+    "man city overcome newcastle united despite latest gianluigi donnarumma error",
+    "man siti janluiji donnarumma xatosiga qaramay nyukasl ni mag lub etdi",
+    "cool haaland hapless donnarumma newcastle v man city player ratings",
+    "ajoyib haaland baxtsiz donnarumma nyukasl man siti o yinchilarining reytinglari"
   ],
   "postedMatchResults": [
     "401932187",
@@ -1139,14 +1141,17 @@
     "401879196",
     "365_4741935",
     "401931475",
-    "401878733"
+    "401878733",
+    "365_4741933",
+    "401878732"
   ],
   "postedDailyResultsDates": [
     "2026-12-19",
     "2026-12-20",
     "2026-12-21",
     "2026-12-22",
-    "2026-12-23"
+    "2026-12-23",
+    "2026-12-26"
   ],
   "postedLineups": [
     "401900848",
