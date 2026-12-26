@@ -1,6 +1,6 @@
 {
   "lastScheduleDate": "2026-12-26-v7",
-  "lastHourlySyncKey": "2026-12-26-20",
+  "lastHourlySyncKey": "2026-12-26-21",
   "lastNewsBucketKey": "2026-12-26-20-3",
   "postedNewsIds": [
     "8195657ba4fa1",
@@ -1486,24 +1486,19 @@
         "367:12"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798299655068
+      "updatedAt": 1798301445132
     },
     "401878734": {
       "hs": 0,
-      "as": 1,
+      "as": 2,
       "halftimePosted": false,
-      "lastAnnouncedScore": "",
-      "postedGoalKeys": [],
-      "streamLinks": {
-        "youtube": {
-          "url": "https://www.youtube.com/watch?v=ayozptmBcCM",
-          "title": "Fulham vs Brighton LIVE | Premier League | Live Football Commentary & Live Score",
-          "channelName": "The Daily Guardian"
-        },
-        "telegram": null
-      },
-      "updatedAt": 1798299655068,
-      "pendingGoalEdits": []
+      "lastAnnouncedScore": "0:2",
+      "postedGoalKeys": [
+        "331:50",
+        "331:6"
+      ],
+      "pendingGoalEdits": [],
+      "updatedAt": 1798301445132
     },
     "401878737": {
       "hs": 2,
@@ -1564,25 +1559,19 @@
         },
         "telegram": null
       },
-      "updatedAt": 1798299655068,
+      "updatedAt": 1798301445132,
       "pendingGoalEdits": []
     },
     "401879197": {
       "hs": 0,
-      "as": 0,
+      "as": 1,
       "halftimePosted": false,
-      "lastAnnouncedScore": "",
-      "postedGoalKeys": [],
-      "streamLinks": {
-        "youtube": {
-          "url": "https://www.youtube.com/watch?v=wtcF74AjrEw",
-          "title": "Everton vs Sunderland LIVE | Premier League | Live Football Commentary & Live Score",
-          "channelName": "The Daily Guardian"
-        },
-        "telegram": null
-      },
-      "updatedAt": 1798299655068,
-      "pendingGoalEdits": []
+      "lastAnnouncedScore": "0:1",
+      "postedGoalKeys": [
+        "366:41"
+      ],
+      "pendingGoalEdits": [],
+      "updatedAt": 1798301445132
     },
     "401879198": {
       "hs": 2,
@@ -2312,7 +2301,7 @@
         "114:12"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798299655068
+      "updatedAt": 1798301445132
     },
     "365_4741935": {
       "hs": 0,
@@ -2321,7 +2310,7 @@
       "lastAnnouncedScore": "",
       "postedGoalKeys": [],
       "pendingGoalEdits": [],
-      "updatedAt": 1798299655068
+      "updatedAt": 1798301445132
     }
   }
 }
