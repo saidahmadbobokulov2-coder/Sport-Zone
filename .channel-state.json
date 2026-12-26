@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-26-v7",
   "lastHourlySyncKey": "2026-12-26-20",
-  "lastNewsBucketKey": "2026-12-26-20-0",
+  "lastNewsBucketKey": "2026-12-26-20-3",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -476,11 +476,10 @@
     "ca_championatasia/238374",
     "championatasia_championatasia/238374",
     "dfe671ac7d231",
-    "478d8bd9fbbb5"
+    "478d8bd9fbbb5",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cm4gg503g18yo?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
-    "bruno fernandes manchester yunayted ga quyi ligaga tushib ketish nasib qilmaydi",
-    "palace earn draw at liverpool but drop into relegation play off spot",
     "palas liverpul bilan durang o ynadi ammo pley offga yo llanma oldi",
     "man utd hit rock bottom but pochettino sure disaster only temporary",
     "manchester yunayted eng past cho qqiga chiqdi ammo pochettino vaqtinchalik falokat ga duch keldi",
@@ -978,7 +977,9 @@
     "mauricio pochettino any man united arrivals in january must perform right away",
     "maurisio pochettino myu ga yanvar oyida kelgan har qanday futbolchi darhol ko rsatishi kerak",
     "aston villa beat leeds as ilia gruev own goal extends unbeaten run to 13 games",
-    "aston villa lids ni mag lub etdi chunki ilia gruevning avtogoli mag lubiyatsiz seriyasini 13 o yinga yetkazdi"
+    "aston villa lids ni mag lub etdi chunki ilia gruevning avtogoli mag lubiyatsiz seriyasini 13 o yinga yetkazdi",
+    "why donnarumma is struggling and what man city should do",
+    "donnarumma nima uchun qiynalmoqda va man siti nima qilishi kerak"
   ],
   "postedMatchResults": [
     "401932187",
@@ -1477,21 +1478,15 @@
       "updatedAt": 1797780375707
     },
     "401878731": {
-      "hs": 0,
+      "hs": 1,
       "as": 0,
       "halftimePosted": false,
-      "lastAnnouncedScore": "",
-      "postedGoalKeys": [],
-      "streamLinks": {
-        "youtube": {
-          "url": "https://www.youtube.com/watch?v=xJMtlyavmhg",
-          "title": "🔴 TOTTENHAM X BOURNEMOUTH | AO VIVO | PREMIER LEAGUE | JOGO AO VIVO COM IMAGENS DO HOTSPUR STADIUM",
-          "channelName": "Na Rede Oficial"
-        },
-        "telegram": null
-      },
-      "updatedAt": 1798297910136,
-      "pendingGoalEdits": []
+      "lastAnnouncedScore": "1:0",
+      "postedGoalKeys": [
+        "367:12"
+      ],
+      "pendingGoalEdits": [],
+      "updatedAt": 1798299655068
     },
     "401878734": {
       "hs": 0,
@@ -1507,7 +1502,7 @@
         },
         "telegram": null
       },
-      "updatedAt": 1798297910136,
+      "updatedAt": 1798299655068,
       "pendingGoalEdits": []
     },
     "401878737": {
@@ -1569,7 +1564,7 @@
         },
         "telegram": null
       },
-      "updatedAt": 1798297910136,
+      "updatedAt": 1798299655068,
       "pendingGoalEdits": []
     },
     "401879197": {
@@ -1586,7 +1581,7 @@
         },
         "telegram": null
       },
-      "updatedAt": 1798297910136,
+      "updatedAt": 1798299655068,
       "pendingGoalEdits": []
     },
     "401879198": {
@@ -2309,13 +2304,15 @@
       "updatedAt": 1798062687469
     },
     "365_4741932": {
-      "hs": 0,
+      "hs": 1,
       "as": 0,
       "halftimePosted": true,
-      "lastAnnouncedScore": "",
-      "postedGoalKeys": [],
+      "lastAnnouncedScore": "1:0",
+      "postedGoalKeys": [
+        "114:12"
+      ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798297910136
+      "updatedAt": 1798299655068
     },
     "365_4741935": {
       "hs": 0,
@@ -2324,7 +2321,7 @@
       "lastAnnouncedScore": "",
       "postedGoalKeys": [],
       "pendingGoalEdits": [],
-      "updatedAt": 1798297910136
+      "updatedAt": 1798299655068
     }
   }
 }
