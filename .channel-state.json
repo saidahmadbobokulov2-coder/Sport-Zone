@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-26-v7",
-  "lastHourlySyncKey": "2026-12-26-19",
-  "lastNewsBucketKey": "2026-12-26-19-3",
+  "lastHourlySyncKey": "2026-12-26-20",
+  "lastNewsBucketKey": "2026-12-26-20-0",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -474,13 +474,11 @@
     "sky_https://www.skysports.com/football/celtic-vs-motherwell/live/558447",
     "sky_https://www.skysports.com/football/everton-vs-sunderland/live/559607",
     "ca_championatasia/238374",
-    "championatasia_championatasia/238374"
+    "championatasia_championatasia/238374",
+    "dfe671ac7d231",
+    "478d8bd9fbbb5"
   ],
   "postedNewsTitles": [
-    "manchester yunayted eng past pog onada ammo arsenal ga qarshi mag lubiyat burilishning boshlanishi bo ldimi",
-    "var review man united fortunate to get penalty decision in defeat at arsenal",
-    "var sharhi manchester yunayted arsenal ga qarshi o yinda mag lubiyatga uchraganida penaltidan foydalanishga muvaffaq bo ldi",
-    "bruno fernandes relegation won t happen to man united",
     "bruno fernandes manchester yunayted ga quyi ligaga tushib ketish nasib qilmaydi",
     "palace earn draw at liverpool but drop into relegation play off spot",
     "palas liverpul bilan durang o ynadi ammo pley offga yo llanma oldi",
@@ -976,7 +974,11 @@
     "jota seltik va motherwell o rtasidagi jonli efirda maydonga tushadi",
     "grealish and armstrong return for everton vs sunderland live",
     "grealish va armstrong everton sanderlend o yiniga qaytishdi",
-    "jonatan lukka"
+    "jonatan lukka",
+    "mauricio pochettino any man united arrivals in january must perform right away",
+    "maurisio pochettino myu ga yanvar oyida kelgan har qanday futbolchi darhol ko rsatishi kerak",
+    "aston villa beat leeds as ilia gruev own goal extends unbeaten run to 13 games",
+    "aston villa lids ni mag lub etdi chunki ilia gruevning avtogoli mag lubiyatsiz seriyasini 13 o yinga yetkazdi"
   ],
   "postedMatchResults": [
     "401932187",
@@ -1300,7 +1302,13 @@
     "401885358",
     "365_4927320",
     "365_4757886",
-    "401878737"
+    "401878737",
+    "401879197",
+    "401878731",
+    "365_4741932",
+    "401878734",
+    "401879196",
+    "365_4741935"
   ],
   "postedGoalVideos": [],
   "postedVideoIds": [
@@ -1468,6 +1476,40 @@
       ],
       "updatedAt": 1797780375707
     },
+    "401878731": {
+      "hs": 0,
+      "as": 0,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "streamLinks": {
+        "youtube": {
+          "url": "https://www.youtube.com/watch?v=xJMtlyavmhg",
+          "title": "🔴 TOTTENHAM X BOURNEMOUTH | AO VIVO | PREMIER LEAGUE | JOGO AO VIVO COM IMAGENS DO HOTSPUR STADIUM",
+          "channelName": "Na Rede Oficial"
+        },
+        "telegram": null
+      },
+      "updatedAt": 1798297910136,
+      "pendingGoalEdits": []
+    },
+    "401878734": {
+      "hs": 0,
+      "as": 1,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "streamLinks": {
+        "youtube": {
+          "url": "https://www.youtube.com/watch?v=ayozptmBcCM",
+          "title": "Fulham vs Brighton LIVE | Premier League | Live Football Commentary & Live Score",
+          "channelName": "The Daily Guardian"
+        },
+        "telegram": null
+      },
+      "updatedAt": 1798297910136,
+      "pendingGoalEdits": []
+    },
     "401878737": {
       "hs": 2,
       "as": 0,
@@ -1512,6 +1554,40 @@
         "349:45"
       ],
       "updatedAt": 1797698356031
+    },
+    "401879196": {
+      "hs": 0,
+      "as": 0,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "streamLinks": {
+        "youtube": {
+          "url": "https://www.youtube.com/watch?v=qL7fQbDN9TU",
+          "title": "Ipswich Town vs Brentford LIVE: Premier League Clash, Match Updates and Latest Action",
+          "channelName": "NewsX World"
+        },
+        "telegram": null
+      },
+      "updatedAt": 1798297910136,
+      "pendingGoalEdits": []
+    },
+    "401879197": {
+      "hs": 0,
+      "as": 0,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "streamLinks": {
+        "youtube": {
+          "url": "https://www.youtube.com/watch?v=wtcF74AjrEw",
+          "title": "Everton vs Sunderland LIVE | Premier League | Live Football Commentary & Live Score",
+          "channelName": "The Daily Guardian"
+        },
+        "telegram": null
+      },
+      "updatedAt": 1798297910136,
+      "pendingGoalEdits": []
     },
     "401879198": {
       "hs": 2,
@@ -2231,6 +2307,24 @@
       "lastAnnouncedScore": "2:1",
       "postedGoalKeys": [],
       "updatedAt": 1798062687469
+    },
+    "365_4741932": {
+      "hs": 0,
+      "as": 0,
+      "halftimePosted": true,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "pendingGoalEdits": [],
+      "updatedAt": 1798297910136
+    },
+    "365_4741935": {
+      "hs": 0,
+      "as": 0,
+      "halftimePosted": true,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "pendingGoalEdits": [],
+      "updatedAt": 1798297910136
     }
   }
 }
