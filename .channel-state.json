@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-26-v7",
   "lastHourlySyncKey": "2026-12-27-1",
-  "lastNewsBucketKey": "2026-12-27-1-1",
+  "lastNewsBucketKey": "2026-12-27-1-4",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -493,13 +493,11 @@
     "4618f6270a213",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo?at_medium=RSS&amp;at_campaign=rss",
     "4e7fdda8a02de",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/c6vgg70ejvjlo?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/football/articles/c6vgg70ejvjlo?at_medium=RSS&amp;at_campaign=rss",
+    "bbc_https://www.bbc.co.uk/sport/football/videos/c3ewwx9d49nlo?at_medium=RSS&amp;at_campaign=rss",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/c5m22errnkdxo?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
-    "transfer rumors news bayern eye man united s joshua zirkzee to replace harry kane",
-    "transfer mish mishlari va yangiliklar bavariya garri keynning o rnini bosuvchi manchester yunayted futbolchisi joshua zirkzini ko rib chiqmoqda",
-    "laliga 2026 27 midseason awards jos mourinho lamine yamal among winners",
-    "laliga 2026 27 mavsum o rtasidagi mukofotlar joze mourino va lamin yamal g oliblar qatorida",
     "merson the next six games will decide chelsea s season",
     "merson keyingi oltita o yin chelsi ning mavsumdagi o yinini hal qiladi",
     "everton latest moyes tells barry to stop falling down and hints at striker signing",
@@ -995,7 +993,11 @@
     "scott parker takes positives from norwich draw as west ham extend unbeaten run",
     "skott parker norvich dagi durangdan so ng ijobiy natijalarga erishdi vest xem esa mag lubiyatsiz seriyasini davom ettirmoqda",
     "rotherham apologise after music played as fan treated",
-    "rotherham muxlislarga nisbatan muomala qilingan musiqa ijro etilganidan keyin uzr so radi"
+    "rotherham muxlislarga nisbatan muomala qilingan musiqa ijro etilganidan keyin uzr so radi",
+    "the referee panicked iraola criticical over hull equaliser",
+    "hakam vahimaga tushdi iraola hullning tenglashtiruvchi goli uchun tanqid qildi",
+    "man utd and barcelona eye mateta sunday s gossip",
+    "manchester yunayted va barselona mateta bilan qiziqmoqda yakshanba kungi mish mishlar"
   ],
   "postedMatchResults": [
     "401932187",
@@ -1519,21 +1521,16 @@
       "updatedAt": 1798303337872
     },
     "401878732": {
-      "hs": 0,
-      "as": 0,
+      "hs": 1,
+      "as": 1,
       "halftimePosted": false,
-      "lastAnnouncedScore": "",
-      "postedGoalKeys": [],
-      "streamLinks": {
-        "youtube": {
-          "url": "https://www.youtube.com/watch?v=TMrr7rJpZP0",
-          "title": "✅ NEWCASTLE vs MANCHESTER CITY en (VIVO) PREMIER LEAGUE - BOXING DAY",
-          "channelName": "La Secta Deportiva"
-        },
-        "telegram": null
-      },
-      "updatedAt": 1798316032347,
-      "pendingGoalEdits": []
+      "lastAnnouncedScore": "1:1",
+      "postedGoalKeys": [
+        "382:17",
+        "361:41"
+      ],
+      "pendingGoalEdits": [],
+      "updatedAt": 1798317839182
     },
     "401878733": {
       "hs": 1,
@@ -2374,13 +2371,17 @@
       "updatedAt": 1798303337872
     },
     "365_4741933": {
-      "hs": 0,
-      "as": 0,
+      "hs": 1,
+      "as": 2,
       "halftimePosted": true,
-      "lastAnnouncedScore": "",
-      "postedGoalKeys": [],
+      "lastAnnouncedScore": "1:2",
+      "postedGoalKeys": [
+        "110:17",
+        "116:41",
+        "110:44"
+      ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798316032347
+      "updatedAt": 1798317839182
     }
   }
 }
