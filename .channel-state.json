@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-26-v7",
   "lastHourlySyncKey": "2026-12-27-0",
-  "lastNewsBucketKey": "2026-12-27-0-1",
+  "lastNewsBucketKey": "2026-12-27-0-4",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -489,13 +489,11 @@
     "bbc_https://www.bbc.co.uk/sport/football/videos/cr7885g9p498o?at_medium=RSS&amp;at_campaign=rss",
     "4c687fca75d55",
     "1a821ecbb5b7e",
-    "fbd19dc808c2b"
+    "fbd19dc808c2b",
+    "4618f6270a213",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
-    "mourinho defends vini jr benching as mbapp brace lifts real madrid",
-    "mourino mbappening dubli real ga g alaba keltirgan vini jr ni zaxira o rindig ida o ynashini himoya qildi",
-    "carlos tevez lionel messi score hat tricks in farewell match",
-    "karlos teves va lionel messi xayrlashuv o yinida xet trik qayd etishdi",
     "lionel messi assists his inter miami manager in tevez farewell",
     "lionel messi tevesning xayrlashuv marosimida inter mayami murabbiyiga yordam berdi",
     "real madrid cruises 3 0 on the road",
@@ -991,7 +989,11 @@
     "pochettino forest clash is a must win game",
     "pochettino forest ga qarshi o yin g alaba qozonish shart",
     "roberto de zerbi on dropped omar marmoush what he is doing so far is not enough",
-    "roberto de zerbi omar marmoushning iste foga chiqarilishi haqida uning hozircha qilayotgan ishlari yetarli emas"
+    "roberto de zerbi omar marmoushning iste foga chiqarilishi haqida uning hozircha qilayotgan ishlari yetarli emas",
+    "hull maintain unbeaten home record hold liverpool to 1 1 draw",
+    "hall o z maydonida mag lubiyatsiz seriyasini davom ettirdi va liverpul ni 1 1 hisobida mag lub etdi",
+    "ngumoha shines but isak poor player ratings for hull v liverpool",
+    "ngumoha porlaydi ammo isak yomon hull liverpul o rtasidagi o yinda o yinchilarning baholari"
   ],
   "postedMatchResults": [
     "401932187",
@@ -1128,7 +1130,8 @@
     "401878734",
     "401879196",
     "365_4741935",
-    "401931475"
+    "401931475",
+    "401878733"
   ],
   "postedDailyResultsDates": [
     "2026-12-19",
