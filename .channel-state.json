@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-26-v7",
-  "lastHourlySyncKey": "2026-12-26-18",
-  "lastNewsBucketKey": "2026-12-26-18-3",
+  "lastHourlySyncKey": "2026-12-26-19",
+  "lastNewsBucketKey": "2026-12-26-19-0",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -470,13 +470,11 @@
     "championatasia_championatasia/238367",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cmgrrwdljenno?at_medium=RSS&amp;at_campaign=rss",
     "8baf6cc554bae",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/cx300n90d6p0o?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cx300n90d6p0o?at_medium=RSS&amp;at_campaign=rss",
+    "sky_https://www.skysports.com/football/celtic-vs-motherwell/live/558447",
+    "sky_https://www.skysports.com/football/everton-vs-sunderland/live/559607"
   ],
   "postedNewsTitles": [
-    "hislop man united will feel hard done by in arsenal defeat",
-    "hislop manchester yunayted arsenal ga qarshi o yinda o zini qiyin his qiladi",
-    "stale lacking control and disrespectful what pundits said about arsenal win",
-    "eskirgan nazoratsiz va hurmatsizlik mutaxassislar arsenal ning g alabasi haqida nima deyishdi",
     "man united are bottom but was loss at arsenal the beginning of a turnaround",
     "manchester yunayted eng past pog onada ammo arsenal ga qarshi mag lubiyat burilishning boshlanishi bo ldimi",
     "var review man united fortunate to get penalty decision in defeat at arsenal",
@@ -972,7 +970,11 @@
     "alysson misses aston villa s clash against leeds due to personal issue",
     "alisson shaxsiy muammo tufayli aston villa ning lids ga qarshi o yinini o tkazib yuboradi",
     "bristol city hold talks with oxford boss ramsey",
-    "bristol siti oksford bosh murabbiyi remsi bilan muzokara olib bormoqda"
+    "bristol siti oksford bosh murabbiyi remsi bilan muzokara olib bormoqda",
+    "jota starts for celtic vs motherwell live",
+    "jota seltik va motherwell o rtasidagi jonli efirda maydonga tushadi",
+    "grealish and armstrong return for everton vs sunderland live",
+    "grealish va armstrong everton sanderlend o yiniga qaytishdi"
   ],
   "postedMatchResults": [
     "401932187",
@@ -1217,7 +1219,11 @@
     "401885358",
     "365_4741932",
     "365_4741935",
-    "401878737"
+    "401878737",
+    "401879197",
+    "401878731",
+    "401878734",
+    "401879196"
   ],
   "postedSquads": [],
   "postedKickoffs": [
@@ -1469,7 +1475,7 @@
         "362:16"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798292376635
+      "updatedAt": 1798294396989
     },
     "401878738": {
       "hs": 1,
