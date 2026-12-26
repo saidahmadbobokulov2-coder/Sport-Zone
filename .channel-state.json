@@ -1508,20 +1508,14 @@
     },
     "401878733": {
       "hs": 0,
-      "as": 0,
+      "as": 1,
       "halftimePosted": false,
-      "lastAnnouncedScore": "",
-      "postedGoalKeys": [],
-      "streamLinks": {
-        "youtube": {
-          "url": "https://www.youtube.com/watch?v=r63W3sLDQSg",
-          "title": "WATCH LIVE | Hull City vs Liverpool LIVE | Premier League 2026/27 | Football LIVE Match Today",
-          "channelName": "ITV Blink"
-        },
-        "telegram": null
-      },
-      "updatedAt": 1798308335729,
-      "pendingGoalEdits": []
+      "lastAnnouncedScore": "0:1",
+      "postedGoalKeys": [
+        "364:45"
+      ],
+      "pendingGoalEdits": [],
+      "updatedAt": 1798310375922
     },
     "401878734": {
       "hs": 0,
