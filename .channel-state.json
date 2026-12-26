@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-26-v7",
   "lastHourlySyncKey": "2026-12-26-15",
-  "lastNewsBucketKey": "2026-12-26-15-2",
+  "lastNewsBucketKey": "2026-12-26-15-5",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -461,11 +461,10 @@
     "0ef916bf5c132",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cp30ggvqj0do?at_medium=RSS&amp;at_campaign=rss",
     "8fc917717a513",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/cmdx1w7r5p7wo?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cmdx1w7r5p7wo?at_medium=RSS&amp;at_campaign=rss",
+    "sky_https://www.skysports.com/football/news/11095/13627258/ipswich-head-coach-anthony-barry-talks-break-down-as-tractor-boys-seek-gary-oneil-successor"
   ],
   "postedNewsTitles": [
-    "rashford arsenal ga qarshi o yinda maydonga tushadi va pochettino himoyani o zgartiradi jonli ijro",
-    "rayo vallecano vs m laga game highlights",
     "rayo valyekano malaga o yinning asosiy lavhalari",
     "liam delap fires nottingham forest past everton to move clear of relegation danger",
     "liam delap nottingem forest ni everton ga qarshi o yinda mag lub etib ligaga tushib ketish xavfidan xalos bo ldi",
@@ -963,7 +962,9 @@
     "premier league live updates spurs host bournemouth for boxing day bash",
     "premer liganing jonli yangilanishlari spurs boxing day jangi uchun bornmut ni qabul qiladi",
     "now it looks a bit spicy hart on keepers tears and trophies",
-    "endi biroz achchiq ko rinadi xart posbonlar ko z yoshlar va sovrinlar haqida"
+    "endi biroz achchiq ko rinadi xart posbonlar ko z yoshlar va sovrinlar haqida",
+    "ipswich fail to reach agreement with england s barry as new head coach",
+    "ipsvich angliya terma jamoasi bosh murabbiyi barri bilan kelishuvga erisha olmadi"
   ],
   "postedMatchResults": [
     "401932187",
