@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-26-v7",
   "lastHourlySyncKey": "2026-12-26-19",
-  "lastNewsBucketKey": "2026-12-26-19-0",
+  "lastNewsBucketKey": "2026-12-26-19-3",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -472,10 +472,11 @@
     "8baf6cc554bae",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cx300n90d6p0o?at_medium=RSS&amp;at_campaign=rss",
     "sky_https://www.skysports.com/football/celtic-vs-motherwell/live/558447",
-    "sky_https://www.skysports.com/football/everton-vs-sunderland/live/559607"
+    "sky_https://www.skysports.com/football/everton-vs-sunderland/live/559607",
+    "ca_championatasia/238374",
+    "championatasia_championatasia/238374"
   ],
   "postedNewsTitles": [
-    "man united are bottom but was loss at arsenal the beginning of a turnaround",
     "manchester yunayted eng past pog onada ammo arsenal ga qarshi mag lubiyat burilishning boshlanishi bo ldimi",
     "var review man united fortunate to get penalty decision in defeat at arsenal",
     "var sharhi manchester yunayted arsenal ga qarshi o yinda mag lubiyatga uchraganida penaltidan foydalanishga muvaffaq bo ldi",
@@ -974,7 +975,8 @@
     "jota starts for celtic vs motherwell live",
     "jota seltik va motherwell o rtasidagi jonli efirda maydonga tushadi",
     "grealish and armstrong return for everton vs sunderland live",
-    "grealish va armstrong everton sanderlend o yiniga qaytishdi"
+    "grealish va armstrong everton sanderlend o yiniga qaytishdi",
+    "jonatan lukka"
   ],
   "postedMatchResults": [
     "401932187",
@@ -1103,7 +1105,8 @@
     "365_4757236",
     "365_4927320",
     "365_4757887",
-    "365_4757886"
+    "365_4757886",
+    "401878737"
   ],
   "postedDailyResultsDates": [
     "2026-12-19",
