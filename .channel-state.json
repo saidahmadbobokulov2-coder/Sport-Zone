@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-26-v7",
   "lastHourlySyncKey": "2026-12-26-22",
-  "lastNewsBucketKey": "2026-12-26-22-1",
+  "lastNewsBucketKey": "2026-12-26-22-3",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -482,12 +482,12 @@
     "championatasia_championatasia/238383",
     "bbc_https://www.bbc.co.uk/sport/football/articles/c6800v9kz447o?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/ckx22vxv7l0xo?at_medium=RSS&amp;at_campaign=rss",
-    "290dd5db99aa6"
+    "290dd5db99aa6",
+    "ca_championatasia/238386",
+    "championatasia_championatasia/238386",
+    "2d8ddc72a5b9a"
   ],
   "postedNewsTitles": [
-    "yevrodagi so nggi yangiliklar bellingham real madrid ning 2026 yildagi so nggi golini deportivo ga qarshi o yinda urdi",
-    "papers chiesa to leave liverpool richarlison set for turkey switch",
-    "gazetalar kyeza liverpul ni tark etadi richarlison esa turkiyaga ko chib o tishga tayyor",
     "bayern confident of ngumoha deal monday s gossip",
     "bavariya ngumohaning transferiga ishonadi dushanba kuni e lon qilingan mish mishlar",
     "man utd players need to acknowledge relegation battle rooney",
@@ -984,7 +984,10 @@
     "garnacho wants to leave villa in january emery",
     "garnacho yanvar oyida villani tark etmoqchi emeri",
     "everton s woes continue after 2 0 home defeat to sunderland",
-    "everton ning o z uyida sanderlend dan 2 0 hisobida mag lub bo lganidan keyin ham muammolari davom etmoqda"
+    "everton ning o z uyida sanderlend dan 2 0 hisobida mag lub bo lganidan keyin ham muammolari davom etmoqda",
+    "adnan oraxovats",
+    "james maddison on target again as spurs get crucial win against bournemouth",
+    "jeyms maddison yana bir bor gol urdi tottenxem bornmut ustidan muhim g alabaga erishdi"
   ],
   "postedMatchResults": [
     "401932187",
@@ -1321,7 +1324,8 @@
     "365_4741932",
     "401878734",
     "401879196",
-    "365_4741935"
+    "365_4741935",
+    "401878733"
   ],
   "postedGoalVideos": [],
   "postedVideoIds": [
@@ -1499,6 +1503,23 @@
       ],
       "pendingGoalEdits": [],
       "updatedAt": 1798303337872
+    },
+    "401878733": {
+      "hs": 0,
+      "as": 0,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "streamLinks": {
+        "youtube": {
+          "url": "https://www.youtube.com/watch?v=r63W3sLDQSg",
+          "title": "WATCH LIVE | Hull City vs Liverpool LIVE | Premier League 2026/27 | Football LIVE Match Today",
+          "channelName": "ITV Blink"
+        },
+        "telegram": null
+      },
+      "updatedAt": 1798306850916,
+      "pendingGoalEdits": []
     },
     "401878734": {
       "hs": 0,
