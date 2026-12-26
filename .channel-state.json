@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-26-v7",
   "lastHourlySyncKey": "2026-12-27-2",
-  "lastNewsBucketKey": "2026-12-27-2-0",
+  "lastNewsBucketKey": "2026-12-27-2-3",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -497,13 +497,11 @@
     "bbc_https://www.bbc.co.uk/sport/football/videos/c3ewwx9d49nlo?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/c5m22errnkdxo?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/videos/c6lyygm9drw9o?at_medium=RSS&amp;at_campaign=rss",
-    "bbc_https://www.bbc.co.uk/sport/football/videos/c6dxx90npvvdo?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/football/videos/c6dxx90npvvdo?at_medium=RSS&amp;at_campaign=rss",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo?at_medium=RSS&amp;at_campaign=rss",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/c5evvgmkw97zo?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
-    "sir jim ratcliffe s man united dream has become a nightmare and it could get worse",
-    "ser jim retkliffning manchester yunayted orzusi dahshatli tushga aylandi va u bundan ham battar bo lishi mumkin",
-    "euro debrief we need to talk about raphinha",
-    "yevro sharhi biz rafinya haqida gaplashishimiz kerak",
     "which premier league players are banned for boxing day",
     "premer liganing qaysi o yinchilari boxing day uchun diskvalifikatsiya qilindi",
     "winning bears donkey derbies how burton warmed up for blackpool win",
@@ -999,7 +997,11 @@
     "hull assistant head coach holden surprised ref blew whistle in gomez incident",
     "xall bosh murabbiyi yordamchisi xolden gomes bilan bog liq voqeada hakam hushtak chalib hayratda qoldi",
     "gomez unsure why he was asked to leave pitch",
-    "gomes nima uchun maydonni tark etishini bilmaydi"
+    "gomes nima uchun maydonni tark etishini bilmaydi",
+    "referee made lot of mistakes in a row liverpool angry at hull goal",
+    "hakam ketma ket ko p xatolarga yo l qo ydi liverpul xallning golidan g azablandi",
+    "wide open title race ramsey decision aaron mclean s efl takeaways",
+    "keng qamrovli chempionlik poygasi va remzi bo yicha qaror aaron maklinning efl xulosalari"
   ],
   "postedMatchResults": [
     "401932187",
@@ -1533,7 +1535,7 @@
         "382:44"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798319586038
+      "updatedAt": 1798321269564
     },
     "401878733": {
       "hs": 1,
@@ -2384,7 +2386,7 @@
         "110:44"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798319586038
+      "updatedAt": 1798321269564
     }
   }
 }
