@@ -1,7 +1,7 @@
 {
   "lastScheduleDate": "2026-12-26-v7",
-  "lastHourlySyncKey": "2026-12-26-12",
-  "lastNewsBucketKey": "2026-12-26-11-4",
+  "lastHourlySyncKey": "2026-12-26-13",
+  "lastNewsBucketKey": "2026-12-26-13-1",
   "postedNewsIds": [
     "8195657ba4fa1",
     "3e76353a45f99",
@@ -453,13 +453,11 @@
     "2fa9c9546f23c",
     "sky_https://www.skysports.com/football/news/11095/13627396/man-utd-want-to-reunite-mauricio-pochettino-and-folarin-balogun-with-crystal-palace-star-jean-philippe-mateta-very-open-to-joining-paper-talk",
     "27c9adc66ea02",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/cx8ddj6vj82no?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cx8ddj6vj82no?at_medium=RSS&amp;at_campaign=rss",
+    "sky_https://www.skysports.com/football/news/11095/13627141/frank-lampard-lends-support-to-xabi-alonso-and-says-chelsea-will-return-to-top-in-future",
+    "sky_https://www.skysports.com/football/news/11095/13627031/how-will-promotion-race-unfold-over-christmas-championship-catch-up"
   ],
   "postedNewsTitles": [
-    "sanderlend kristal pelas jamoalari o rtasidagi jonli efirdagi anones",
-    "tottenham will be successful under roberto de zerbi andy robertson",
-    "endi robertson tottenxem roberto de zerbi qo l ostida muvaffaqiyat qozonadi",
-    "wsl city thump five past everton arsenal win highlights",
     "wsl siti everton ni beshta golga tor mor qildi arsenal g alaba qozondi lavhalar",
     "duran stars as celtic cruise to win at aberdeen",
     "duran seltik safida aberdin ustidan g alaba qozondi",
@@ -955,7 +953,11 @@
     "tottenham boss de zerbi on struggling solanke i hugged him many times",
     "tottenxem bosh murabbiyi de zerbi qiynalayotgan solanke haqida men uni ko p marta quchoqladim",
     "the reasons behind liverpool s curious running stats",
-    "liverpul ning qiziqarli statistikasi ortidagi sabablar"
+    "liverpul ning qiziqarli statistikasi ortidagi sabablar",
+    "lampard offers alonso backing ahead of chelsea reunion",
+    "lempard chelsi bilan uchrashuvdan oldin alonsoga yordam taklif qildi",
+    "how will promotion race unfold over christmas championship catch up",
+    "rojdestvoda reklama poygasi qanday bo ladi chempionatga tayyorgarlik"
   ],
   "postedMatchResults": [
     "401932187",
