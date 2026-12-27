@@ -1,6 +1,6 @@
 {
   "lastScheduleDate": "2026-12-27-v7",
-  "lastHourlySyncKey": "2026-12-28-1",
+  "lastHourlySyncKey": "2026-12-28-2",
   "lastNewsBucketKey": "2026-12-28-1-4",
   "postedNewsIds": [
     "bbc_https://www.bbc.co.uk/sport/football/articles/cmewvvdgnk5ko?at_medium=RSS&amp;at_campaign=rss",
@@ -1007,8 +1007,6 @@
     "rashford to the rescue as man utd win to move out of drop zone"
   ],
   "postedMatchResults": [
-    "401938085",
-    "401938082",
     "401932163",
     "401938081",
     "401938084",
@@ -1156,7 +1154,9 @@
     "401879195",
     "365_4757878",
     "365_4819998",
-    "365_4820726"
+    "365_4820726",
+    "365_4741939",
+    "401878735"
   ],
   "postedDailyResultsDates": [
     "2026-12-19",
@@ -2799,23 +2799,41 @@
       "updatedAt": 1798404757524
     },
     "365_4819999": {
-      "hs": 46,
-      "as": 49,
+      "hs": 54,
+      "as": 68,
       "halftimePosted": false,
-      "lastAnnouncedScore": "46:49",
+      "lastAnnouncedScore": "54:68",
       "postedGoalKeys": [],
       "pendingGoalEdits": [
         {
-          "messageId": 1381,
+          "messageId": 1385,
           "isPhoto": true,
-          "hs": 46,
-          "as": 49,
-          "clock": "00:25",
+          "hs": 54,
+          "as": 66,
+          "clock": "05:46",
           "teamId": "",
-          "createdAt": 1798404567001
+          "createdAt": 1798406205867
+        },
+        {
+          "messageId": 1388,
+          "isPhoto": true,
+          "hs": 54,
+          "as": 67,
+          "clock": "05:33",
+          "teamId": "204",
+          "createdAt": 1798406274703
+        },
+        {
+          "messageId": 1389,
+          "isPhoto": true,
+          "hs": 54,
+          "as": 68,
+          "clock": "05:33",
+          "teamId": "204",
+          "createdAt": 1798406327020
         }
       ],
-      "updatedAt": 1798404757604
+      "updatedAt": 1798406399441
     },
     "365_4757880": {
       "hs": 0,
@@ -2826,7 +2844,7 @@
         "911:20"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798404757604
+      "updatedAt": 1798406399441
     }
   }
 }
