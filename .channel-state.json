@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-27-v7",
-  "lastHourlySyncKey": "2026-12-27-17",
-  "lastNewsBucketKey": "2026-12-27-17-2",
+  "lastHourlySyncKey": "2026-12-27-18",
+  "lastNewsBucketKey": "2026-12-27-18-2",
   "postedNewsIds": [
-    "681c74be632b1",
-    "533e52b4f124e",
     "c907c21929a1e",
     "c2567f588f3ac",
     "08611bb6b2fa5",
@@ -502,13 +500,11 @@
     "ce7a296567834",
     "bbc_https://www.bbc.co.uk/sport/football/videos/c65y1wwpkdyno?at_medium=RSS&amp;at_campaign=rss",
     "fbee68478b439",
-    "8ef5ad6ef6098"
+    "8ef5ad6ef6098",
+    "06da380f49e44",
+    "5b927abc03395"
   ],
   "postedNewsTitles": [
-    "chidamli va salqin emeri chelsi g alabasidan keyin villa ruhini maqtadi",
-    "papers man utd set to revive interest in premier league defender",
-    "gazetalar manchester yunayted premer liga himoyachisiga qiziqishni qayta tiklamoqchi",
-    "will man united comfortably avoid relegation",
     "manchester yunayted bemalol quyi ligaga tushib ketishdan qocha oladimi",
     "could endrick leave real madrid in january",
     "endrik yanvarda real ni tark etishi mumkinmi",
@@ -1004,7 +1000,11 @@
     "brighton boss fabian hurzeler backs jack hinshelwood for england call up",
     "brayton bosh murabbiyi fabian xyurtseler jek xinshelvudni angliya terma jamoasiga chaqiruvini qo llab quvvatladi",
     "pulisic mctominay trade goals in ac milan draw with napoli",
-    "pulishich va maktominay milan da napoli bilan durang o ynadi"
+    "pulishich va maktominay milan da napoli bilan durang o ynadi",
+    "espn scoutcenter who could bayern munich sign to replace the injured harry kane",
+    "espn scoutcenter bavariya jarohat olgan garri keyn o rniga kim bilan shartnoma imzolashi mumkin",
+    "harry kane i hit lionel messi and cristiano ronaldo s level thanks to jos mourinho",
+    "garri keyn joze mourino tufayli lionel messi va krishtianu ronaldu darajasiga erishdim"
   ],
   "postedMatchResults": [
     "401932187",
@@ -1144,7 +1144,10 @@
     "401931475",
     "401878733",
     "365_4741933",
-    "401878732"
+    "401878732",
+    "365_4819993",
+    "365_4819994",
+    "365_4757881"
   ],
   "postedDailyResultsDates": [
     "2026-12-19",
@@ -1270,7 +1273,8 @@
     "365_4741933",
     "401878732",
     "365_4757248",
-    "365_4757881"
+    "365_4757881",
+    "401878736"
   ],
   "postedSquads": [
     "365_4819993",
@@ -2485,32 +2489,41 @@
       "updatedAt": 1798374583501
     },
     "365_4819995": {
-      "hs": 37,
-      "as": 31,
+      "hs": 76,
+      "as": 65,
       "halftimePosted": false,
-      "lastAnnouncedScore": "37:31",
+      "lastAnnouncedScore": "76:65",
       "postedGoalKeys": [],
       "pendingGoalEdits": [
         {
-          "messageId": 1242,
+          "messageId": 1245,
           "isPhoto": true,
-          "hs": 37,
-          "as": 29,
-          "clock": "07:45",
+          "hs": 73,
+          "as": 65,
+          "clock": "03:00",
           "teamId": "",
-          "createdAt": 1798374546843
+          "createdAt": 1798377620716
         },
         {
-          "messageId": 1244,
+          "messageId": 1252,
           "isPhoto": true,
-          "hs": 37,
-          "as": 31,
-          "clock": "07:28",
-          "teamId": "209",
-          "createdAt": 1798374614878
+          "hs": 75,
+          "as": 65,
+          "clock": "02:28",
+          "teamId": "9899",
+          "createdAt": 1798377721301
+        },
+        {
+          "messageId": 1253,
+          "isPhoto": true,
+          "hs": 76,
+          "as": 65,
+          "clock": "02:21",
+          "teamId": "9899",
+          "createdAt": 1798377774606
         }
       ],
-      "updatedAt": 1798374615678
+      "updatedAt": 1798377813780
     }
   }
 }
