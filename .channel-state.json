@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-27-v7",
   "lastHourlySyncKey": "2026-12-27-13",
-  "lastNewsBucketKey": "2026-12-27-12-2",
+  "lastNewsBucketKey": "2026-12-27-13-4",
   "postedNewsIds": [
-    "9ad78c30d0829",
-    "35a7ac88f8084",
     "a88287972094b",
     "d9da4d06e74b1",
     "5c5735f6b198f",
@@ -502,13 +500,11 @@
     "bbc_https://www.bbc.co.uk/sport/football/videos/cmn55rd2pvp2o?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/videos/cxr5g111v2dlo?at_medium=RSS&amp;at_campaign=rss",
-    "c293a0a45f28a"
+    "c293a0a45f28a",
+    "bd0bcf8ce38db",
+    "bbc_https://www.bbc.co.uk/sport/football/videos/c8p3vlllnx72o?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
-    "burnley under transfer embargo for late accounts",
-    "byornli kech hisoblar uchun transfer embargosi ostida",
-    "chelsea vs aston villa live",
-    "chelsi aston villa o yini live",
     "man united s arsenal loss leaves them bottom but they can get out of this mess",
     "myu ning arsenal dagi mag lubiyati ularni eng quyida qoldiradi ammo ular bu tartibsizlikdan chiqib ketishlari mumkin",
     "man city appeal hearing concludes with decision expected in january",
@@ -1004,7 +1000,11 @@
     "contentious hull equaliser earns draw with liverpool",
     "xall ning bahsli durang o yini liverpul bilan durang natijaga olib keldi",
     "ellery balcombe keeps clean sheet on premier league debut 19 years after joining brentford",
-    "elleri balcombe brentfordga qo shilganidan 19 yil o tib premer ligadagi debyutida darvozasini daxlsiz ushlab turdi"
+    "elleri balcombe brentfordga qo shilganidan 19 yil o tib premer ligadagi debyutida darvozasini daxlsiz ushlab turdi",
+    "transfer rumors news juventus want usmnt s folarin balogun on loan",
+    "transfer mish mishlari va yangiliklar yuventus usmntdan folarin balogunni ijaraga olmoqchi",
+    "early maddison strike gives spurs narrow win over bournemouth",
+    "maddisonning dastlabki goli tottenxem ga bornmut ustidan kichik hisobda g alaba keltirdi"
   ],
   "postedMatchResults": [
     "401932187",
@@ -1268,7 +1268,8 @@
     "401879196",
     "401878733",
     "365_4741933",
-    "401878732"
+    "401878732",
+    "365_4757248"
   ],
   "postedSquads": [],
   "postedKickoffs": [
