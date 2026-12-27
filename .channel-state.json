@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-27-v7",
-  "lastHourlySyncKey": "2026-12-27-9",
-  "lastNewsBucketKey": "2026-12-27-8-3",
+  "lastHourlySyncKey": "2026-12-27-10",
+  "lastNewsBucketKey": "2026-12-27-10-1",
   "postedNewsIds": [
-    "315006d88308f",
-    "93d6dc67ebd95",
     "bd0bcf8ce38db",
     "41036e9ff2bce",
     "9ad78c30d0829",
@@ -502,13 +500,11 @@
     "a848bfbd1ffab",
     "ae2a07ecf7466",
     "bbc_https://www.bbc.co.uk/sport/articles/cv366e94dpn1o?at_medium=RSS&amp;at_campaign=rss",
-    "3e223af46bbf6"
+    "3e223af46bbf6",
+    "bbc_https://www.bbc.co.uk/sport/football/videos/cmn55rd2pvp2o?at_medium=RSS&amp;at_campaign=rss",
+    "bbc_https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
-    "mauricio pochettino bottom three a disaster but man united will survive",
-    "maurisio pochettino 3 o rin falokat ammo myu omon qoladi",
-    "arsenal eye winger nusa as arteta bids to boost attack",
-    "arsenal qanot himoyachisi nusa arteta hujumni kuchaytirishni taklif qilmoqda",
     "poch says bottom three a disaster as arteta fumes at man utd penalty",
     "poch quyi uchlik falokat deb aytdi arteta esa manchester yunayted ning penaltisidan norozi",
     "man utd bottom of the table at christmas what does history tell us",
@@ -1004,7 +1000,11 @@
     "another huge mistake even maresca says donnarumma may need rest",
     "yana bir katta xato hatto mareskaning aytishicha donnarumma dam olishga muhtoj bo lishi mumkin",
     "enzo maresca says he will consider dropping gianluigi donnarumma after newcastle error",
-    "enzo mareska nyukasl dagi xatosidan keyin janluiji donnarummani tark etish haqida o ylashini aytdi"
+    "enzo mareska nyukasl dagi xatosidan keyin janluiji donnarummani tark etish haqida o ylashini aytdi",
+    "you have to think to change something maresca on donnarumma error",
+    "biror narsani o zgartirish uchun o ylash kerak mareska donnarummaning xatosi haqida",
+    "doku spares donnarumma s blushes as man city beat newcastle",
+    "doku donnarummaning xijolatini qaytardi man siti esa nyukasl ni mag lub etdi"
   ],
   "postedMatchResults": [
     "401932187",
