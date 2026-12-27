@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-27-v7",
-  "lastHourlySyncKey": "2026-12-28-2",
-  "lastNewsBucketKey": "2026-12-28-2-4",
+  "lastHourlySyncKey": "2026-12-28-3",
+  "lastNewsBucketKey": "2026-12-28-3-1",
   "postedNewsIds": [
-    "bbc_https://www.bbc.co.uk/sport/football/articles/cj3vgvk9g54zo?at_medium=RSS&amp;at_campaign=rss",
-    "sky_https://www.skysports.com/football/news/11095/13625325/martin-odegaard-contract-arsenal-in-talks-with-captain-over-new-deal-with-kroenkes-to-decide-on-signing-left-winger-in-january",
     "sky_https://www.skysports.com/football/news/11095/13625264/mauricio-pochettino-says-manchester-united-still-more-attractive-for-new-players-than-90-per-cent-of-clubs-in-the-world",
     "sky_https://www.skysports.com/football/news/11095/13625263/arsenal-women-appoint-nick-cushing-as-head-coach-after-paying-denver-summit-release-fee",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cm70221j90ypo?at_medium=RSS&amp;at_campaign=rss",
@@ -502,13 +500,11 @@
     "sky_https://www.skysports.com/football/news/11095/13627931/marcus-rashford-transfer-news-mauricio-pochettino-says-man-utd-exit-not-on-the-table-amid-bayern-munich-interest",
     "sky_https://www.skysports.com/football/manchester-united-vs-nottingham-forest/report/559611",
     "bbc_https://www.bbc.co.uk/sport/football/videos/c3n0lwww9nkno?at_medium=RSS&amp;at_campaign=rss",
-    "21fc4ba33b89b"
+    "21fc4ba33b89b",
+    "bbc_https://www.bbc.co.uk/sport/football/videos/cqkggnrgrx58o?at_medium=RSS&amp;at_campaign=rss",
+    "bbc_https://www.bbc.co.uk/sport/football/videos/cx4gg49g0edyo?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
-    "imps lost 1 9m in league one title winning season",
-    "imps liga birinchi chempionlik mavsumida 1 9 million funt sterling yo qotdi",
-    "alonso chelsea are conceding too many goals from small chances",
-    "alonso chelsi kichik imkoniyatlardan juda ko p gol o tkazib yubormoqda",
     "top for christmas but will 2027 deliver for boro",
     "rojdestvo uchun eng yaxshi lekin 2027 boro uchun beradi",
     "the tactical tweak that could save man utd from relegation",
@@ -1004,10 +1000,13 @@
     "disasi header earns palace deserved draw against arsenal",
     "disasi boshi bilan urgan goli palas ga arsenal ga qarshi o yinda munosib durang o yinini taqdim etdi",
     "relegation fears remain but man united s big win bodes well for survival",
-    "manchester yunayted ning yirik g alabasi ligaga tushib ketish xavfi ostida qolmoqda ammo bu omon qolish uchun yaxshi imkoniyatdir"
+    "manchester yunayted ning yirik g alabasi ligaga tushib ketish xavfi ostida qolmoqda ammo bu omon qolish uchun yaxshi imkoniyatdir",
+    "arsenal goal was handball frank",
+    "frank arsenal ning goli qo l bilan urildi",
+    "arteta unhappy with messy arsenal performance",
+    "arteta arsenal ning notinch o yinidan norozi"
   ],
   "postedMatchResults": [
-    "401932163",
     "401938081",
     "401938084",
     "401938067",
@@ -1156,7 +1155,8 @@
     "365_4819998",
     "365_4820726",
     "365_4741939",
-    "401878735"
+    "401878735",
+    "365_4819999"
   ],
   "postedDailyResultsDates": [
     "2026-12-19",
@@ -1443,7 +1443,8 @@
     "5dUx-dYO7bw",
     "vnujbJdzcLM",
     "DK_X-lkAfFw",
-    "hMc7MeZUtvY"
+    "hMc7MeZUtvY",
+    "YeofakPV12w"
   ],
   "postedVideoTitles": [
     "maguire headbutts heaven episode 4 the mockumentary crystal palace 2 1 manchester united",
@@ -1476,7 +1477,8 @@
     "the football stars wishes for 2027",
     "hamid sahari s 20 most viewed shorts of 2026",
     "donnana pro max the best sale of the century",
-    "which club would you like to see vini wearing the kit of from now on"
+    "which club would you like to see vini wearing the kit of from now on",
+    "bayern s pursuit of rashfordinho has become more difficult"
   ],
   "liveMatchSnapshots": {
     "401874777": {
@@ -2835,7 +2837,7 @@
         "911:20"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798408097772
+      "updatedAt": 1798409900186
     }
   }
 }
