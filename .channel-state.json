@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-27-v7",
-  "lastHourlySyncKey": "2026-12-28-0",
-  "lastNewsBucketKey": "2026-12-28-0-5",
+  "lastHourlySyncKey": "2026-12-28-1",
+  "lastNewsBucketKey": "2026-12-28-1-1",
   "postedNewsIds": [
-    "048f52e78c41d",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/ck1wrrvxx89eo?at_medium=RSS&amp;at_campaign=rss",
     "56dc2a9b0e90d",
     "bbc_https://www.bbc.co.uk/sport/football/articles/c804www9gqpwo?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cmewvvdgnk5ko?at_medium=RSS&amp;at_campaign=rss",
@@ -502,13 +500,11 @@
     "d8cf5e52174be",
     "bbc_https://www.bbc.co.uk/sport/football/videos/cwr775eg352lo?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/videos/cqg778zl7rg4o?at_medium=RSS&amp;at_campaign=rss",
-    "dd410761a090c"
+    "dd410761a090c",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cwx225xx1xljo?at_medium=RSS&amp;at_campaign=rss",
+    "sky_https://www.skysports.com/watch/video/13627915/manchester-united-2-0-nottingham-forest-premier-league-highlights"
   ],
   "postedNewsTitles": [
-    "can manchester united s african stars save the club from relegation",
-    "transfer rumors news arsenal want fc porto midfielder victor froholdt",
-    "transfer mish mishlari va yangiliklar arsenal portu yarim himoyachisi viktor froxoldtni sotib olmoqchi",
-    "man city charges appeal hearing ends club awaits verdict",
     "man siti ayblovlari apellyatsiya sud majlisi yakunlandi klub hukmni kutmoqda",
     "neymar extends contract with santos",
     "neymar santos bilan shartnomasini uzaytirdi",
@@ -1004,11 +1000,13 @@
     "set up not good enough glasner takes blame for man utd defeat",
     "etarli darajada yaxshi emas glasner myu ning mag lubiyatida aybdor",
     "alonso fofana should apologise to chelsea fans for his mistakes",
-    "alonso fofana xatolari uchun chelsi muxlislaridan kechirim so rashi kerak"
+    "alonso fofana xatolari uchun chelsi muxlislaridan kechirim so rashi kerak",
+    "i hate myself today glasner upset at man utd goals",
+    "bugun men o zimdan nafratlanaman glasner myu ning gollaridan xafa bo ldi",
+    "rashford scores as man utd beat forest to rise out of relegation zone",
+    "reshfordning goli manchester yunayted ga forest ni mag lub etib quyi ligadan chiqib ketishga yordam berdi"
   ],
   "postedMatchResults": [
-    "401912251",
-    "401938088",
     "401938085",
     "401938082",
     "401932163",
@@ -1156,7 +1154,9 @@
     "365_4757248",
     "365_4819997",
     "401879195",
-    "365_4757878"
+    "365_4757878",
+    "365_4819998",
+    "365_4820726"
   ],
   "postedDailyResultsDates": [
     "2026-12-19",
@@ -1301,7 +1301,8 @@
     "365_4820725",
     "365_4819997",
     "365_4819998",
-    "365_4820726"
+    "365_4820726",
+    "365_4819999"
   ],
   "postedKickoffs": [
     "401900846",
@@ -1400,7 +1401,8 @@
     "365_4820726",
     "365_4757878",
     "365_4741939",
-    "401878735"
+    "401878735",
+    "365_4819999"
   ],
   "postedGoalVideos": [],
   "postedVideoIds": [
@@ -1628,7 +1630,7 @@
       "lastAnnouncedScore": "",
       "postedGoalKeys": [],
       "pendingGoalEdits": [],
-      "updatedAt": 1798401482910
+      "updatedAt": 1798402815768
     },
     "401878736": {
       "hs": 0,
@@ -2787,7 +2789,44 @@
       "lastAnnouncedScore": "",
       "postedGoalKeys": [],
       "pendingGoalEdits": [],
-      "updatedAt": 1798401482910
+      "updatedAt": 1798402815768
+    },
+    "365_4819999": {
+      "hs": 23,
+      "as": 25,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "23:25",
+      "postedGoalKeys": [],
+      "pendingGoalEdits": [
+        {
+          "messageId": 1374,
+          "isPhoto": true,
+          "hs": 21,
+          "as": 24,
+          "clock": "00:39",
+          "teamId": "204",
+          "createdAt": 1798402727434
+        },
+        {
+          "messageId": 1375,
+          "isPhoto": true,
+          "hs": 22,
+          "as": 25,
+          "clock": "00:30",
+          "teamId": "",
+          "createdAt": 1798402779346
+        },
+        {
+          "messageId": 1376,
+          "isPhoto": true,
+          "hs": 23,
+          "as": 25,
+          "clock": "00:28",
+          "teamId": "206",
+          "createdAt": 1798402831188
+        }
+      ],
+      "updatedAt": 1798402831988
     }
   }
 }
