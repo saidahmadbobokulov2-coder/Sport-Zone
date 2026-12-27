@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-27-v7",
-  "lastHourlySyncKey": "2026-12-27-7",
-  "lastNewsBucketKey": "2026-12-27-7-1",
+  "lastHourlySyncKey": "2026-12-27-8",
+  "lastNewsBucketKey": "2026-12-27-8-3",
   "postedNewsIds": [
-    "5f45d8cf367e5",
-    "0ff4f073d4473",
     "315006d88308f",
     "93d6dc67ebd95",
     "bd0bcf8ce38db",
@@ -502,13 +500,11 @@
     "1c3702e1ef778",
     "bbc_https://www.bbc.co.uk/sport/football/videos/ck9ddp7pgdj0o?at_medium=RSS&amp;at_campaign=rss",
     "a848bfbd1ffab",
-    "ae2a07ecf7466"
+    "ae2a07ecf7466",
+    "bbc_https://www.bbc.co.uk/sport/articles/cv366e94dpn1o?at_medium=RSS&amp;at_campaign=rss",
+    "3e223af46bbf6"
   ],
   "postedNewsTitles": [
-    "man city s j r my doku fined over mercedes speeding incident",
-    "man siti futbolchisi jeremi doku mercedes tezlikni oshirgani uchun jarimaga tortildi",
-    "martinez confirmed as new usa manager",
-    "martines aqshning yangi bosh murabbiyi sifatida tasdiqlandi",
     "mauricio pochettino bottom three a disaster but man united will survive",
     "maurisio pochettino 3 o rin falokat ammo myu omon qoladi",
     "arsenal eye winger nusa as arteta bids to boost attack",
@@ -1004,7 +1000,11 @@
     "fj rtoft donnarumma is making unbelievable mistakes for man city",
     "fyortoft donnarumma man siti uchun aql bovar qilmaydigan xatolarga yo l qo ymoqda",
     "hislop the referee s whistle was blown too quickly in liverpool fixture",
-    "hislop liverpul bahsida hakamning hushtagi juda tez chalindi"
+    "hislop liverpul bahsida hakamning hushtagi juda tez chalindi",
+    "another huge mistake even maresca says donnarumma may need rest",
+    "yana bir katta xato hatto mareskaning aytishicha donnarumma dam olishga muhtoj bo lishi mumkin",
+    "enzo maresca says he will consider dropping gianluigi donnarumma after newcastle error",
+    "enzo mareska nyukasl dagi xatosidan keyin janluiji donnarummani tark etish haqida o ylashini aytdi"
   ],
   "postedMatchResults": [
     "401932187",
