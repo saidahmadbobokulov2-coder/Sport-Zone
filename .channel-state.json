@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-27-v7",
   "lastHourlySyncKey": "2026-12-28-2",
-  "lastNewsBucketKey": "2026-12-28-1-4",
+  "lastNewsBucketKey": "2026-12-28-2-4",
   "postedNewsIds": [
-    "bbc_https://www.bbc.co.uk/sport/football/articles/cmewvvdgnk5ko?at_medium=RSS&amp;at_campaign=rss",
-    "bbc_https://www.bbc.co.uk/sport/football/videos/crn800443g1yo?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cj3vgvk9g54zo?at_medium=RSS&amp;at_campaign=rss",
     "sky_https://www.skysports.com/football/news/11095/13625325/martin-odegaard-contract-arsenal-in-talks-with-captain-over-new-deal-with-kroenkes-to-decide-on-signing-left-winger-in-january",
     "sky_https://www.skysports.com/football/news/11095/13625264/mauricio-pochettino-says-manchester-united-still-more-attractive-for-new-players-than-90-per-cent-of-clubs-in-the-world",
@@ -502,13 +500,11 @@
     "bbc_https://www.bbc.co.uk/sport/football/articles/cwx225xx1xljo?at_medium=RSS&amp;at_campaign=rss",
     "sky_https://www.skysports.com/watch/video/13627915/manchester-united-2-0-nottingham-forest-premier-league-highlights",
     "sky_https://www.skysports.com/football/news/11095/13627931/marcus-rashford-transfer-news-mauricio-pochettino-says-man-utd-exit-not-on-the-table-amid-bayern-munich-interest",
-    "sky_https://www.skysports.com/football/manchester-united-vs-nottingham-forest/report/559611"
+    "sky_https://www.skysports.com/football/manchester-united-vs-nottingham-forest/report/559611",
+    "bbc_https://www.bbc.co.uk/sport/football/videos/c3n0lwww9nkno?at_medium=RSS&amp;at_campaign=rss",
+    "21fc4ba33b89b"
   ],
   "postedNewsTitles": [
-    "the world s smallest soccer league isles of scilly s two teams play every week",
-    "dunyodagi eng kichik futbol ligasi ssilli orollarining ikkita jamoasi har hafta o ynaydi",
-    "the arsenal youngster stepping out of his comfort zone to make a name for himself",
-    "arsenal ning yosh yigiti o z nomini yaratish uchun o zining konfor zonasidan chiqib ketdi",
     "imps lost 1 9m in league one title winning season",
     "imps liga birinchi chempionlik mavsumida 1 9 million funt sterling yo qotdi",
     "alonso chelsea are conceding too many goals from small chances",
@@ -1004,7 +1000,11 @@
     "reshfordning goli manchester yunayted ga forest ni mag lub etib quyi ligadan chiqib ketishga yordam berdi",
     "pochettino says rashford man utd exit not on the table",
     "pochettino reshfordning manchester yunayted dan ketishi masalasi muhokama qilinmayapti",
-    "rashford to the rescue as man utd win to move out of drop zone"
+    "rashford to the rescue as man utd win to move out of drop zone",
+    "disasi header earns palace deserved draw against arsenal",
+    "disasi boshi bilan urgan goli palas ga arsenal ga qarshi o yinda munosib durang o yinini taqdim etdi",
+    "relegation fears remain but man united s big win bodes well for survival",
+    "manchester yunayted ning yirik g alabasi ligaga tushib ketish xavfi ostida qolmoqda ammo bu omon qolish uchun yaxshi imkoniyatdir"
   ],
   "postedMatchResults": [
     "401932163",
@@ -2799,41 +2799,32 @@
       "updatedAt": 1798404757524
     },
     "365_4819999": {
-      "hs": 54,
-      "as": 68,
+      "hs": 76,
+      "as": 93,
       "halftimePosted": false,
-      "lastAnnouncedScore": "54:68",
+      "lastAnnouncedScore": "76:93",
       "postedGoalKeys": [],
       "pendingGoalEdits": [
         {
-          "messageId": 1385,
+          "messageId": 1390,
           "isPhoto": true,
-          "hs": 54,
-          "as": 66,
-          "clock": "05:46",
+          "hs": 73,
+          "as": 90,
+          "clock": "06:45",
           "teamId": "",
-          "createdAt": 1798406205867
+          "createdAt": 1798407926960
         },
         {
-          "messageId": 1388,
+          "messageId": 1393,
           "isPhoto": true,
-          "hs": 54,
-          "as": 67,
-          "clock": "05:33",
-          "teamId": "204",
-          "createdAt": 1798406274703
-        },
-        {
-          "messageId": 1389,
-          "isPhoto": true,
-          "hs": 54,
-          "as": 68,
-          "clock": "05:33",
-          "teamId": "204",
-          "createdAt": 1798406327020
+          "hs": 76,
+          "as": 93,
+          "clock": "05:45",
+          "teamId": "",
+          "createdAt": 1798407988668
         }
       ],
-      "updatedAt": 1798406399441
+      "updatedAt": 1798408097772
     },
     "365_4757880": {
       "hs": 0,
@@ -2844,7 +2835,7 @@
         "911:20"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798406399441
+      "updatedAt": 1798408097772
     }
   }
 }
