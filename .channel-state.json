@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-27-v7",
   "lastHourlySyncKey": "2026-12-27-15",
-  "lastNewsBucketKey": "2026-12-27-15-2",
+  "lastNewsBucketKey": "2026-12-27-15-5",
   "postedNewsIds": [
-    "08a0ef9fe4bf2",
-    "d004332966895",
     "6fd50aa867043",
     "ce7a296567834",
     "8ef5ad6ef6098",
@@ -502,13 +500,11 @@
     "76f736807f202",
     "bbc_https://www.bbc.co.uk/sport/football/videos/cq0l3ee763rdo?at_medium=RSS&amp;at_campaign=rss",
     "7e74606513be5",
-    "12f05d298ca8a"
+    "12f05d298ca8a",
+    "6bd1e2816504b",
+    "19cf07ae68938"
   ],
   "postedNewsTitles": [
-    "vote neville and carra reveal their pl tots so far but who wins",
-    "ovoz bering nevill va karra hozircha o zlarining pl totslarini oshkor qilishdi lekin kim g alaba qozonadi",
-    "arsenal keep man united bottom of the table at christmas",
-    "arsenal edge five goal contest to leave man utd bottom at christmas",
     "arsenal beshta gol farqi bilan g alaba qozonib manchester yunayted ni rojdestvoda eng past pog onada qoldirdi",
     "ten man villa earn win at chelsea as two goal hero alysson escapes red",
     "o n kishilik villa chelsi ustidan g alaba qozondi ikki golli qahramon alisson esa qizil kartochkadan qutulib qoldi",
@@ -1004,7 +1000,11 @@
     "transfer rumors news real madrid want haaland olise if vin cius j nior leaves",
     "transfer mish mishlari yangiliklar real madrid agar vinisius junior ketsa xoland va oliseni xohlaydi",
     "premier league live updates chelsea visit lampard s coventry",
-    "premer liga jonli efiridagi yangiliklar chelsi lempard boshchiligidagi koventriga tashrif buyuradi"
+    "premer liga jonli efiridagi yangiliklar chelsi lempard boshchiligidagi koventriga tashrif buyuradi",
+    "vincent kompany on bayern munich s shocking slump no excuse",
+    "vinsent kompani bavariya ning hayratlanarli pasayishi haqida uzr yo q",
+    "harry kane targets champions league nations league glory after incredible 12 months",
+    "garri keyn ajoyib 12 oydan so ng chempionlar ligasi millatlar ligasi shon shuhratini nishonga oldi"
   ],
   "postedMatchResults": [
     "401932187",
@@ -1269,7 +1269,8 @@
     "401878733",
     "365_4741933",
     "401878732",
-    "365_4757248"
+    "365_4757248",
+    "365_4757881"
   ],
   "postedSquads": [],
   "postedKickoffs": [
