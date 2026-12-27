@@ -1381,7 +1381,8 @@
     "365_4820725",
     "401885351",
     "365_4757248",
-    "365_4819997"
+    "365_4819997",
+    "401879195"
   ],
   "postedGoalVideos": [],
   "postedVideoIds": [
@@ -1659,6 +1660,23 @@
         "349:45"
       ],
       "updatedAt": 1797698356031
+    },
+    "401879195": {
+      "hs": 0,
+      "as": 0,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "streamLinks": {
+        "youtube": {
+          "url": "https://www.youtube.com/watch?v=pVb7Lni4w-w",
+          "title": "MANCHESTER UNITED 0-0 NOTTINGHAM FOREST LIVE | MATCH VIEW",
+          "channelName": "United View"
+        },
+        "telegram": null
+      },
+      "updatedAt": 1798390672740,
+      "pendingGoalEdits": []
     },
     "401879196": {
       "hs": 0,
@@ -1989,15 +2007,16 @@
       "updatedAt": 1797706916318
     },
     "401885351": {
-      "hs": 1,
+      "hs": 2,
       "as": 0,
       "halftimePosted": true,
-      "lastAnnouncedScore": "1:0",
+      "lastAnnouncedScore": "2:0",
       "postedGoalKeys": [
-        "12215:43"
+        "12215:43",
+        "12215:58"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798388612326
+      "updatedAt": 1798390672802
     },
     "401885358": {
       "hs": 2,
@@ -2581,81 +2600,83 @@
       "updatedAt": 1798386956290
     },
     "365_4820725": {
-      "hs": 39,
-      "as": 47,
+      "hs": 61,
+      "as": 69,
       "halftimePosted": false,
-      "lastAnnouncedScore": "39:47",
+      "lastAnnouncedScore": "61:69",
       "postedGoalKeys": [],
       "pendingGoalEdits": [
         {
-          "messageId": 1293,
+          "messageId": 1304,
           "isPhoto": true,
-          "hs": 39,
-          "as": 47,
-          "clock": "10:00",
+          "hs": 61,
+          "as": 69,
+          "clock": "08:00",
           "teamId": "",
-          "createdAt": 1798388458705
+          "createdAt": 1798390527636
         }
       ],
-      "updatedAt": 1798388612304
+      "updatedAt": 1798390672783
     },
     "365_4757248": {
-      "hs": 1,
+      "hs": 3,
       "as": 0,
       "halftimePosted": true,
-      "lastAnnouncedScore": "1:0",
+      "lastAnnouncedScore": "3:0",
       "postedGoalKeys": [
-        "935:43"
+        "935:43",
+        "935:58",
+        "935:68"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798388612326
+      "updatedAt": 1798390675665
     },
     "365_4819996": {
-      "hs": 40,
-      "as": 43,
+      "hs": 58,
+      "as": 72,
       "halftimePosted": false,
-      "lastAnnouncedScore": "40:43",
+      "lastAnnouncedScore": "58:72",
       "postedGoalKeys": [],
       "pendingGoalEdits": [
         {
-          "messageId": 1292,
+          "messageId": 1303,
           "isPhoto": true,
-          "hs": 40,
-          "as": 43,
-          "clock": "10:00",
+          "hs": 58,
+          "as": 69,
+          "clock": "JONLI",
           "teamId": "",
-          "createdAt": 1798388443111
-        }
-      ],
-      "updatedAt": 1798388612274
-    },
-    "365_4819997": {
-      "hs": 26,
-      "as": 24,
-      "halftimePosted": false,
-      "lastAnnouncedScore": "26:24",
-      "postedGoalKeys": [],
-      "pendingGoalEdits": [
-        {
-          "messageId": 1300,
-          "isPhoto": true,
-          "hs": 26,
-          "as": 23,
-          "clock": "00:37",
-          "teamId": "14041",
-          "createdAt": 1798388524287
+          "createdAt": 1798390511982
         },
         {
-          "messageId": 1301,
-          "isPhoto": true,
-          "hs": 26,
-          "as": 24,
-          "clock": "00:27",
-          "teamId": "14041",
-          "createdAt": 1798388575790
+          "messageId": 1308,
+          "isPhoto": false,
+          "hs": 58,
+          "as": 72,
+          "clock": "09:01",
+          "teamId": "222",
+          "createdAt": 1798390636271
         }
       ],
-      "updatedAt": 1798388612326
+      "updatedAt": 1798390672760
+    },
+    "365_4819997": {
+      "hs": 49,
+      "as": 44,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "49:44",
+      "postedGoalKeys": [],
+      "pendingGoalEdits": [
+        {
+          "messageId": 1305,
+          "isPhoto": true,
+          "hs": 49,
+          "as": 44,
+          "clock": "10:00",
+          "teamId": "",
+          "createdAt": 1798390543259
+        }
+      ],
+      "updatedAt": 1798390672802
     }
   }
 }
