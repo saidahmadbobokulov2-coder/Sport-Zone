@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-27-v7",
   "lastHourlySyncKey": "2026-12-28-0",
-  "lastNewsBucketKey": "2026-12-28-0-2",
+  "lastNewsBucketKey": "2026-12-28-0-5",
   "postedNewsIds": [
-    "14db1b91a7650",
-    "842d034e21840",
     "048f52e78c41d",
     "bbc_https://www.bbc.co.uk/sport/football/articles/ck1wrrvxx89eo?at_medium=RSS&amp;at_campaign=rss",
     "56dc2a9b0e90d",
@@ -502,13 +500,11 @@
     "bbc_https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo?at_medium=RSS&amp;at_campaign=rss",
     "sky_https://www.skysports.com/watch/video/13627902/goal-m-rashford-man-utd-2-0-nottm-forest",
     "d8cf5e52174be",
-    "bbc_https://www.bbc.co.uk/sport/football/videos/cwr775eg352lo?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/football/videos/cwr775eg352lo?at_medium=RSS&amp;at_campaign=rss",
+    "bbc_https://www.bbc.co.uk/sport/football/videos/cqg778zl7rg4o?at_medium=RSS&amp;at_campaign=rss",
+    "dd410761a090c"
   ],
   "postedNewsTitles": [
-    "watch and vote best pl saves and assists of 2026",
-    "ko ring va ovoz bering 2026 yildagi eng yaxshi pl seyvlari va assistentlari",
-    "january transfer needs for all 20 premier league teams",
-    "premer liganing barcha 20 ta jamoasi uchun yanvar oyidagi transfer ehtiyojlari",
     "can manchester united s african stars save the club from relegation",
     "transfer rumors news arsenal want fc porto midfielder victor froholdt",
     "transfer mish mishlari va yangiliklar arsenal portu yarim himoyachisi viktor froxoldtni sotib olmoqchi",
@@ -1004,10 +1000,13 @@
     "man united move out of relegation zone with 2 0 win over nottingham forest",
     "manchester yunayted nottingem forest ustidan 2 0 hisobida g alaba qozonib quyi ligaga tushib ketish zonasidan chiqib ketdi",
     "pochettino so happy with win over forest",
-    "pochettino forest ustidan qozonilgan g alabadan juda xursand"
+    "pochettino forest ustidan qozonilgan g alabadan juda xursand",
+    "set up not good enough glasner takes blame for man utd defeat",
+    "etarli darajada yaxshi emas glasner myu ning mag lubiyatida aybdor",
+    "alonso fofana should apologise to chelsea fans for his mistakes",
+    "alonso fofana xatolari uchun chelsi muxlislaridan kechirim so rashi kerak"
   ],
   "postedMatchResults": [
-    "401932187",
     "401912251",
     "401938088",
     "401938085",
@@ -1156,7 +1155,8 @@
     "401885351",
     "365_4757248",
     "365_4819997",
-    "401879195"
+    "401879195",
+    "365_4757878"
   ],
   "postedDailyResultsDates": [
     "2026-12-19",
@@ -1290,7 +1290,8 @@
     "365_4757878",
     "401878735",
     "365_4741939",
-    "365_4757244"
+    "365_4757244",
+    "365_4757880"
   ],
   "postedSquads": [
     "365_4819993",
@@ -1623,19 +1624,11 @@
     "401878735": {
       "hs": 0,
       "as": 0,
-      "halftimePosted": false,
+      "halftimePosted": true,
       "lastAnnouncedScore": "",
       "postedGoalKeys": [],
-      "streamLinks": {
-        "youtube": {
-          "url": "https://www.youtube.com/watch?v=IxdE8OndbB0",
-          "title": "Crystal Palace v. Arsenal",
-          "channelName": "Peacock"
-        },
-        "telegram": null
-      },
-      "updatedAt": 1798399685928,
-      "pendingGoalEdits": []
+      "pendingGoalEdits": [],
+      "updatedAt": 1798401482910
     },
     "401878736": {
       "hs": 0,
@@ -2720,41 +2713,41 @@
       "updatedAt": 1798393775397
     },
     "365_4820726": {
-      "hs": 62,
-      "as": 56,
+      "hs": 82,
+      "as": 77,
       "halftimePosted": false,
-      "lastAnnouncedScore": "62:56",
+      "lastAnnouncedScore": "82:77",
       "postedGoalKeys": [],
       "pendingGoalEdits": [
         {
-          "messageId": 1352,
+          "messageId": 1361,
           "isPhoto": true,
-          "hs": 60,
-          "as": 54,
-          "clock": "09:10",
+          "hs": 81,
+          "as": 75,
+          "clock": "00:22",
           "teamId": "",
-          "createdAt": 1798399523880
+          "createdAt": 1798401341470
         },
         {
-          "messageId": 1357,
+          "messageId": 1366,
           "isPhoto": true,
-          "hs": 62,
-          "as": 54,
-          "clock": "08:40",
+          "hs": 82,
+          "as": 75,
+          "clock": "00:22",
           "teamId": "8661",
-          "createdAt": 1798399597954
+          "createdAt": 1798401445940
         },
         {
-          "messageId": 1358,
+          "messageId": 1367,
           "isPhoto": true,
-          "hs": 62,
-          "as": 56,
-          "clock": "08:34",
+          "hs": 82,
+          "as": 77,
+          "clock": "00:22",
           "teamId": "214",
-          "createdAt": 1798399649397
+          "createdAt": 1798401498113
         }
       ],
-      "updatedAt": 1798399685977
+      "updatedAt": 1798401498913
     },
     "365_4757878": {
       "hs": 1,
@@ -2769,23 +2762,23 @@
       "updatedAt": 1798399685977
     },
     "365_4819998": {
-      "hs": 67,
-      "as": 71,
+      "hs": 92,
+      "as": 95,
       "halftimePosted": false,
-      "lastAnnouncedScore": "67:71",
+      "lastAnnouncedScore": "92:95",
       "postedGoalKeys": [],
       "pendingGoalEdits": [
         {
-          "messageId": 1351,
+          "messageId": 1360,
           "isPhoto": true,
-          "hs": 67,
-          "as": 71,
-          "clock": "JONLI",
+          "hs": 92,
+          "as": 95,
+          "clock": "00:39",
           "teamId": "",
-          "createdAt": 1798399508017
+          "createdAt": 1798401325749
         }
       ],
-      "updatedAt": 1798399685954
+      "updatedAt": 1798401482981
     },
     "365_4741939": {
       "hs": 0,
@@ -2794,7 +2787,7 @@
       "lastAnnouncedScore": "",
       "postedGoalKeys": [],
       "pendingGoalEdits": [],
-      "updatedAt": 1798399685928
+      "updatedAt": 1798401482910
     }
   }
 }
