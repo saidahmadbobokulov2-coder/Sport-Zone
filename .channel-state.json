@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-27-v7",
   "lastHourlySyncKey": "2026-12-27-22",
-  "lastNewsBucketKey": "2026-12-27-21-2",
+  "lastNewsBucketKey": "2026-12-27-22-4",
   "postedNewsIds": [
-    "c651c5137eb6d",
-    "d4bbd704a9ba4",
     "1f1709d232a35",
     "215d341681c63",
     "83667bffa3d7f",
@@ -502,13 +500,11 @@
     "103ee0bf80559",
     "f85c79c4228a9",
     "3b856623ffe05",
-    "338ee71218df3"
+    "338ee71218df3",
+    "sky_https://www.skysports.com/football/crystal-palace-vs-arsenal/live/559606",
+    "d230614e6a0d9"
   ],
   "postedNewsTitles": [
-    "who has made troy s premier league team of the week",
-    "kim troy premer ligasida haftaning eng yaxshi jamoasi deb topildi",
-    "aston villa latest ref was very fast to send gomes off says mcginn",
-    "aston villa ga qarshi so nggi yangiliklar makginnning so zlariga ko ra hakam gomesni maydondan chetlatishda juda tez bo ldi",
     "athletic club vs real betis game highlights",
     "atletik klubi va real betis o yinning asosiy lavhalari",
     "is roberto mart nez the right man for the usmnt",
@@ -1004,7 +1000,11 @@
     "ivan toney slams controversial offside as al ahli denied winner must be new rule",
     "ivan toney bahsli ofsaydni tan oldi al ahli esa g olib golini rad etdi yangi qoida bo lishi kerak",
     "chelsea s jo o pedro nets sublime hat trick on return to sink coventry",
-    "chelsi futbolchisi jo o pedro koventri ni mag lub etib ajoyib xet trik qayd etdi"
+    "chelsi futbolchisi jo o pedro koventri ni mag lub etib ajoyib xet trik qayd etdi",
+    "crystal palace vs arsenal team news live",
+    "kristal pelas arsenal jamoalari o rtasidagi jonli efirdagi anonas",
+    "man united fans turn old trafford green and gold in latest protest against ownership",
+    "manchester yunayted muxlislari old trafford ga egalik huquqiga qarshi so nggi norozilik namoyishida yashil va oltin rangdagi liboslarni kiyishdi"
   ],
   "postedMatchResults": [
     "401932187",
@@ -1152,7 +1152,9 @@
     "401878736",
     "365_4757883",
     "365_4820725",
-    "365_4819996"
+    "365_4819996",
+    "401885351",
+    "365_4757248"
   ],
   "postedDailyResultsDates": [
     "2026-12-19",
@@ -1282,7 +1284,8 @@
     "401878736",
     "365_4757883",
     "401885351",
-    "401879195"
+    "401879195",
+    "365_4757878"
   ],
   "postedSquads": [
     "365_4819993",
@@ -1664,13 +1667,16 @@
       "updatedAt": 1797698356031
     },
     "401879195": {
-      "hs": 0,
+      "hs": 2,
       "as": 0,
       "halftimePosted": true,
-      "lastAnnouncedScore": "",
-      "postedGoalKeys": [],
+      "lastAnnouncedScore": "2:0",
+      "postedGoalKeys": [
+        "360:47",
+        "360:51"
+      ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798392081377
+      "updatedAt": 1798393759081
     },
     "401879196": {
       "hs": 0,
@@ -2657,41 +2663,32 @@
       "updatedAt": 1798390672760
     },
     "365_4819997": {
-      "hs": 67,
-      "as": 63,
+      "hs": 89,
+      "as": 79,
       "halftimePosted": false,
-      "lastAnnouncedScore": "67:63",
+      "lastAnnouncedScore": "89:79",
       "postedGoalKeys": [],
       "pendingGoalEdits": [
         {
-          "messageId": 1312,
+          "messageId": 1324,
           "isPhoto": true,
-          "hs": 60,
-          "as": 63,
-          "clock": "02:31",
+          "hs": 89,
+          "as": 76,
+          "clock": "02:25",
           "teamId": "",
-          "createdAt": 1798391951591
+          "createdAt": 1798393587189
         },
         {
-          "messageId": 1318,
+          "messageId": 1330,
           "isPhoto": true,
-          "hs": 64,
-          "as": 63,
-          "clock": "01:43",
-          "teamId": "14043",
-          "createdAt": 1798392045087
-        },
-        {
-          "messageId": 1320,
-          "isPhoto": true,
-          "hs": 67,
-          "as": 63,
-          "clock": "01:13",
-          "teamId": "14043",
-          "createdAt": 1798392111801
+          "hs": 89,
+          "as": 79,
+          "clock": "01:45",
+          "teamId": "14041",
+          "createdAt": 1798393774596
         }
       ],
-      "updatedAt": 1798392112601
+      "updatedAt": 1798393775397
     }
   }
 }
