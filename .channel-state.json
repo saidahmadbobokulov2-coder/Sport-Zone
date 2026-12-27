@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-27-v7",
-  "lastHourlySyncKey": "2026-12-27-16",
-  "lastNewsBucketKey": "2026-12-27-16-5",
+  "lastHourlySyncKey": "2026-12-27-17",
+  "lastNewsBucketKey": "2026-12-27-17-2",
   "postedNewsIds": [
-    "e656a9dd8aa66",
-    "06da380f49e44",
     "681c74be632b1",
     "533e52b4f124e",
     "c907c21929a1e",
@@ -502,13 +500,11 @@
     "08a0ef9fe4bf2",
     "bbc_https://www.bbc.co.uk/sport/football/videos/c5j9m447w2vpo?at_medium=RSS&amp;at_campaign=rss",
     "ce7a296567834",
-    "bbc_https://www.bbc.co.uk/sport/football/videos/c65y1wwpkdyno?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/football/videos/c65y1wwpkdyno?at_medium=RSS&amp;at_campaign=rss",
+    "fbee68478b439",
+    "8ef5ad6ef6098"
   ],
   "postedNewsTitles": [
-    "alissonning dubli 10 kishilik villaga chelsi ni mag lub etib mag lubiyatsiz seriyasini uzaytirdi",
-    "papers sir jim ratcliffe urged to sack pochettino to prevent man utd relegation",
-    "hujjatlar ser jim retkliff manchester yunayted ning quyi ligaga tushib ketishining oldini olish uchun pochettinoni ishdan bo shatishga chaqirildi",
-    "resilient and cool emery praises villa spirit after chelsea win",
     "chidamli va salqin emeri chelsi g alabasidan keyin villa ruhini maqtadi",
     "papers man utd set to revive interest in premier league defender",
     "gazetalar manchester yunayted premer liga himoyachisiga qiziqishni qayta tiklamoqchi",
@@ -1004,7 +1000,11 @@
     "ruben amorim ac milan must win games like napoli to be real serie a contender",
     "ruben amorim milan a seriyada haqiqiy davogar bo lishi uchun napoli kabi o yinlarda g alaba qozonishi kerak",
     "gruev howler condemns leeds to defeat at villa",
-    "gruev uiller lidsni villada mag lub bo lishini qoralaydi"
+    "gruev uiller lidsni villada mag lub bo lishini qoralaydi",
+    "brighton boss fabian hurzeler backs jack hinshelwood for england call up",
+    "brayton bosh murabbiyi fabian xyurtseler jek xinshelvudni angliya terma jamoasiga chaqiruvini qo llab quvvatladi",
+    "pulisic mctominay trade goals in ac milan draw with napoli",
+    "pulishich va maktominay milan da napoli bilan durang o ynadi"
   ],
   "postedMatchResults": [
     "401932187",
@@ -1274,7 +1274,8 @@
   ],
   "postedSquads": [
     "365_4819993",
-    "365_4819994"
+    "365_4819994",
+    "365_4819995"
   ],
   "postedKickoffs": [
     "401900846",
@@ -1359,7 +1360,8 @@
     "401878732",
     "365_4819993",
     "365_4819994",
-    "365_4757881"
+    "365_4757881",
+    "365_4819995"
   ],
   "postedGoalVideos": [],
   "postedVideoIds": [
@@ -1398,7 +1400,8 @@
     "nI_oBcFXer0",
     "5dUx-dYO7bw",
     "vnujbJdzcLM",
-    "DK_X-lkAfFw"
+    "DK_X-lkAfFw",
+    "hMc7MeZUtvY"
   ],
   "postedVideoTitles": [
     "maguire headbutts heaven episode 4 the mockumentary crystal palace 2 1 manchester united",
@@ -1430,7 +1433,8 @@
     "these days whenever you turn on the tv",
     "the football stars wishes for 2027",
     "hamid sahari s 20 most viewed shorts of 2026",
-    "donnana pro max the best sale of the century"
+    "donnana pro max the best sale of the century",
+    "which club would you like to see vini wearing the kit of from now on"
   ],
   "liveMatchSnapshots": {
     "401874777": {
@@ -2405,23 +2409,41 @@
       "updatedAt": 1798321269564
     },
     "365_4819994": {
-      "hs": 45,
-      "as": 50,
+      "hs": 78,
+      "as": 70,
       "halftimePosted": false,
-      "lastAnnouncedScore": "45:50",
+      "lastAnnouncedScore": "78:70",
       "postedGoalKeys": [],
       "pendingGoalEdits": [
         {
-          "messageId": 1229,
+          "messageId": 1235,
           "isPhoto": true,
-          "hs": 45,
-          "as": 50,
-          "clock": "10:00",
+          "hs": 74,
+          "as": 67,
+          "clock": "JONLI",
           "teamId": "",
-          "createdAt": 1798372647554
+          "createdAt": 1798374444963
+        },
+        {
+          "messageId": 1241,
+          "isPhoto": true,
+          "hs": 76,
+          "as": 67,
+          "clock": "09:40",
+          "teamId": "6349",
+          "createdAt": 1798374530628
+        },
+        {
+          "messageId": 1243,
+          "isPhoto": true,
+          "hs": 78,
+          "as": 70,
+          "clock": "08:28",
+          "teamId": "",
+          "createdAt": 1798374598745
         }
       ],
-      "updatedAt": 1798372804377
+      "updatedAt": 1798374599545
     },
     "365_4757881": {
       "hs": 0,
@@ -2432,26 +2454,63 @@
         "921:29"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798372804377
+      "updatedAt": 1798374615678
     },
     "365_4819993": {
-      "hs": 47,
-      "as": 35,
+      "hs": 65,
+      "as": 57,
       "halftimePosted": false,
-      "lastAnnouncedScore": "47:35",
+      "lastAnnouncedScore": "65:57",
       "postedGoalKeys": [],
       "pendingGoalEdits": [
         {
-          "messageId": 1228,
+          "messageId": 1234,
           "isPhoto": true,
-          "hs": 47,
-          "as": 35,
-          "clock": "10:00",
+          "hs": 65,
+          "as": 54,
+          "clock": "08:37",
           "teamId": "",
-          "createdAt": 1798372631528
+          "createdAt": 1798374428665
+        },
+        {
+          "messageId": 1240,
+          "isPhoto": true,
+          "hs": 65,
+          "as": 57,
+          "clock": "07:43",
+          "teamId": "217",
+          "createdAt": 1798374514591
         }
       ],
-      "updatedAt": 1798372804314
+      "updatedAt": 1798374583501
+    },
+    "365_4819995": {
+      "hs": 37,
+      "as": 31,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "37:31",
+      "postedGoalKeys": [],
+      "pendingGoalEdits": [
+        {
+          "messageId": 1242,
+          "isPhoto": true,
+          "hs": 37,
+          "as": 29,
+          "clock": "07:45",
+          "teamId": "",
+          "createdAt": 1798374546843
+        },
+        {
+          "messageId": 1244,
+          "isPhoto": true,
+          "hs": 37,
+          "as": 31,
+          "clock": "07:28",
+          "teamId": "209",
+          "createdAt": 1798374614878
+        }
+      ],
+      "updatedAt": 1798374615678
     }
   }
 }
