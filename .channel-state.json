@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-27-v7",
-  "lastHourlySyncKey": "2026-12-27-15",
-  "lastNewsBucketKey": "2026-12-27-15-5",
+  "lastHourlySyncKey": "2026-12-27-16",
+  "lastNewsBucketKey": "2026-12-27-16-2",
   "postedNewsIds": [
-    "6fd50aa867043",
-    "ce7a296567834",
     "8ef5ad6ef6098",
     "5b927abc03395",
     "e656a9dd8aa66",
@@ -502,13 +500,11 @@
     "7e74606513be5",
     "12f05d298ca8a",
     "6bd1e2816504b",
-    "19cf07ae68938"
+    "19cf07ae68938",
+    "08a0ef9fe4bf2",
+    "bbc_https://www.bbc.co.uk/sport/football/videos/c5j9m447w2vpo?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
-    "arsenal beshta gol farqi bilan g alaba qozonib manchester yunayted ni rojdestvoda eng past pog onada qoldirdi",
-    "ten man villa earn win at chelsea as two goal hero alysson escapes red",
-    "o n kishilik villa chelsi ustidan g alaba qozondi ikki golli qahramon alisson esa qizil kartochkadan qutulib qoldi",
-    "football daily",
     "futbol kundaligi",
     "we could have done better alonso on chelsea defeat to villa",
     "biz yaxshiroq ish qilishimiz mumkin edi alonso chelsi ning villa dan mag lubiyati haqida",
@@ -1004,7 +1000,11 @@
     "vincent kompany on bayern munich s shocking slump no excuse",
     "vinsent kompani bavariya ning hayratlanarli pasayishi haqida uzr yo q",
     "harry kane targets champions league nations league glory after incredible 12 months",
-    "garri keyn ajoyib 12 oydan so ng chempionlar ligasi millatlar ligasi shon shuhratini nishonga oldi"
+    "garri keyn ajoyib 12 oydan so ng chempionlar ligasi millatlar ligasi shon shuhratini nishonga oldi",
+    "january transfers to watch foden cherki due for man city exit balogun to man united",
+    "ko rish kerak yanvar transferlari foden va cherki man siti dan ketishi kerakmi balogun myu gami",
+    "sunderland win at everton as pressure mounts on moyes",
+    "sanderlend everton da g alaba qozonadi chunki moyesga bosim kuchayadi"
   ],
   "postedMatchResults": [
     "401932187",
@@ -1272,7 +1272,10 @@
     "365_4757248",
     "365_4757881"
   ],
-  "postedSquads": [],
+  "postedSquads": [
+    "365_4819993",
+    "365_4819994"
+  ],
   "postedKickoffs": [
     "401900846",
     "401937565",
@@ -1353,7 +1356,10 @@
     "365_4741935",
     "401878733",
     "365_4741933",
-    "401878732"
+    "401878732",
+    "365_4819993",
+    "365_4819994",
+    "365_4757881"
   ],
   "postedGoalVideos": [],
   "postedVideoIds": [
@@ -2397,6 +2403,71 @@
       ],
       "pendingGoalEdits": [],
       "updatedAt": 1798321269564
+    },
+    "365_4819994": {
+      "hs": 24,
+      "as": 27,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "24:27",
+      "postedGoalKeys": [],
+      "pendingGoalEdits": [
+        {
+          "messageId": 1225,
+          "isPhoto": true,
+          "hs": 22,
+          "as": 27,
+          "clock": "09:21",
+          "teamId": "14935",
+          "createdAt": 1798370934125
+        },
+        {
+          "messageId": 1227,
+          "isPhoto": true,
+          "hs": 24,
+          "as": 27,
+          "clock": "08:36",
+          "teamId": "6349",
+          "createdAt": 1798371003768
+        }
+      ],
+      "updatedAt": 1798371004568
+    },
+    "365_4757881": {
+      "hs": 0,
+      "as": 0,
+      "halftimePosted": true,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "pendingGoalEdits": [],
+      "updatedAt": 1798371004568
+    },
+    "365_4819993": {
+      "hs": 31,
+      "as": 31,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "31:31",
+      "postedGoalKeys": [],
+      "pendingGoalEdits": [
+        {
+          "messageId": 1224,
+          "isPhoto": true,
+          "hs": 29,
+          "as": 29,
+          "clock": "06:30",
+          "teamId": "217",
+          "createdAt": 1798370917213
+        },
+        {
+          "messageId": 1226,
+          "isPhoto": true,
+          "hs": 31,
+          "as": 31,
+          "clock": "05:45",
+          "teamId": "",
+          "createdAt": 1798370987442
+        }
+      ],
+      "updatedAt": 1798370988242
     }
   }
 }
