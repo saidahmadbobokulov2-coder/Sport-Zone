@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-27-v7",
-  "lastHourlySyncKey": "2026-12-27-5",
-  "lastNewsBucketKey": "2026-12-27-5-2",
+  "lastHourlySyncKey": "2026-12-27-6",
+  "lastNewsBucketKey": "2026-12-27-6-2",
   "postedNewsIds": [
-    "c8b8531fc3b6e",
-    "8039e39a35e1e",
     "1914d90ad9fd0",
     "08c5a495804e7",
     "5f45d8cf367e5",
@@ -502,13 +500,11 @@
     "2c0ce5c4f8fe1",
     "443781556cb93",
     "2cbd33c0f157d",
-    "bbc_https://www.bbc.co.uk/sport/football/videos/c5rmmng3m09lo?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/football/videos/c5rmmng3m09lo?at_medium=RSS&amp;at_campaign=rss",
+    "1c3702e1ef778",
+    "bbc_https://www.bbc.co.uk/sport/football/videos/ck9ddp7pgdj0o?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
-    "why good guy cushing is the perfect tactical fit for arsenal",
-    "nima uchun yaxshi yigit kushing arsenal uchun ideal taktik moslik",
-    "askkaveh your questions answered on man utd man city arsenal and more",
-    "askkaveh man utd man city arsenal va boshqa mavzulardagi savollaringizga javoblar",
     "no doubt celtic still need mcgregor says jackson",
     "jeksonning so zlariga ko ra seltik hali ham makgregorga muhtoj shubhasiz",
     "does being top or bottom of premiership at christmas mean triumph and misery",
@@ -1004,7 +1000,11 @@
     "fj rtoft it would be a risk for vin cius j nior to go to arsenal",
     "fj rtoft vinicius juniorning arsenal ga o tishi xavfli bo lar edi",
     "is the injury time out law flawed",
-    "jarohatlar bo yicha taym aut qonuni nuqsonlimi"
+    "jarohatlar bo yicha taym aut qonuni nuqsonlimi",
+    "doku saves donnarumma with an excellent goal",
+    "doku donnarummani ajoyib gol bilan qutqarib qoldi",
+    "donnarumma needs to be taken out of man city team rooney",
+    "runi donnarummani man siti dan chetlatish kerak"
   ],
   "postedMatchResults": [
     "401932187",
