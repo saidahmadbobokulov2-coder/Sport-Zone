@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-27-v7",
-  "lastHourlySyncKey": "2026-12-27-18",
-  "lastNewsBucketKey": "2026-12-27-18-5",
+  "lastHourlySyncKey": "2026-12-27-19",
+  "lastNewsBucketKey": "2026-12-27-19-2",
   "postedNewsIds": [
-    "08611bb6b2fa5",
-    "6907c0f8cc91b",
     "f9bf7504c1eb4",
     "fcf56f91f6868",
     "3eb7ed0942cf0",
@@ -502,13 +500,11 @@
     "06da380f49e44",
     "5b927abc03395",
     "5cdb4d95caa1c",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/c6700elxl58wo?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/football/articles/c6700elxl58wo?at_medium=RSS&amp;at_campaign=rss",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cw8rrj268mdpo?at_medium=RSS&amp;at_campaign=rss",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cmvggpk43q1vo?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
-    "robson chelsi da hali ham alonso qo l ostida aniq o ziga xoslik yo q",
-    "alysson outshines estevao as villa s 10m brazilian find impresses again",
-    "alysson estevaodan ustun keldi villaning 10 million funt sterlinglik braziliyalik topilishi yana bir bor taassurot qoldirdi",
-    "one rushed and one overturned aston villa s red card chaos",
     "biri yugurib ketdi biri ag darildi aston villa ning qizil kartochkasi betartiblikda qoldi",
     "erratic immature and inconsistent chelsea s issues laid bare after villa loss",
     "beqaror yetuk bo lmagan va nomuvofiq villa mag lubiyatidan keyin chelsi ning muammolari oshkor bo ldi",
@@ -1004,7 +1000,11 @@
     "liverpool boss andoni iraola blasts referee mistake leading to hull equaliser",
     "liverpul bosh murabbiyi andoni iraola xall ni tenglashtirgan hakamning xatosi haqida gapirdi",
     "will rangers motor on after contrasting boxing day in title race",
-    "reynjers chempionlik poygasida boks kunidan keyin harakat qiladimi"
+    "reynjers chempionlik poygasida boks kunidan keyin harakat qiladimi",
+    "rooney says moyes criticism is unfair but can he survive latest slump",
+    "runining aytishicha moyesni tanqid qilish adolatsiz ammo u so nggi tanazzuldan omon qola oladimi",
+    "absolute calamity where does gruev rank in list of shocking own goals",
+    "mutlaq falokat gruev hayratlanarli avtogollar ro yxatida qayerda"
   ],
   "postedMatchResults": [
     "401932187",
@@ -1147,7 +1147,8 @@
     "401878732",
     "365_4819993",
     "365_4819994",
-    "365_4757881"
+    "365_4757881",
+    "365_4819995"
   ],
   "postedDailyResultsDates": [
     "2026-12-19",
@@ -1367,7 +1368,8 @@
     "365_4819994",
     "365_4757881",
     "365_4819995",
-    "401878736"
+    "401878736",
+    "365_4757883"
   ],
   "postedGoalVideos": [],
   "postedVideoIds": [
@@ -1590,20 +1592,14 @@
     },
     "401878736": {
       "hs": 0,
-      "as": 0,
+      "as": 1,
       "halftimePosted": false,
-      "lastAnnouncedScore": "",
-      "postedGoalKeys": [],
-      "streamLinks": {
-        "youtube": {
-          "url": "https://www.youtube.com/watch?v=rhHCyAV7Res",
-          "title": "COVENTRY VS CHELSEA | MAH LIVE",
-          "channelName": "MAH"
-        },
-        "telegram": null
-      },
-      "updatedAt": 1798380105315,
-      "pendingGoalEdits": []
+      "lastAnnouncedScore": "0:1",
+      "postedGoalKeys": [
+        "363:7"
+      ],
+      "pendingGoalEdits": [],
+      "updatedAt": 1798381734498
     },
     "401878737": {
       "hs": 2,
@@ -2543,6 +2539,18 @@
         }
       ],
       "updatedAt": 1798380105338
+    },
+    "365_4757883": {
+      "hs": 1,
+      "as": 1,
+      "halftimePosted": true,
+      "lastAnnouncedScore": "1:1",
+      "postedGoalKeys": [
+        "27176:11",
+        "9807:20"
+      ],
+      "pendingGoalEdits": [],
+      "updatedAt": 1798381734498
     }
   }
 }
