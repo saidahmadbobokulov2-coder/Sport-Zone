@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-27-v7",
   "lastHourlySyncKey": "2026-12-27-14",
-  "lastNewsBucketKey": "2026-12-27-14-2",
+  "lastNewsBucketKey": "2026-12-27-14-5",
   "postedNewsIds": [
-    "5c5735f6b198f",
-    "19cf07ae68938",
     "6bd1e2816504b",
     "35e87eb409b68",
     "08a0ef9fe4bf2",
@@ -502,13 +500,11 @@
     "bd0bcf8ce38db",
     "bbc_https://www.bbc.co.uk/sport/football/videos/c8p3vlllnx72o?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/c3x228dq14n7o?at_medium=RSS&amp;at_campaign=rss",
-    "bbc_https://www.bbc.co.uk/sport/football/videos/c68x077789pro?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/football/videos/c68x077789pro?at_medium=RSS&amp;at_campaign=rss",
+    "76f736807f202",
+    "bbc_https://www.bbc.co.uk/sport/football/videos/cq0l3ee763rdo?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
-    "bbc women s football weekly",
-    "bbc ayollar futboli haftaligi",
-    "ollie watkins has no interest in going back to premier league in january",
-    "olli uotkins yanvar oyida premer ligaga qaytishdan manfaatdor emas",
     "man utd want espanyol s fernandez tuesday s gossip",
     "myu espanyol dan fernandesni xohlaydi seshanba kungi g iybat",
     "man city charges q a what happens now the appeal hearing is done",
@@ -1004,7 +1000,11 @@
     "five wsl players we should all know about for 2027",
     "2027 yil uchun barchamiz bilishimiz kerak bo lgan beshta wsl o yinchisi",
     "ipswich end four match losing streak with goalless draw against brentford",
-    "ipswich brentfordga qarshi o yinda golsiz durang bilan to rt o yindan iborat mag lubiyatli seriyasini yakunladi"
+    "ipswich brentfordga qarshi o yinda golsiz durang bilan to rt o yindan iborat mag lubiyatli seriyasini yakunladi",
+    "mikel arteta hints at january transfers risky to rely on players staying fit",
+    "mikel arteta yanvar oyidagi transferlar haqida o yinchilarning sog lig ini saqlashga tayanish xavfli",
+    "hinshelwood stars as brighton dominate struggling fulham",
+    "hinshelwood bosh rolni o ynaydi brayton esa qiyin ahvolda qolgan fulxemni mag lub etadi"
   ],
   "postedMatchResults": [
     "401932187",
