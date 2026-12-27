@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-27-v7",
-  "lastHourlySyncKey": "2026-12-27-14",
-  "lastNewsBucketKey": "2026-12-27-14-5",
+  "lastHourlySyncKey": "2026-12-27-15",
+  "lastNewsBucketKey": "2026-12-27-15-2",
   "postedNewsIds": [
-    "6bd1e2816504b",
-    "35e87eb409b68",
     "08a0ef9fe4bf2",
     "d004332966895",
     "6fd50aa867043",
@@ -502,13 +500,11 @@
     "bbc_https://www.bbc.co.uk/sport/football/articles/c3x228dq14n7o?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/videos/c68x077789pro?at_medium=RSS&amp;at_campaign=rss",
     "76f736807f202",
-    "bbc_https://www.bbc.co.uk/sport/football/videos/cq0l3ee763rdo?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/football/videos/cq0l3ee763rdo?at_medium=RSS&amp;at_campaign=rss",
+    "7e74606513be5",
+    "12f05d298ca8a"
   ],
   "postedNewsTitles": [
-    "man utd want espanyol s fernandez tuesday s gossip",
-    "myu espanyol dan fernandesni xohlaydi seshanba kungi g iybat",
-    "man city charges q a what happens now the appeal hearing is done",
-    "man siti ayblovlari savol javob endi apellyatsiya muhokamasi tugagach nima bo ladi",
     "vote neville and carra reveal their pl tots so far but who wins",
     "ovoz bering nevill va karra hozircha o zlarining pl totslarini oshkor qilishdi lekin kim g alaba qozonadi",
     "arsenal keep man united bottom of the table at christmas",
@@ -1004,7 +1000,11 @@
     "mikel arteta hints at january transfers risky to rely on players staying fit",
     "mikel arteta yanvar oyidagi transferlar haqida o yinchilarning sog lig ini saqlashga tayanish xavfli",
     "hinshelwood stars as brighton dominate struggling fulham",
-    "hinshelwood bosh rolni o ynaydi brayton esa qiyin ahvolda qolgan fulxemni mag lub etadi"
+    "hinshelwood bosh rolni o ynaydi brayton esa qiyin ahvolda qolgan fulxemni mag lub etadi",
+    "transfer rumors news real madrid want haaland olise if vin cius j nior leaves",
+    "transfer mish mishlari yangiliklar real madrid agar vinisius junior ketsa xoland va oliseni xohlaydi",
+    "premier league live updates chelsea visit lampard s coventry",
+    "premer liga jonli efiridagi yangiliklar chelsi lempard boshchiligidagi koventriga tashrif buyuradi"
   ],
   "postedMatchResults": [
     "401932187",
