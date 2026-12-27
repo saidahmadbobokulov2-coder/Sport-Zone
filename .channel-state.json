@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-27-v7",
-  "lastHourlySyncKey": "2026-12-27-4",
-  "lastNewsBucketKey": "2026-12-27-4-0",
+  "lastHourlySyncKey": "2026-12-27-5",
+  "lastNewsBucketKey": "2026-12-27-5-2",
   "postedNewsIds": [
-    "f38ff27f73679",
-    "106eb154a244d",
     "c8b8531fc3b6e",
     "8039e39a35e1e",
     "1914d90ad9fd0",
@@ -502,13 +500,11 @@
     "febb64e0b7c5c",
     "4347c8ff52ed1",
     "2c0ce5c4f8fe1",
-    "443781556cb93"
+    "443781556cb93",
+    "2cbd33c0f157d",
+    "bbc_https://www.bbc.co.uk/sport/football/videos/c5rmmng3m09lo?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
-    "enzo maresca insists rayan cherki and enzo fern ndez can play in same team",
-    "enzo mareska rayan cherki va enzo fernandes bir jamoada o ynashlari mumkinligini ta kidlamoqda",
-    "merson man utd s next two games are their biggest in 20 years",
-    "merson manchester yunayted ning keyingi ikkita o yini 20 yil ichidagi eng yirik o yini bo ladi",
     "why good guy cushing is the perfect tactical fit for arsenal",
     "nima uchun yaxshi yigit kushing arsenal uchun ideal taktik moslik",
     "askkaveh your questions answered on man utd man city arsenal and more",
@@ -1004,7 +1000,11 @@
     "no beef with frank lampard over 05 ankle break in chelsea liverpool clash xabi alonso",
     "xabi alonso chelsi va liverpul o rtasidagi o yinda frenk lempardning to pig idan olgan jarohati muammo emas",
     "arsenal s mikel arteta wary of very dangerous crystal palace clash",
-    "arsenal yarim himoyachisi mikel arteta kristal pelas ga qarshi o yin juda xavfli bo lishi mumkinligidan xavotirda"
+    "arsenal yarim himoyachisi mikel arteta kristal pelas ga qarshi o yin juda xavfli bo lishi mumkinligidan xavotirda",
+    "fj rtoft it would be a risk for vin cius j nior to go to arsenal",
+    "fj rtoft vinicius juniorning arsenal ga o tishi xavfli bo lar edi",
+    "is the injury time out law flawed",
+    "jarohatlar bo yicha taym aut qonuni nuqsonlimi"
   ],
   "postedMatchResults": [
     "401932187",
