@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-27-v7",
   "lastHourlySyncKey": "2026-12-27-16",
-  "lastNewsBucketKey": "2026-12-27-16-2",
+  "lastNewsBucketKey": "2026-12-27-16-5",
   "postedNewsIds": [
-    "8ef5ad6ef6098",
-    "5b927abc03395",
     "e656a9dd8aa66",
     "06da380f49e44",
     "681c74be632b1",
@@ -502,13 +500,11 @@
     "6bd1e2816504b",
     "19cf07ae68938",
     "08a0ef9fe4bf2",
-    "bbc_https://www.bbc.co.uk/sport/football/videos/c5j9m447w2vpo?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/football/videos/c5j9m447w2vpo?at_medium=RSS&amp;at_campaign=rss",
+    "ce7a296567834",
+    "bbc_https://www.bbc.co.uk/sport/football/videos/c65y1wwpkdyno?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
-    "futbol kundaligi",
-    "we could have done better alonso on chelsea defeat to villa",
-    "biz yaxshiroq ish qilishimiz mumkin edi alonso chelsi ning villa dan mag lubiyati haqida",
-    "alysson double helps 10 man villa beat chelsea to extend unbeaten run",
     "alissonning dubli 10 kishilik villaga chelsi ni mag lub etib mag lubiyatsiz seriyasini uzaytirdi",
     "papers sir jim ratcliffe urged to sack pochettino to prevent man utd relegation",
     "hujjatlar ser jim retkliff manchester yunayted ning quyi ligaga tushib ketishining oldini olish uchun pochettinoni ishdan bo shatishga chaqirildi",
@@ -1004,7 +1000,11 @@
     "january transfers to watch foden cherki due for man city exit balogun to man united",
     "ko rish kerak yanvar transferlari foden va cherki man siti dan ketishi kerakmi balogun myu gami",
     "sunderland win at everton as pressure mounts on moyes",
-    "sanderlend everton da g alaba qozonadi chunki moyesga bosim kuchayadi"
+    "sanderlend everton da g alaba qozonadi chunki moyesga bosim kuchayadi",
+    "ruben amorim ac milan must win games like napoli to be real serie a contender",
+    "ruben amorim milan a seriyada haqiqiy davogar bo lishi uchun napoli kabi o yinlarda g alaba qozonishi kerak",
+    "gruev howler condemns leeds to defeat at villa",
+    "gruev uiller lidsni villada mag lub bo lishini qoralaydi"
   ],
   "postedMatchResults": [
     "401932187",
@@ -2405,69 +2405,53 @@
       "updatedAt": 1798321269564
     },
     "365_4819994": {
-      "hs": 24,
-      "as": 27,
+      "hs": 45,
+      "as": 50,
       "halftimePosted": false,
-      "lastAnnouncedScore": "24:27",
+      "lastAnnouncedScore": "45:50",
       "postedGoalKeys": [],
       "pendingGoalEdits": [
         {
-          "messageId": 1225,
+          "messageId": 1229,
           "isPhoto": true,
-          "hs": 22,
-          "as": 27,
-          "clock": "09:21",
-          "teamId": "14935",
-          "createdAt": 1798370934125
-        },
-        {
-          "messageId": 1227,
-          "isPhoto": true,
-          "hs": 24,
-          "as": 27,
-          "clock": "08:36",
-          "teamId": "6349",
-          "createdAt": 1798371003768
+          "hs": 45,
+          "as": 50,
+          "clock": "10:00",
+          "teamId": "",
+          "createdAt": 1798372647554
         }
       ],
-      "updatedAt": 1798371004568
+      "updatedAt": 1798372804377
     },
     "365_4757881": {
       "hs": 0,
-      "as": 0,
+      "as": 1,
       "halftimePosted": true,
-      "lastAnnouncedScore": "",
-      "postedGoalKeys": [],
+      "lastAnnouncedScore": "0:1",
+      "postedGoalKeys": [
+        "921:29"
+      ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798371004568
+      "updatedAt": 1798372804377
     },
     "365_4819993": {
-      "hs": 31,
-      "as": 31,
+      "hs": 47,
+      "as": 35,
       "halftimePosted": false,
-      "lastAnnouncedScore": "31:31",
+      "lastAnnouncedScore": "47:35",
       "postedGoalKeys": [],
       "pendingGoalEdits": [
         {
-          "messageId": 1224,
+          "messageId": 1228,
           "isPhoto": true,
-          "hs": 29,
-          "as": 29,
-          "clock": "06:30",
-          "teamId": "217",
-          "createdAt": 1798370917213
-        },
-        {
-          "messageId": 1226,
-          "isPhoto": true,
-          "hs": 31,
-          "as": 31,
-          "clock": "05:45",
+          "hs": 47,
+          "as": 35,
+          "clock": "10:00",
           "teamId": "",
-          "createdAt": 1798370987442
+          "createdAt": 1798372631528
         }
       ],
-      "updatedAt": 1798370988242
+      "updatedAt": 1798372804314
     }
   }
 }
