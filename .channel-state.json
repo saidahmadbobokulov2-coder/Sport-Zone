@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-27-v7",
-  "lastHourlySyncKey": "2026-12-27-6",
-  "lastNewsBucketKey": "2026-12-27-6-2",
+  "lastHourlySyncKey": "2026-12-27-7",
+  "lastNewsBucketKey": "2026-12-27-7-1",
   "postedNewsIds": [
-    "1914d90ad9fd0",
-    "08c5a495804e7",
     "5f45d8cf367e5",
     "0ff4f073d4473",
     "315006d88308f",
@@ -502,13 +500,11 @@
     "2cbd33c0f157d",
     "bbc_https://www.bbc.co.uk/sport/football/videos/c5rmmng3m09lo?at_medium=RSS&amp;at_campaign=rss",
     "1c3702e1ef778",
-    "bbc_https://www.bbc.co.uk/sport/football/videos/ck9ddp7pgdj0o?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/football/videos/ck9ddp7pgdj0o?at_medium=RSS&amp;at_campaign=rss",
+    "a848bfbd1ffab",
+    "ae2a07ecf7466"
   ],
   "postedNewsTitles": [
-    "no doubt celtic still need mcgregor says jackson",
-    "jeksonning so zlariga ko ra seltik hali ham makgregorga muhtoj shubhasiz",
-    "does being top or bottom of premiership at christmas mean triumph and misery",
-    "rojdestvoda premer ligada yuqori yoki pastki o rinda bo lish g alaba va baxtsizlikni anglatadimi",
     "man city s j r my doku fined over mercedes speeding incident",
     "man siti futbolchisi jeremi doku mercedes tezlikni oshirgani uchun jarimaga tortildi",
     "martinez confirmed as new usa manager",
@@ -1004,7 +1000,11 @@
     "doku saves donnarumma with an excellent goal",
     "doku donnarummani ajoyib gol bilan qutqarib qoldi",
     "donnarumma needs to be taken out of man city team rooney",
-    "runi donnarummani man siti dan chetlatish kerak"
+    "runi donnarummani man siti dan chetlatish kerak",
+    "fj rtoft donnarumma is making unbelievable mistakes for man city",
+    "fyortoft donnarumma man siti uchun aql bovar qilmaydigan xatolarga yo l qo ymoqda",
+    "hislop the referee s whistle was blown too quickly in liverpool fixture",
+    "hislop liverpul bahsida hakamning hushtagi juda tez chalindi"
   ],
   "postedMatchResults": [
     "401932187",
