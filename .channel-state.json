@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-27-v7",
   "lastHourlySyncKey": "2026-12-28-1",
-  "lastNewsBucketKey": "2026-12-28-1-1",
+  "lastNewsBucketKey": "2026-12-28-1-4",
   "postedNewsIds": [
-    "56dc2a9b0e90d",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/c804www9gqpwo?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cmewvvdgnk5ko?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/videos/crn800443g1yo?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cj3vgvk9g54zo?at_medium=RSS&amp;at_campaign=rss",
@@ -502,12 +500,11 @@
     "bbc_https://www.bbc.co.uk/sport/football/videos/cqg778zl7rg4o?at_medium=RSS&amp;at_campaign=rss",
     "dd410761a090c",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cwx225xx1xljo?at_medium=RSS&amp;at_campaign=rss",
-    "sky_https://www.skysports.com/watch/video/13627915/manchester-united-2-0-nottingham-forest-premier-league-highlights"
+    "sky_https://www.skysports.com/watch/video/13627915/manchester-united-2-0-nottingham-forest-premier-league-highlights",
+    "sky_https://www.skysports.com/football/news/11095/13627931/marcus-rashford-transfer-news-mauricio-pochettino-says-man-utd-exit-not-on-the-table-amid-bayern-munich-interest",
+    "sky_https://www.skysports.com/football/manchester-united-vs-nottingham-forest/report/559611"
   ],
   "postedNewsTitles": [
-    "man siti ayblovlari apellyatsiya sud majlisi yakunlandi klub hukmni kutmoqda",
-    "neymar extends contract with santos",
-    "neymar santos bilan shartnomasini uzaytirdi",
     "the world s smallest soccer league isles of scilly s two teams play every week",
     "dunyodagi eng kichik futbol ligasi ssilli orollarining ikkita jamoasi har hafta o ynaydi",
     "the arsenal youngster stepping out of his comfort zone to make a name for himself",
@@ -1004,7 +1001,10 @@
     "i hate myself today glasner upset at man utd goals",
     "bugun men o zimdan nafratlanaman glasner myu ning gollaridan xafa bo ldi",
     "rashford scores as man utd beat forest to rise out of relegation zone",
-    "reshfordning goli manchester yunayted ga forest ni mag lub etib quyi ligadan chiqib ketishga yordam berdi"
+    "reshfordning goli manchester yunayted ga forest ni mag lub etib quyi ligadan chiqib ketishga yordam berdi",
+    "pochettino says rashford man utd exit not on the table",
+    "pochettino reshfordning manchester yunayted dan ketishi masalasi muhokama qilinmayapti",
+    "rashford to the rescue as man utd win to move out of drop zone"
   ],
   "postedMatchResults": [
     "401938085",
@@ -1402,7 +1402,8 @@
     "365_4757878",
     "365_4741939",
     "401878735",
-    "365_4819999"
+    "365_4819999",
+    "365_4757880"
   ],
   "postedGoalVideos": [],
   "postedVideoIds": [
@@ -1624,13 +1625,16 @@
       "updatedAt": 1798303337872
     },
     "401878735": {
-      "hs": 0,
-      "as": 0,
+      "hs": 1,
+      "as": 1,
       "halftimePosted": true,
-      "lastAnnouncedScore": "",
-      "postedGoalKeys": [],
+      "lastAnnouncedScore": "1:1",
+      "postedGoalKeys": [
+        "359:71",
+        "384:80"
+      ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798402815768
+      "updatedAt": 1798404757524
     },
     "401878736": {
       "hs": 0,
@@ -2783,50 +2787,46 @@
       "updatedAt": 1798401482981
     },
     "365_4741939": {
-      "hs": 0,
-      "as": 0,
+      "hs": 1,
+      "as": 1,
       "halftimePosted": true,
-      "lastAnnouncedScore": "",
-      "postedGoalKeys": [],
+      "lastAnnouncedScore": "1:1",
+      "postedGoalKeys": [
+        "104:71",
+        "10:80"
+      ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798402815768
+      "updatedAt": 1798404757524
     },
     "365_4819999": {
-      "hs": 23,
-      "as": 25,
+      "hs": 46,
+      "as": 49,
       "halftimePosted": false,
-      "lastAnnouncedScore": "23:25",
+      "lastAnnouncedScore": "46:49",
       "postedGoalKeys": [],
       "pendingGoalEdits": [
         {
-          "messageId": 1374,
+          "messageId": 1381,
           "isPhoto": true,
-          "hs": 21,
-          "as": 24,
-          "clock": "00:39",
-          "teamId": "204",
-          "createdAt": 1798402727434
-        },
-        {
-          "messageId": 1375,
-          "isPhoto": true,
-          "hs": 22,
-          "as": 25,
-          "clock": "00:30",
+          "hs": 46,
+          "as": 49,
+          "clock": "00:25",
           "teamId": "",
-          "createdAt": 1798402779346
-        },
-        {
-          "messageId": 1376,
-          "isPhoto": true,
-          "hs": 23,
-          "as": 25,
-          "clock": "00:28",
-          "teamId": "206",
-          "createdAt": 1798402831188
+          "createdAt": 1798404567001
         }
       ],
-      "updatedAt": 1798402831988
+      "updatedAt": 1798404757604
+    },
+    "365_4757880": {
+      "hs": 0,
+      "as": 1,
+      "halftimePosted": true,
+      "lastAnnouncedScore": "0:1",
+      "postedGoalKeys": [
+        "911:20"
+      ],
+      "pendingGoalEdits": [],
+      "updatedAt": 1798404757604
     }
   }
 }
