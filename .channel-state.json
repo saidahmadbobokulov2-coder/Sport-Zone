@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-27-v7",
   "lastHourlySyncKey": "2026-12-28-3",
-  "lastNewsBucketKey": "2026-12-28-3-1",
+  "lastNewsBucketKey": "2026-12-28-3-4",
   "postedNewsIds": [
-    "sky_https://www.skysports.com/football/news/11095/13625264/mauricio-pochettino-says-manchester-united-still-more-attractive-for-new-players-than-90-per-cent-of-clubs-in-the-world",
-    "sky_https://www.skysports.com/football/news/11095/13625263/arsenal-women-appoint-nick-cushing-as-head-coach-after-paying-denver-summit-release-fee",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cm70221j90ypo?at_medium=RSS&amp;at_campaign=rss",
     "b7ee59be4cf5b",
     "bbc_https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o?at_medium=RSS&amp;at_campaign=rss",
@@ -502,13 +500,11 @@
     "bbc_https://www.bbc.co.uk/sport/football/videos/c3n0lwww9nkno?at_medium=RSS&amp;at_campaign=rss",
     "21fc4ba33b89b",
     "bbc_https://www.bbc.co.uk/sport/football/videos/cqkggnrgrx58o?at_medium=RSS&amp;at_campaign=rss",
-    "bbc_https://www.bbc.co.uk/sport/football/videos/cx4gg49g0edyo?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/football/videos/cx4gg49g0edyo?at_medium=RSS&amp;at_campaign=rss",
+    "467200709a109",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cwyvv44ddpyqo?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
-    "top for christmas but will 2027 deliver for boro",
-    "rojdestvo uchun eng yaxshi lekin 2027 boro uchun beradi",
-    "the tactical tweak that could save man utd from relegation",
-    "myu ni quyi ligaga tushib ketishdan qutqarishi mumkin bo lgan taktik o zgarishlar",
     "chelsea s failing transfer strategy on full display in aston villa loss",
     "chelsi ning muvaffaqiyatsiz transfer strategiyasi aston villa da mag lubiyatga uchradi",
     "legia warsaw fans sentenced over villa clashes",
@@ -1004,10 +1000,13 @@
     "arsenal goal was handball frank",
     "frank arsenal ning goli qo l bilan urildi",
     "arteta unhappy with messy arsenal performance",
-    "arteta arsenal ning notinch o yinidan norozi"
+    "arteta arsenal ning notinch o yinidan norozi",
+    "hutchison pochettino should not amend his current starting xi before sunderland",
+    "xatchison pochettino sanderlend ga qarshi o yindan oldin hozirgi asosiy tarkibini o zgartirmasligi kerak",
+    "a rare win but who rated highest for man utd against nottm forest",
+    "kamdan kam uchraydigan g alaba lekin manchester yunayted uchun nottm forest ga qarshi o yinda kim eng yuqori baho berdi"
   ],
   "postedMatchResults": [
-    "401938081",
     "401938084",
     "401938067",
     "401938069",
@@ -1156,7 +1155,8 @@
     "365_4820726",
     "365_4741939",
     "401878735",
-    "365_4819999"
+    "365_4819999",
+    "365_4757880"
   ],
   "postedDailyResultsDates": [
     "2026-12-19",
@@ -1164,7 +1164,8 @@
     "2026-12-21",
     "2026-12-22",
     "2026-12-23",
-    "2026-12-26"
+    "2026-12-26",
+    "2026-12-27"
   ],
   "postedLineups": [
     "401900848",
