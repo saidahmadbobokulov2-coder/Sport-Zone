@@ -1,6 +1,6 @@
 {
   "lastScheduleDate": "2026-12-27-v7",
-  "lastHourlySyncKey": "2026-12-27-21",
+  "lastHourlySyncKey": "2026-12-27-22",
   "lastNewsBucketKey": "2026-12-27-21-2",
   "postedNewsIds": [
     "c651c5137eb6d",
@@ -1150,7 +1150,9 @@
     "365_4757881",
     "365_4819995",
     "401878736",
-    "365_4757883"
+    "365_4757883",
+    "365_4820725",
+    "365_4819996"
   ],
   "postedDailyResultsDates": [
     "2026-12-19",
@@ -1664,19 +1666,11 @@
     "401879195": {
       "hs": 0,
       "as": 0,
-      "halftimePosted": false,
+      "halftimePosted": true,
       "lastAnnouncedScore": "",
       "postedGoalKeys": [],
-      "streamLinks": {
-        "youtube": {
-          "url": "https://www.youtube.com/watch?v=pVb7Lni4w-w",
-          "title": "MANCHESTER UNITED 0-0 NOTTINGHAM FOREST LIVE | MATCH VIEW",
-          "channelName": "United View"
-        },
-        "telegram": null
-      },
-      "updatedAt": 1798390672740,
-      "pendingGoalEdits": []
+      "pendingGoalEdits": [],
+      "updatedAt": 1798392081377
     },
     "401879196": {
       "hs": 0,
@@ -2007,16 +2001,18 @@
       "updatedAt": 1797706916318
     },
     "401885351": {
-      "hs": 2,
+      "hs": 4,
       "as": 0,
       "halftimePosted": true,
-      "lastAnnouncedScore": "2:0",
+      "lastAnnouncedScore": "4:0",
       "postedGoalKeys": [
         "12215:43",
-        "12215:58"
+        "12215:58",
+        "12215:68",
+        "12215:85"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798390672802
+      "updatedAt": 1798392112601
     },
     "401885358": {
       "hs": 2,
@@ -2619,17 +2615,18 @@
       "updatedAt": 1798390672783
     },
     "365_4757248": {
-      "hs": 3,
+      "hs": 4,
       "as": 0,
       "halftimePosted": true,
-      "lastAnnouncedScore": "3:0",
+      "lastAnnouncedScore": "4:0",
       "postedGoalKeys": [
         "935:43",
         "935:58",
-        "935:68"
+        "935:68",
+        "935:85"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798390675665
+      "updatedAt": 1798392112601
     },
     "365_4819996": {
       "hs": 58,
@@ -2660,23 +2657,41 @@
       "updatedAt": 1798390672760
     },
     "365_4819997": {
-      "hs": 49,
-      "as": 44,
+      "hs": 67,
+      "as": 63,
       "halftimePosted": false,
-      "lastAnnouncedScore": "49:44",
+      "lastAnnouncedScore": "67:63",
       "postedGoalKeys": [],
       "pendingGoalEdits": [
         {
-          "messageId": 1305,
+          "messageId": 1312,
           "isPhoto": true,
-          "hs": 49,
-          "as": 44,
-          "clock": "10:00",
+          "hs": 60,
+          "as": 63,
+          "clock": "02:31",
           "teamId": "",
-          "createdAt": 1798390543259
+          "createdAt": 1798391951591
+        },
+        {
+          "messageId": 1318,
+          "isPhoto": true,
+          "hs": 64,
+          "as": 63,
+          "clock": "01:43",
+          "teamId": "14043",
+          "createdAt": 1798392045087
+        },
+        {
+          "messageId": 1320,
+          "isPhoto": true,
+          "hs": 67,
+          "as": 63,
+          "clock": "01:13",
+          "teamId": "14043",
+          "createdAt": 1798392111801
         }
       ],
-      "updatedAt": 1798390672802
+      "updatedAt": 1798392112601
     }
   }
 }
