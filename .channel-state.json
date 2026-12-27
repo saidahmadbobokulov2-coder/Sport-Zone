@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-27-v7",
-  "lastHourlySyncKey": "2026-12-27-13",
-  "lastNewsBucketKey": "2026-12-27-13-4",
+  "lastHourlySyncKey": "2026-12-27-14",
+  "lastNewsBucketKey": "2026-12-27-14-2",
   "postedNewsIds": [
-    "a88287972094b",
-    "d9da4d06e74b1",
     "5c5735f6b198f",
     "19cf07ae68938",
     "6bd1e2816504b",
@@ -502,13 +500,11 @@
     "bbc_https://www.bbc.co.uk/sport/football/videos/cxr5g111v2dlo?at_medium=RSS&amp;at_campaign=rss",
     "c293a0a45f28a",
     "bd0bcf8ce38db",
-    "bbc_https://www.bbc.co.uk/sport/football/videos/c8p3vlllnx72o?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/football/videos/c8p3vlllnx72o?at_medium=RSS&amp;at_campaign=rss",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/c3x228dq14n7o?at_medium=RSS&amp;at_campaign=rss",
+    "bbc_https://www.bbc.co.uk/sport/football/videos/c68x077789pro?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
-    "man united s arsenal loss leaves them bottom but they can get out of this mess",
-    "myu ning arsenal dagi mag lubiyati ularni eng quyida qoldiradi ammo ular bu tartibsizlikdan chiqib ketishlari mumkin",
-    "man city appeal hearing concludes with decision expected in january",
-    "man siti ustidan apellyatsiya muhokamasi yanvar oyida kutilayotgan qaror bilan yakunlanadi",
     "bbc women s football weekly",
     "bbc ayollar futboli haftaligi",
     "ollie watkins has no interest in going back to premier league in january",
@@ -1004,7 +1000,11 @@
     "transfer rumors news juventus want usmnt s folarin balogun on loan",
     "transfer mish mishlari va yangiliklar yuventus usmntdan folarin balogunni ijaraga olmoqchi",
     "early maddison strike gives spurs narrow win over bournemouth",
-    "maddisonning dastlabki goli tottenxem ga bornmut ustidan kichik hisobda g alaba keltirdi"
+    "maddisonning dastlabki goli tottenxem ga bornmut ustidan kichik hisobda g alaba keltirdi",
+    "five wsl players we should all know about for 2027",
+    "2027 yil uchun barchamiz bilishimiz kerak bo lgan beshta wsl o yinchisi",
+    "ipswich end four match losing streak with goalless draw against brentford",
+    "ipswich brentfordga qarshi o yinda golsiz durang bilan to rt o yindan iborat mag lubiyatli seriyasini yakunladi"
   ],
   "postedMatchResults": [
     "401932187",
