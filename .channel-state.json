@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-27-v7",
-  "lastHourlySyncKey": "2026-12-27-23",
-  "lastNewsBucketKey": "2026-12-27-23-1",
+  "lastHourlySyncKey": "2026-12-28-0",
+  "lastNewsBucketKey": "2026-12-28-0-2",
   "postedNewsIds": [
-    "83667bffa3d7f",
-    "dcea4536efc3b",
     "14db1b91a7650",
     "842d034e21840",
     "048f52e78c41d",
@@ -502,13 +500,11 @@
     "sky_https://www.skysports.com/football/crystal-palace-vs-arsenal/live/559606",
     "d230614e6a0d9",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo?at_medium=RSS&amp;at_campaign=rss",
-    "sky_https://www.skysports.com/watch/video/13627902/goal-m-rashford-man-utd-2-0-nottm-forest"
+    "sky_https://www.skysports.com/watch/video/13627902/goal-m-rashford-man-utd-2-0-nottm-forest",
+    "d8cf5e52174be",
+    "bbc_https://www.bbc.co.uk/sport/football/videos/cwr775eg352lo?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
-    "england assistant barry on ipswich job shortlist",
-    "angliya yordamchisi barri ipswich ish bo yicha qisqa ro yxatda",
-    "ref watch maguire incident not a penalty as sherwood warns over reputation",
-    "ref watch maguayr bilan bo lgan voqea penalti emas chunki shervud obro si haqida ogohlantirmoqda",
     "watch and vote best pl saves and assists of 2026",
     "ko ring va ovoz bering 2026 yildagi eng yaxshi pl seyvlari va assistentlari",
     "january transfer needs for all 20 premier league teams",
@@ -1004,7 +1000,11 @@
     "lethal joao pedro returns in style did rogers predict it with fpl reveal",
     "o limga uchragan joau pedro o z uslubida qaytdi rojers buni fpl bilan bashorat qilganmi",
     "rashford scores first pl goal in two years to put man utd two up",
-    "reshford ikki yil ichida birinchi marta aplda gol urib manchester yunayted ni ikki ochkoga olib chiqdi"
+    "reshford ikki yil ichida birinchi marta aplda gol urib manchester yunayted ni ikki ochkoga olib chiqdi",
+    "man united move out of relegation zone with 2 0 win over nottingham forest",
+    "manchester yunayted nottingem forest ustidan 2 0 hisobida g alaba qozonib quyi ligaga tushib ketish zonasidan chiqib ketdi",
+    "pochettino so happy with win over forest",
+    "pochettino forest ustidan qozonilgan g alabadan juda xursand"
   ],
   "postedMatchResults": [
     "401932187",
@@ -1288,7 +1288,9 @@
     "401885351",
     "401879195",
     "365_4757878",
-    "401878735"
+    "401878735",
+    "365_4741939",
+    "365_4757244"
   ],
   "postedSquads": [
     "365_4819993",
@@ -1395,7 +1397,9 @@
     "401879195",
     "365_4819998",
     "365_4820726",
-    "365_4757878"
+    "365_4757878",
+    "365_4741939",
+    "401878735"
   ],
   "postedGoalVideos": [],
   "postedVideoIds": [
@@ -1615,6 +1619,23 @@
       ],
       "pendingGoalEdits": [],
       "updatedAt": 1798303337872
+    },
+    "401878735": {
+      "hs": 0,
+      "as": 0,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "streamLinks": {
+        "youtube": {
+          "url": "https://www.youtube.com/watch?v=IxdE8OndbB0",
+          "title": "Crystal Palace v. Arsenal",
+          "channelName": "Peacock"
+        },
+        "telegram": null
+      },
+      "updatedAt": 1798399685928,
+      "pendingGoalEdits": []
     },
     "401878736": {
       "hs": 0,
@@ -2699,23 +2720,41 @@
       "updatedAt": 1798393775397
     },
     "365_4820726": {
-      "hs": 43,
-      "as": 26,
+      "hs": 62,
+      "as": 56,
       "halftimePosted": false,
-      "lastAnnouncedScore": "43:26",
+      "lastAnnouncedScore": "62:56",
       "postedGoalKeys": [],
       "pendingGoalEdits": [
         {
-          "messageId": 1346,
+          "messageId": 1352,
           "isPhoto": true,
-          "hs": 43,
-          "as": 26,
-          "clock": "10:00",
+          "hs": 60,
+          "as": 54,
+          "clock": "09:10",
           "teamId": "",
-          "createdAt": 1798397500869
+          "createdAt": 1798399523880
+        },
+        {
+          "messageId": 1357,
+          "isPhoto": true,
+          "hs": 62,
+          "as": 54,
+          "clock": "08:40",
+          "teamId": "8661",
+          "createdAt": 1798399597954
+        },
+        {
+          "messageId": 1358,
+          "isPhoto": true,
+          "hs": 62,
+          "as": 56,
+          "clock": "08:34",
+          "teamId": "214",
+          "createdAt": 1798399649397
         }
       ],
-      "updatedAt": 1798397666415
+      "updatedAt": 1798399685977
     },
     "365_4757878": {
       "hs": 1,
@@ -2727,26 +2766,35 @@
         "899:21"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798397666415
+      "updatedAt": 1798399685977
     },
     "365_4819998": {
-      "hs": 39,
-      "as": 46,
+      "hs": 67,
+      "as": 71,
       "halftimePosted": false,
-      "lastAnnouncedScore": "39:46",
+      "lastAnnouncedScore": "67:71",
       "postedGoalKeys": [],
       "pendingGoalEdits": [
         {
-          "messageId": 1345,
+          "messageId": 1351,
           "isPhoto": true,
-          "hs": 39,
-          "as": 46,
-          "clock": "10:00",
+          "hs": 67,
+          "as": 71,
+          "clock": "JONLI",
           "teamId": "",
-          "createdAt": 1798397481542
+          "createdAt": 1798399508017
         }
       ],
-      "updatedAt": 1798397666310
+      "updatedAt": 1798399685954
+    },
+    "365_4741939": {
+      "hs": 0,
+      "as": 0,
+      "halftimePosted": true,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "pendingGoalEdits": [],
+      "updatedAt": 1798399685928
     }
   }
 }
