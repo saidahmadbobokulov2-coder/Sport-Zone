@@ -1,9 +1,8 @@
 {
   "lastScheduleDate": "2026-12-27-v7",
-  "lastHourlySyncKey": "2026-12-27-19",
-  "lastNewsBucketKey": "2026-12-27-19-5",
+  "lastHourlySyncKey": "2026-12-27-20",
+  "lastNewsBucketKey": "2026-12-27-20-2",
   "postedNewsIds": [
-    "3eb7ed0942cf0",
     "493fdfc70c2fd",
     "c651c5137eb6d",
     "d4bbd704a9ba4",
@@ -502,11 +501,10 @@
     "bbc_https://www.bbc.co.uk/sport/football/articles/cw8rrj268mdpo?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cmvggpk43q1vo?at_medium=RSS&amp;at_campaign=rss",
     "103ee0bf80559",
-    "f85c79c4228a9"
+    "f85c79c4228a9",
+    "3b856623ffe05"
   ],
   "postedNewsTitles": [
-    "recap carlos tevez s farewell as lionel messi leads star studded tribute at la bombonera",
-    "karlos tevesning xayrlashuvi haqida qisqacha ma lumot lionel messi la bombonera stadionida yulduzlarga bag ishlangan marosimga boshchilik qildi",
     "chelsea latest carra says chavarria too small to be premier league full back",
     "chelsi dagi so nggi yangiliklar karra chavarriya premer liga himoyachisi bo lish uchun juda kichikligini aytdi",
     "who has made troy s premier league team of the week",
@@ -1004,7 +1002,9 @@
     "al hilal boss simone inzaghi undergoes emergency surgery ahead of al nassr clash",
     "al hilol bosh murabbiyi simone inzagi al nasr ga qarshi o yin oldidan shoshilinch jarrohlik amaliyotidan o tdi",
     "roma coach gasperini gets 2 match ban after red card in lazio loss",
-    "roma bosh murabbiyi gasperini latsio ga qarshi o yinda qizil kartochka olgani uchun 2 o yinga diskvalifikatsiya qilindi"
+    "roma bosh murabbiyi gasperini latsio ga qarshi o yinda qizil kartochka olgani uchun 2 o yinga diskvalifikatsiya qilindi",
+    "ivan toney slams controversial offside as al ahli denied winner must be new rule",
+    "ivan toney bahsli ofsaydni tan oldi al ahli esa g olib golini rad etdi yangi qoida bo lishi kerak"
   ],
   "postedMatchResults": [
     "401932187",
@@ -1593,14 +1593,16 @@
     },
     "401878736": {
       "hs": 0,
-      "as": 1,
+      "as": 3,
       "halftimePosted": true,
-      "lastAnnouncedScore": "0:1",
+      "lastAnnouncedScore": "0:3",
       "postedGoalKeys": [
-        "363:7"
+        "363:7",
+        "363:56",
+        "363:62"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798383551853
+      "updatedAt": 1798385031678
     },
     "401878737": {
       "hs": 2,
@@ -2551,7 +2553,7 @@
         "9807:20"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798383551853
+      "updatedAt": 1798385031678
     }
   }
 }
