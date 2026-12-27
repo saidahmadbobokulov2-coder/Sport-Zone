@@ -1155,7 +1155,8 @@
     "365_4819996",
     "401885351",
     "365_4757248",
-    "365_4819997"
+    "365_4819997",
+    "401879195"
   ],
   "postedDailyResultsDates": [
     "2026-12-19",
@@ -2698,71 +2699,54 @@
       "updatedAt": 1798393775397
     },
     "365_4820726": {
-      "hs": 19,
-      "as": 15,
+      "hs": 43,
+      "as": 26,
       "halftimePosted": false,
-      "lastAnnouncedScore": "19:15",
+      "lastAnnouncedScore": "43:26",
       "postedGoalKeys": [],
       "pendingGoalEdits": [
         {
-          "messageId": 1342,
+          "messageId": 1346,
           "isPhoto": true,
-          "hs": 17,
-          "as": 15,
-          "clock": "02:04",
+          "hs": 43,
+          "as": 26,
+          "clock": "10:00",
           "teamId": "",
-          "createdAt": 1798395331574
-        },
-        {
-          "messageId": 1344,
-          "isPhoto": true,
-          "hs": 19,
-          "as": 15,
-          "clock": "02:04",
-          "teamId": "8661",
-          "createdAt": 1798395401003
+          "createdAt": 1798397500869
         }
       ],
-      "updatedAt": 1798395401803
+      "updatedAt": 1798397666415
     },
     "365_4757878": {
       "hs": 1,
-      "as": 0,
+      "as": 1,
       "halftimePosted": true,
-      "lastAnnouncedScore": "1:0",
+      "lastAnnouncedScore": "1:1",
       "postedGoalKeys": [
-        "14291:11"
+        "14291:11",
+        "899:21"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798395401803
+      "updatedAt": 1798397666415
     },
     "365_4819998": {
-      "hs": 14,
-      "as": 24,
+      "hs": 39,
+      "as": 46,
       "halftimePosted": false,
-      "lastAnnouncedScore": "14:24",
+      "lastAnnouncedScore": "39:46",
       "postedGoalKeys": [],
       "pendingGoalEdits": [
         {
-          "messageId": 1341,
+          "messageId": 1345,
           "isPhoto": true,
-          "hs": 14,
-          "as": 22,
-          "clock": "01:46",
-          "teamId": "208",
-          "createdAt": 1798395315721
-        },
-        {
-          "messageId": 1343,
-          "isPhoto": true,
-          "hs": 14,
-          "as": 24,
-          "clock": "01:19",
-          "teamId": "208",
-          "createdAt": 1798395385290
+          "hs": 39,
+          "as": 46,
+          "clock": "10:00",
+          "teamId": "",
+          "createdAt": 1798397481542
         }
       ],
-      "updatedAt": 1798395386091
+      "updatedAt": 1798397666310
     }
   }
 }
