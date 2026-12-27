@@ -1,9 +1,8 @@
 {
   "lastScheduleDate": "2026-12-27-v7",
-  "lastHourlySyncKey": "2026-12-27-20",
-  "lastNewsBucketKey": "2026-12-27-20-2",
+  "lastHourlySyncKey": "2026-12-27-21",
+  "lastNewsBucketKey": "2026-12-27-21-2",
   "postedNewsIds": [
-    "493fdfc70c2fd",
     "c651c5137eb6d",
     "d4bbd704a9ba4",
     "1f1709d232a35",
@@ -502,11 +501,10 @@
     "bbc_https://www.bbc.co.uk/sport/football/articles/cmvggpk43q1vo?at_medium=RSS&amp;at_campaign=rss",
     "103ee0bf80559",
     "f85c79c4228a9",
-    "3b856623ffe05"
+    "3b856623ffe05",
+    "338ee71218df3"
   ],
   "postedNewsTitles": [
-    "chelsea latest carra says chavarria too small to be premier league full back",
-    "chelsi dagi so nggi yangiliklar karra chavarriya premer liga himoyachisi bo lish uchun juda kichikligini aytdi",
     "who has made troy s premier league team of the week",
     "kim troy premer ligasida haftaning eng yaxshi jamoasi deb topildi",
     "aston villa latest ref was very fast to send gomes off says mcginn",
@@ -1004,7 +1002,9 @@
     "roma coach gasperini gets 2 match ban after red card in lazio loss",
     "roma bosh murabbiyi gasperini latsio ga qarshi o yinda qizil kartochka olgani uchun 2 o yinga diskvalifikatsiya qilindi",
     "ivan toney slams controversial offside as al ahli denied winner must be new rule",
-    "ivan toney bahsli ofsaydni tan oldi al ahli esa g olib golini rad etdi yangi qoida bo lishi kerak"
+    "ivan toney bahsli ofsaydni tan oldi al ahli esa g olib golini rad etdi yangi qoida bo lishi kerak",
+    "chelsea s jo o pedro nets sublime hat trick on return to sink coventry",
+    "chelsi futbolchisi jo o pedro koventri ni mag lub etib ajoyib xet trik qayd etdi"
   ],
   "postedMatchResults": [
     "401932187",
@@ -1149,7 +1149,8 @@
     "365_4819994",
     "365_4757881",
     "365_4819995",
-    "401878736"
+    "401878736",
+    "365_4757883"
   ],
   "postedDailyResultsDates": [
     "2026-12-19",
@@ -1286,7 +1287,8 @@
     "365_4819994",
     "365_4819995",
     "365_4819996",
-    "365_4820725"
+    "365_4820725",
+    "365_4819997"
   ],
   "postedKickoffs": [
     "401900846",
@@ -1378,7 +1380,8 @@
     "365_4819996",
     "365_4820725",
     "401885351",
-    "365_4757248"
+    "365_4757248",
+    "365_4819997"
   ],
   "postedGoalVideos": [],
   "postedVideoIds": [
@@ -1986,21 +1989,15 @@
       "updatedAt": 1797706916318
     },
     "401885351": {
-      "hs": 0,
+      "hs": 1,
       "as": 0,
-      "halftimePosted": false,
-      "lastAnnouncedScore": "",
-      "postedGoalKeys": [],
-      "streamLinks": {
-        "youtube": {
-          "url": "https://www.youtube.com/watch?v=0zaig3s4Iws",
-          "title": "Santa Clara Vs Estrela | Round 16 | 2026-27 Liga Portugal | Live Score Update",
-          "channelName": "Sports Updates By Anupam"
-        },
-        "telegram": null
-      },
-      "updatedAt": 1798386988852,
-      "pendingGoalEdits": []
+      "halftimePosted": true,
+      "lastAnnouncedScore": "1:0",
+      "postedGoalKeys": [
+        "12215:43"
+      ],
+      "pendingGoalEdits": [],
+      "updatedAt": 1798388612326
     },
     "401885358": {
       "hs": 2,
@@ -2584,69 +2581,81 @@
       "updatedAt": 1798386956290
     },
     "365_4820725": {
-      "hs": 21,
-      "as": 23,
+      "hs": 39,
+      "as": 47,
       "halftimePosted": false,
-      "lastAnnouncedScore": "21:23",
+      "lastAnnouncedScore": "39:47",
       "postedGoalKeys": [],
       "pendingGoalEdits": [
         {
-          "messageId": 1286,
+          "messageId": 1293,
           "isPhoto": true,
-          "hs": 16,
-          "as": 20,
-          "clock": "08:16",
-          "teamId": "210",
-          "createdAt": 1798386865162
-        },
-        {
-          "messageId": 1287,
-          "isPhoto": true,
-          "hs": 18,
-          "as": 23,
-          "clock": "07:45",
+          "hs": 39,
+          "as": 47,
+          "clock": "10:00",
           "teamId": "",
-          "createdAt": 1798386917268
-        },
-        {
-          "messageId": 1290,
-          "isPhoto": true,
-          "hs": 21,
-          "as": 23,
-          "clock": "07:15",
-          "teamId": "14052",
-          "createdAt": 1798386988052
+          "createdAt": 1798388458705
         }
       ],
-      "updatedAt": 1798386988852
+      "updatedAt": 1798388612304
     },
     "365_4757248": {
-      "hs": 0,
+      "hs": 1,
       "as": 0,
       "halftimePosted": true,
-      "lastAnnouncedScore": "",
-      "postedGoalKeys": [],
+      "lastAnnouncedScore": "1:0",
+      "postedGoalKeys": [
+        "935:43"
+      ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798386988852
+      "updatedAt": 1798388612326
     },
     "365_4819996": {
-      "hs": 22,
-      "as": 23,
+      "hs": 40,
+      "as": 43,
       "halftimePosted": false,
-      "lastAnnouncedScore": "22:23",
+      "lastAnnouncedScore": "40:43",
       "postedGoalKeys": [],
       "pendingGoalEdits": [
         {
-          "messageId": 1289,
+          "messageId": 1292,
           "isPhoto": true,
-          "hs": 22,
-          "as": 23,
-          "clock": "08:46",
-          "teamId": "222",
-          "createdAt": 1798386971939
+          "hs": 40,
+          "as": 43,
+          "clock": "10:00",
+          "teamId": "",
+          "createdAt": 1798388443111
         }
       ],
-      "updatedAt": 1798386972740
+      "updatedAt": 1798388612274
+    },
+    "365_4819997": {
+      "hs": 26,
+      "as": 24,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "26:24",
+      "postedGoalKeys": [],
+      "pendingGoalEdits": [
+        {
+          "messageId": 1300,
+          "isPhoto": true,
+          "hs": 26,
+          "as": 23,
+          "clock": "00:37",
+          "teamId": "14041",
+          "createdAt": 1798388524287
+        },
+        {
+          "messageId": 1301,
+          "isPhoto": true,
+          "hs": 26,
+          "as": 24,
+          "clock": "00:27",
+          "teamId": "14041",
+          "createdAt": 1798388575790
+        }
+      ],
+      "updatedAt": 1798388612326
     }
   }
 }
