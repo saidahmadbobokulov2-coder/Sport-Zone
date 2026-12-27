@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-27-v7",
-  "lastHourlySyncKey": "2026-12-27-22",
-  "lastNewsBucketKey": "2026-12-27-22-4",
+  "lastHourlySyncKey": "2026-12-27-23",
+  "lastNewsBucketKey": "2026-12-27-23-1",
   "postedNewsIds": [
-    "1f1709d232a35",
-    "215d341681c63",
     "83667bffa3d7f",
     "dcea4536efc3b",
     "14db1b91a7650",
@@ -502,13 +500,11 @@
     "3b856623ffe05",
     "338ee71218df3",
     "sky_https://www.skysports.com/football/crystal-palace-vs-arsenal/live/559606",
-    "d230614e6a0d9"
+    "d230614e6a0d9",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo?at_medium=RSS&amp;at_campaign=rss",
+    "sky_https://www.skysports.com/watch/video/13627902/goal-m-rashford-man-utd-2-0-nottm-forest"
   ],
   "postedNewsTitles": [
-    "athletic club vs real betis game highlights",
-    "atletik klubi va real betis o yinning asosiy lavhalari",
-    "is roberto mart nez the right man for the usmnt",
-    "roberto martines usmnt uchun to g ri odammi",
     "england assistant barry on ipswich job shortlist",
     "angliya yordamchisi barri ipswich ish bo yicha qisqa ro yxatda",
     "ref watch maguire incident not a penalty as sherwood warns over reputation",
@@ -1004,7 +1000,11 @@
     "crystal palace vs arsenal team news live",
     "kristal pelas arsenal jamoalari o rtasidagi jonli efirdagi anonas",
     "man united fans turn old trafford green and gold in latest protest against ownership",
-    "manchester yunayted muxlislari old trafford ga egalik huquqiga qarshi so nggi norozilik namoyishida yashil va oltin rangdagi liboslarni kiyishdi"
+    "manchester yunayted muxlislari old trafford ga egalik huquqiga qarshi so nggi norozilik namoyishida yashil va oltin rangdagi liboslarni kiyishdi",
+    "lethal joao pedro returns in style did rogers predict it with fpl reveal",
+    "o limga uchragan joau pedro o z uslubida qaytdi rojers buni fpl bilan bashorat qilganmi",
+    "rashford scores first pl goal in two years to put man utd two up",
+    "reshford ikki yil ichida birinchi marta aplda gol urib manchester yunayted ni ikki ochkoga olib chiqdi"
   ],
   "postedMatchResults": [
     "401932187",
@@ -1154,7 +1154,8 @@
     "365_4820725",
     "365_4819996",
     "401885351",
-    "365_4757248"
+    "365_4757248",
+    "365_4819997"
   ],
   "postedDailyResultsDates": [
     "2026-12-19",
@@ -1285,7 +1286,8 @@
     "365_4757883",
     "401885351",
     "401879195",
-    "365_4757878"
+    "365_4757878",
+    "401878735"
   ],
   "postedSquads": [
     "365_4819993",
@@ -1293,7 +1295,9 @@
     "365_4819995",
     "365_4819996",
     "365_4820725",
-    "365_4819997"
+    "365_4819997",
+    "365_4819998",
+    "365_4820726"
   ],
   "postedKickoffs": [
     "401900846",
@@ -1387,7 +1391,10 @@
     "401885351",
     "365_4757248",
     "365_4819997",
-    "401879195"
+    "401879195",
+    "365_4819998",
+    "365_4820726",
+    "365_4757878"
   ],
   "postedGoalVideos": [],
   "postedVideoIds": [
@@ -1676,7 +1683,7 @@
         "360:51"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798393759081
+      "updatedAt": 1798395370055
     },
     "401879196": {
       "hs": 0,
@@ -2689,6 +2696,73 @@
         }
       ],
       "updatedAt": 1798393775397
+    },
+    "365_4820726": {
+      "hs": 19,
+      "as": 15,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "19:15",
+      "postedGoalKeys": [],
+      "pendingGoalEdits": [
+        {
+          "messageId": 1342,
+          "isPhoto": true,
+          "hs": 17,
+          "as": 15,
+          "clock": "02:04",
+          "teamId": "",
+          "createdAt": 1798395331574
+        },
+        {
+          "messageId": 1344,
+          "isPhoto": true,
+          "hs": 19,
+          "as": 15,
+          "clock": "02:04",
+          "teamId": "8661",
+          "createdAt": 1798395401003
+        }
+      ],
+      "updatedAt": 1798395401803
+    },
+    "365_4757878": {
+      "hs": 1,
+      "as": 0,
+      "halftimePosted": true,
+      "lastAnnouncedScore": "1:0",
+      "postedGoalKeys": [
+        "14291:11"
+      ],
+      "pendingGoalEdits": [],
+      "updatedAt": 1798395401803
+    },
+    "365_4819998": {
+      "hs": 14,
+      "as": 24,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "14:24",
+      "postedGoalKeys": [],
+      "pendingGoalEdits": [
+        {
+          "messageId": 1341,
+          "isPhoto": true,
+          "hs": 14,
+          "as": 22,
+          "clock": "01:46",
+          "teamId": "208",
+          "createdAt": 1798395315721
+        },
+        {
+          "messageId": 1343,
+          "isPhoto": true,
+          "hs": 14,
+          "as": 24,
+          "clock": "01:19",
+          "teamId": "208",
+          "createdAt": 1798395385290
+        }
+      ],
+      "updatedAt": 1798395386091
     }
   }
 }
