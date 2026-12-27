@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-27-v7",
-  "lastHourlySyncKey": "2026-12-27-11",
-  "lastNewsBucketKey": "2026-12-27-10-1",
+  "lastHourlySyncKey": "2026-12-27-12",
+  "lastNewsBucketKey": "2026-12-27-12-2",
   "postedNewsIds": [
-    "bd0bcf8ce38db",
-    "41036e9ff2bce",
     "9ad78c30d0829",
     "35a7ac88f8084",
     "a88287972094b",
@@ -502,13 +500,11 @@
     "bbc_https://www.bbc.co.uk/sport/articles/cv366e94dpn1o?at_medium=RSS&amp;at_campaign=rss",
     "3e223af46bbf6",
     "bbc_https://www.bbc.co.uk/sport/football/videos/cmn55rd2pvp2o?at_medium=RSS&amp;at_campaign=rss",
-    "bbc_https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo?at_medium=RSS&amp;at_campaign=rss",
+    "bbc_https://www.bbc.co.uk/sport/football/videos/cxr5g111v2dlo?at_medium=RSS&amp;at_campaign=rss",
+    "c293a0a45f28a"
   ],
   "postedNewsTitles": [
-    "poch says bottom three a disaster as arteta fumes at man utd penalty",
-    "poch quyi uchlik falokat deb aytdi arteta esa manchester yunayted ning penaltisidan norozi",
-    "man utd bottom of the table at christmas what does history tell us",
-    "rojdestvoda manchester yunayted turnir jadvalining pastki qismida tarix bizga nimani aytadi",
     "burnley under transfer embargo for late accounts",
     "byornli kech hisoblar uchun transfer embargosi ostida",
     "chelsea vs aston villa live",
@@ -1004,7 +1000,11 @@
     "you have to think to change something maresca on donnarumma error",
     "biror narsani o zgartirish uchun o ylash kerak mareska donnarummaning xatosi haqida",
     "doku spares donnarumma s blushes as man city beat newcastle",
-    "doku donnarummaning xijolatini qaytardi man siti esa nyukasl ni mag lub etdi"
+    "doku donnarummaning xijolatini qaytardi man siti esa nyukasl ni mag lub etdi",
+    "contentious hull equaliser earns draw with liverpool",
+    "xall ning bahsli durang o yini liverpul bilan durang natijaga olib keldi",
+    "ellery balcombe keeps clean sheet on premier league debut 19 years after joining brentford",
+    "elleri balcombe brentfordga qo shilganidan 19 yil o tib premer ligadagi debyutida darvozasini daxlsiz ushlab turdi"
   ],
   "postedMatchResults": [
     "401932187",
