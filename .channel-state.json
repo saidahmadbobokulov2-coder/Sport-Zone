@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-28-v7",
-  "lastHourlySyncKey": "2026-12-28-20",
-  "lastNewsBucketKey": "2026-12-28-20-1",
+  "lastHourlySyncKey": "2026-12-28-21",
+  "lastNewsBucketKey": "2026-12-28-21-0",
   "postedNewsIds": [
-    "5de069b2d4799",
-    "e38c40a11b979",
     "7a765217116be",
     "0ee11a4ad5ee3",
     "a9df2275d70cb",
@@ -502,13 +500,11 @@
     "0ae1003227703",
     "3c6c3512ca4a8",
     "sky_https://www.skysports.com/football/live-blog/11095/13548674/hull-city-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-    "bbc_https://www.bbc.co.uk/sport/football/videos/cm5y1777qqrpo?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/football/videos/cm5y1777qqrpo?at_medium=RSS&amp;at_campaign=rss",
+    "a8e32df597758",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/c3j448758708o?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
-    "gazetalar espanyol hujumchisi fernandes yanvar oyida manchester yunayted ning asosiy maqsadi",
-    "leboeuf believes palmer needs to wake up after chelsea s defeat vs aston villa",
-    "leboeufning fikricha palmer chelsi ning aston villa ga qarshi mag lubiyatidan keyin uyg onishi kerak",
-    "ipswich close to appointing england assistant barry",
     "ipsvich angliya terma jamoasi yordamchisi barrini tayinlashga yaqin",
     "every premier league club s january transfer plans revealed",
     "premer liga klublarining yanvar oyidagi transfer rejalari ma lum bo ldi",
@@ -1004,7 +1000,11 @@
     "hull latest luck not behind bright start insists holden",
     "xallning so nggi yangiliklari xoldenning ta kidlashicha yorqin start ortida omad yo q",
     "joao pedro scores hat trick as chelsea win at coventry",
-    "joao pedro xet trik qayd etib chelsi ga koventri ustidan g alaba keltirdi"
+    "joao pedro xet trik qayd etib chelsi ga koventri ustidan g alaba keltirdi",
+    "real madrid s vin cius j nior to join barcelona why story isn t all it seems",
+    "real madrid futbolchisi vinisius junior barselona ga o tadimi nima uchun bu voqea shunchaki ko rinmayapti",
+    "sunderland great kerr dies aged 79",
+    "sanderlend ning buyuk futbolchisi kerr 79 yoshida vafot etdi"
   ],
   "postedMatchResults": [
     "401938084",
