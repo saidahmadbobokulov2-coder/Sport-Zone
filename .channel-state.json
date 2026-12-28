@@ -1,6 +1,6 @@
 {
   "lastScheduleDate": "2026-12-28-v7",
-  "lastHourlySyncKey": "2026-12-29-0",
+  "lastHourlySyncKey": "2026-12-29-1",
   "lastNewsBucketKey": "2026-12-29-0-3",
   "postedNewsIds": [
     "bbc_https://www.bbc.co.uk/sport/football/articles/cmx272925q9do?at_medium=RSS&amp;at_campaign=rss",
@@ -1007,8 +1007,6 @@
     "everton egalari inqiroz markazida ammo moyes ham aybni o z zimmasiga olishi kerak"
   ],
   "postedMatchResults": [
-    "401938067",
-    "401938069",
     "401900848",
     "401900850",
     "401938068",
@@ -1156,7 +1154,9 @@
     "401878735",
     "365_4819999",
     "365_4757880",
-    "365_4932891"
+    "365_4932891",
+    "401885354",
+    "365_4757244"
   ],
   "postedDailyResultsDates": [
     "2026-12-19",
@@ -1296,7 +1296,8 @@
     "401885354",
     "401885355",
     "365_4757246",
-    "365_4757241"
+    "365_4757241",
+    "401885352"
   ],
   "postedSquads": [
     "365_4819993",
@@ -2085,7 +2086,7 @@
         "3699:29"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798486491553
+      "updatedAt": 1798488716525
     },
     "401885358": {
       "hs": 2,
