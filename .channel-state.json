@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-28-v7",
-  "lastHourlySyncKey": "2026-12-28-8",
-  "lastNewsBucketKey": "2026-12-28-8-4",
+  "lastHourlySyncKey": "2026-12-28-9",
+  "lastNewsBucketKey": "2026-12-28-9-4",
   "postedNewsIds": [
-    "bbc_https://www.bbc.co.uk/sport/football/articles/cm4gnnn93nzgo?at_medium=RSS&amp;at_campaign=rss",
-    "2c61b63015dac",
     "bbc_https://www.bbc.co.uk/sport/articles/ck7822nvnxq8o?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/ck3wgwpjpypjo?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/videos/c6pqrrevpzw1o?at_medium=RSS&amp;at_campaign=rss",
@@ -502,12 +500,11 @@
     "68582753c0f7e",
     "sky_https://www.skysports.com/football/news/11095/13627979/inter-milan-to-offer-gianluigi-donnarumma-a-man-city-exit-paper-talk",
     "bbc_https://www.bbc.co.uk/sport/football/videos/cmn00ygz8y07o?at_medium=RSS&amp;at_campaign=rss",
-    "sky_https://www.skysports.com/football/news/11095/13627908/arsenal-accused-of-complacency-after-crystal-palace-draw-as-premier-league-lead-cut-to-four-points"
+    "sky_https://www.skysports.com/football/news/11095/13627908/arsenal-accused-of-complacency-after-crystal-palace-draw-as-premier-league-lead-cut-to-four-points",
+    "4a8f447a1a5eb",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cqn44m149vjro?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
-    "southampton fined 80k over inflammatory behaviour in boro match",
-    "sautgempton boro o yinidagi yallig lanish harakati uchun 80 ming funt jarimaga tortdi",
-    "ozarbayjon prezidenti",
     "futbol klubi shunchaki maydondagi 90 daqiqalik o yin degani emas",
     "arsenal s clashes with man utd and liverpool among games live on sky in february",
     "fevral oyida sky telekanalida jonli efirda arsenal ning manchester yunayted va liverpul bilan o yinlarini tomosha qiling",
@@ -1004,7 +1001,10 @@
     "how rashford gave man utd something different in number nine role",
     "rashford manchester yunayted ga to qqizinchi raqamli rolda qanday qilib boshqacha narsa berdi",
     "keane complacent arsenal slacking and giving teams hope",
-    "kin xotirjam arsenal sustlashmoqda va jamoalarga umid baxsh etmoqda"
+    "kin xotirjam arsenal sustlashmoqda va jamoalarga umid baxsh etmoqda",
+    "arsenal drop points as late palace goal leaves gap to man city at 4",
+    "rashford ends two year wait for man utd goal but no corner turned yet",
+    "reshford manchester yunayted ga gol urish uchun ikki yillik kutishga chek qo ydi ammo hali burchak zarbasi yo q"
   ],
   "postedMatchResults": [
     "401938084",
