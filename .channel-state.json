@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-28-v7",
   "lastHourlySyncKey": "2026-12-28-7",
-  "lastNewsBucketKey": "2026-12-28-4-4",
+  "lastNewsBucketKey": "2026-12-28-7-5",
   "postedNewsIds": [
-    "sky_https://www.skysports.com/football/news/11095/13625225/arsenal-chelsea-and-man-city-discover-womens-champions-league-knockout-round-opponents",
-    "7343ad264333e",
     "e16f00c4b910a",
     "47ff952871a5d",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cm4gnnn93nzgo?at_medium=RSS&amp;at_campaign=rss",
@@ -502,13 +500,11 @@
     "681b16377d2cc",
     "9335139754ba7",
     "072979053df90",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/ck86634eg437o?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/football/articles/ck86634eg437o?at_medium=RSS&amp;at_campaign=rss",
+    "68582753c0f7e",
+    "sky_https://www.skysports.com/football/news/11095/13627979/inter-milan-to-offer-gianluigi-donnarumma-a-man-city-exit-paper-talk"
   ],
   "postedNewsTitles": [
-    "man utd target watkins has no interest in premier league return",
-    "myu ning maqsadli maqsadi uotkinsning premer ligaga qaytishiga qiziqishi yo q",
-    "why manzambi is such a fun addition to the premier league",
-    "nima uchun manzambi premer ligaga juda qiziqarli qo shimcha",
     "man city appeal hearing concludes this is what happens now",
     "man siti apellyatsiyasi yakunlandi hozir shunday bo ladi",
     "scotland forward davidson to join tottenham",
@@ -1004,7 +1000,11 @@
     "nicol chelsea won t win the premier league relying on jo o pedro",
     "nikol chelsi jo o pedroga tayanib premer ligada g alaba qozona olmaydi",
     "two wins and no clean sheets in nine arsenal keep giving other clubs hope",
-    "to qqizta o yinda ikkita g alaba va quruq o yin ko rsatilmadi arsenal boshqa klublarga umid baxsh etishda davom etmoqda"
+    "to qqizta o yinda ikkita g alaba va quruq o yin ko rsatilmadi arsenal boshqa klublarga umid baxsh etishda davom etmoqda",
+    "common sense is just not used in this scenario don on ref sidelining joe gomez espn fc",
+    "bu stsenariyda sog lom fikrdan foydalanilmayapti don hakam jo gomesni chetga surib qo ygani haqida espn fc",
+    "papers inter milan to offer donnarumma a man city exit",
+    "hujjatlar inter donnarummaga manchester siti dan ketishni taklif qilmoqchimi"
   ],
   "postedMatchResults": [
     "401938084",
