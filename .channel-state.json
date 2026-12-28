@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-28-v7",
-  "lastHourlySyncKey": "2026-12-28-22",
-  "lastNewsBucketKey": "2026-12-28-22-3",
+  "lastHourlySyncKey": "2026-12-28-23",
+  "lastNewsBucketKey": "2026-12-28-23-0",
   "postedNewsIds": [
-    "48ed0d577ee89",
-    "21c0274e28e16",
     "a236ca6ea8a4c",
     "daa750ee48907",
     "bea584ae2bb9d",
@@ -502,13 +500,11 @@
     "sky_https://www.skysports.com/football/news/11095/13627816/geronimo-rulli-who-is-the-manchester-city-goalkeeper-set-to-replace-gianluigi-donnarumma-in-enzo-marescas-side",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cmrllky4k6k2o?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cqzrrl5lxvlgo?at_medium=RSS&amp;at_campaign=rss",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/cqkgg05yk2k8o?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cqkgg05yk2k8o?at_medium=RSS&amp;at_campaign=rss",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/c8kggyk2q14do?at_medium=RSS&amp;at_campaign=rss",
+    "sky_https://www.skysports.com/football/news/11095/13628032/premier-league-talking-points-as-spurs-face-brighton-test-man-utd-chase-back-to-back-wins-aston-villa-and-liverpool-prepare-for-shoot-out"
   ],
   "postedNewsTitles": [
-    "forestdagi so nggi yangiliklar norvich darvozaboni ijaraga olish taklifi rad etildi",
-    "the teenager capped by three countries and tipped to replace kane",
-    "o smir uchta mamlakat terma jamoasi safida to p surdi va keynning o rnini egallashi kutilmoqda",
-    "getafe vs levante game highlights",
     "getafe va levante o yinning asosiy voqealari",
     "murod xolmuhammedovni tabriklaymiz",
     "alav s vs elche game highlights",
@@ -1004,7 +1000,11 @@
     "man utd transfer stance could open door to amad exit",
     "manchester yunayted ning transfer pozitsiyasi amadning ketishiga yo l ochishi mumkin",
     "hibs hit with double stand closure over pyrotechnics displays",
-    "pirotexnika displeylari ustida ikki tomonlama stend bilan yopiladigan hibslar urildi"
+    "pirotexnika displeylari ustida ikki tomonlama stend bilan yopiladigan hibslar urildi",
+    "scoring 1 000 goals would top winning ballon d or ronaldo",
+    "ronaldu oltin to p ni yutishda 1000 ta gol urish eng yuqori ko rsatkich bo lardi",
+    "pl talking points spurs attack face tough test as pressure ramps up on moyes",
+    "pl haqida gap ketganda moyesga bosim kuchaygan sari tottenxem hujumi qiyin sinovga duch kelmoqda"
   ],
   "postedMatchResults": [
     "401938084",
@@ -1293,7 +1293,8 @@
     "365_4741939",
     "365_4757244",
     "365_4757880",
-    "401885354"
+    "401885354",
+    "401885355"
   ],
   "postedSquads": [
     "365_4819993",
@@ -1405,7 +1406,10 @@
     "365_4741939",
     "401878735",
     "365_4819999",
-    "365_4757880"
+    "365_4757880",
+    "365_4932891",
+    "401885354",
+    "365_4757244"
   ],
   "postedGoalVideos": [],
   "postedVideoIds": [
@@ -2053,6 +2057,23 @@
       ],
       "pendingGoalEdits": [],
       "updatedAt": 1798392112601
+    },
+    "401885354": {
+      "hs": 0,
+      "as": 0,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "streamLinks": {
+        "youtube": {
+          "url": "https://www.youtube.com/watch?v=4Z3rv-Q8EWU",
+          "title": "Maritimo Vs Braga | Round 16 | 2026-27 Liga Portugal | Live Score Update",
+          "channelName": "Sports Updates By Anupam"
+        },
+        "telegram": null
+      },
+      "updatedAt": 1798481569007,
+      "pendingGoalEdits": []
     },
     "401885358": {
       "hs": 2,
@@ -2842,6 +2863,24 @@
       ],
       "pendingGoalEdits": [],
       "updatedAt": 1798409900186
+    },
+    "365_4932891": {
+      "hs": 0,
+      "as": 0,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "updatedAt": 1798481569007,
+      "pendingGoalEdits": []
+    },
+    "365_4757244": {
+      "hs": 0,
+      "as": 0,
+      "halftimePosted": true,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "pendingGoalEdits": [],
+      "updatedAt": 1798481569007
     }
   }
 }
