@@ -1,10 +1,8 @@
 {
-  "lastScheduleDate": "2026-12-28-v7",
-  "lastHourlySyncKey": "2026-12-29-3",
-  "lastNewsBucketKey": "2026-12-29-3-2",
+  "lastScheduleDate": "2026-12-29-v7",
+  "lastHourlySyncKey": "2026-12-29-4",
+  "lastNewsBucketKey": "2026-12-29-4-0",
   "postedNewsIds": [
-    "sky_https://www.skysports.com/football/live-blog/11095/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-    "sky_https://www.skysports.com/football/news/11095/13624532/fran-kirby-brighton-women-midfielder-on-chelsea-women-career-and-seagulls-progress-ahead-of-wsl-clash",
     "sky_https://www.skysports.com/football/birmingham-city-vs-west-ham-united/live/560750",
     "bbc_https://www.bbc.co.uk/sport/football/articles/c9vg2g8ejk0no?at_medium=RSS&amp;at_campaign=rss",
     "99b971eec173f",
@@ -502,13 +500,11 @@
     "bbc_https://www.bbc.co.uk/sport/football/videos/cr3wg3339eeyo?at_medium=RSS&amp;at_campaign=rss",
     "6c8c5ec4ebfe6",
     "sky_https://www.skysports.com/football/news/11095/13628206/rayan-cherki-considering-his-future-at-manchester-city-after-losing-starting-place-paper-talk",
-    "20f678fc76417"
+    "20f678fc76417",
+    "e252cd23f5cad",
+    "sky_https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours"
   ],
   "postedNewsTitles": [
-    "o reilly agrees contract extension as man city appeal verdict looms",
-    "o reyli man siti ustidan apellyatsiya hukmi yaqinlashar ekan shartnomani uzaytirishga rozi",
-    "maresca happy with donnarumma despite mistakes",
-    "mareska xatolarga qaramay donnarumma bilan xursand",
     "maresca admits man city need to rest haaland",
     "mareska man siti xalandga dam berish kerakligini tan oldi",
     "piero hincapi signs new long term arsenal contract",
@@ -1004,11 +1000,13 @@
     "papers cherki considering his man city future",
     "hujjatlar cherki man siti dagi kelajagini o ylamoqda",
     "transfer rumors news arsenal man united eye ollie watkins after teammate row",
-    "transfer mish mishlari va yangiliklar arsenal va manchester yunayted jamoadoshlari o rtasidagi janjaldan keyin olli uotkinsga qiziqish bildirmoqda"
+    "transfer mish mishlari va yangiliklar arsenal va manchester yunayted jamoadoshlari o rtasidagi janjaldan keyin olli uotkinsga qiziqish bildirmoqda",
+    "could arsenal return to sign vin cius j nior in january",
+    "arsenal yanvarda vinisius juniorni sotib olish uchun qaytishi mumkinmi",
+    "transfer centre live retire after 1 000 goals ronaldo gives update on future",
+    "transfer markazi jonli efirda 1000 ta goldan keyin nafaqaga chiqmoqchimisiz ronaldu kelajagi haqida ma lumot berdi"
   ],
   "postedMatchResults": [
-    "401900850",
-    "401938068",
     "401938073",
     "401932186",
     "401938070",
@@ -1156,7 +1154,9 @@
     "365_4932891",
     "401885354",
     "365_4757244",
-    "401885355"
+    "401885355",
+    "365_4757246",
+    "401885352"
   ],
   "postedDailyResultsDates": [
     "2026-12-19",
@@ -1165,7 +1165,8 @@
     "2026-12-22",
     "2026-12-23",
     "2026-12-26",
-    "2026-12-27"
+    "2026-12-27",
+    "2026-12-28"
   ],
   "postedLineups": [
     "401900848",
