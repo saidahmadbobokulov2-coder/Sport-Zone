@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-28-v7",
-  "lastHourlySyncKey": "2026-12-28-9",
-  "lastNewsBucketKey": "2026-12-28-9-4",
+  "lastHourlySyncKey": "2026-12-28-10",
+  "lastNewsBucketKey": "2026-12-28-10-4",
   "postedNewsIds": [
-    "bbc_https://www.bbc.co.uk/sport/articles/ck7822nvnxq8o?at_medium=RSS&amp;at_campaign=rss",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/ck3wgwpjpypjo?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/videos/c6pqrrevpzw1o?at_medium=RSS&amp;at_campaign=rss",
     "1a3c296595437",
     "8791fc488d062",
@@ -502,13 +500,11 @@
     "bbc_https://www.bbc.co.uk/sport/football/videos/cmn00ygz8y07o?at_medium=RSS&amp;at_campaign=rss",
     "sky_https://www.skysports.com/football/news/11095/13627908/arsenal-accused-of-complacency-after-crystal-palace-draw-as-premier-league-lead-cut-to-four-points",
     "4a8f447a1a5eb",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/cqn44m149vjro?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cqn44m149vjro?at_medium=RSS&amp;at_campaign=rss",
+    "842d034e21840",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cr744enppxeeo?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
-    "futbol klubi shunchaki maydondagi 90 daqiqalik o yin degani emas",
-    "arsenal s clashes with man utd and liverpool among games live on sky in february",
-    "fevral oyida sky telekanalida jonli efirda arsenal ning manchester yunayted va liverpul bilan o yinlarini tomosha qiling",
-    "kerr to rejoin chelsea just six months after leaving",
     "kerr chelsi ga qaytdi ketganidan atigi olti oy o tgach",
     "club legend kerr to rejoin chelsea women",
     "klub afsonasi kerr chelsi ayollar jamoasiga qaytdi",
@@ -1004,7 +1000,11 @@
     "kin xotirjam arsenal sustlashmoqda va jamoalarga umid baxsh etmoqda",
     "arsenal drop points as late palace goal leaves gap to man city at 4",
     "rashford ends two year wait for man utd goal but no corner turned yet",
-    "reshford manchester yunayted ga gol urish uchun ikki yillik kutishga chek qo ydi ammo hali burchak zarbasi yo q"
+    "reshford manchester yunayted ga gol urish uchun ikki yillik kutishga chek qo ydi ammo hali burchak zarbasi yo q",
+    "maresca confident man city s appeal won t affect january signings",
+    "mareska man siti ning murojaati yanvar oyidagi xaridlarga ta sir qilmasligiga ishonadi",
+    "disasi defiant tzolis struggles palace v arsenal ratings",
+    "disasi qarshilik ko rsatdi tzolis qiynaldi palas arsenal reytinglari"
   ],
   "postedMatchResults": [
     "401938084",
