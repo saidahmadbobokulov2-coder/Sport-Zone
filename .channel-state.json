@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-28-v7",
-  "lastHourlySyncKey": "2026-12-28-11",
-  "lastNewsBucketKey": "2026-12-28-11-3",
+  "lastHourlySyncKey": "2026-12-28-12",
+  "lastNewsBucketKey": "2026-12-28-12-5",
   "postedNewsIds": [
-    "8791fc488d062",
-    "bbc_https://www.bbc.co.uk/sport/football/videos/cr4gngwy0l24o?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/c98r7r5pdrejo?at_medium=RSS&amp;at_campaign=rss",
     "64a32650655fa",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cm79p57xg881o?at_medium=RSS&amp;at_campaign=rss",
@@ -502,12 +500,11 @@
     "842d034e21840",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cr744enppxeeo?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cmrrr0zeq18eo?at_medium=RSS&amp;at_campaign=rss",
-    "sky_https://www.skysports.com/watch/video/13627946/crystal-palace-1-1-arsenal-premier-league-highlights"
+    "sky_https://www.skysports.com/watch/video/13627946/crystal-palace-1-1-arsenal-premier-league-highlights",
+    "sky_https://www.skysports.com/football/crystal-palace-vs-arsenal/report/559606",
+    "1f133cff4f8eb"
   ],
   "postedNewsTitles": [
-    "man utd consider toney move as january striker search intensifies",
-    "myu yanvar oyida hujumchi qidirish kuchayib borayotgani sababli tonining o tishi haqida o ylamoqda",
-    "emotional jude bellingham humbled to receive freedom of dudley",
     "hissiyotli jude bellingham dadli erkinligini qabul qilish uchun kamtar bo ldi",
     "ruiz leaves brighton after only four months",
     "ruiz atigi to rt oydan keyin braytonni tark etadi",
@@ -1004,7 +1001,10 @@
     "totally obsessed fabregas tipped for top as coach",
     "fabregas bosh murabbiy bo lishni taklif qildi",
     "disasi punishes wasteful arsenal as palace fightback for late draw",
-    "disasi isrofgar arsenal ni kech qur a uchun saroy kurashi sifatida jazoladi"
+    "disasi isrofgar arsenal ni kech qur a uchun saroy kurashi sifatida jazoladi",
+    "crystal palace fight back to frustrate arsenal in draw",
+    "kristal pelas arsenal ni durang o yinda mag lub etish uchun javob qaytardi",
+    "pochettino i want rashford to stay at manchester united"
   ],
   "postedMatchResults": [
     "401938084",
