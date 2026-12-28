@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-28-v7",
-  "lastHourlySyncKey": "2026-12-28-12",
-  "lastNewsBucketKey": "2026-12-28-12-5",
+  "lastHourlySyncKey": "2026-12-28-13",
+  "lastNewsBucketKey": "2026-12-28-13-5",
   "postedNewsIds": [
-    "bbc_https://www.bbc.co.uk/sport/football/articles/c98r7r5pdrejo?at_medium=RSS&amp;at_campaign=rss",
-    "64a32650655fa",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cm79p57xg881o?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/c64gnn74r9y3o?at_medium=RSS&amp;at_campaign=rss",
     "6c8c5ec4ebfe6",
@@ -502,13 +500,11 @@
     "bbc_https://www.bbc.co.uk/sport/football/articles/cmrrr0zeq18eo?at_medium=RSS&amp;at_campaign=rss",
     "sky_https://www.skysports.com/watch/video/13627946/crystal-palace-1-1-arsenal-premier-league-highlights",
     "sky_https://www.skysports.com/football/crystal-palace-vs-arsenal/report/559606",
-    "1f133cff4f8eb"
+    "1f133cff4f8eb",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/c6gmr3140r9zo?at_medium=RSS&amp;at_campaign=rss",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/c65yyd0nne8no?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
-    "hissiyotli jude bellingham dadli erkinligini qabul qilish uchun kamtar bo ldi",
-    "ruiz leaves brighton after only four months",
-    "ruiz atigi to rt oydan keyin braytonni tark etadi",
-    "six members of maradona s medical team guilty of contributing to his death",
     "maradona tibbiy guruhining olti a zosi uning o limiga hissa qo shganlikda aybdor",
     "unai emery aston villa s win at chelsea is my christmas",
     "unai emeri aston villa ning chelsi dagi g alabasi bu mening rojdestvom",
@@ -1004,7 +1000,11 @@
     "disasi isrofgar arsenal ni kech qur a uchun saroy kurashi sifatida jazoladi",
     "crystal palace fight back to frustrate arsenal in draw",
     "kristal pelas arsenal ni durang o yinda mag lub etish uchun javob qaytardi",
-    "pochettino i want rashford to stay at manchester united"
+    "pochettino i want rashford to stay at manchester united",
+    "player farming and loyalty bonuses inside football s loan market",
+    "futbolchi fermerligi va sodiqlik bonuslari futbolning kredit bozorida",
+    "inter weigh up donnarumma move monday s gossip",
+    "inter donnarummaning harakatini tortishdi dushanba kungi g iybat"
   ],
   "postedMatchResults": [
     "401938084",
