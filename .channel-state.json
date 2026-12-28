@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-28-v7",
-  "lastHourlySyncKey": "2026-12-28-23",
-  "lastNewsBucketKey": "2026-12-28-23-5",
+  "lastHourlySyncKey": "2026-12-29-0",
+  "lastNewsBucketKey": "2026-12-29-0-3",
   "postedNewsIds": [
-    "bea584ae2bb9d",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/cmgrevlzevzwo?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cmx272925q9do?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cm9q88v15x15o?at_medium=RSS&amp;at_campaign=rss",
     "e0d67195d5bae",
@@ -502,13 +500,11 @@
     "bbc_https://www.bbc.co.uk/sport/football/articles/c8kggyk2q14do?at_medium=RSS&amp;at_campaign=rss",
     "sky_https://www.skysports.com/football/news/11095/13628032/premier-league-talking-points-as-spurs-face-brighton-test-man-utd-chase-back-to-back-wins-aston-villa-and-liverpool-prepare-for-shoot-out",
     "sky_https://www.skysports.com/football/news/11095/13628176/should-players-get-a-red-card-for-feigning-injury-after-mason-mount-and-ousmane-diomande-went-down-in-man-utd-vs-nottingham-forest",
-    "408317a2657ec"
+    "408317a2657ec",
+    "bbc_https://www.bbc.co.uk/sounds/play/live:bbc_radio_five_live?at_medium=RSS&amp;at_campaign=rss",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/c6jrr8v1y9e5o?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
-    "mart nez hopes to continue the usmnt s great momentum",
-    "martines usmntning katta sur ati ni davom ettirishga umid qilmoqda",
-    "what happened to us can happen today man utd s relegation warning",
-    "biz bilan sodir bo lgan voqea bugun sodir bo lishi mumkin myu ning quyi ligaga tushishi haqida ogohlantirish",
     "roberto de zerbi would rather lose than see tottenham dive to win a penalty",
     "roberto de zerbi tottenxem penaltidan gol urishdan ko ra mag lubiyatni afzal ko radi",
     "nigeria proud of amaju pinnick s 2030 fifa world cup appointment",
@@ -1004,10 +1000,13 @@
     "should players be sent off for feigning injury",
     "o yinchilar jarohat olganliklari uchun maydondan chetlatilishi kerakmi",
     "man united move out of relegation zone with win over forest",
-    "manchester yunayted forest ustidan g alaba qozonib quyi ligaga tushib ketish zonasidan chiqib ketdi"
+    "manchester yunayted forest ustidan g alaba qozonib quyi ligaga tushib ketish zonasidan chiqib ketdi",
+    "monday night club",
+    "dushanba tungi klubi",
+    "everton owners at heart of crisis but moyes must also take blame",
+    "everton egalari inqiroz markazida ammo moyes ham aybni o z zimmasiga olishi kerak"
   ],
   "postedMatchResults": [
-    "401938084",
     "401938067",
     "401938069",
     "401900848",
@@ -1156,7 +1155,8 @@
     "365_4741939",
     "401878735",
     "365_4819999",
-    "365_4757880"
+    "365_4757880",
+    "365_4932891"
   ],
   "postedDailyResultsDates": [
     "2026-12-19",
@@ -1294,7 +1294,9 @@
     "365_4757244",
     "365_4757880",
     "401885354",
-    "401885355"
+    "401885355",
+    "365_4757246",
+    "365_4757241"
   ],
   "postedSquads": [
     "365_4819993",
@@ -1452,7 +1454,8 @@
     "DK_X-lkAfFw",
     "hMc7MeZUtvY",
     "YeofakPV12w",
-    "pvoZZMLiUak"
+    "pvoZZMLiUak",
+    "Cr-CN-9Ah6Q"
   ],
   "postedVideoTitles": [
     "maguire headbutts heaven episode 4 the mockumentary crystal palace 2 1 manchester united",
@@ -1487,7 +1490,8 @@
     "donnana pro max the best sale of the century",
     "which club would you like to see vini wearing the kit of from now on",
     "bayern s pursuit of rashfordinho has become more difficult",
-    "let s look back at who won the ballon d or and who missed out on it from 2007 to today"
+    "let s look back at who won the ballon d or and who missed out on it from 2007 to today",
+    "harry kane ballon d or mbapp globe soccer lamine yamal"
   ],
   "liveMatchSnapshots": {
     "401874777": {
@@ -2061,29 +2065,27 @@
     },
     "401885354": {
       "hs": 0,
-      "as": 0,
+      "as": 2,
       "halftimePosted": true,
-      "lastAnnouncedScore": "",
-      "postedGoalKeys": [],
+      "lastAnnouncedScore": "0:2",
+      "postedGoalKeys": [
+        "2994:53",
+        "2994:58"
+      ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798484234726
+      "updatedAt": 1798486482661
     },
     "401885355": {
-      "hs": 0,
-      "as": 0,
+      "hs": 1,
+      "as": 1,
       "halftimePosted": false,
-      "lastAnnouncedScore": "",
-      "postedGoalKeys": [],
-      "streamLinks": {
-        "youtube": {
-          "url": "https://www.youtube.com/watch?v=YIztM5y3pqo",
-          "title": "⚡ LIVE: GIL VICENTE vs AROUCA | Liga Portugal Live Score · Ao Vivo",
-          "channelName": "Headline Pulse"
-        },
-        "telegram": null
-      },
-      "updatedAt": 1798484234726,
-      "pendingGoalEdits": []
+      "lastAnnouncedScore": "1:1",
+      "postedGoalKeys": [
+        "15784:13",
+        "3699:29"
+      ],
+      "pendingGoalEdits": [],
+      "updatedAt": 1798486491553
     },
     "401885358": {
       "hs": 2,
@@ -2895,12 +2897,15 @@
     },
     "365_4757244": {
       "hs": 0,
-      "as": 0,
+      "as": 2,
       "halftimePosted": true,
-      "lastAnnouncedScore": "",
-      "postedGoalKeys": [],
+      "lastAnnouncedScore": "0:2",
+      "postedGoalKeys": [
+        "895:53",
+        "895:58"
+      ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798484234726
+      "updatedAt": 1798486486153
     }
   }
 }
