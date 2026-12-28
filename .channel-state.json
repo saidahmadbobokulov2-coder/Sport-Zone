@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-28-v7",
-  "lastHourlySyncKey": "2026-12-29-2",
-  "lastNewsBucketKey": "2026-12-29-2-5",
+  "lastHourlySyncKey": "2026-12-29-3",
+  "lastNewsBucketKey": "2026-12-29-3-2",
   "postedNewsIds": [
-    "sky_https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
-    "sky_https://www.skysports.com/football/news/11095/13625288/john-mcginn-exclusive-aston-villa-captain-hopeful-for-the-future-ahead-of-morgan-rogers-and-emi-martinez-reunion",
     "sky_https://www.skysports.com/football/live-blog/11095/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
     "sky_https://www.skysports.com/football/news/11095/13624532/fran-kirby-brighton-women-midfielder-on-chelsea-women-career-and-seagulls-progress-ahead-of-wsl-clash",
     "sky_https://www.skysports.com/football/birmingham-city-vs-west-ham-united/live/560750",
@@ -502,13 +500,11 @@
     "b56c43517f3fb",
     "bbc_https://www.bbc.co.uk/sport/football/videos/cq233n1l1j0zo?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/videos/cr3wg3339eeyo?at_medium=RSS&amp;at_campaign=rss",
-    "6c8c5ec4ebfe6"
+    "6c8c5ec4ebfe6",
+    "sky_https://www.skysports.com/football/news/11095/13628206/rayan-cherki-considering-his-future-at-manchester-city-after-losing-starting-place-paper-talk",
+    "20f678fc76417"
   ],
   "postedNewsTitles": [
-    "how real madrid look six months into jos mourinho s new reign at laliga giants",
-    "real madrid joze mourinoning laliga gigantlaridagi yangi hukmronligining olti oyiga qanday qaraydi",
-    "nico o reilly deal proves man city attractive despite charges enzo maresca",
-    "niko o reyli shartnomasi ayblovlarga qaramay man siti jozibadorligini isbotlaydi enzo mareska",
     "o reilly agrees contract extension as man city appeal verdict looms",
     "o reyli man siti ustidan apellyatsiya hukmi yaqinlashar ekan shartnomani uzaytirishga rozi",
     "maresca happy with donnarumma despite mistakes",
@@ -1004,7 +1000,11 @@
     "rashford scores stunner as man utd beat forest",
     "reshfordning ajoyib goli manchester yunayted ga forest ni mag lub etdi",
     "rating soccer s ugliest christmas sweaters arsenal liverpool man united more",
-    "futbolning eng xunuk rojdestvo sviterlari reytingi arsenal liverpul manchester yunayted va boshqalar"
+    "futbolning eng xunuk rojdestvo sviterlari reytingi arsenal liverpul manchester yunayted va boshqalar",
+    "papers cherki considering his man city future",
+    "hujjatlar cherki man siti dagi kelajagini o ylamoqda",
+    "transfer rumors news arsenal man united eye ollie watkins after teammate row",
+    "transfer mish mishlari va yangiliklar arsenal va manchester yunayted jamoadoshlari o rtasidagi janjaldan keyin olli uotkinsga qiziqish bildirmoqda"
   ],
   "postedMatchResults": [
     "401900850",
@@ -2080,7 +2080,7 @@
         "437:49"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798495245676
+      "updatedAt": 1798497126483
     },
     "401885354": {
       "hs": 0,
@@ -2938,7 +2938,7 @@
         "887:49"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798495245676
+      "updatedAt": 1798497126483
     }
   }
 }
