@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-28-v7",
   "lastHourlySyncKey": "2026-12-28-23",
-  "lastNewsBucketKey": "2026-12-28-23-0",
+  "lastNewsBucketKey": "2026-12-28-23-5",
   "postedNewsIds": [
-    "a236ca6ea8a4c",
-    "daa750ee48907",
     "bea584ae2bb9d",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cmgrevlzevzwo?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cmx272925q9do?at_medium=RSS&amp;at_campaign=rss",
@@ -502,13 +500,11 @@
     "bbc_https://www.bbc.co.uk/sport/football/articles/cqzrrl5lxvlgo?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cqkgg05yk2k8o?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/c8kggyk2q14do?at_medium=RSS&amp;at_campaign=rss",
-    "sky_https://www.skysports.com/football/news/11095/13628032/premier-league-talking-points-as-spurs-face-brighton-test-man-utd-chase-back-to-back-wins-aston-villa-and-liverpool-prepare-for-shoot-out"
+    "sky_https://www.skysports.com/football/news/11095/13628032/premier-league-talking-points-as-spurs-face-brighton-test-man-utd-chase-back-to-back-wins-aston-villa-and-liverpool-prepare-for-shoot-out",
+    "sky_https://www.skysports.com/football/news/11095/13628176/should-players-get-a-red-card-for-feigning-injury-after-mason-mount-and-ousmane-diomande-went-down-in-man-utd-vs-nottingham-forest",
+    "408317a2657ec"
   ],
   "postedNewsTitles": [
-    "getafe va levante o yinning asosiy voqealari",
-    "murod xolmuhammedovni tabriklaymiz",
-    "alav s vs elche game highlights",
-    "alaves elche o yinning asosiy lavhalari",
     "mart nez hopes to continue the usmnt s great momentum",
     "martines usmntning katta sur ati ni davom ettirishga umid qilmoqda",
     "what happened to us can happen today man utd s relegation warning",
@@ -1004,7 +1000,11 @@
     "scoring 1 000 goals would top winning ballon d or ronaldo",
     "ronaldu oltin to p ni yutishda 1000 ta gol urish eng yuqori ko rsatkich bo lardi",
     "pl talking points spurs attack face tough test as pressure ramps up on moyes",
-    "pl haqida gap ketganda moyesga bosim kuchaygan sari tottenxem hujumi qiyin sinovga duch kelmoqda"
+    "pl haqida gap ketganda moyesga bosim kuchaygan sari tottenxem hujumi qiyin sinovga duch kelmoqda",
+    "should players be sent off for feigning injury",
+    "o yinchilar jarohat olganliklari uchun maydondan chetlatilishi kerakmi",
+    "man united move out of relegation zone with win over forest",
+    "manchester yunayted forest ustidan g alaba qozonib quyi ligaga tushib ketish zonasidan chiqib ketdi"
   ],
   "postedMatchResults": [
     "401938084",
@@ -1409,7 +1409,8 @@
     "365_4757880",
     "365_4932891",
     "401885354",
-    "365_4757244"
+    "365_4757244",
+    "401885355"
   ],
   "postedGoalVideos": [],
   "postedVideoIds": [
@@ -2061,18 +2062,27 @@
     "401885354": {
       "hs": 0,
       "as": 0,
+      "halftimePosted": true,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "pendingGoalEdits": [],
+      "updatedAt": 1798484234726
+    },
+    "401885355": {
+      "hs": 0,
+      "as": 0,
       "halftimePosted": false,
       "lastAnnouncedScore": "",
       "postedGoalKeys": [],
       "streamLinks": {
         "youtube": {
-          "url": "https://www.youtube.com/watch?v=4Z3rv-Q8EWU",
-          "title": "Maritimo Vs Braga | Round 16 | 2026-27 Liga Portugal | Live Score Update",
-          "channelName": "Sports Updates By Anupam"
+          "url": "https://www.youtube.com/watch?v=YIztM5y3pqo",
+          "title": "⚡ LIVE: GIL VICENTE vs AROUCA | Liga Portugal Live Score · Ao Vivo",
+          "channelName": "Headline Pulse"
         },
         "telegram": null
       },
-      "updatedAt": 1798481569007,
+      "updatedAt": 1798484234726,
       "pendingGoalEdits": []
     },
     "401885358": {
@@ -2865,13 +2875,23 @@
       "updatedAt": 1798409900186
     },
     "365_4932891": {
-      "hs": 0,
+      "hs": 1,
       "as": 0,
       "halftimePosted": false,
-      "lastAnnouncedScore": "",
+      "lastAnnouncedScore": "1:0",
       "postedGoalKeys": [],
-      "updatedAt": 1798481569007,
-      "pendingGoalEdits": []
+      "pendingGoalEdits": [
+        {
+          "messageId": 1445,
+          "isPhoto": true,
+          "hs": 1,
+          "as": 0,
+          "clock": "JONLI",
+          "teamId": "67117",
+          "createdAt": 1798484044680
+        }
+      ],
+      "updatedAt": 1798484234726
     },
     "365_4757244": {
       "hs": 0,
@@ -2880,7 +2900,7 @@
       "lastAnnouncedScore": "",
       "postedGoalKeys": [],
       "pendingGoalEdits": [],
-      "updatedAt": 1798481569007
+      "updatedAt": 1798484234726
     }
   }
 }
