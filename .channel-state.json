@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-28-v7",
   "lastHourlySyncKey": "2026-12-28-16",
-  "lastNewsBucketKey": "2026-12-28-16-1",
+  "lastNewsBucketKey": "2026-12-28-16-5",
   "postedNewsIds": [
-    "3c6c3512ca4a8",
-    "09d59163934da",
     "5a84429b50782",
     "5b555d9ef9331",
     "7de1bf4069199",
@@ -502,13 +500,11 @@
     "bbc_https://www.bbc.co.uk/sport/football/articles/c65yyd0nne8no?at_medium=RSS&amp;at_campaign=rss",
     "711456ac58639",
     "953982b1b7f0d",
-    "718822d8462d0"
+    "718822d8462d0",
+    "66af4e1caf509",
+    "90fed9ee7531c"
   ],
   "postedNewsTitles": [
-    "rangers hit with ticket sanctions over fans pyro use",
-    "reynjers muxlislarning pirodan foydalangani uchun chipta sanktsiyalari bilan urishdi",
-    "richarlison agrees to join trabzonspor from tottenham",
-    "richarlison tottenxem dan trabzonspor ga o tishga rozi bo ldi",
     "court upholds rubiales conviction over world cup kiss",
     "sud rubialesning jahon chempionatida o pishi bo yicha ayblovini o z kuchida qoldirdi",
     "arsenal and palace last u21 sides to exit efl trophy",
@@ -1004,7 +1000,11 @@
     "transfer mish mishlari va yangiliklar real madrid barselona ning holand bilan shartnoma imzolash ehtimoli ko proq deb hisoblamoqda",
     "mauricio pochettino man united must stay calm after win over nottingham forest",
     "arsenal need january attacking signings ian wright",
-    "ian rayt arsenal yanvar oyida hujumkor transferlarga muhtoj"
+    "ian rayt arsenal yanvar oyida hujumkor transferlarga muhtoj",
+    "mikel merino arsenal need to move on from crystal palace disappointment quickly",
+    "mikel merino arsenal kristal pelas dagi umidsizlikdan tezda o tishi kerak",
+    "drop gianluigi donnarumma wayne rooney tells man city",
+    "janluidji donnarummani tashlab yuboring dedi ueyn runi man siti ga"
   ],
   "postedMatchResults": [
     "401938084",
