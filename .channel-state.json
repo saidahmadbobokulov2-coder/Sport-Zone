@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-28-v7",
-  "lastHourlySyncKey": "2026-12-28-14",
-  "lastNewsBucketKey": "2026-12-28-13-5",
+  "lastHourlySyncKey": "2026-12-28-15",
+  "lastNewsBucketKey": "2026-12-28-15-3",
   "postedNewsIds": [
-    "bbc_https://www.bbc.co.uk/sport/football/articles/cm79p57xg881o?at_medium=RSS&amp;at_campaign=rss",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/c64gnn74r9y3o?at_medium=RSS&amp;at_campaign=rss",
     "6c8c5ec4ebfe6",
     "3c6c3512ca4a8",
     "09d59163934da",
@@ -502,12 +500,11 @@
     "sky_https://www.skysports.com/football/crystal-palace-vs-arsenal/report/559606",
     "1f133cff4f8eb",
     "bbc_https://www.bbc.co.uk/sport/football/articles/c6gmr3140r9zo?at_medium=RSS&amp;at_campaign=rss",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/c65yyd0nne8no?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/football/articles/c65yyd0nne8no?at_medium=RSS&amp;at_campaign=rss",
+    "711456ac58639",
+    "953982b1b7f0d"
   ],
   "postedNewsTitles": [
-    "maradona tibbiy guruhining olti a zosi uning o limiga hissa qo shganlikda aybdor",
-    "unai emery aston villa s win at chelsea is my christmas",
-    "unai emeri aston villa ning chelsi dagi g alabasi bu mening rojdestvom",
     "ten man aston villa survive var drama to beat chelsea at stamford bridge",
     "o n kishilik aston villa var dramasidan omon qoldi va stemford brij da chelsi ni mag lub etdi",
     "rangers hit with ticket sanctions over fans pyro use",
@@ -1004,7 +1001,10 @@
     "player farming and loyalty bonuses inside football s loan market",
     "futbolchi fermerligi va sodiqlik bonuslari futbolning kredit bozorida",
     "inter weigh up donnarumma move monday s gossip",
-    "inter donnarummaning harakatini tortishdi dushanba kungi g iybat"
+    "inter donnarummaning harakatini tortishdi dushanba kungi g iybat",
+    "transfer rumors news real madrid believe barcelona more likely to sign haaland",
+    "transfer mish mishlari va yangiliklar real madrid barselona ning holand bilan shartnoma imzolash ehtimoli ko proq deb hisoblamoqda",
+    "mauricio pochettino man united must stay calm after win over nottingham forest"
   ],
   "postedMatchResults": [
     "401938084",
