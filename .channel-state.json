@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-28-v7",
   "lastHourlySyncKey": "2026-12-29-1",
-  "lastNewsBucketKey": "2026-12-29-0-3",
+  "lastNewsBucketKey": "2026-12-29-1-4",
   "postedNewsIds": [
-    "bbc_https://www.bbc.co.uk/sport/football/articles/cmx272925q9do?at_medium=RSS&amp;at_campaign=rss",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/cm9q88v15x15o?at_medium=RSS&amp;at_campaign=rss",
     "e0d67195d5bae",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cmwy8qeqpyjdo?at_medium=RSS&amp;at_campaign=rss",
     "7f5138b8158b1",
@@ -502,13 +500,11 @@
     "sky_https://www.skysports.com/football/news/11095/13628176/should-players-get-a-red-card-for-feigning-injury-after-mason-mount-and-ousmane-diomande-went-down-in-man-utd-vs-nottingham-forest",
     "408317a2657ec",
     "bbc_https://www.bbc.co.uk/sounds/play/live:bbc_radio_five_live?at_medium=RSS&amp;at_campaign=rss",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/c6jrr8v1y9e5o?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/football/articles/c6jrr8v1y9e5o?at_medium=RSS&amp;at_campaign=rss",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cmq88kj9pgk3o?at_medium=RSS&amp;at_campaign=rss",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cq3dd579rz92o?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
-    "roberto de zerbi would rather lose than see tottenham dive to win a penalty",
-    "roberto de zerbi tottenxem penaltidan gol urishdan ko ra mag lubiyatni afzal ko radi",
-    "nigeria proud of amaju pinnick s 2030 fifa world cup appointment",
-    "nigeriya amaju pinnikning 2030 yilgi fifa jahon chempionati uchun tayinlanganidan faxrlanadi",
     "man united should sign robert lewandowski to avoid relegation paul scholes",
     "myu tushib ketmaslik uchun robert levandovskini sotib olishi kerak pol skoulz",
     "transfer rumors news monaco open to exit for man united target folarin balogun",
@@ -1004,10 +1000,13 @@
     "monday night club",
     "dushanba tungi klubi",
     "everton owners at heart of crisis but moyes must also take blame",
-    "everton egalari inqiroz markazida ammo moyes ham aybni o z zimmasiga olishi kerak"
+    "everton egalari inqiroz markazida ammo moyes ham aybni o z zimmasiga olishi kerak",
+    "liverpool chelsea eye carreras tuesday s gossip",
+    "liverpul va chelsi karrerasga qarashadi seshanba kungi g iybat",
+    "efl preview goodbye or good riddance to 2026",
+    "efl ko rinishi 2026 yilga xayr yoki qutulish kerakmi"
   ],
   "postedMatchResults": [
-    "401900848",
     "401900850",
     "401938068",
     "401938073",
@@ -1156,7 +1155,8 @@
     "365_4757880",
     "365_4932891",
     "401885354",
-    "365_4757244"
+    "365_4757244",
+    "401885355"
   ],
   "postedDailyResultsDates": [
     "2026-12-19",
@@ -1413,7 +1413,9 @@
     "365_4932891",
     "401885354",
     "365_4757244",
-    "401885355"
+    "401885355",
+    "365_4757246",
+    "401885352"
   ],
   "postedGoalVideos": [],
   "postedVideoIds": [
@@ -2063,6 +2065,23 @@
       ],
       "pendingGoalEdits": [],
       "updatedAt": 1798392112601
+    },
+    "401885352": {
+      "hs": 0,
+      "as": 0,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "streamLinks": {
+        "youtube": {
+          "url": "https://www.youtube.com/watch?v=aubmcy06_dE",
+          "title": "FC Porto vs Nacional LIVE | Liga Portugal 2026/27 | Porto Football LIVE",
+          "channelName": "NewsX World"
+        },
+        "telegram": null
+      },
+      "updatedAt": 1798491055367,
+      "pendingGoalEdits": []
     },
     "401885354": {
       "hs": 0,
@@ -2907,6 +2926,15 @@
       ],
       "pendingGoalEdits": [],
       "updatedAt": 1798486486153
+    },
+    "365_4757246": {
+      "hs": 0,
+      "as": 0,
+      "halftimePosted": true,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "pendingGoalEdits": [],
+      "updatedAt": 1798491055367
     }
   }
 }
