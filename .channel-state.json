@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-28-v7",
-  "lastHourlySyncKey": "2026-12-28-21",
-  "lastNewsBucketKey": "2026-12-28-21-5",
+  "lastHourlySyncKey": "2026-12-28-22",
+  "lastNewsBucketKey": "2026-12-28-22-3",
   "postedNewsIds": [
-    "a9df2275d70cb",
-    "c7afe644bc800",
     "48ed0d577ee89",
     "21c0274e28e16",
     "a236ca6ea8a4c",
@@ -502,13 +500,11 @@
     "a8e32df597758",
     "bbc_https://www.bbc.co.uk/sport/football/articles/c3j448758708o?at_medium=RSS&amp;at_campaign=rss",
     "sky_https://www.skysports.com/football/news/11095/13627816/geronimo-rulli-who-is-the-manchester-city-goalkeeper-set-to-replace-gianluigi-donnarumma-in-enzo-marescas-side",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/cmrllky4k6k2o?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cmrllky4k6k2o?at_medium=RSS&amp;at_campaign=rss",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cqzrrl5lxvlgo?at_medium=RSS&amp;at_campaign=rss",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cqkgg05yk2k8o?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
-    "arsenal klassning eng quyi pog onasidami wsl mavsum o rtalaridagi baholari",
-    "whitecaps win in mls cup nears 1 3m viewers biggest audience in 4 years",
-    "mls kubogidagi whitecaps g alabasi so nggi 4 yil ichidagi eng katta auditoriyaga aylandi bu 1 3 millionga yaqin tomoshabin",
-    "forest latest norwich loan offer for goalkeeper turned down",
     "forestdagi so nggi yangiliklar norvich darvozaboni ijaraga olish taklifi rad etildi",
     "the teenager capped by three countries and tipped to replace kane",
     "o smir uchta mamlakat terma jamoasi safida to p surdi va keynning o rnini egallashi kutilmoqda",
@@ -1004,7 +1000,11 @@
     "geronimo is rulli good enough to replace donnarumma for man city",
     "geronimo rulli donnarummaning o rnini man siti ga almashtirish uchun yetarlicha yaxshimi",
     "tomasson will not throw away clement s norwich work",
-    "tomasson klementning norvichdagi ishini tashlab yubormaydi"
+    "tomasson klementning norvichdagi ishini tashlab yubormaydi",
+    "man utd transfer stance could open door to amad exit",
+    "manchester yunayted ning transfer pozitsiyasi amadning ketishiga yo l ochishi mumkin",
+    "hibs hit with double stand closure over pyrotechnics displays",
+    "pirotexnika displeylari ustida ikki tomonlama stend bilan yopiladigan hibslar urildi"
   ],
   "postedMatchResults": [
     "401938084",
@@ -1292,7 +1292,8 @@
     "401878735",
     "365_4741939",
     "365_4757244",
-    "365_4757880"
+    "365_4757880",
+    "401885354"
   ],
   "postedSquads": [
     "365_4819993",
