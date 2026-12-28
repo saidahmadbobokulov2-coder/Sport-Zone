@@ -1,9 +1,8 @@
 {
   "lastScheduleDate": "2026-12-28-v7",
-  "lastHourlySyncKey": "2026-12-28-19",
-  "lastNewsBucketKey": "2026-12-28-19-3",
+  "lastHourlySyncKey": "2026-12-28-20",
+  "lastNewsBucketKey": "2026-12-28-20-1",
   "postedNewsIds": [
-    "c242d64e7ae9b",
     "5de069b2d4799",
     "e38c40a11b979",
     "7a765217116be",
@@ -502,11 +501,10 @@
     "4bc43e06a896e",
     "0ae1003227703",
     "3c6c3512ca4a8",
-    "sky_https://www.skysports.com/football/live-blog/11095/13548674/hull-city-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights"
+    "sky_https://www.skysports.com/football/live-blog/11095/13548674/hull-city-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+    "bbc_https://www.bbc.co.uk/sport/football/videos/cm5y1777qqrpo?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
-    "arsenal ning hujumdagi imkoniyatlari o tgan mavsumdagidan yomonmi",
-    "papers espanyol striker fernandez a leading target for man utd in january",
     "gazetalar espanyol hujumchisi fernandes yanvar oyida manchester yunayted ning asosiy maqsadi",
     "leboeuf believes palmer needs to wake up after chelsea s defeat vs aston villa",
     "leboeufning fikricha palmer chelsi ning aston villa ga qarshi mag lubiyatidan keyin uyg onishi kerak",
@@ -1004,7 +1002,9 @@
     "will nusa end up at arsenal or psg",
     "nusa arsenal yoki psjda qoladimi",
     "hull latest luck not behind bright start insists holden",
-    "xallning so nggi yangiliklari xoldenning ta kidlashicha yorqin start ortida omad yo q"
+    "xallning so nggi yangiliklari xoldenning ta kidlashicha yorqin start ortida omad yo q",
+    "joao pedro scores hat trick as chelsea win at coventry",
+    "joao pedro xet trik qayd etib chelsi ga koventri ustidan g alaba keltirdi"
   ],
   "postedMatchResults": [
     "401938084",
@@ -1445,7 +1445,8 @@
     "vnujbJdzcLM",
     "DK_X-lkAfFw",
     "hMc7MeZUtvY",
-    "YeofakPV12w"
+    "YeofakPV12w",
+    "pvoZZMLiUak"
   ],
   "postedVideoTitles": [
     "maguire headbutts heaven episode 4 the mockumentary crystal palace 2 1 manchester united",
@@ -1479,7 +1480,8 @@
     "hamid sahari s 20 most viewed shorts of 2026",
     "donnana pro max the best sale of the century",
     "which club would you like to see vini wearing the kit of from now on",
-    "bayern s pursuit of rashfordinho has become more difficult"
+    "bayern s pursuit of rashfordinho has become more difficult",
+    "let s look back at who won the ballon d or and who missed out on it from 2007 to today"
   ],
   "liveMatchSnapshots": {
     "401874777": {
