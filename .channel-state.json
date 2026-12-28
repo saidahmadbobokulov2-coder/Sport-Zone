@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-29-v7",
   "lastHourlySyncKey": "2026-12-29-4",
-  "lastNewsBucketKey": "2026-12-29-4-0",
+  "lastNewsBucketKey": "2026-12-29-4-4",
   "postedNewsIds": [
-    "sky_https://www.skysports.com/football/birmingham-city-vs-west-ham-united/live/560750",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/c9vg2g8ejk0no?at_medium=RSS&amp;at_campaign=rss",
     "99b971eec173f",
     "sky_https://www.skysports.com/football/leeds-united-vs-fulham/live/559599",
     "ca89c68cbf373",
@@ -502,13 +500,11 @@
     "sky_https://www.skysports.com/football/news/11095/13628206/rayan-cherki-considering-his-future-at-manchester-city-after-losing-starting-place-paper-talk",
     "20f678fc76417",
     "e252cd23f5cad",
-    "sky_https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours"
+    "sky_https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
+    "c139f7d7dbcd2",
+    "be3045a51376f"
   ],
   "postedNewsTitles": [
-    "maresca admits man city need to rest haaland",
-    "mareska man siti xalandga dam berish kerakligini tan oldi",
-    "piero hincapi signs new long term arsenal contract",
-    "pero xinkapi arsenal bilan uzoq muddatli shartnoma imzoladi",
     "man united s bryan mbeumo leny yoro fail to beat youtuber in free kick challenge",
     "manchester yunayted futbolchilari brayan mbeumo va leni yoro jarima zarbalari bo yicha youtuberni mag lub eta olishmadi",
     "man united should have had penalty in crystal palace defeat kmi panel",
@@ -1004,7 +1000,11 @@
     "could arsenal return to sign vin cius j nior in january",
     "arsenal yanvarda vinisius juniorni sotib olish uchun qaytishi mumkinmi",
     "transfer centre live retire after 1 000 goals ronaldo gives update on future",
-    "transfer markazi jonli efirda 1000 ta goldan keyin nafaqaga chiqmoqchimisiz ronaldu kelajagi haqida ma lumot berdi"
+    "transfer markazi jonli efirda 1000 ta goldan keyin nafaqaga chiqmoqchimisiz ronaldu kelajagi haqida ma lumot berdi",
+    "olley don t rule out rashford leaving man united in january",
+    "olley reshfordning yanvar oyida manchester yunayted ni tark etishini istisno qilmang",
+    "tottenham s roberto de zerbi backs former club brighton as genuine title contenders",
+    "tottenxem himoyachisi roberto de zerbi sobiq klubi brayton ni chempionlik uchun haqiqiy da vogar sifatida qo llab quvvatlamoqda"
   ],
   "postedMatchResults": [
     "401938073",
