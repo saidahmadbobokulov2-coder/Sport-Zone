@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-28-v7",
-  "lastHourlySyncKey": "2026-12-28-10",
-  "lastNewsBucketKey": "2026-12-28-10-4",
+  "lastHourlySyncKey": "2026-12-28-11",
+  "lastNewsBucketKey": "2026-12-28-11-3",
   "postedNewsIds": [
-    "bbc_https://www.bbc.co.uk/sport/football/videos/c6pqrrevpzw1o?at_medium=RSS&amp;at_campaign=rss",
-    "1a3c296595437",
     "8791fc488d062",
     "bbc_https://www.bbc.co.uk/sport/football/videos/cr4gngwy0l24o?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/c98r7r5pdrejo?at_medium=RSS&amp;at_campaign=rss",
@@ -502,13 +500,11 @@
     "4a8f447a1a5eb",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cqn44m149vjro?at_medium=RSS&amp;at_campaign=rss",
     "842d034e21840",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/cr744enppxeeo?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cr744enppxeeo?at_medium=RSS&amp;at_campaign=rss",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cmrrr0zeq18eo?at_medium=RSS&amp;at_campaign=rss",
+    "sky_https://www.skysports.com/watch/video/13627946/crystal-palace-1-1-arsenal-premier-league-highlights"
   ],
   "postedNewsTitles": [
-    "kerr chelsi ga qaytdi ketganidan atigi olti oy o tgach",
-    "club legend kerr to rejoin chelsea women",
-    "klub afsonasi kerr chelsi ayollar jamoasiga qaytdi",
-    "eldor shomurodovdan navbatdagi gol",
     "man utd consider toney move as january striker search intensifies",
     "myu yanvar oyida hujumchi qidirish kuchayib borayotgani sababli tonining o tishi haqida o ylamoqda",
     "emotional jude bellingham humbled to receive freedom of dudley",
@@ -1004,7 +1000,11 @@
     "maresca confident man city s appeal won t affect january signings",
     "mareska man siti ning murojaati yanvar oyidagi xaridlarga ta sir qilmasligiga ishonadi",
     "disasi defiant tzolis struggles palace v arsenal ratings",
-    "disasi qarshilik ko rsatdi tzolis qiynaldi palas arsenal reytinglari"
+    "disasi qarshilik ko rsatdi tzolis qiynaldi palas arsenal reytinglari",
+    "totally obsessed fabregas tipped for top as coach",
+    "fabregas bosh murabbiy bo lishni taklif qildi",
+    "disasi punishes wasteful arsenal as palace fightback for late draw",
+    "disasi isrofgar arsenal ni kech qur a uchun saroy kurashi sifatida jazoladi"
   ],
   "postedMatchResults": [
     "401938084",
