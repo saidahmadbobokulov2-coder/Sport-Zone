@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-28-v7",
-  "lastHourlySyncKey": "2026-12-28-16",
-  "lastNewsBucketKey": "2026-12-28-16-5",
+  "lastHourlySyncKey": "2026-12-28-17",
+  "lastNewsBucketKey": "2026-12-28-17-4",
   "postedNewsIds": [
-    "5a84429b50782",
-    "5b555d9ef9331",
     "7de1bf4069199",
     "0005ecf95e358",
     "26ef1375a3693",
@@ -502,13 +500,11 @@
     "953982b1b7f0d",
     "718822d8462d0",
     "66af4e1caf509",
-    "90fed9ee7531c"
+    "90fed9ee7531c",
+    "855545555f486",
+    "sky_https://www.skysports.com/football/live-blog/11095/13279313/fulham-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights"
   ],
   "postedNewsTitles": [
-    "court upholds rubiales conviction over world cup kiss",
-    "sud rubialesning jahon chempionatida o pishi bo yicha ayblovini o z kuchida qoldirdi",
-    "arsenal and palace last u21 sides to exit efl trophy",
-    "arsenal va plass efl trophydan chiqish uchun oxirgi u21 jamoalari",
     "sunderland want amad return wednesday s gossip",
     "sanderlend amadning qaytishini istaydi chorshanba kungi g iybat",
     "it s four years since a winter world cup in qatar what will saudi arabia be like",
@@ -1004,7 +1000,11 @@
     "mikel merino arsenal need to move on from crystal palace disappointment quickly",
     "mikel merino arsenal kristal pelas dagi umidsizlikdan tezda o tishi kerak",
     "drop gianluigi donnarumma wayne rooney tells man city",
-    "janluidji donnarummani tashlab yuboring dedi ueyn runi man siti ga"
+    "janluidji donnarummani tashlab yuboring dedi ueyn runi man siti ga",
+    "arsenal s boring attack making for forgettable premier league title bid",
+    "arsenal ning zerikarli hujumi premer liga chempionligi uchun unutilmas da vogarga aylandi",
+    "fulham latest arbeloa under increasing pressure ahead of arsenal match",
+    "fulxem dagi so nggi yangiliklar arbeloa arsenal ga qarshi o yin oldidan tobora ko proq bosim ostida"
   ],
   "postedMatchResults": [
     "401938084",
