@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-28-v7",
-  "lastHourlySyncKey": "2026-12-29-1",
-  "lastNewsBucketKey": "2026-12-29-1-4",
+  "lastHourlySyncKey": "2026-12-29-2",
+  "lastNewsBucketKey": "2026-12-29-2-2",
   "postedNewsIds": [
-    "e0d67195d5bae",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/cmwy8qeqpyjdo?at_medium=RSS&amp;at_campaign=rss",
     "7f5138b8158b1",
     "20f678fc76417",
     "sky_https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
@@ -502,13 +500,11 @@
     "bbc_https://www.bbc.co.uk/sounds/play/live:bbc_radio_five_live?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/c6jrr8v1y9e5o?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cmq88kj9pgk3o?at_medium=RSS&amp;at_campaign=rss",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/cq3dd579rz92o?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cq3dd579rz92o?at_medium=RSS&amp;at_campaign=rss",
+    "b56c43517f3fb",
+    "bbc_https://www.bbc.co.uk/sport/football/videos/cq233n1l1j0zo?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
-    "man united should sign robert lewandowski to avoid relegation paul scholes",
-    "myu tushib ketmaslik uchun robert levandovskini sotib olishi kerak pol skoulz",
-    "transfer rumors news monaco open to exit for man united target folarin balogun",
-    "transfer mish mishlari yangiliklar monako myu ning maqsadi folarin balogun uchun ketishga tayyor",
     "palmer s mansion burgled as chelsea played villa",
     "chelsi villa o ynagan paytda palmerning uyi o g irlab ketilgan",
     "arsenal are worse off than last year theo walcott",
@@ -1004,7 +1000,11 @@
     "liverpool chelsea eye carreras tuesday s gossip",
     "liverpul va chelsi karrerasga qarashadi seshanba kungi g iybat",
     "efl preview goodbye or good riddance to 2026",
-    "efl ko rinishi 2026 yilga xayr yoki qutulish kerakmi"
+    "efl ko rinishi 2026 yilga xayr yoki qutulish kerakmi",
+    "ipswich in advance talks with carlos corberan over head coach role reports",
+    "ipsvich bosh murabbiy lavozimi bo yicha karlos korberan bilan oldindan muzokara olib bormoqda xabarlar",
+    "should arsenal s goal have been ruled out for handball",
+    "arsenal ning goli qo l bilan urgan goli uchun bekor qilinishi kerakmidi"
   ],
   "postedMatchResults": [
     "401900850",
@@ -1458,7 +1458,8 @@
     "hMc7MeZUtvY",
     "YeofakPV12w",
     "pvoZZMLiUak",
-    "Cr-CN-9Ah6Q"
+    "Cr-CN-9Ah6Q",
+    "_xJGTdb940Y"
   ],
   "postedVideoTitles": [
     "maguire headbutts heaven episode 4 the mockumentary crystal palace 2 1 manchester united",
@@ -1494,7 +1495,8 @@
     "which club would you like to see vini wearing the kit of from now on",
     "bayern s pursuit of rashfordinho has become more difficult",
     "let s look back at who won the ballon d or and who missed out on it from 2007 to today",
-    "harry kane ballon d or mbapp globe soccer lamine yamal"
+    "harry kane ballon d or mbapp globe soccer lamine yamal",
+    "what a ronaldo fan sees vs what a messi fan sees"
   ],
   "liveMatchSnapshots": {
     "401874777": {
@@ -2067,21 +2069,17 @@
       "updatedAt": 1798392112601
     },
     "401885352": {
-      "hs": 0,
-      "as": 0,
+      "hs": 2,
+      "as": 1,
       "halftimePosted": false,
-      "lastAnnouncedScore": "",
-      "postedGoalKeys": [],
-      "streamLinks": {
-        "youtube": {
-          "url": "https://www.youtube.com/watch?v=aubmcy06_dE",
-          "title": "FC Porto vs Nacional LIVE | Liga Portugal 2026/27 | Porto Football LIVE",
-          "channelName": "NewsX World"
-        },
-        "telegram": null
-      },
-      "updatedAt": 1798491055367,
-      "pendingGoalEdits": []
+      "lastAnnouncedScore": "2:1",
+      "postedGoalKeys": [
+        "437:12",
+        "3472:20",
+        "437:33"
+      ],
+      "pendingGoalEdits": [],
+      "updatedAt": 1798493165242
     },
     "401885354": {
       "hs": 0,
@@ -2928,13 +2926,17 @@
       "updatedAt": 1798486486153
     },
     "365_4757246": {
-      "hs": 0,
-      "as": 0,
+      "hs": 2,
+      "as": 1,
       "halftimePosted": true,
-      "lastAnnouncedScore": "",
-      "postedGoalKeys": [],
+      "lastAnnouncedScore": "2:1",
+      "postedGoalKeys": [
+        "887:12",
+        "894:20",
+        "887:33"
+      ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798491055367
+      "updatedAt": 1798493165242
     }
   }
 }
