@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-28-v7",
   "lastHourlySyncKey": "2026-12-29-2",
-  "lastNewsBucketKey": "2026-12-29-2-2",
+  "lastNewsBucketKey": "2026-12-29-2-5",
   "postedNewsIds": [
-    "7f5138b8158b1",
-    "20f678fc76417",
     "sky_https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
     "sky_https://www.skysports.com/football/news/11095/13625288/john-mcginn-exclusive-aston-villa-captain-hopeful-for-the-future-ahead-of-morgan-rogers-and-emi-martinez-reunion",
     "sky_https://www.skysports.com/football/live-blog/11095/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
@@ -502,13 +500,11 @@
     "bbc_https://www.bbc.co.uk/sport/football/articles/cmq88kj9pgk3o?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cq3dd579rz92o?at_medium=RSS&amp;at_campaign=rss",
     "b56c43517f3fb",
-    "bbc_https://www.bbc.co.uk/sport/football/videos/cq233n1l1j0zo?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/football/videos/cq233n1l1j0zo?at_medium=RSS&amp;at_campaign=rss",
+    "bbc_https://www.bbc.co.uk/sport/football/videos/cr3wg3339eeyo?at_medium=RSS&amp;at_campaign=rss",
+    "6c8c5ec4ebfe6"
   ],
   "postedNewsTitles": [
-    "palmer s mansion burgled as chelsea played villa",
-    "chelsi villa o ynagan paytda palmerning uyi o g irlab ketilgan",
-    "arsenal are worse off than last year theo walcott",
-    "arsenal o tgan yilgidan ham yomonroq teo uolkott",
     "how real madrid look six months into jos mourinho s new reign at laliga giants",
     "real madrid joze mourinoning laliga gigantlaridagi yangi hukmronligining olti oyiga qanday qaraydi",
     "nico o reilly deal proves man city attractive despite charges enzo maresca",
@@ -1004,7 +1000,11 @@
     "ipswich in advance talks with carlos corberan over head coach role reports",
     "ipsvich bosh murabbiy lavozimi bo yicha karlos korberan bilan oldindan muzokara olib bormoqda xabarlar",
     "should arsenal s goal have been ruled out for handball",
-    "arsenal ning goli qo l bilan urgan goli uchun bekor qilinishi kerakmidi"
+    "arsenal ning goli qo l bilan urgan goli uchun bekor qilinishi kerakmidi",
+    "rashford scores stunner as man utd beat forest",
+    "reshfordning ajoyib goli manchester yunayted ga forest ni mag lub etdi",
+    "rating soccer s ugliest christmas sweaters arsenal liverpool man united more",
+    "futbolning eng xunuk rojdestvo sviterlari reytingi arsenal liverpul manchester yunayted va boshqalar"
   ],
   "postedMatchResults": [
     "401900850",
@@ -2069,17 +2069,18 @@
       "updatedAt": 1798392112601
     },
     "401885352": {
-      "hs": 2,
+      "hs": 3,
       "as": 1,
       "halftimePosted": false,
-      "lastAnnouncedScore": "2:1",
+      "lastAnnouncedScore": "3:1",
       "postedGoalKeys": [
         "437:12",
         "3472:20",
-        "437:33"
+        "437:33",
+        "437:49"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798493165242
+      "updatedAt": 1798495245676
     },
     "401885354": {
       "hs": 0,
@@ -2926,17 +2927,18 @@
       "updatedAt": 1798486486153
     },
     "365_4757246": {
-      "hs": 2,
+      "hs": 3,
       "as": 1,
       "halftimePosted": true,
-      "lastAnnouncedScore": "2:1",
+      "lastAnnouncedScore": "3:1",
       "postedGoalKeys": [
         "887:12",
         "894:20",
-        "887:33"
+        "887:33",
+        "887:49"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798493165242
+      "updatedAt": 1798495245676
     }
   }
 }
