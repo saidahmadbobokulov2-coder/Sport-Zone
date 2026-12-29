@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-29-v7",
   "lastHourlySyncKey": "2026-12-30-3",
-  "lastNewsBucketKey": "2026-12-30-3-0",
+  "lastNewsBucketKey": "2026-12-30-3-3",
   "postedNewsIds": [
-    "3df1696c56f4b",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/ck3wgw7pg9p0o?at_medium=RSS&amp;at_campaign=rss",
     "ad5a807b239c9",
     "60665ebd6c9fc",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cr15e59v5ggdo?at_medium=RSS&amp;at_campaign=rss",
@@ -502,13 +500,11 @@
     "21a06f2b067b8",
     "bbc_https://www.bbc.co.uk/sport/football/articles/crq55z04pjqyo?at_medium=RSS&amp;at_campaign=rss",
     "0f4dafaaa1b92",
-    "sky_https://www.skysports.com/watch/video/13628451/hull-city-0-5-leeds-united-premier-league-highlights"
+    "sky_https://www.skysports.com/watch/video/13628451/hull-city-0-5-leeds-united-premier-league-highlights",
+    "222e5f8fcdeb6",
+    "559fee3e48a03"
   ],
   "postedNewsTitles": [
-    "xansi flik barselonada mukammal g alaba qozonish madaniyatini yaratdimi",
-    "boxing day talking points gakpo key for liverpool is this solanke s moment",
-    "boks kuni haqida gap ketganda gakpo liverpul uchun kalit bu solankening lahzasimi",
-    "richarlison completes transfer to trabzonspor from tottenham",
     "richarlison tottenxem dan trabzonspor ga o tdi",
     "liverpool favour fajardo as new technical director",
     "liverpul yangi texnik direktor sifatida fajardoni qo llab quvvatlamoqda",
@@ -1004,11 +1000,13 @@
     "marmoush responds to de zerbi criticism with goal as spurs draw with brighton",
     "marmush de zerbining tanqidiga gol bilan javob qaytardi chunki shporlar brayton bilan durang o ynadi",
     "leeds put five past hull as stach scores twice in rout",
-    "lids xall ni beshga o tkazib yubordi chunki stach ikki marta gol urdi"
+    "lids xall ni beshga o tkazib yubordi chunki stach ikki marta gol urdi",
+    "mikel arteta hints at increased arsenal role for max dowman",
+    "mikel arteta maks douman uchun arsenal rolini oshirishga ishora qilmoqda",
+    "haaland s scoring streak ends as man city held to draw by everton",
+    "man siti everton bilan durang o ynagani bilan xolandning golli seriyasi tugadi"
   ],
   "postedMatchResults": [
-    "401915623",
-    "401915614",
     "401915615",
     "401915625",
     "401915730",
@@ -1156,7 +1154,9 @@
     "365_4741922",
     "401879186",
     "365_4741926",
-    "401879190"
+    "401879190",
+    "365_4741928",
+    "401879192"
   ],
   "postedDailyResultsDates": [
     "2026-12-19",
@@ -2132,7 +2132,7 @@
         "2250:5"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798581989704
+      "updatedAt": 1798583819387
     },
     "401885351": {
       "hs": 4,
@@ -3122,7 +3122,7 @@
         "888:34"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798581989704
+      "updatedAt": 1798583819386
     }
   }
 }
