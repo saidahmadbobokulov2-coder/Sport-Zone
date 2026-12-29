@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-29-v7",
-  "lastHourlySyncKey": "2026-12-30-1",
-  "lastNewsBucketKey": "2026-12-30-1-5",
+  "lastHourlySyncKey": "2026-12-30-2",
+  "lastNewsBucketKey": "2026-12-30-2-2",
   "postedNewsIds": [
-    "bbc_https://www.bbc.co.uk/sport/football/articles/c98r7r2m84n4o?at_medium=RSS&amp;at_campaign=rss",
-    "4f0f4f58f9c52",
     "bbc_https://www.bbc.co.uk/sport/football/videos/cq3dgd7x4epno?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/programmes/p0pv6rqq?at_medium=RSS&amp;at_campaign=rss",
     "3df1696c56f4b",
@@ -502,13 +500,11 @@
     "bbc_https://www.bbc.co.uk/sport/football/articles/cw800ygnnkzlo?at_medium=RSS&amp;at_campaign=rss",
     "sky_https://www.skysports.com/football/wrexham-vs-blackburn-rovers/report/560785",
     "sky_https://www.skysports.com/football/everton-vs-manchester-city/live/559617",
-    "sky_https://www.skysports.com/watch/video/13628414/goal-c-kostoulas-33-tottenham-hotspur-1-1-brighton"
+    "sky_https://www.skysports.com/watch/video/13628414/goal-c-kostoulas-33-tottenham-hotspur-1-1-brighton",
+    "21a06f2b067b8",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/crq55z04pjqyo?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
-    "transfer rumors news pochettino wants man united to sign darwin n ez",
-    "transfer mish mishlari yangiliklar pochettino myu dan darvin nunesni sotib olishni istamoqda",
-    "senne lammens man united must view forest game as most important of our lives",
-    "senne lammens myu forest o yinini hayotimizdagi eng muhimi deb bilishi kerak",
     "zoran marushich",
     "the premier league s transfer bubble is about to pop and the fallout could be ugly",
     "premer liga transfer pufagi portlash arafasida va buning oqibatlari juda yomon bo lishi mumkin",
@@ -1004,13 +1000,13 @@
     "rulli s scrambling save for man city denies everton live",
     "rullining man siti uchun qiyinchilik bilan to xtatgan zarbasi everton ning jonli efirini rad etdi",
     "kostoulas volleys stunning brighton leveller as spurs players fume at ref",
-    "kostoulas brighton ning ajoyib zarbasi bilan tenglashtiruvchi gol urdi tottenxem esa hakamga qarshi o yinda g azablandi"
+    "kostoulas brighton ning ajoyib zarbasi bilan tenglashtiruvchi gol urdi tottenxem esa hakamga qarshi o yinda g azablandi",
+    "draymond green latest among athletes to suit up far from where they became stars",
+    "draymond green yulduz bo lgan joyidan ancha uzoqroqda kiyingan sportchilar orasida eng so nggisi",
+    "oxford to appoint appleton as interim head coach",
+    "oksford appletonni vaqtinchalik bosh murabbiy etib tayinladi"
   ],
   "postedMatchResults": [
-    "401915731",
-    "401915619",
-    "401915627",
-    "401915626",
     "401915623",
     "401915614",
     "401915615",
@@ -1156,7 +1152,11 @@
     "365_4757877",
     "365_4932893",
     "401885357",
-    "365_4757241"
+    "365_4757241",
+    "365_4741922",
+    "401879186",
+    "365_4741926",
+    "401879190"
   ],
   "postedDailyResultsDates": [
     "2026-12-19",
@@ -1778,7 +1778,7 @@
         },
         "telegram": null
       },
-      "updatedAt": 1798578021206,
+      "updatedAt": 1798579913009,
       "pendingGoalEdits": []
     },
     "401879195": {
@@ -2122,21 +2122,17 @@
       "updatedAt": 1797706916318
     },
     "401885350": {
-      "hs": 0,
+      "hs": 2,
       "as": 1,
       "halftimePosted": false,
-      "lastAnnouncedScore": "",
-      "postedGoalKeys": [],
-      "streamLinks": {
-        "youtube": {
-          "url": "https://www.youtube.com/watch?v=AnmfZCRZvH8",
-          "title": "🔴 BENFICA X SPORTING | AO VIVO | CAMPEONATO PORTUGUÊS | JOGO AO VIVO COM IMAGENS DO ESTÁDIO DA LUZ",
-          "channelName": "Na Rede Oficial"
-        },
-        "telegram": null
-      },
-      "updatedAt": 1798578021206,
-      "pendingGoalEdits": []
+      "lastAnnouncedScore": "2:1",
+      "postedGoalKeys": [
+        "1929:25",
+        "1929:34",
+        "2250:5"
+      ],
+      "pendingGoalEdits": [],
+      "updatedAt": 1798579913009
     },
     "401885351": {
       "hs": 4,
@@ -3113,18 +3109,20 @@
       "lastAnnouncedScore": "",
       "postedGoalKeys": [],
       "pendingGoalEdits": [],
-      "updatedAt": 1798578021206
+      "updatedAt": 1798579913009
     },
     "365_4757247": {
-      "hs": 0,
+      "hs": 2,
       "as": 1,
       "halftimePosted": true,
-      "lastAnnouncedScore": "0:1",
+      "lastAnnouncedScore": "2:1",
       "postedGoalKeys": [
-        "890:5"
+        "890:5",
+        "888:25",
+        "888:34"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798578021206
+      "updatedAt": 1798579913009
     }
   }
 }
