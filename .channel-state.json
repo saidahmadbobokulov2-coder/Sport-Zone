@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-30-v7",
   "lastHourlySyncKey": "2026-12-30-4",
-  "lastNewsBucketKey": "2026-12-30-4-0",
+  "lastNewsBucketKey": "2026-12-30-4-3",
   "postedNewsIds": [
-    "bbc_https://www.bbc.co.uk/sport/football/articles/cr15e59v5ggdo?at_medium=RSS&amp;at_campaign=rss",
-    "c29b6ec156f38",
     "e39ef725778c9",
     "4d1f1667a8d46",
     "sky_https://www.skysports.com/watch/video/13625936/james-maddison-claims-spurs-denied-clear-penalty-at-anfield-jamie-redknapp-its-a-penalty",
@@ -502,11 +500,11 @@
     "222e5f8fcdeb6",
     "559fee3e48a03",
     "bbc_https://www.bbc.co.uk/sport/football/videos/cmx28rrryqqeo?at_medium=RSS&amp;at_campaign=rss",
-    "d09d1f5f7465e"
+    "d09d1f5f7465e",
+    "74e82393f5bf9",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cm3vvwn7z75wo?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
-    "liverpul yangi texnik direktor sifatida fajardoni qo llab quvvatlamoqda",
-    "chelsea goalkeeper mike penders re signs until 2033",
     "chelsi darvozaboni mayk penders 2033 yilgacha shartnoma imzoladi",
     "ogden no credible player will join man city",
     "ogden hech bir ishonchli o yinchi man siti ga o tmaydi",
@@ -1004,7 +1002,9 @@
     "haaland s scoring streak ends as man city held to draw by everton",
     "man siti everton bilan durang o ynagani bilan xolandning golli seriyasi tugadi",
     "everton left to rue missed chances in goalless draw against man city",
-    "everton man siti ga qarshi golsiz durang o yinda imkoniyatlarni boy berganidan afsusda qoldi"
+    "everton man siti ga qarshi golsiz durang o yinda imkoniyatlarni boy berganidan afsusda qoldi",
+    "arteta max dowman has a special talent worth using",
+    "arteta maks douman foydalanishga arziydigan o ziga xos iste dodga ega"
   ],
   "postedMatchResults": [
     "401915730",
