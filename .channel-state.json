@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-29-v7",
-  "lastHourlySyncKey": "2026-12-29-12",
-  "lastNewsBucketKey": "2026-12-29-12-0",
+  "lastHourlySyncKey": "2026-12-29-13",
+  "lastNewsBucketKey": "2026-12-29-13-1",
   "postedNewsIds": [
-    "40983f100f97c",
-    "d61d2f8bae84d",
     "9ea701fa3612a",
     "sky_https://www.skysports.com/football/aston-villa-women-vs-london-city-lionesses/report/575840",
     "de053e80720ad",
@@ -502,13 +500,11 @@
     "c7afe644bc800",
     "48ed0d577ee89",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cqvggey73kp7o?at_medium=RSS&amp;at_campaign=rss",
-    "a00d00b06e635"
+    "a00d00b06e635",
+    "255a3e28d145e",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cm4gn9xpngz9o?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
-    "liverpool s iraola hails ngumoha impact sidesteps questions over future",
-    "liverpul futbolchisi iraola ngumoha ta sirini olqishlaydi va kelajak haqidagi savollarni chetlab o tadi",
-    "iraola wary of hull s unbeaten home record",
-    "iraola xall ning uydagi mag lubiyatsiz rekordidan ehtiyot bo ldi",
     "ronaldo scores 992nd goal as al nassr win super cup",
     "ronaldu al nassr ga superkubokni qo lga kiritishda 992 golini urdi",
     "arsenal must minimise risk to saka arteta",
@@ -1004,7 +1000,11 @@
     "youth exits and a left side issue arsenal s transfer dilemmas",
     "yoshlik chiqishlar va chap tomon muammosi arsenal ning transfer dilemmalari",
     "arsenal s mikel arteta premier league more difficult now for creative players",
-    "arsenal futbolchisi mikel arteta premer liga endi ijodiy o yinchilar uchun qiyinroq"
+    "arsenal futbolchisi mikel arteta premer liga endi ijodiy o yinchilar uchun qiyinroq",
+    "pochettino wants rashford to stay at man united",
+    "pochettino reshfordning manchester yunayted da qolishini istaydi",
+    "the amateur goalkeepers with millions of online fans",
+    "millionlab onlayn muxlislarga ega havaskor darvozabonlar"
   ],
   "postedMatchResults": [
     "401938073",
