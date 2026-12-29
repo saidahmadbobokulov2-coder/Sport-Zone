@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-29-v7",
-  "lastHourlySyncKey": "2026-12-29-13",
-  "lastNewsBucketKey": "2026-12-29-13-1",
+  "lastHourlySyncKey": "2026-12-29-14",
+  "lastNewsBucketKey": "2026-12-29-14-0",
   "postedNewsIds": [
-    "9ea701fa3612a",
-    "sky_https://www.skysports.com/football/aston-villa-women-vs-london-city-lionesses/report/575840",
     "de053e80720ad",
     "e13c8df5f9e4e",
     "sky_https://www.skysports.com/watch/video/13625819/manchester-city-2-1-hull-city-premier-league-highlights",
@@ -502,13 +500,11 @@
     "bbc_https://www.bbc.co.uk/sport/football/articles/cqvggey73kp7o?at_medium=RSS&amp;at_campaign=rss",
     "a00d00b06e635",
     "255a3e28d145e",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/cm4gn9xpngz9o?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cm4gn9xpngz9o?at_medium=RSS&amp;at_campaign=rss",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cq9vvm2yjp9yo?at_medium=RSS&amp;at_campaign=rss",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/ck240vvmr5dpo?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
-    "ronaldo scores 992nd goal as al nassr win super cup",
-    "ronaldu al nassr ga superkubokni qo lga kiritishda 992 golini urdi",
-    "arsenal must minimise risk to saka arteta",
-    "arteta arsenal saka uchun xavfni minimallashtirishi kerak",
     "ekitike bradley recovery slower than expected iraola",
     "ekitike va bredlining tiklanishi kutilganidan sekinroq iraola",
     "man utd consider move for england striker toney",
@@ -1004,7 +1000,11 @@
     "pochettino wants rashford to stay at man united",
     "pochettino reshfordning manchester yunayted da qolishini istaydi",
     "the amateur goalkeepers with millions of online fans",
-    "millionlab onlayn muxlislarga ega havaskor darvozabonlar"
+    "millionlab onlayn muxlislarga ega havaskor darvozabonlar",
+    "the potential striker signings that could save a club s season",
+    "klubning mavsumini saqlab qolishi mumkin bo lgan potentsial hujumchilar",
+    "the welshman trying to improve world s second worst team",
+    "uelslik futbolchi dunyoning ikkinchi eng yomon jamoasini yaxshilashga harakat qilmoqda"
   ],
   "postedMatchResults": [
     "401938073",
