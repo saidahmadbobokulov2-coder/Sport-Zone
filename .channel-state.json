@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-29-v7",
-  "lastHourlySyncKey": "2026-12-29-5",
-  "lastNewsBucketKey": "2026-12-29-4-4",
+  "lastHourlySyncKey": "2026-12-29-7",
+  "lastNewsBucketKey": "2026-12-29-7-1",
   "postedNewsIds": [
-    "99b971eec173f",
-    "sky_https://www.skysports.com/football/leeds-united-vs-fulham/live/559599",
     "ca89c68cbf373",
     "d9396342011d1",
     "sky_https://www.skysports.com/football/news/11095/13625513/man-utd-transfer-news-united-expected-to-bank-seven-figure-transfer-fee-for-jj-gabriel-from-real-madrid",
@@ -502,13 +500,11 @@
     "e252cd23f5cad",
     "sky_https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
     "c139f7d7dbcd2",
-    "be3045a51376f"
+    "be3045a51376f",
+    "64a32650655fa",
+    "bbc_https://www.bbc.co.uk/sounds/play/p0pwgdry?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
-    "man united s bryan mbeumo leny yoro fail to beat youtuber in free kick challenge",
-    "manchester yunayted futbolchilari brayan mbeumo va leni yoro jarima zarbalari bo yicha youtuberni mag lub eta olishmadi",
-    "man united should have had penalty in crystal palace defeat kmi panel",
-    "kmi paneli manchester yunayted kristal pelas ga qarshi o yinda penalti olishi kerak edi",
     "jude bellingham receives freedom of home borough",
     "jude bellingham uy joy makonini erkinlik bilan qo lga kiritdi",
     "havertz to stay nwaneri to return arteta gives arsenal transfer updates",
@@ -1004,7 +1000,11 @@
     "olley don t rule out rashford leaving man united in january",
     "olley reshfordning yanvar oyida manchester yunayted ni tark etishini istisno qilmang",
     "tottenham s roberto de zerbi backs former club brighton as genuine title contenders",
-    "tottenxem himoyachisi roberto de zerbi sobiq klubi brayton ni chempionlik uchun haqiqiy da vogar sifatida qo llab quvvatlamoqda"
+    "tottenxem himoyachisi roberto de zerbi sobiq klubi brayton ni chempionlik uchun haqiqiy da vogar sifatida qo llab quvvatlamoqda",
+    "d az helps bayern get back on track with win over bremen",
+    "dias bavariya ga bremen ustidan qozonilgan g alaba bilan o z o rniga qaytishga yordam berdi",
+    "football daily",
+    "futbol kundaligi"
   ],
   "postedMatchResults": [
     "401938073",
