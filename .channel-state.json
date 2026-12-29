@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-29-v7",
-  "lastHourlySyncKey": "2026-12-29-10",
-  "lastNewsBucketKey": "2026-12-29-10-5",
+  "lastHourlySyncKey": "2026-12-29-12",
+  "lastNewsBucketKey": "2026-12-29-12-0",
   "postedNewsIds": [
-    "sky_https://www.skysports.com/football/brighton-and-hove-albion-women-vs-chelsea-women/report/575839",
-    "sky_https://www.skysports.com/football/manchester-city-vs-hull-city/live/559601",
     "40983f100f97c",
     "d61d2f8bae84d",
     "9ea701fa3612a",
@@ -502,13 +500,11 @@
     "c242d64e7ae9b",
     "bdc99bc4e1bb6",
     "c7afe644bc800",
-    "48ed0d577ee89"
+    "48ed0d577ee89",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cqvggey73kp7o?at_medium=RSS&amp;at_campaign=rss",
+    "a00d00b06e635"
   ],
   "postedNewsTitles": [
-    "reporters teach alonso about mick mccarthy s iconic it can line",
-    "muxbirlar alonsoga mik makkartining mashhur bu mumkin she ri haqida ma lumot berishdi",
-    "arteta won t rush bukayo saka back into arsenal action",
-    "arteta bukayo sakani arsenal ga qaytarishga shoshilmaydi",
     "liverpool s iraola hails ngumoha impact sidesteps questions over future",
     "liverpul futbolchisi iraola ngumoha ta sirini olqishlaydi va kelajak haqidagi savollarni chetlab o tadi",
     "iraola wary of hull s unbeaten home record",
@@ -1004,7 +1000,11 @@
     "tevez reveals how special messi told him he would play at farewell match",
     "teves messi unga xayrlashuv o yinida o ynashini qanday qilib maxsus aytganini aytib berdi",
     "police rush to bayern munich s training ground after masked man climbs floodlight",
-    "niqob taqqan erkak projektorga chiqib olganidan keyin politsiya bavariya mashg ulot maydoniga yugurib kirdi"
+    "niqob taqqan erkak projektorga chiqib olganidan keyin politsiya bavariya mashg ulot maydoniga yugurib kirdi",
+    "youth exits and a left side issue arsenal s transfer dilemmas",
+    "yoshlik chiqishlar va chap tomon muammosi arsenal ning transfer dilemmalari",
+    "arsenal s mikel arteta premier league more difficult now for creative players",
+    "arsenal futbolchisi mikel arteta premer liga endi ijodiy o yinchilar uchun qiyinroq"
   ],
   "postedMatchResults": [
     "401938073",
