@@ -1,10 +1,8 @@
 {
-  "lastScheduleDate": "2026-12-29-v7",
-  "lastHourlySyncKey": "2026-12-30-3",
-  "lastNewsBucketKey": "2026-12-30-3-3",
+  "lastScheduleDate": "2026-12-30-v7",
+  "lastHourlySyncKey": "2026-12-30-4",
+  "lastNewsBucketKey": "2026-12-30-4-0",
   "postedNewsIds": [
-    "ad5a807b239c9",
-    "60665ebd6c9fc",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cr15e59v5ggdo?at_medium=RSS&amp;at_campaign=rss",
     "c29b6ec156f38",
     "e39ef725778c9",
@@ -502,11 +500,11 @@
     "0f4dafaaa1b92",
     "sky_https://www.skysports.com/watch/video/13628451/hull-city-0-5-leeds-united-premier-league-highlights",
     "222e5f8fcdeb6",
-    "559fee3e48a03"
+    "559fee3e48a03",
+    "bbc_https://www.bbc.co.uk/sport/football/videos/cmx28rrryqqeo?at_medium=RSS&amp;at_campaign=rss",
+    "d09d1f5f7465e"
   ],
   "postedNewsTitles": [
-    "richarlison tottenxem dan trabzonspor ga o tdi",
-    "liverpool favour fajardo as new technical director",
     "liverpul yangi texnik direktor sifatida fajardoni qo llab quvvatlamoqda",
     "chelsea goalkeeper mike penders re signs until 2033",
     "chelsi darvozaboni mayk penders 2033 yilgacha shartnoma imzoladi",
@@ -1004,11 +1002,11 @@
     "mikel arteta hints at increased arsenal role for max dowman",
     "mikel arteta maks douman uchun arsenal rolini oshirishga ishora qilmoqda",
     "haaland s scoring streak ends as man city held to draw by everton",
-    "man siti everton bilan durang o ynagani bilan xolandning golli seriyasi tugadi"
+    "man siti everton bilan durang o ynagani bilan xolandning golli seriyasi tugadi",
+    "everton left to rue missed chances in goalless draw against man city",
+    "everton man siti ga qarshi golsiz durang o yinda imkoniyatlarni boy berganidan afsusda qoldi"
   ],
   "postedMatchResults": [
-    "401915615",
-    "401915625",
     "401915730",
     "401915729",
     "401915624",
@@ -1156,7 +1154,9 @@
     "365_4741926",
     "401879190",
     "365_4741928",
-    "401879192"
+    "401879192",
+    "365_4757247",
+    "401885350"
   ],
   "postedDailyResultsDates": [
     "2026-12-19",
@@ -1166,7 +1166,8 @@
     "2026-12-23",
     "2026-12-26",
     "2026-12-27",
-    "2026-12-28"
+    "2026-12-28",
+    "2026-12-29"
   ],
   "postedLineups": [
     "401900848",
