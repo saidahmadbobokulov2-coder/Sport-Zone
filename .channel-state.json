@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-29-v7",
-  "lastHourlySyncKey": "2026-12-29-23",
-  "lastNewsBucketKey": "2026-12-29-23-4",
+  "lastHourlySyncKey": "2026-12-30-0",
+  "lastNewsBucketKey": "2026-12-30-0-3",
   "postedNewsIds": [
-    "85d9044a73190",
-    "sky_https://www.skysports.com/football/news/11095/13625963/paper-talkman-utd-and-arsenal-transfer-news-premier-league-rivals-in-race-to-sign-ollie-watkins-paper-talk",
     "bbc_https://www.bbc.co.uk/iplayer/episode/m0035znn?at_medium=RSS&amp;at_campaign=rss",
     "1edffe553b517",
     "e236e8869c481",
@@ -502,13 +500,11 @@
     "a0c7f39d91086",
     "bc94d2c959a07",
     "d15aaccfc3b7b",
-    "sky_https://www.skysports.com/football/hull-city-vs-leeds-united/live/559619"
+    "sky_https://www.skysports.com/football/hull-city-vs-leeds-united/live/559619",
+    "560da3cdb48f7",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cw800ygnnkzlo?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
-    "how new usmnt boss roberto mart nez will be different from mauricio pochettino",
-    "usmntning yangi bosh murabbiyi roberto martines maurisio pochettinodan qanday farq qiladi",
-    "why usmnt wants roberto mart nez as manager attacking play and talent development",
-    "nima uchun usmnt roberto martinesni menejer sifatida xohlaydi hujumkor o yin va iste dodlarni rivojlantirish",
     "premier league cult heroes tell us your stories",
     "premer liga kult qahramonlari bizga hikoyalaringizni aytib bering",
     "chasing messi and solving no 9 issue inside raphinha s brilliant season",
@@ -1004,7 +1000,11 @@
     "updated man united relegation tracker how close are they",
     "manchester yunayted ning yangilangan quyi ligaga tushib ketish statistikasi ular qanchalik yaqin",
     "okafor and rodon start for leeds at hull live",
-    "okafor va rodon lids safida xall ga qarshi jonli efirda maydonga tushishadi"
+    "okafor va rodon lids safida xall ga qarshi jonli efirda maydonga tushishadi",
+    "gianluigi donnarumma dropped by enzo maresca for man city clash vs everton",
+    "janluiji donnarumma enzo mareska tomonidan man siti ga qarshi everton ga qarshi bahsda maydonga tushdi",
+    "chelsea open to selling fofana wednesday s gossip",
+    "chelsi fofanani sotishga tayyor chorshanba kuni e lon qilingan mish mishlar"
   ],
   "postedMatchResults": [
     "401938073",
@@ -1302,7 +1302,12 @@
     "365_4757877",
     "401885357",
     "401879186",
-    "401879190"
+    "401879190",
+    "365_4741922",
+    "365_4741928",
+    "401879192",
+    "365_4757247",
+    "365_4741926"
   ],
   "postedSquads": [
     "365_4819993",
@@ -1424,7 +1429,11 @@
     "365_4932893",
     "365_4757877",
     "401885357",
-    "365_4757241"
+    "365_4757241",
+    "365_4741922",
+    "401879186",
+    "365_4741926",
+    "401879190"
   ],
   "postedGoalVideos": [],
   "postedVideoIds": [
@@ -1724,6 +1733,28 @@
         "349:45"
       ],
       "updatedAt": 1797698356031
+    },
+    "401879186": {
+      "hs": 1,
+      "as": 0,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "1:0",
+      "postedGoalKeys": [
+        "367:4"
+      ],
+      "pendingGoalEdits": [],
+      "updatedAt": 1798573085428
+    },
+    "401879190": {
+      "hs": 0,
+      "as": 1,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "0:1",
+      "postedGoalKeys": [
+        "357:5"
+      ],
+      "pendingGoalEdits": [],
+      "updatedAt": 1798573085428
     },
     "401879195": {
       "hs": 2,
@@ -2118,21 +2149,16 @@
       "updatedAt": 1798488716525
     },
     "401885357": {
-      "hs": 0,
-      "as": 0,
-      "halftimePosted": false,
-      "lastAnnouncedScore": "",
-      "postedGoalKeys": [],
-      "streamLinks": {
-        "youtube": {
-          "url": "https://www.youtube.com/watch?v=nfVIJ3unlZ4",
-          "title": "Casa Pia Vs Famalicao | Round 16 | 2026-27 Liga Portugal | Live Score Update",
-          "channelName": "Sports Updates By Anupam"
-        },
-        "telegram": null
-      },
-      "updatedAt": 1798570147567,
-      "pendingGoalEdits": []
+      "hs": 1,
+      "as": 1,
+      "halftimePosted": true,
+      "lastAnnouncedScore": "1:1",
+      "postedGoalKeys": [
+        "12698:4",
+        "21581:27"
+      ],
+      "pendingGoalEdits": [],
+      "updatedAt": 1798573085495
     },
     "401885358": {
       "hs": 2,
@@ -2969,23 +2995,23 @@
       "updatedAt": 1798497126483
     },
     "365_4932893": {
-      "hs": 1,
-      "as": 0,
+      "hs": 2,
+      "as": 1,
       "halftimePosted": false,
-      "lastAnnouncedScore": "1:0",
+      "lastAnnouncedScore": "2:1",
       "postedGoalKeys": [],
       "pendingGoalEdits": [
         {
-          "messageId": 1527,
+          "messageId": 1541,
           "isPhoto": true,
-          "hs": 1,
-          "as": 0,
+          "hs": 2,
+          "as": 1,
           "clock": "JONLI",
-          "teamId": "49293",
-          "createdAt": 1798569984492
+          "teamId": "",
+          "createdAt": 1798572905465
         }
       ],
-      "updatedAt": 1798570147567
+      "updatedAt": 1798573085495
     },
     "365_4757877": {
       "hs": 1,
@@ -2997,18 +3023,41 @@
         "11173:38"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798570147567
+      "updatedAt": 1798573085495
     },
     "365_4757241": {
+      "hs": 1,
+      "as": 1,
+      "halftimePosted": true,
+      "lastAnnouncedScore": "1:1",
+      "postedGoalKeys": [
+        "11172:4",
+        "6372:27"
+      ],
+      "pendingGoalEdits": [],
+      "updatedAt": 1798573085495
+    },
+    "365_4741922": {
+      "hs": 1,
+      "as": 0,
+      "halftimePosted": true,
+      "lastAnnouncedScore": "1:0",
+      "postedGoalKeys": [
+        "114:4"
+      ],
+      "pendingGoalEdits": [],
+      "updatedAt": 1798573085428
+    },
+    "365_4741926": {
       "hs": 0,
       "as": 1,
       "halftimePosted": true,
       "lastAnnouncedScore": "0:1",
       "postedGoalKeys": [
-        "11172:4"
+        "36:5"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798570149521
+      "updatedAt": 1798573085428
     }
   }
 }
