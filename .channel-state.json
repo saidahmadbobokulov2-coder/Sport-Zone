@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-29-v7",
-  "lastHourlySyncKey": "2026-12-30-2",
-  "lastNewsBucketKey": "2026-12-30-2-2",
+  "lastHourlySyncKey": "2026-12-30-3",
+  "lastNewsBucketKey": "2026-12-30-3-0",
   "postedNewsIds": [
-    "bbc_https://www.bbc.co.uk/sport/football/videos/cq3dgd7x4epno?at_medium=RSS&amp;at_campaign=rss",
-    "bbc_https://www.bbc.co.uk/programmes/p0pv6rqq?at_medium=RSS&amp;at_campaign=rss",
     "3df1696c56f4b",
     "bbc_https://www.bbc.co.uk/sport/football/articles/ck3wgw7pg9p0o?at_medium=RSS&amp;at_campaign=rss",
     "ad5a807b239c9",
@@ -502,13 +500,11 @@
     "sky_https://www.skysports.com/football/everton-vs-manchester-city/live/559617",
     "sky_https://www.skysports.com/watch/video/13628414/goal-c-kostoulas-33-tottenham-hotspur-1-1-brighton",
     "21a06f2b067b8",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/crq55z04pjqyo?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/football/articles/crq55z04pjqyo?at_medium=RSS&amp;at_campaign=rss",
+    "0f4dafaaa1b92",
+    "sky_https://www.skysports.com/watch/video/13628451/hull-city-0-5-leeds-united-premier-league-highlights"
   ],
   "postedNewsTitles": [
-    "zoran marushich",
-    "the premier league s transfer bubble is about to pop and the fallout could be ugly",
-    "premer liga transfer pufagi portlash arafasida va buning oqibatlari juda yomon bo lishi mumkin",
-    "has hansi flick created the perfect winning culture at barcelona",
     "xansi flik barselonada mukammal g alaba qozonish madaniyatini yaratdimi",
     "boxing day talking points gakpo key for liverpool is this solanke s moment",
     "boks kuni haqida gap ketganda gakpo liverpul uchun kalit bu solankening lahzasimi",
@@ -1004,7 +1000,11 @@
     "draymond green latest among athletes to suit up far from where they became stars",
     "draymond green yulduz bo lgan joyidan ancha uzoqroqda kiyingan sportchilar orasida eng so nggisi",
     "oxford to appoint appleton as interim head coach",
-    "oksford appletonni vaqtinchalik bosh murabbiy etib tayinladi"
+    "oksford appletonni vaqtinchalik bosh murabbiy etib tayinladi",
+    "marmoush responds to de zerbi criticism with goal as spurs draw with brighton",
+    "marmush de zerbining tanqidiga gol bilan javob qaytardi chunki shporlar brayton bilan durang o ynadi",
+    "leeds put five past hull as stach scores twice in rout",
+    "lids xall ni beshga o tkazib yubordi chunki stach ikki marta gol urdi"
   ],
   "postedMatchResults": [
     "401915623",
@@ -1778,7 +1778,7 @@
         },
         "telegram": null
       },
-      "updatedAt": 1798579913009,
+      "updatedAt": 1798581989704,
       "pendingGoalEdits": []
     },
     "401879195": {
@@ -2132,7 +2132,7 @@
         "2250:5"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798579913009
+      "updatedAt": 1798581989704
     },
     "401885351": {
       "hs": 4,
@@ -3109,7 +3109,7 @@
       "lastAnnouncedScore": "",
       "postedGoalKeys": [],
       "pendingGoalEdits": [],
-      "updatedAt": 1798579913009
+      "updatedAt": 1798581989704
     },
     "365_4757247": {
       "hs": 2,
@@ -3122,7 +3122,7 @@
         "888:34"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798579913009
+      "updatedAt": 1798581989704
     }
   }
 }
