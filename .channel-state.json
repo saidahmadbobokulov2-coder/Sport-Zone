@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-29-v7",
-  "lastHourlySyncKey": "2026-12-29-18",
-  "lastNewsBucketKey": "2026-12-29-18-4",
+  "lastHourlySyncKey": "2026-12-29-19",
+  "lastNewsBucketKey": "2026-12-29-19-2",
   "postedNewsIds": [
-    "bbc_https://www.bbc.co.uk/sport/football/videos/cqvg2gekk9v7o?at_medium=RSS&amp;at_campaign=rss",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/videos/c6wy0kk7epjvo?at_medium=RSS&amp;at_campaign=rss",
     "feb60b5b5fe19",
     "bbc_https://www.bbc.co.uk/sport/football/articles/crkgvg1k3qdyo?at_medium=RSS&amp;at_campaign=rss",
@@ -502,13 +500,11 @@
     "a4d9fb16517a5",
     "e550460f2e4a1",
     "bbc_https://www.bbc.co.uk/sport/football/articles/c9vggeynkmn2o?at_medium=RSS&amp;at_campaign=rss",
-    "164190cd79190"
+    "164190cd79190",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/c90kkgz05eg3o?at_medium=RSS&amp;at_campaign=rss",
+    "3584c4fa51996"
   ],
   "postedNewsTitles": [
-    "ogden lewandowski would be a transformative signing for man utd",
-    "ogden levandovski manchester yunayted uchun o zgartiruvchi transfer bo lardi",
-    "papers man utd linked with mick jagger lookalike",
-    "hujjatlar manchester yunayted mick jaggerga o xshash bilan bog liq",
     "from vancouver s glory to messi s mvp three peat 2026 mls season in review",
     "vankuver shon shuhratidan messining mvp uch karra g alabasigacha 2026 yilgi mls mavsumi sharhi",
     "mcinnes pretty sure of penrice deal hints at bouanani talks",
@@ -1004,7 +1000,11 @@
     "konate on liverpool exit and wanting to become best in the world",
     "konate liverpul dan ketishi va dunyoning eng yaxshi futbolchisi bo lishni istashi haqida gapirdi",
     "juli n qui ones wife ana gabriela esparza flores dies tributes pour in",
-    "julian quinonesning rafiqasi ana gabriela esparza flores vafot etdi unga hurmatlar yog ildi"
+    "julian quinonesning rafiqasi ana gabriela esparza flores vafot etdi unga hurmatlar yog ildi",
+    "mistake to stay quiet fofana apologises to chelsea fans",
+    "jim turish xato fofana chelsi muxlislaridan uzr so radi",
+    "mauricio pochettino vows to be demanding with man united players amid relegation fight",
+    "maurisio pochettino quyi ligaga tushib ketish uchun kurashda myu o yinchilariga talabkor bo lishga va da berdi"
   ],
   "postedMatchResults": [
     "401938073",
