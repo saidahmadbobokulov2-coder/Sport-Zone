@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-29-v7",
   "lastHourlySyncKey": "2026-12-29-17",
-  "lastNewsBucketKey": "2026-12-29-17-0",
+  "lastNewsBucketKey": "2026-12-29-17-4",
   "postedNewsIds": [
-    "sky_https://www.skysports.com/football/manchester-city-vs-hull-city/report/559601",
-    "sky_https://www.skysports.com/football/liverpool-vs-tottenham-hotspur/live/559600",
     "a45690e0691ff",
     "bbc_https://www.bbc.co.uk/sport/football/videos/cqvg2gekk9v7o?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o?at_medium=RSS&amp;at_campaign=rss",
@@ -502,13 +500,11 @@
     "8cbeabe3cb638",
     "32b984f6a1ee8",
     "bbc_https://www.bbc.co.uk/sport/football/articles/c3lyyd8g4v44o?at_medium=RSS&amp;at_campaign=rss",
-    "a4d9fb16517a5"
+    "a4d9fb16517a5",
+    "e550460f2e4a1",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/c9vggeynkmn2o?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
-    "celtic to robustly defend o neill over misjudged sfa charge",
-    "seltik o nilni noto g ri baholangan sfa ayblovi bo yicha qat iy himoya qiladi",
-    "man utd push for january nunez deal thursday s gossip",
-    "manchester yunayted yanvar oyida nunez bilan shartnoma imzolashga harakat qilmoqda payshanba kungi mish mishlar",
     "west brom great escape hero hoult dies aged 54",
     "vest bromvich ning buyuk qochish qahramoni xoult 54 yoshida vafot etdi",
     "ogden lewandowski would be a transformative signing for man utd",
@@ -1004,7 +1000,11 @@
     "pogba urges legends to stop killing man utd in media",
     "pogba afsonalarni oavda manchester yunayted ni o ldirishni bas qilishga chaqirdi",
     "lamine yamal will spend entire career at barcelona agent jorge mendes",
-    "agent xorxe mendes lamin yamal butun faoliyatini barselona da o tkazadi"
+    "agent xorxe mendes lamin yamal butun faoliyatini barselona da o tkazadi",
+    "declan rice must join real madrid marko arnautovic",
+    "deklan rays real madrid ga o tishi kerak marko arnautovich",
+    "konate on liverpool exit and wanting to become best in the world",
+    "konate liverpul dan ketishi va dunyoning eng yaxshi futbolchisi bo lishni istashi haqida gapirdi"
   ],
   "postedMatchResults": [
     "401938073",
