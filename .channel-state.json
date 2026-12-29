@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-29-v7",
-  "lastHourlySyncKey": "2026-12-29-21",
-  "lastNewsBucketKey": "2026-12-29-21-3",
+  "lastHourlySyncKey": "2026-12-29-22",
+  "lastNewsBucketKey": "2026-12-29-22-2",
   "postedNewsIds": [
-    "bbc_https://www.bbc.co.uk/sport/football/videos/cx8dvllr906vo?at_medium=RSS&amp;at_campaign=rss",
-    "bbc_https://www.bbc.co.uk/sport/football/videos/cvn0d07gz05jo?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/videos/c60mdmy8lv92o?at_medium=RSS&amp;at_campaign=rss",
     "b6e78d7983464",
     "0f92b798fbda0",
@@ -502,13 +500,11 @@
     "sky_https://www.skysports.com/football/news/11095/13628325/wesley-fofana-chelsea-defender-apologises-to-fans-and-the-club-and-admits-his-message-was-wrong-in-youtube-interview",
     "6e3dee1aa54e3",
     "sky_https://www.skysports.com/football/wrexham-vs-blackburn-rovers/live/560785",
-    "sky_https://www.skysports.com/football/news/11095/13628364/james-forrest-celtic-have-proven-dig-in-deep-qualities-for-scottish-premiership-title-race"
+    "sky_https://www.skysports.com/football/news/11095/13628364/james-forrest-celtic-have-proven-dig-in-deep-qualities-for-scottish-premiership-title-race",
+    "951199b2dd2ee",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/c8lyyzkwv29do?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
-    "ex midfielder barton in prison for christmas as bail refused",
-    "sobiq yarim himoyachi barton garov puli rad etilgani sababli rojdestvo uchun qamoqda",
-    "cristiano ronaldo goal tracker road to 1 000 career goals",
-    "krishtianu ronalduning gol kuzatuvchisi 1000 martaba maqsadlari sari yo l",
     "is the english premier league still the best league in the world",
     "angliya premer ligasi hali ham dunyodagi eng yaxshi ligami",
     "the lost art of nicknames and why brazilians are dropping them",
@@ -1004,7 +1000,11 @@
     "wrexham vs blackburn team news live",
     "reksem blekbern jamoalari haqida jonli efirda",
     "forrest celtic have proven dig deep qualities for title race",
-    "forrest seltik chempionlik poygasi uchun chuqur qazish fazilatlarini isbotladi"
+    "forrest seltik chempionlik poygasi uchun chuqur qazish fazilatlarini isbotladi",
+    "andoni iraola unsure of liverpool squad availability for aston villa clash",
+    "andoni iraola liverpul ning aston villa ga qarshi o yinda ishtirok etishiga ishonchi komil emas",
+    "aluko likely to lead ipswich in next two games",
+    "aluko keyingi ikki o yinda ipsvichni boshqarishi mumkin"
   ],
   "postedMatchResults": [
     "401938073",
@@ -1298,7 +1298,8 @@
     "401885355",
     "365_4757246",
     "365_4757241",
-    "401885352"
+    "401885352",
+    "365_4757877"
   ],
   "postedSquads": [
     "365_4819993",
