@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-29-v7",
   "lastHourlySyncKey": "2026-12-29-23",
-  "lastNewsBucketKey": "2026-12-29-23-0",
+  "lastNewsBucketKey": "2026-12-29-23-4",
   "postedNewsIds": [
-    "0f92b798fbda0",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/cr5y1yz7g0k3o?at_medium=RSS&amp;at_campaign=rss",
     "85d9044a73190",
     "sky_https://www.skysports.com/football/news/11095/13625963/paper-talkman-utd-and-arsenal-transfer-news-premier-league-rivals-in-race-to-sign-ollie-watkins-paper-talk",
     "bbc_https://www.bbc.co.uk/iplayer/episode/m0035znn?at_medium=RSS&amp;at_campaign=rss",
@@ -502,13 +500,11 @@
     "951199b2dd2ee",
     "bbc_https://www.bbc.co.uk/sport/football/articles/c8lyyzkwv29do?at_medium=RSS&amp;at_campaign=rss",
     "a0c7f39d91086",
-    "bc94d2c959a07"
+    "bc94d2c959a07",
+    "d15aaccfc3b7b",
+    "sky_https://www.skysports.com/football/hull-city-vs-leeds-united/live/559619"
   ],
   "postedNewsTitles": [
-    "who am i plus today s other quizzes",
-    "men kimman bundan tashqari bugungi boshqa viktorinalar",
-    "promes drug smuggling sentence extended",
-    "promesning giyohvand moddalar kontrabandasi bo yicha jazo muddati uzaytirildi",
     "how new usmnt boss roberto mart nez will be different from mauricio pochettino",
     "usmntning yangi bosh murabbiyi roberto martines maurisio pochettinodan qanday farq qiladi",
     "why usmnt wants roberto mart nez as manager attacking play and talent development",
@@ -1004,7 +1000,11 @@
     "sporting kc appoints reigning dutch coach of the year dick schreuder from nec",
     "sporting kc necdan dik shreuderni yilning eng yaxshi golland murabbiyi etib tayinladi",
     "mauricio pochettino hints balogun ban u turn wasn t due to trump",
-    "maurisio pochettino balogunning taqiqlanishi tramp tufayli emasligiga ishora qildi"
+    "maurisio pochettino balogunning taqiqlanishi tramp tufayli emasligiga ishora qildi",
+    "updated man united relegation tracker how close are they",
+    "manchester yunayted ning yangilangan quyi ligaga tushib ketish statistikasi ular qanchalik yaqin",
+    "okafor and rodon start for leeds at hull live",
+    "okafor va rodon lids safida xall ga qarshi jonli efirda maydonga tushishadi"
   ],
   "postedMatchResults": [
     "401938073",
@@ -1300,7 +1300,9 @@
     "365_4757241",
     "401885352",
     "365_4757877",
-    "401885357"
+    "401885357",
+    "401879186",
+    "401879190"
   ],
   "postedSquads": [
     "365_4819993",
@@ -1420,7 +1422,9 @@
     "365_4757246",
     "401885352",
     "365_4932893",
-    "365_4757877"
+    "365_4757877",
+    "401885357",
+    "365_4757241"
   ],
   "postedGoalVideos": [],
   "postedVideoIds": [
@@ -2112,6 +2116,23 @@
       ],
       "pendingGoalEdits": [],
       "updatedAt": 1798488716525
+    },
+    "401885357": {
+      "hs": 0,
+      "as": 0,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "streamLinks": {
+        "youtube": {
+          "url": "https://www.youtube.com/watch?v=nfVIJ3unlZ4",
+          "title": "Casa Pia Vs Famalicao | Round 16 | 2026-27 Liga Portugal | Live Score Update",
+          "channelName": "Sports Updates By Anupam"
+        },
+        "telegram": null
+      },
+      "updatedAt": 1798570147567,
+      "pendingGoalEdits": []
     },
     "401885358": {
       "hs": 2,
@@ -2948,22 +2969,46 @@
       "updatedAt": 1798497126483
     },
     "365_4932893": {
-      "hs": 0,
+      "hs": 1,
       "as": 0,
       "halftimePosted": false,
-      "lastAnnouncedScore": "",
+      "lastAnnouncedScore": "1:0",
       "postedGoalKeys": [],
-      "updatedAt": 1798567546202,
-      "pendingGoalEdits": []
+      "pendingGoalEdits": [
+        {
+          "messageId": 1527,
+          "isPhoto": true,
+          "hs": 1,
+          "as": 0,
+          "clock": "JONLI",
+          "teamId": "49293",
+          "createdAt": 1798569984492
+        }
+      ],
+      "updatedAt": 1798570147567
     },
     "365_4757877": {
-      "hs": 0,
-      "as": 0,
+      "hs": 1,
+      "as": 1,
       "halftimePosted": true,
-      "lastAnnouncedScore": "",
-      "postedGoalKeys": [],
+      "lastAnnouncedScore": "1:1",
+      "postedGoalKeys": [
+        "914:22",
+        "11173:38"
+      ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798567546202
+      "updatedAt": 1798570147567
+    },
+    "365_4757241": {
+      "hs": 0,
+      "as": 1,
+      "halftimePosted": true,
+      "lastAnnouncedScore": "0:1",
+      "postedGoalKeys": [
+        "11172:4"
+      ],
+      "pendingGoalEdits": [],
+      "updatedAt": 1798570149521
     }
   }
 }
