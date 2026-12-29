@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-29-v7",
   "lastHourlySyncKey": "2026-12-30-1",
-  "lastNewsBucketKey": "2026-12-30-1-1",
+  "lastNewsBucketKey": "2026-12-30-1-5",
   "postedNewsIds": [
-    "1edffe553b517",
-    "e236e8869c481",
     "bbc_https://www.bbc.co.uk/sport/football/articles/c98r7r2m84n4o?at_medium=RSS&amp;at_campaign=rss",
     "4f0f4f58f9c52",
     "bbc_https://www.bbc.co.uk/sport/football/videos/cq3dgd7x4epno?at_medium=RSS&amp;at_campaign=rss",
@@ -502,13 +500,11 @@
     "sky_https://www.skysports.com/football/hull-city-vs-leeds-united/live/559619",
     "560da3cdb48f7",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cw800ygnnkzlo?at_medium=RSS&amp;at_campaign=rss",
-    "sky_https://www.skysports.com/football/wrexham-vs-blackburn-rovers/report/560785"
+    "sky_https://www.skysports.com/football/wrexham-vs-blackburn-rovers/report/560785",
+    "sky_https://www.skysports.com/football/everton-vs-manchester-city/live/559617",
+    "sky_https://www.skysports.com/watch/video/13628414/goal-c-kostoulas-33-tottenham-hotspur-1-1-brighton"
   ],
   "postedNewsTitles": [
-    "chasing messi and solving no 9 issue inside raphinha s brilliant season",
-    "messini ta qib qilish va 9 raqamli muammoni hal qilish rafinaning ajoyib mavsumida",
-    "morgan rogers follows jude bellingham by receiving freedom of dudley",
-    "morgan rojers jude bellinghamdan keyin dadlining ozodligini oldi",
     "transfer rumors news pochettino wants man united to sign darwin n ez",
     "transfer mish mishlari yangiliklar pochettino myu dan darvin nunesni sotib olishni istamoqda",
     "senne lammens man united must view forest game as most important of our lives",
@@ -1004,12 +1000,13 @@
     "chelsea open to selling fofana wednesday s gossip",
     "chelsi fofanani sotishga tayyor chorshanba kuni e lon qilingan mish mishlar",
     "gudjohnsen fires blackburn past wrexham",
-    "gudjohnsen blekbern ni reksem darvozasiga gol urib mag lub etdi"
+    "gudjohnsen blekbern ni reksem darvozasiga gol urib mag lub etdi",
+    "rulli s scrambling save for man city denies everton live",
+    "rullining man siti uchun qiyinchilik bilan to xtatgan zarbasi everton ning jonli efirini rad etdi",
+    "kostoulas volleys stunning brighton leveller as spurs players fume at ref",
+    "kostoulas brighton ning ajoyib zarbasi bilan tenglashtiruvchi gol urdi tottenxem esa hakamga qarshi o yinda g azablandi"
   ],
   "postedMatchResults": [
-    "401932186",
-    "401938070",
-    "401938083",
     "401915731",
     "401915619",
     "401915627",
@@ -1156,7 +1153,10 @@
     "401885355",
     "365_4757246",
     "401885352",
-    "365_4757877"
+    "365_4757877",
+    "365_4932893",
+    "401885357",
+    "365_4757241"
   ],
   "postedDailyResultsDates": [
     "2026-12-19",
@@ -1436,7 +1436,9 @@
     "365_4741926",
     "401879190",
     "365_4741928",
-    "401879192"
+    "401879192",
+    "365_4757247",
+    "401885350"
   ],
   "postedGoalVideos": [],
   "postedVideoIds": [
@@ -1747,7 +1749,7 @@
         "331:33"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798575650545
+      "updatedAt": 1798578021206
     },
     "401879190": {
       "hs": 0,
@@ -1760,7 +1762,7 @@
         "357:40"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798575650545
+      "updatedAt": 1798578021206
     },
     "401879192": {
       "hs": 0,
@@ -1776,7 +1778,7 @@
         },
         "telegram": null
       },
-      "updatedAt": 1798575650545,
+      "updatedAt": 1798578021206,
       "pendingGoalEdits": []
     },
     "401879195": {
@@ -2118,6 +2120,23 @@
         "11420:10"
       ],
       "updatedAt": 1797706916318
+    },
+    "401885350": {
+      "hs": 0,
+      "as": 1,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "streamLinks": {
+        "youtube": {
+          "url": "https://www.youtube.com/watch?v=AnmfZCRZvH8",
+          "title": "🔴 BENFICA X SPORTING | AO VIVO | CAMPEONATO PORTUGUÊS | JOGO AO VIVO COM IMAGENS DO ESTÁDIO DA LUZ",
+          "channelName": "Na Rede Oficial"
+        },
+        "telegram": null
+      },
+      "updatedAt": 1798578021206,
+      "pendingGoalEdits": []
     },
     "401885351": {
       "hs": 4,
@@ -3072,7 +3091,7 @@
         "38:33"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798575650545
+      "updatedAt": 1798578021205
     },
     "365_4741926": {
       "hs": 0,
@@ -3085,7 +3104,7 @@
         "36:40"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798575650545
+      "updatedAt": 1798578021206
     },
     "365_4741928": {
       "hs": 0,
@@ -3094,7 +3113,18 @@
       "lastAnnouncedScore": "",
       "postedGoalKeys": [],
       "pendingGoalEdits": [],
-      "updatedAt": 1798575650545
+      "updatedAt": 1798578021206
+    },
+    "365_4757247": {
+      "hs": 0,
+      "as": 1,
+      "halftimePosted": true,
+      "lastAnnouncedScore": "0:1",
+      "postedGoalKeys": [
+        "890:5"
+      ],
+      "pendingGoalEdits": [],
+      "updatedAt": 1798578021206
     }
   }
 }
