@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-29-v7",
-  "lastHourlySyncKey": "2026-12-29-15",
-  "lastNewsBucketKey": "2026-12-29-14-0",
+  "lastHourlySyncKey": "2026-12-29-16",
+  "lastNewsBucketKey": "2026-12-29-16-2",
   "postedNewsIds": [
-    "de053e80720ad",
-    "e13c8df5f9e4e",
     "sky_https://www.skysports.com/watch/video/13625819/manchester-city-2-1-hull-city-premier-league-highlights",
     "sky_https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
     "sky_https://www.skysports.com/football/manchester-city-vs-hull-city/report/559601",
@@ -502,13 +500,11 @@
     "255a3e28d145e",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cm4gn9xpngz9o?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cq9vvm2yjp9yo?at_medium=RSS&amp;at_campaign=rss",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/ck240vvmr5dpo?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/football/articles/ck240vvmr5dpo?at_medium=RSS&amp;at_campaign=rss",
+    "8cbeabe3cb638",
+    "32b984f6a1ee8"
   ],
   "postedNewsTitles": [
-    "ekitike bradley recovery slower than expected iraola",
-    "ekitike va bredlining tiklanishi kutilganidan sekinroq iraola",
-    "man utd consider move for england striker toney",
-    "manchester yunayted angliya terma jamoasi hujumchisi tonini sotib olishni ko rib chiqmoqda",
     "who is in ballon d or contention at halfway point",
     "oltin to p uchun kurashda yarim yo lda kim bor",
     "sunderland s brobbey suffers significant injury setback",
@@ -1004,7 +1000,11 @@
     "the potential striker signings that could save a club s season",
     "klubning mavsumini saqlab qolishi mumkin bo lgan potentsial hujumchilar",
     "the welshman trying to improve world s second worst team",
-    "uelslik futbolchi dunyoning ikkinchi eng yomon jamoasini yaxshilashga harakat qilmoqda"
+    "uelslik futbolchi dunyoning ikkinchi eng yomon jamoasini yaxshilashga harakat qilmoqda",
+    "transfer rumors news man united unlikely to sign striker mateta",
+    "transfer mish mishlari yangiliklar myu hujumchi matetani sotib olishi dargumon",
+    "man united s january transfer window budget needs and potential exits",
+    "myu ning yanvardagi transfer oynasi byudjet ehtiyojlar va potentsial chiqishlar"
   ],
   "postedMatchResults": [
     "401938073",
