@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-29-v7",
-  "lastHourlySyncKey": "2026-12-29-19",
-  "lastNewsBucketKey": "2026-12-29-19-2",
+  "lastHourlySyncKey": "2026-12-29-20",
+  "lastNewsBucketKey": "2026-12-29-20-1",
   "postedNewsIds": [
-    "bbc_https://www.bbc.co.uk/sport/football/videos/c6wy0kk7epjvo?at_medium=RSS&amp;at_campaign=rss",
-    "feb60b5b5fe19",
     "bbc_https://www.bbc.co.uk/sport/football/articles/crkgvg1k3qdyo?at_medium=RSS&amp;at_campaign=rss",
     "a2b58cd567cae",
     "sky_https://www.skysports.com/watch/video/13625914/liverpool-2-1-tottenham-hotspur-premier-league-highlights",
@@ -502,12 +500,11 @@
     "bbc_https://www.bbc.co.uk/sport/football/articles/c9vggeynkmn2o?at_medium=RSS&amp;at_campaign=rss",
     "164190cd79190",
     "bbc_https://www.bbc.co.uk/sport/football/articles/c90kkgz05eg3o?at_medium=RSS&amp;at_campaign=rss",
-    "3584c4fa51996"
+    "3584c4fa51996",
+    "9b332388cbf37",
+    "sky_https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
   ],
   "postedNewsTitles": [
-    "from vancouver s glory to messi s mvp three peat 2026 mls season in review",
-    "vankuver shon shuhratidan messining mvp uch karra g alabasigacha 2026 yilgi mls mavsumi sharhi",
-    "mcinnes pretty sure of penrice deal hints at bouanani talks",
     "makinnes penris bilan kelishuvga deyarli ishonadi va bouanani bilan muzokaralar olib borishga ishora qilmoqda",
     "rogers joins bellingham in receiving council s highest honour",
     "rojers bellinghamga qo shilib kengashning eng yuqori mukofotini oldi",
@@ -1004,7 +1001,10 @@
     "mistake to stay quiet fofana apologises to chelsea fans",
     "jim turish xato fofana chelsi muxlislaridan uzr so radi",
     "mauricio pochettino vows to be demanding with man united players amid relegation fight",
-    "maurisio pochettino quyi ligaga tushib ketish uchun kurashda myu o yinchilariga talabkor bo lishga va da berdi"
+    "maurisio pochettino quyi ligaga tushib ketish uchun kurashda myu o yinchilariga talabkor bo lishga va da berdi",
+    "wesley fofana apologies to chelsea fans i never tried to disrespect the club",
+    "liverpool latest iraola waiting on key players ahead trip to aston villa",
+    "liverpul so nggi iraola aston villa ga safar oldidan asosiy o yinchilarni kutmoqda"
   ],
   "postedMatchResults": [
     "401938073",
