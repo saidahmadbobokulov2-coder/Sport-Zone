@@ -1,9 +1,8 @@
 {
   "lastScheduleDate": "2026-12-29-v7",
-  "lastHourlySyncKey": "2026-12-30-0",
-  "lastNewsBucketKey": "2026-12-30-0-3",
+  "lastHourlySyncKey": "2026-12-30-1",
+  "lastNewsBucketKey": "2026-12-30-1-1",
   "postedNewsIds": [
-    "bbc_https://www.bbc.co.uk/iplayer/episode/m0035znn?at_medium=RSS&amp;at_campaign=rss",
     "1edffe553b517",
     "e236e8869c481",
     "bbc_https://www.bbc.co.uk/sport/football/articles/c98r7r2m84n4o?at_medium=RSS&amp;at_campaign=rss",
@@ -502,11 +501,10 @@
     "d15aaccfc3b7b",
     "sky_https://www.skysports.com/football/hull-city-vs-leeds-united/live/559619",
     "560da3cdb48f7",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/cw800ygnnkzlo?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cw800ygnnkzlo?at_medium=RSS&amp;at_campaign=rss",
+    "sky_https://www.skysports.com/football/wrexham-vs-blackburn-rovers/report/560785"
   ],
   "postedNewsTitles": [
-    "premier league cult heroes tell us your stories",
-    "premer liga kult qahramonlari bizga hikoyalaringizni aytib bering",
     "chasing messi and solving no 9 issue inside raphinha s brilliant season",
     "messini ta qib qilish va 9 raqamli muammoni hal qilish rafinaning ajoyib mavsumida",
     "morgan rogers follows jude bellingham by receiving freedom of dudley",
@@ -1004,10 +1002,11 @@
     "gianluigi donnarumma dropped by enzo maresca for man city clash vs everton",
     "janluiji donnarumma enzo mareska tomonidan man siti ga qarshi everton ga qarshi bahsda maydonga tushdi",
     "chelsea open to selling fofana wednesday s gossip",
-    "chelsi fofanani sotishga tayyor chorshanba kuni e lon qilingan mish mishlar"
+    "chelsi fofanani sotishga tayyor chorshanba kuni e lon qilingan mish mishlar",
+    "gudjohnsen fires blackburn past wrexham",
+    "gudjohnsen blekbern ni reksem darvozasiga gol urib mag lub etdi"
   ],
   "postedMatchResults": [
-    "401938073",
     "401932186",
     "401938070",
     "401938083",
@@ -1156,7 +1155,8 @@
     "365_4757244",
     "401885355",
     "365_4757246",
-    "401885352"
+    "401885352",
+    "365_4757877"
   ],
   "postedDailyResultsDates": [
     "2026-12-19",
@@ -1307,7 +1307,8 @@
     "365_4741928",
     "401879192",
     "365_4757247",
-    "365_4741926"
+    "365_4741926",
+    "401885350"
   ],
   "postedSquads": [
     "365_4819993",
@@ -1433,7 +1434,9 @@
     "365_4741922",
     "401879186",
     "365_4741926",
-    "401879190"
+    "401879190",
+    "365_4741928",
+    "401879192"
   ],
   "postedGoalVideos": [],
   "postedVideoIds": [
@@ -1736,25 +1739,45 @@
     },
     "401879186": {
       "hs": 1,
-      "as": 0,
-      "halftimePosted": false,
-      "lastAnnouncedScore": "1:0",
+      "as": 1,
+      "halftimePosted": true,
+      "lastAnnouncedScore": "1:1",
       "postedGoalKeys": [
-        "367:4"
+        "367:4",
+        "331:33"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798573085428
+      "updatedAt": 1798575650545
     },
     "401879190": {
       "hs": 0,
-      "as": 1,
-      "halftimePosted": false,
-      "lastAnnouncedScore": "0:1",
+      "as": 3,
+      "halftimePosted": true,
+      "lastAnnouncedScore": "0:3",
       "postedGoalKeys": [
-        "357:5"
+        "357:5",
+        "357:37",
+        "357:40"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798573085428
+      "updatedAt": 1798575650545
+    },
+    "401879192": {
+      "hs": 0,
+      "as": 0,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "streamLinks": {
+        "youtube": {
+          "url": "https://www.youtube.com/watch?v=8LNj5tyBUBI",
+          "title": "Everton vs Manchester City LIVE | Premier League | Live Commentary & Live Score",
+          "channelName": "The Daily Guardian"
+        },
+        "telegram": null
+      },
+      "updatedAt": 1798575650545,
+      "pendingGoalEdits": []
     },
     "401879195": {
       "hs": 2,
@@ -2150,15 +2173,16 @@
     },
     "401885357": {
       "hs": 1,
-      "as": 1,
+      "as": 2,
       "halftimePosted": true,
-      "lastAnnouncedScore": "1:1",
+      "lastAnnouncedScore": "1:2",
       "postedGoalKeys": [
         "12698:4",
-        "21581:27"
+        "21581:27",
+        "12698:53"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798573085495
+      "updatedAt": 1798575650620
     },
     "401885358": {
       "hs": 2,
@@ -2996,22 +3020,22 @@
     },
     "365_4932893": {
       "hs": 2,
-      "as": 1,
+      "as": 2,
       "halftimePosted": false,
-      "lastAnnouncedScore": "2:1",
+      "lastAnnouncedScore": "2:2",
       "postedGoalKeys": [],
       "pendingGoalEdits": [
         {
-          "messageId": 1541,
+          "messageId": 1565,
           "isPhoto": true,
           "hs": 2,
-          "as": 1,
+          "as": 2,
           "clock": "JONLI",
-          "teamId": "",
-          "createdAt": 1798572905465
+          "teamId": "78000",
+          "createdAt": 1798575484280
         }
       ],
-      "updatedAt": 1798573085495
+      "updatedAt": 1798575650620
     },
     "365_4757877": {
       "hs": 1,
@@ -3027,37 +3051,50 @@
     },
     "365_4757241": {
       "hs": 1,
+      "as": 2,
+      "halftimePosted": true,
+      "lastAnnouncedScore": "1:2",
+      "postedGoalKeys": [
+        "11172:4",
+        "6372:27",
+        "11172:53"
+      ],
+      "pendingGoalEdits": [],
+      "updatedAt": 1798575650620
+    },
+    "365_4741922": {
+      "hs": 1,
       "as": 1,
       "halftimePosted": true,
       "lastAnnouncedScore": "1:1",
       "postedGoalKeys": [
-        "11172:4",
-        "6372:27"
+        "114:4",
+        "38:33"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798573085495
-    },
-    "365_4741922": {
-      "hs": 1,
-      "as": 0,
-      "halftimePosted": true,
-      "lastAnnouncedScore": "1:0",
-      "postedGoalKeys": [
-        "114:4"
-      ],
-      "pendingGoalEdits": [],
-      "updatedAt": 1798573085428
+      "updatedAt": 1798575650545
     },
     "365_4741926": {
       "hs": 0,
-      "as": 1,
+      "as": 3,
       "halftimePosted": true,
-      "lastAnnouncedScore": "0:1",
+      "lastAnnouncedScore": "0:3",
       "postedGoalKeys": [
-        "36:5"
+        "36:5",
+        "36:37",
+        "36:40"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798573085428
+      "updatedAt": 1798575650545
+    },
+    "365_4741928": {
+      "hs": 0,
+      "as": 0,
+      "halftimePosted": true,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "pendingGoalEdits": [],
+      "updatedAt": 1798575650545
     }
   }
 }
