@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-30-v7",
   "lastHourlySyncKey": "2026-12-30-15",
-  "lastNewsBucketKey": "2026-12-30-15-1",
+  "lastNewsBucketKey": "2026-12-30-15-5",
   "postedNewsIds": [
-    "bbc_https://www.bbc.co.uk/sport/football/articles/c67020dp5117o?at_medium=RSS&amp;at_campaign=rss",
-    "sky_https://www.skysports.com/football/sunderland-vs-crystal-palace/live/559603",
     "10475f5769ca4",
     "sky_https://www.skysports.com/football/manchester-city-women-vs-everton-women/live/575843",
     "sky_https://www.skysports.com/football/aberdeen-vs-celtic/report/558441",
@@ -502,13 +500,11 @@
     "c773f7959c064",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cvn004j7yxego?at_medium=RSS&amp;at_campaign=rss",
     "c907c21929a1e",
-    "839157db4d435"
+    "839157db4d435",
+    "b4f83071a977a",
+    "sky_https://www.skysports.com/football/news/11095/13628032/premier-league-talking-points-as-alvaro-arbeloa-faces-arsenal-test-man-utd-chase-back-to-back-wins-aston-villa-and-liverpool-prepare-for-shoot-out"
   ],
   "postedNewsTitles": [
-    "efl sharhi boro ko tariladimi mcclaren tushadimi",
-    "who was 2026 s biggest sporting superstar",
-    "2026 yilning eng yirik sport yulduzi kim edi",
-    "nigerian football needs saving so here are five ways the nff can do that",
     "nigeriya futboli tejashga muhtoj shuning uchun nff buni amalga oshirishning beshta usuli",
     "espn s unofficial south african football awards for 2026",
     "espnning 2026 yilgi norasmiy janubiy afrika futbol mukofotlari",
@@ -1004,7 +1000,11 @@
     "january transfer window preview what do europe s big clubs need",
     "yanvardagi transfer oynasi yevropaning yirik klublariga nima kerak",
     "ayew and crew african players leading the championship charge to the premier league",
-    "ayyu va ekipaj premer ligaga chempionatda etakchilik qilayotgan afrikalik futbolchilar"
+    "ayyu va ekipaj premer ligaga chempionatda etakchilik qilayotgan afrikalik futbolchilar",
+    "disney to show every laliga match in uk and ireland",
+    "disney buyuk britaniya va irlandiyada laliganing har bir o yinini namoyish etadi",
+    "pl talking points man utd set for six pointer as arbeloa faces arsenal test",
+    "pl haqida gapiradigan fikrlar myu olti ochkoga ega bo ldi chunki arbeloa arsenal imtihoniga duch keldi"
   ],
   "postedMatchResults": [
     "401915730",
