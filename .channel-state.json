@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-30-v7",
-  "lastHourlySyncKey": "2026-12-30-14",
-  "lastNewsBucketKey": "2026-12-30-14-2",
+  "lastHourlySyncKey": "2026-12-30-15",
+  "lastNewsBucketKey": "2026-12-30-15-1",
   "postedNewsIds": [
-    "bbc_https://www.bbc.co.uk/sport/football/videos/crwy4yzp51l7o?at_medium=RSS&amp;at_campaign=rss",
-    "sky_https://www.skysports.com/football/aberdeen-vs-celtic/live/558441",
     "bbc_https://www.bbc.co.uk/sport/football/articles/c67020dp5117o?at_medium=RSS&amp;at_campaign=rss",
     "sky_https://www.skysports.com/football/sunderland-vs-crystal-palace/live/559603",
     "10475f5769ca4",
@@ -502,13 +500,11 @@
     "63dc2c0198267",
     "9c5af7ddf5240",
     "c773f7959c064",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/cvn004j7yxego?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cvn004j7yxego?at_medium=RSS&amp;at_campaign=rss",
+    "c907c21929a1e",
+    "839157db4d435"
   ],
   "postedNewsTitles": [
-    "enzo mareska manchester siti sovrinlar uchun kurashish uchun mavsum boshida formasini tiklashi kerak",
-    "roberto de zerbi explains luca williams barnett role as tottenham prepare to rotate",
-    "roberto de zerbi tottenxem rotatsiya qilishga tayyorlanayotgan bir paytda luka uilyams barnettning rolini tushuntirdi",
-    "efl preview boro going up mcclaren going down",
     "efl sharhi boro ko tariladimi mcclaren tushadimi",
     "who was 2026 s biggest sporting superstar",
     "2026 yilning eng yirik sport yulduzi kim edi",
@@ -1004,7 +1000,11 @@
     "transfer rumors news psg step up interest in man united winger amad diallo",
     "transfer mish mishlari yangiliklar psj myu vingeri amad dialloga qiziqishni kuchaytirdi",
     "santos diogenes missing after fatal boat accident",
-    "santosdagi diogen halokatli qayiq halokatidan keyin bedarak yo qolgan"
+    "santosdagi diogen halokatli qayiq halokatidan keyin bedarak yo qolgan",
+    "january transfer window preview what do europe s big clubs need",
+    "yanvardagi transfer oynasi yevropaning yirik klublariga nima kerak",
+    "ayew and crew african players leading the championship charge to the premier league",
+    "ayyu va ekipaj premer ligaga chempionatda etakchilik qilayotgan afrikalik futbolchilar"
   ],
   "postedMatchResults": [
     "401915730",
