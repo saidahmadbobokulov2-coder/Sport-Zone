@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-30-v7",
-  "lastHourlySyncKey": "2026-12-30-7",
-  "lastNewsBucketKey": "2026-12-30-7-3",
+  "lastHourlySyncKey": "2026-12-30-8",
+  "lastNewsBucketKey": "2026-12-30-8-2",
   "postedNewsIds": [
-    "bbc_https://www.bbc.co.uk/sport/football/videos/ck868ee7wx5no?at_medium=RSS&amp;at_campaign=rss",
-    "f8aaa54372356",
     "bbc_https://www.bbc.co.uk/sport/football/articles/c60md3zxl27do?at_medium=RSS&amp;at_campaign=rss",
     "sky_https://www.skysports.com/watch/video/13625835/gianluigi-donnarumma-howler-gifts-hull-late-goal",
     "bbc_https://www.bbc.co.uk/sport/football/articles/crq5v57611yzo?at_medium=RSS&amp;at_campaign=rss",
@@ -502,13 +500,11 @@
     "sky_https://www.skysports.com/watch/video/13628520/everton-0-0-man-city-premier-league-highlights",
     "sky_https://www.skysports.com/football/everton-vs-manchester-city/report/559617",
     "bbc_https://www.bbc.co.uk/sport/football/articles/crq55zy47x8do?at_medium=RSS&amp;at_campaign=rss",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/cw2334r01velo?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cw2334r01velo?at_medium=RSS&amp;at_campaign=rss",
+    "sky_https://www.skysports.com/football/live-blog/11095/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+    "b6e78d7983464"
   ],
   "postedNewsTitles": [
-    "is it time for donnarumma to be replaced as man city no 1",
-    "donnarummani man siti 1 raqamiga almashtirish vaqti keldimi",
-    "faqatgina yaxshi murabbiylarning o zi kamlik qiladi",
-    "soccer s hottest teams at end of 2026 can anyone stop real madrid or barcelona",
     "2026 yil oxiridagi futbolning eng mashhur jamoalari real madrid yoki barselona ni kimdir to xtata oladimi",
     "four years of highs and lows richarlison leaves spurs in 10m deal",
     "to rt yillik yuqori va pastliklar richarlison tottenxem ni 10 million funt sterlingga tark etdi",
@@ -1004,7 +1000,11 @@
     "class act garner cherki struggles player ratings for everton v man city",
     "sinf harakat garner cherki kurashlari everton man siti uchun o yinchilar reytingi",
     "rulli justifies donnarumma call but man city fail to put pressure on arsenal",
-    "rulli donnarumma chaqiruvini oqladi ammo man siti arsenal ga bosim o tkaza olmadi"
+    "rulli donnarumma chaqiruvini oqladi ammo man siti arsenal ga bosim o tkaza olmadi",
+    "man city latest maresca stays coy on goalkeeper choice",
+    "man siti so nggi mareska darvozabon tanlashda uyatchan",
+    "usmnt star christian pulisic scores 50th ac milan goal in draw with como",
+    "usmnt yulduzi kristian pulishich milan safida komo bilan durang o ynagan 50 golini urdi"
   ],
   "postedMatchResults": [
     "401915730",
