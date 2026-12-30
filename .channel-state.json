@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-30-v7",
-  "lastHourlySyncKey": "2026-12-30-13",
-  "lastNewsBucketKey": "2026-12-30-13-4",
+  "lastHourlySyncKey": "2026-12-30-14",
+  "lastNewsBucketKey": "2026-12-30-14-2",
   "postedNewsIds": [
-    "3afbdc7159e89",
-    "69c02dfa3382e",
     "bbc_https://www.bbc.co.uk/sport/football/videos/crwy4yzp51l7o?at_medium=RSS&amp;at_campaign=rss",
     "sky_https://www.skysports.com/football/aberdeen-vs-celtic/live/558441",
     "bbc_https://www.bbc.co.uk/sport/football/articles/c67020dp5117o?at_medium=RSS&amp;at_campaign=rss",
@@ -502,13 +500,11 @@
     "bbc_https://www.bbc.co.uk/sport/football/articles/cqrkkn8jzlgpo?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/c5m2l0xj87yno?at_medium=RSS&amp;at_campaign=rss",
     "63dc2c0198267",
-    "9c5af7ddf5240"
+    "9c5af7ddf5240",
+    "c773f7959c064",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cvn004j7yxego?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
-    "norvich klement yo qligida tomassonni bosh murabbiy etib tayinladi",
-    "crystal palace s jean philippe mateta out for some weeks with injury frank",
-    "kristal pelas futbolchisi jan filipp mateta jarohati tufayli bir necha haftaga safdan chiqdi frank",
-    "enzo maresca man city need to recover early season form to challenge for trophies",
     "enzo mareska manchester siti sovrinlar uchun kurashish uchun mavsum boshida formasini tiklashi kerak",
     "roberto de zerbi explains luca williams barnett role as tottenham prepare to rotate",
     "roberto de zerbi tottenxem rotatsiya qilishga tayyorlanayotgan bir paytda luka uilyams barnettning rolini tushuntirdi",
@@ -1004,7 +1000,11 @@
     "wayne rooney marcus rashford doesn t want to be at man united sign ivan toney",
     "ueyn runi markus reshford myu da bo lishni xohlamaydi ivan toni bilan shartnoma imzoladi",
     "espn scoutcenter chelsea midfield targets for january transfer window",
-    "espn scoutcenter chelsi yarim himoyachisi yanvar oyidagi transfer oynasi uchun mo ljallangan"
+    "espn scoutcenter chelsi yarim himoyachisi yanvar oyidagi transfer oynasi uchun mo ljallangan",
+    "transfer rumors news psg step up interest in man united winger amad diallo",
+    "transfer mish mishlari yangiliklar psj myu vingeri amad dialloga qiziqishni kuchaytirdi",
+    "santos diogenes missing after fatal boat accident",
+    "santosdagi diogen halokatli qayiq halokatidan keyin bedarak yo qolgan"
   ],
   "postedMatchResults": [
     "401915730",
