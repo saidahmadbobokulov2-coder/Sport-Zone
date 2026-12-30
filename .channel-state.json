@@ -1,10 +1,8 @@
 {
-  "lastScheduleDate": "2026-12-30-v7",
-  "lastHourlySyncKey": "2026-12-31-3",
-  "lastNewsBucketKey": "2026-12-31-3-3",
+  "lastScheduleDate": "2026-12-31-v7",
+  "lastHourlySyncKey": "2026-12-31-4",
+  "lastNewsBucketKey": "2026-12-31-4-1",
   "postedNewsIds": [
-    "bbc_https://www.bbc.co.uk/sport/football/videos/cvgll2n49dwyo?at_medium=RSS&amp;at_campaign=rss",
-    "00fffe1d4a925",
     "23a89208fa070",
     "315b7b34f7e7f",
     "9a00bde2083e1",
@@ -502,13 +500,11 @@
     "sky_https://www.skysports.com/watch/video/13628749/goal-f-chiesa-71-aston-villa-2-3-liverpool",
     "6a5b0bcbc189d",
     "17f644eb5f40b",
-    "6251a2d935e39"
+    "6251a2d935e39",
+    "bbc_https://www.bbc.co.uk/sport/football/videos/cmx2258p4dvwo?at_medium=RSS&amp;at_campaign=rss",
+    "e814e4ef2b6eb"
   ],
   "postedNewsTitles": [
-    "papers man utd eye balogun deal with palace s mateta very open to joining",
-    "maqolalar myu balogunning palas dagi mateta bilan kelishuviga ko ra juda ochiq",
-    "tottenham boss de zerbi on struggling solanke i hugged him many times",
-    "tottenxem bosh murabbiyi de zerbi qiynalayotgan solanke haqida men uni ko p marta quchoqladim",
     "the reasons behind liverpool s curious running stats",
     "liverpul ning qiziqarli statistikasi ortidagi sabablar",
     "lampard offers alonso backing ahead of chelsea reunion",
@@ -1004,7 +1000,11 @@
     "liverpool score 5 in thrilling comeback win at 10 man aston villa",
     "liverpul aston villa ustidan 10 kishilik g alabaga erishdi va 5 ta gol urdi",
     "chelsea thump ipswich mois s caicedo scores twice",
-    "chelsi ipsvichni mag lub etdi moises kaysedo ikkita gol urdi"
+    "chelsi ipsvichni mag lub etdi moises kaysedo ikkita gol urdi",
+    "i m so happy pochettino praises man utd after sunderland win",
+    "pochettino sanderlend ustidan qozonilgan g alabadan so ng manchester yunayted ni maqtadi",
+    "walcott explains how arteta is correcting an arsenal mistake from the wenger era",
+    "uolkott artetaning venger davridagi arsenal xatosini qanday tuzatayotganini tushuntirdi"
   ],
   "postedMatchResults": [
     "401938809",
