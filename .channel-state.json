@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-30-v7",
   "lastHourlySyncKey": "2026-12-31-3",
-  "lastNewsBucketKey": "2026-12-31-3-0",
+  "lastNewsBucketKey": "2026-12-31-3-3",
   "postedNewsIds": [
-    "bbc_https://www.bbc.co.uk/sport/football/videos/cm4ggdll5g5do?at_medium=RSS&amp;at_campaign=rss",
-    "c9900ffe9541b",
     "bbc_https://www.bbc.co.uk/sport/football/videos/cvgll2n49dwyo?at_medium=RSS&amp;at_campaign=rss",
     "00fffe1d4a925",
     "23a89208fa070",
@@ -502,13 +500,11 @@
     "sky_https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
     "f87df07b4dd18",
     "sky_https://www.skysports.com/watch/video/13628749/goal-f-chiesa-71-aston-villa-2-3-liverpool",
-    "6a5b0bcbc189d"
+    "6a5b0bcbc189d",
+    "17f644eb5f40b",
+    "6251a2d935e39"
   ],
   "postedNewsTitles": [
-    "philippines sandro reyes relishing next challenge in ireland with finn harps",
-    "filippinlik sandro reyes irlandiyada finn harps bilan navbatdagi chaqiriq dan zavqlanmoqda",
-    "daniel podence accuses jo o f lix of calling him a dwarf during saudi pro league clash",
-    "daniel podens saudiya arabistoni pro ligasi bahsida joau feliksni uni mitti deb ataganlikda aybladi",
     "papers man utd eye balogun deal with palace s mateta very open to joining",
     "maqolalar myu balogunning palas dagi mateta bilan kelishuviga ko ra juda ochiq",
     "tottenham boss de zerbi on struggling solanke i hugged him many times",
@@ -1004,17 +1000,13 @@
     "incredible scenes chiesa scores with first touch to put liverpool ahead",
     "ajoyib sahnalar kyeza birinchi teginish bilan gol urib liverpul ni oldinga olib chiqdi",
     "rashford inspires man united win to move clear of relegation places",
-    "reshford manchester yunayted ga g alaba keltirdi va quyi ligaga tushib ketishdan qutuldi"
+    "reshford manchester yunayted ga g alaba keltirdi va quyi ligaga tushib ketishdan qutuldi",
+    "liverpool score 5 in thrilling comeback win at 10 man aston villa",
+    "liverpul aston villa ustidan 10 kishilik g alabaga erishdi va 5 ta gol urdi",
+    "chelsea thump ipswich mois s caicedo scores twice",
+    "chelsi ipsvichni mag lub etdi moises kaysedo ikkita gol urdi"
   ],
   "postedMatchResults": [
-    "401884700",
-    "401874996",
-    "401937569",
-    "401937571",
-    "401937581",
-    "401937579",
-    "401937593",
-    "401937563",
     "401938809",
     "401937598",
     "401879203",
@@ -1156,7 +1148,15 @@
     "401878730",
     "365_4741929",
     "401879193",
-    "365_4820727"
+    "365_4820727",
+    "365_4741925",
+    "365_4741931",
+    "401879194",
+    "401879189",
+    "365_4820006",
+    "365_4757243",
+    "365_4757876",
+    "401885356"
   ],
   "postedDailyResultsDates": [
     "2026-12-19",
@@ -1167,7 +1167,8 @@
     "2026-12-26",
     "2026-12-27",
     "2026-12-28",
-    "2026-12-29"
+    "2026-12-29",
+    "2026-12-30"
   ],
   "postedLineups": [
     "401915614",
