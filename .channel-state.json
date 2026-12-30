@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-30-v7",
-  "lastHourlySyncKey": "2026-12-30-22",
-  "lastNewsBucketKey": "2026-12-30-22-2",
+  "lastHourlySyncKey": "2026-12-30-23",
+  "lastNewsBucketKey": "2026-12-30-23-0",
   "postedNewsIds": [
-    "b93d7b868c039",
-    "9c9d794e71232",
     "sky_https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
     "6803add8d93ce",
     "0009776caaaca",
@@ -502,13 +500,11 @@
     "09d59163934da",
     "sky_https://www.skysports.com/football/story-telling/11095/13625469/womens-world-cup-british-irish-lions-womens-tour-and-the-womens-ashes-the-unmissable-womens-sporting-events-in-2027",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cmx203le9gzqo?at_medium=RSS&amp;at_campaign=rss",
-    "sky_https://www.skysports.com/football/news/11095/13628262/aaron-ramsey-appointed-bristol-city-head-coach-former-cardiff-city-captain-joins-robins-from-oxford-united"
+    "sky_https://www.skysports.com/football/news/11095/13628262/aaron-ramsey-appointed-bristol-city-head-coach-former-cardiff-city-captain-joins-robins-from-oxford-united",
+    "sky_https://www.skysports.com/football/fulham-vs-arsenal/live/559618",
+    "sky_https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
   ],
   "postedNewsTitles": [
-    "espn fcning premer liga klublarining uy safar va uchinchi formalarining sevimlisi",
-    "roberto mart nez is a risky usmnt coach hire for these three reasons",
-    "roberto martines quyidagi uchta sababga ko ra xavfli usmnt murabbiyi yollashidir",
-    "francesco totti rather have a prostate exam every day than lazio win serie a",
     "franchesko totti latsio a seriyada g alaba qozonganidan ko ra har kuni prostata tekshiruvidan o tish yaxshiroq",
     "unbeaten lazio extend serie a lead with derby win as roma coach sent off",
     "roma murabbiyi qizil kartochka oldi va mag lubiyatsiz latsio derbida g alaba qozonib a seriya peshqadamligini oshirdi",
@@ -1004,7 +1000,11 @@
     "a huge year of women s sport awaits in 2027 the key storylines to follow",
     "2027 yilda ayollar sportining ulkan yili kutmoqda kuzatiladigan asosiy voqealar",
     "bristol city appoint oxford s ramsey as head coach",
-    "bristol siti oksfordlik remzini bosh murabbiy etib tayinladi"
+    "bristol siti oksfordlik remzini bosh murabbiy etib tayinladi",
+    "fulham vs arsenal build up live",
+    "fulxem arsenal o yini jonli efirda",
+    "man utd latest squad arrives hours early for sunderland match",
+    "manchester yunayted ning so nggi yangiliklari tarkib sanderlend ga qarshi o yin uchun bir necha soat oldin yetib keldi"
   ],
   "postedMatchResults": [
     "401915730",
@@ -1445,7 +1445,9 @@
     "365_4757247",
     "401885350",
     "365_4820005",
-    "365_4820728"
+    "365_4820728",
+    "365_4757879",
+    "365_4757882"
   ],
   "postedGoalVideos": [],
   "postedVideoIds": [
@@ -3136,60 +3138,87 @@
       "updatedAt": 1798583819386
     },
     "365_4820728": {
-      "hs": 18,
-      "as": 29,
-      "halftimePosted": false,
-      "lastAnnouncedScore": "18:29",
+      "hs": 48,
+      "as": 56,
+      "halftimePosted": true,
+      "lastAnnouncedScore": "48:56",
       "postedGoalKeys": [],
       "pendingGoalEdits": [
         {
-          "messageId": 1646,
+          "messageId": 1651,
           "isPhoto": true,
-          "hs": 17,
-          "as": 25,
-          "clock": "00:36",
-          "teamId": "14052",
-          "createdAt": 1798651554115
+          "hs": 46,
+          "as": 54,
+          "clock": "00:43",
+          "teamId": "",
+          "createdAt": 1798653642557
         },
         {
-          "messageId": 1648,
-          "isPhoto": true,
-          "hs": 17,
-          "as": 29,
-          "clock": "00:04",
-          "teamId": "14052",
-          "createdAt": 1798651621675
-        },
-        {
-          "messageId": 1649,
-          "isPhoto": true,
-          "hs": 18,
-          "as": 29,
-          "clock": "00:04",
-          "teamId": "14935",
-          "createdAt": 1798651673634
+          "messageId": 1657,
+          "isPhoto": false,
+          "hs": 48,
+          "as": 56,
+          "clock": "JONLI",
+          "teamId": "",
+          "createdAt": 1798653725197
         }
       ],
-      "updatedAt": 1798651674434
+      "updatedAt": 1798653815426
     },
     "365_4820005": {
-      "hs": 21,
-      "as": 28,
+      "hs": 53,
+      "as": 52,
       "halftimePosted": false,
-      "lastAnnouncedScore": "21:28",
+      "lastAnnouncedScore": "53:52",
       "postedGoalKeys": [],
       "pendingGoalEdits": [
         {
-          "messageId": 1647,
+          "messageId": 1650,
           "isPhoto": true,
-          "hs": 21,
-          "as": 28,
-          "clock": "07:13",
-          "teamId": "14041",
-          "createdAt": 1798651606002
+          "hs": 45,
+          "as": 47,
+          "clock": "08:25",
+          "teamId": "",
+          "createdAt": 1798653626596
+        },
+        {
+          "messageId": 1656,
+          "isPhoto": false,
+          "hs": 50,
+          "as": 52,
+          "clock": "07:00",
+          "teamId": "",
+          "createdAt": 1798653709300
+        },
+        {
+          "messageId": 1659,
+          "isPhoto": false,
+          "hs": 53,
+          "as": 52,
+          "clock": "06:04",
+          "teamId": "209",
+          "createdAt": 1798653778375
         }
       ],
-      "updatedAt": 1798651658428
+      "updatedAt": 1798653815369
+    },
+    "365_4757879": {
+      "hs": 0,
+      "as": 0,
+      "halftimePosted": true,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "pendingGoalEdits": [],
+      "updatedAt": 1798653815426
+    },
+    "365_4757882": {
+      "hs": 0,
+      "as": 0,
+      "halftimePosted": true,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "pendingGoalEdits": [],
+      "updatedAt": 1798653815315
     }
   }
 }
