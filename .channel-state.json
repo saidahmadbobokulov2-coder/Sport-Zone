@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-30-v7",
-  "lastHourlySyncKey": "2026-12-30-8",
-  "lastNewsBucketKey": "2026-12-30-8-2",
+  "lastHourlySyncKey": "2026-12-30-9",
+  "lastNewsBucketKey": "2026-12-30-9-1",
   "postedNewsIds": [
-    "bbc_https://www.bbc.co.uk/sport/football/articles/c60md3zxl27do?at_medium=RSS&amp;at_campaign=rss",
-    "sky_https://www.skysports.com/watch/video/13625835/gianluigi-donnarumma-howler-gifts-hull-late-goal",
     "bbc_https://www.bbc.co.uk/sport/football/articles/crq5v57611yzo?at_medium=RSS&amp;at_campaign=rss",
     "d31169ad997ff",
     "6f948062c4fdf",
@@ -502,13 +500,11 @@
     "bbc_https://www.bbc.co.uk/sport/football/articles/crq55zy47x8do?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cw2334r01velo?at_medium=RSS&amp;at_campaign=rss",
     "sky_https://www.skysports.com/football/live-blog/11095/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-    "b6e78d7983464"
+    "b6e78d7983464",
+    "cce6ff2265259",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cx2441d42r52o?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
-    "2026 yil oxiridagi futbolning eng mashhur jamoalari real madrid yoki barselona ni kimdir to xtata oladimi",
-    "four years of highs and lows richarlison leaves spurs in 10m deal",
-    "to rt yillik yuqori va pastliklar richarlison tottenxem ni 10 million funt sterlingga tark etdi",
-    "buoyant boro moylan morrison excel parkin s half term championship report",
     "buoyant boro moylan va morrison ajoyib natijalarga erishdilar parkinning yarim yillik chempionat hisoboti",
     "watch 25 moments from 2026 you need to see again",
     "tomosha qiling 2026 yildan yana ko rishingiz kerak bo lgan 25 lahza",
@@ -1004,7 +1000,11 @@
     "man city latest maresca stays coy on goalkeeper choice",
     "man siti so nggi mareska darvozabon tanlashda uyatchan",
     "usmnt star christian pulisic scores 50th ac milan goal in draw with como",
-    "usmnt yulduzi kristian pulishich milan safida komo bilan durang o ynagan 50 golini urdi"
+    "usmnt yulduzi kristian pulishich milan safida komo bilan durang o ynagan 50 golini urdi",
+    "roberto de zerbi i love omar marmoush s reaction to public dressing down",
+    "roberto de zerbi omar marmushning omma oldida kiyinishiga munosabatini yaxshi ko raman",
+    "be careful what you wish for moyes warns fans",
+    "nima tilaganingdan ehtiyot bo l moyes muxlislarni ogohlantiradi"
   ],
   "postedMatchResults": [
     "401915730",
