@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-30-v7",
-  "lastHourlySyncKey": "2026-12-31-1",
-  "lastNewsBucketKey": "2026-12-31-1-5",
+  "lastHourlySyncKey": "2026-12-31-2",
+  "lastNewsBucketKey": "2026-12-31-2-2",
   "postedNewsIds": [
-    "06b1968096614",
-    "sky_https://www.skysports.com/football/live-blog/11095/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more",
     "sky_https://www.skysports.com/football/news/11095/13626330/transfer-news-federico-chiesa-to-leave-liverpool-in-january-as-spurs-outcast-richarlison-nears-move-to-turkey-paper-talk",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cm366new5y0jo?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/videos/cm4ggdll5g5do?at_medium=RSS&amp;at_campaign=rss",
@@ -502,13 +500,11 @@
     "bbc_https://www.bbc.co.uk/sport/football/articles/cm755dweyy73o?at_medium=RSS&amp;at_campaign=rss",
     "sky_https://www.skysports.com/football/ipswich-town-vs-chelsea/live/559620",
     "3ade1b9111bcb",
-    "sky_https://www.skysports.com/football/live-blog/11095/13628098/scottish-premiership-live-rangers-and-celtic-in-action-as-part-of-full-midweek-card"
+    "sky_https://www.skysports.com/football/live-blog/11095/13628098/scottish-premiership-live-rangers-and-celtic-in-action-as-part-of-full-midweek-card",
+    "sky_https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+    "f87df07b4dd18"
   ],
   "postedNewsTitles": [
-    "fifa confirms netflix u s broadcast rights for 2030 34 world cups",
-    "fifa netflix ning 2030 yil 34 jahon chempionatlari uchun aqshda translyatsiya huquqini tasdiqladi",
-    "fifa surprised by belgium weighing legal action over balogun case",
-    "fifa belgiyaning balogun ishi bo yicha sudga murojaat qilishidan hayratda qoldi",
     "fifa to refocus peace prize after backlash to awarding it to president trump",
     "fifa tinchlik mukofotini prezident trampga berishdan keyin e tiborni qayta yo naltiradi",
     "fifa shuts down plan for 64 team world cup in 2030 entry quotas agreed for 48",
@@ -1004,17 +1000,13 @@
     "premier league live updates man united lead villa strike twice vs liverpool",
     "premer liga jonli efirlari manchester yunayted oldinda villa esa liverpul ga qarshi ikkita gol urdi",
     "dundee utd equalise vs celtic rangers two up vs 10 man dundee live",
-    "dandi yunayted seltik ga qarshi hisobni tenglashtirdi rangers 10 kishilik dandi ga qarshi ikkita g alabani qo lga kiritdi jonli efir"
+    "dandi yunayted seltik ga qarshi hisobni tenglashtirdi rangers 10 kishilik dandi ga qarshi ikkita g alabani qo lga kiritdi jonli efir",
+    "arsenal latest why is lewis skelly absent from squad again",
+    "arsenal dagi so nggi yangiliklar lyuis skelli nima uchun yana tarkibda yo q",
+    "la galaxy axe gm will kuntz after external review of struggling mls club",
+    "los anjeles galaxy bosh direktori uill kuntz mls klubining qiynalayotganini tashqi tekshiruvdan so ng ishdan bo shatildi"
   ],
   "postedMatchResults": [
-    "401915620",
-    "401915617",
-    "401915616",
-    "401915622",
-    "401915613",
-    "401900849",
-    "401900846",
-    "401937565",
     "401937597",
     "401875016",
     "401937562",
@@ -1156,7 +1148,15 @@
     "365_4820728",
     "365_4757882",
     "365_4757879",
-    "365_4820007"
+    "365_4820007",
+    "365_4741924",
+    "365_4741927",
+    "401879191",
+    "401879188",
+    "365_4741923",
+    "401879187",
+    "365_4741930",
+    "401878730"
   ],
   "postedDailyResultsDates": [
     "2026-12-19",
@@ -1832,12 +1832,15 @@
     },
     "401879189": {
       "hs": 0,
-      "as": 1,
+      "as": 2,
       "halftimePosted": false,
-      "lastAnnouncedScore": "0:1",
-      "postedGoalKeys": [],
+      "lastAnnouncedScore": "0:2",
+      "postedGoalKeys": [
+        "363:50",
+        "363:37"
+      ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798664050877
+      "updatedAt": 1798666068380
     },
     "401879190": {
       "hs": 0,
@@ -1884,24 +1887,27 @@
     },
     "401879193": {
       "hs": 0,
-      "as": 0,
+      "as": 2,
       "halftimePosted": false,
-      "lastAnnouncedScore": "",
-      "postedGoalKeys": [],
-      "updatedAt": 1798664050877,
-      "pendingGoalEdits": []
+      "lastAnnouncedScore": "0:2",
+      "postedGoalKeys": [
+        "349:72"
+      ],
+      "pendingGoalEdits": [],
+      "updatedAt": 1798666068941
     },
     "401879194": {
       "hs": 2,
-      "as": 0,
-      "halftimePosted": false,
-      "lastAnnouncedScore": "2:0",
+      "as": 1,
+      "halftimePosted": true,
+      "lastAnnouncedScore": "2:1",
       "postedGoalKeys": [
         "362:21",
-        "362:26"
+        "362:26",
+        "364:45"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798664050231
+      "updatedAt": 1798666068380
     },
     "401879195": {
       "hs": 2,
@@ -2317,7 +2323,7 @@
         "12216:3"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798664051088
+      "updatedAt": 1798666100798
     },
     "401885357": {
       "hs": 1,
@@ -3378,12 +3384,15 @@
     },
     "365_4741929": {
       "hs": 0,
-      "as": 0,
+      "as": 2,
       "halftimePosted": true,
-      "lastAnnouncedScore": "",
-      "postedGoalKeys": [],
+      "lastAnnouncedScore": "0:2",
+      "postedGoalKeys": [
+        "50:72",
+        "50:90"
+      ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798664050877
+      "updatedAt": 1798666068380
     },
     "365_4741930": {
       "hs": 1,
@@ -3438,73 +3447,106 @@
     },
     "365_4757876": {
       "hs": 0,
-      "as": 0,
+      "as": 3,
       "halftimePosted": true,
-      "lastAnnouncedScore": "",
-      "postedGoalKeys": [],
+      "lastAnnouncedScore": "0:3",
+      "postedGoalKeys": [
+        "902:43",
+        "902:49",
+        "902:52"
+      ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798664051088
+      "updatedAt": 1798666100798
     },
     "365_4820727": {
-      "hs": 40,
-      "as": 39,
+      "hs": 76,
+      "as": 63,
       "halftimePosted": false,
-      "lastAnnouncedScore": "40:39",
+      "lastAnnouncedScore": "76:63",
       "postedGoalKeys": [],
       "pendingGoalEdits": [
         {
-          "messageId": 1754,
+          "messageId": 1783,
           "isPhoto": true,
-          "hs": 40,
-          "as": 39,
-          "clock": "10:00",
+          "hs": 74,
+          "as": 63,
+          "clock": "08:15",
           "teamId": "",
-          "createdAt": 1798663901434
+          "createdAt": 1798666017848
+        },
+        {
+          "messageId": 1792,
+          "isPhoto": true,
+          "hs": 76,
+          "as": 63,
+          "clock": "08:01",
+          "teamId": "210",
+          "createdAt": 1798666099996
         }
       ],
-      "updatedAt": 1798664051088
+      "updatedAt": 1798666100798
     },
     "365_4820006": {
-      "hs": 41,
-      "as": 36,
+      "hs": 60,
+      "as": 54,
       "halftimePosted": false,
-      "lastAnnouncedScore": "41:36",
+      "lastAnnouncedScore": "60:54",
       "postedGoalKeys": [],
       "pendingGoalEdits": [
         {
-          "messageId": 1753,
+          "messageId": 1773,
           "isPhoto": true,
-          "hs": 41,
-          "as": 36,
-          "clock": "10:00",
+          "hs": 58,
+          "as": 50,
+          "clock": "01:10",
           "teamId": "",
-          "createdAt": 1798663884769
+          "createdAt": 1798665913271
+        },
+        {
+          "messageId": 1782,
+          "isPhoto": true,
+          "hs": 60,
+          "as": 52,
+          "clock": "01:00",
+          "teamId": "",
+          "createdAt": 1798666001969
+        },
+        {
+          "messageId": 1791,
+          "isPhoto": true,
+          "hs": 60,
+          "as": 54,
+          "clock": "00:04",
+          "teamId": "205",
+          "createdAt": 1798666084187
         }
       ],
-      "updatedAt": 1798664050989
+      "updatedAt": 1798666084988
     },
     "365_4741931": {
       "hs": 2,
-      "as": 0,
+      "as": 1,
       "halftimePosted": true,
-      "lastAnnouncedScore": "2:0",
+      "lastAnnouncedScore": "2:1",
       "postedGoalKeys": [
         "109:21",
-        "109:26"
+        "109:26",
+        "108:45"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798664050231
+      "updatedAt": 1798666068380
     },
     "365_4741925": {
       "hs": 0,
-      "as": 1,
+      "as": 2,
       "halftimePosted": true,
-      "lastAnnouncedScore": "0:1",
+      "lastAnnouncedScore": "0:2",
       "postedGoalKeys": [
-        "106:37"
+        "106:37",
+        "106:50"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798664050231
+      "updatedAt": 1798666068380
     },
     "365_4757243": {
       "hs": 1,
@@ -3515,7 +3557,7 @@
         "909:3"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798664051088
+      "updatedAt": 1798666100798
     }
   }
 }
