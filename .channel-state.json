@@ -1,9 +1,8 @@
 {
   "lastScheduleDate": "2026-12-30-v7",
-  "lastHourlySyncKey": "2026-12-30-17",
-  "lastNewsBucketKey": "2026-12-30-17-4",
+  "lastHourlySyncKey": "2026-12-30-18",
+  "lastNewsBucketKey": "2026-12-30-18-4",
   "postedNewsIds": [
-    "2a4b439117fbc",
     "08f94a34ef380",
     "sky_https://www.skysports.com/football/arsenal-vs-manchester-united/live/559594",
     "39f06b678a226",
@@ -502,11 +501,10 @@
     "sky_https://www.skysports.com/football/live-blog/11095/13176154/scottish-premiership-news-transfers-rumours-gossip-and-more",
     "3fc46e7e1a57b",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cr1eenwx0y47o?at_medium=RSS&amp;at_campaign=rss",
-    "sky_https://www.skysports.com/football/news/11095/13618362/dick-schreuder-interview-nec-nijmegen-tactics-explained-and-the-journey-from-barnet-to-mls-with-sporting-kansas-city"
+    "sky_https://www.skysports.com/football/news/11095/13618362/dick-schreuder-interview-nec-nijmegen-tactics-explained-and-the-journey-from-barnet-to-mls-with-sporting-kansas-city",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cq5yyr1vek47o?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
-    "inter yann bissekni avtohalokat tufayli tarkibdan chiqarib yubordi",
-    "thomas m ller says some mls players wouldn t play here if they worked harder",
     "tomas myullerning aytishicha ba zi mls o yinchilari ko proq harakat qilishganda bu yerda o ynamas edilar",
     "amazing matt turner can t save new england from latest mls cup heartbreak",
     "ajoyib matt tyorner nyu englandni mls kubogidagi so nggi qayg udan qutqara olmadi",
@@ -1004,7 +1002,9 @@
     "dougie freedman leaves role in saudi arabia amid links to man united job",
     "dugi fridman myu bilan aloqalari tufayli saudiya arabistonidagi rolini tark etdi",
     "meet the ex barnet coach now one of football s most exciting tacticians",
-    "futbolning eng hayajonli taktikalaridan biri bo lgan sobiq barnet murabbiyi bilan tanishing"
+    "futbolning eng hayajonli taktikalaridan biri bo lgan sobiq barnet murabbiyi bilan tanishing",
+    "mackay leaves hibs amid recruitment restructure",
+    "makkay ishga qabul qilish bo yicha qayta tuzilish davrida hibsni tark etadi"
   ],
   "postedMatchResults": [
     "401915730",
