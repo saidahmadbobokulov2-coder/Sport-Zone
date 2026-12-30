@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-30-v7",
-  "lastHourlySyncKey": "2026-12-30-12",
-  "lastNewsBucketKey": "2026-12-30-12-5",
+  "lastHourlySyncKey": "2026-12-30-13",
+  "lastNewsBucketKey": "2026-12-30-13-4",
   "postedNewsIds": [
-    "sky_https://www.skysports.com/football/news/11095/13624811/bruno-fernandes-sums-up-man-utds-shooting-problem-as-ben-whites-overlaps-unlock-arsenals-attack-the-radar",
-    "262822f0af43f",
     "3afbdc7159e89",
     "69c02dfa3382e",
     "bbc_https://www.bbc.co.uk/sport/football/videos/crwy4yzp51l7o?at_medium=RSS&amp;at_campaign=rss",
@@ -502,13 +500,11 @@
     "f984c9f692b39",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cvwyypj4wzy6o?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cqrkkn8jzlgpo?at_medium=RSS&amp;at_campaign=rss",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/c5m2l0xj87yno?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/football/articles/c5m2l0xj87yno?at_medium=RSS&amp;at_campaign=rss",
+    "63dc2c0198267",
+    "9c5af7ddf5240"
   ],
   "postedNewsTitles": [
-    "barri ipsvich ni tark etar ekan angliya terma jamoasida qoladi",
-    "arsenal back in for vinicius jr friday s gossip",
-    "arsenal kichik vinisiusga qaytdi juma kungi g iybat",
-    "norwich appoint tomasson head coach in clement s absence",
     "norvich klement yo qligida tomassonni bosh murabbiy etib tayinladi",
     "crystal palace s jean philippe mateta out for some weeks with injury frank",
     "kristal pelas futbolchisi jan filipp mateta jarohati tufayli bir necha haftaga safdan chiqdi frank",
@@ -1004,7 +1000,11 @@
     "passports out for farke why leeds fans are dreaming of europe",
     "farke uchun pasport nima uchun lids muxlislari evropani orzu qiladilar",
     "the next van dijk thriving after barca chelsea setbacks",
-    "keyingi van deyk barsa va chelsi muvaffaqiyatsizliklaridan keyin gullab yashnamoqda"
+    "keyingi van deyk barsa va chelsi muvaffaqiyatsizliklaridan keyin gullab yashnamoqda",
+    "wayne rooney marcus rashford doesn t want to be at man united sign ivan toney",
+    "ueyn runi markus reshford myu da bo lishni xohlamaydi ivan toni bilan shartnoma imzoladi",
+    "espn scoutcenter chelsea midfield targets for january transfer window",
+    "espn scoutcenter chelsi yarim himoyachisi yanvar oyidagi transfer oynasi uchun mo ljallangan"
   ],
   "postedMatchResults": [
     "401915730",
