@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-30-v7",
-  "lastHourlySyncKey": "2026-12-30-23",
-  "lastNewsBucketKey": "2026-12-30-23-4",
+  "lastHourlySyncKey": "2026-12-31-0",
+  "lastNewsBucketKey": "2026-12-31-0-3",
   "postedNewsIds": [
-    "6803add8d93ce",
-    "0009776caaaca",
     "63c38328bfe8a",
     "bbc_https://www.bbc.co.uk/sport/football/videos/ckd773vzpd2yo?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cj200r4ev26po?at_medium=RSS&amp;at_campaign=rss",
@@ -502,12 +500,11 @@
     "sky_https://www.skysports.com/football/news/11095/13628262/aaron-ramsey-appointed-bristol-city-head-coach-former-cardiff-city-captain-joins-robins-from-oxford-united",
     "sky_https://www.skysports.com/football/fulham-vs-arsenal/live/559618",
     "sky_https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-    "sky_https://www.skysports.com/football/manchester-united-vs-sunderland/live/559621"
+    "sky_https://www.skysports.com/football/manchester-united-vs-sunderland/live/559621",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cv2dd4dz25ypo?at_medium=RSS&amp;at_campaign=rss",
+    "sky_https://www.skysports.com/football/aston-villa-vs-liverpool/live/559614"
   ],
   "postedNewsTitles": [
-    "roma murabbiyi qizil kartochka oldi va mag lubiyatsiz latsio derbida g alaba qozonib a seriya peshqadamligini oshirdi",
-    "newcastle latest jaissle says toon must stop haaland on boxing day",
-    "nyukasldagi so nggi yangiliklar jaisslning aytishicha toon haalandni boxing dayda to xtatishi kerak",
     "marseille to appeal europa league home stadium ban for fan violence",
     "marsel muxlislar zo ravonligi uchun evropa ligasi uy stadioni taqiqiga shikoyat qiladi",
     "66 goals in 10 games the most remarkable day in english football history",
@@ -1004,11 +1001,12 @@
     "man utd latest squad arrives hours early for sunderland match",
     "manchester yunayted ning so nggi yangiliklari tarkib sanderlend ga qarshi o yin uchun bir necha soat oldin yetib keldi",
     "mount out for man utd vs sunderland live",
-    "myu sanderlend o yini uchun live"
+    "myu sanderlend o yini uchun live",
+    "man utd to battle bayern for matanovic thursday s gossip",
+    "manchester yunayted matanovich uchun bavariya bilan kurashadi payshanba kuni mish mishlar",
+    "aston villa vs liverpool team news as barcola and wirtz start live"
   ],
   "postedMatchResults": [
-    "401915730",
-    "401915729",
     "401915624",
     "401915621",
     "401915618",
@@ -1156,7 +1154,9 @@
     "365_4741928",
     "401879192",
     "365_4757247",
-    "401885350"
+    "401885350",
+    "365_4820005",
+    "365_4820728"
   ],
   "postedDailyResultsDates": [
     "2026-12-19",
@@ -1170,17 +1170,6 @@
     "2026-12-29"
   ],
   "postedLineups": [
-    "401900848",
-    "401900850",
-    "401938068",
-    "401938073",
-    "401938070",
-    "401938083",
-    "401932186",
-    "401915731",
-    "401915619",
-    "401915627",
-    "401915626",
     "401915623",
     "401915614",
     "401915615",
@@ -1316,7 +1305,21 @@
     "401879188",
     "401879187",
     "401878730",
-    "401879193"
+    "401879193",
+    "365_4741923",
+    "365_4741924",
+    "365_4741927",
+    "365_4741925",
+    "365_4741931",
+    "401879194",
+    "401879189",
+    "365_4741929",
+    "365_4741930",
+    "365_4757243",
+    "401885356",
+    "365_4789390",
+    "365_4789391",
+    "365_4789389"
   ],
   "postedSquads": [
     "365_4819993",
@@ -1454,7 +1457,17 @@
     "365_4820728",
     "365_4757879",
     "365_4757882",
-    "365_4820007"
+    "365_4820007",
+    "365_4741924",
+    "365_4741927",
+    "365_4741929",
+    "365_4741930",
+    "365_4741923",
+    "401879191",
+    "401879188",
+    "401879187",
+    "401878730",
+    "401879193"
   ],
   "postedGoalVideos": [],
   "postedVideoIds": [
@@ -1640,6 +1653,23 @@
       ],
       "updatedAt": 1797780375707
     },
+    "401878730": {
+      "hs": 0,
+      "as": 0,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "streamLinks": {
+        "youtube": {
+          "url": "https://www.youtube.com/watch?v=01QR1wUaNqI",
+          "title": "🇬🇧 Coventry - Brentford: LIVE score and stats of Premier League",
+          "channelName": "tab BRasileirão"
+        },
+        "telegram": null
+      },
+      "updatedAt": 1798659217575,
+      "pendingGoalEdits": []
+    },
     "401878731": {
       "hs": 1,
       "as": 0,
@@ -1771,6 +1801,34 @@
       "pendingGoalEdits": [],
       "updatedAt": 1798578021206
     },
+    "401879187": {
+      "hs": 0,
+      "as": 0,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "streamLinks": {
+        "youtube": {
+          "url": "https://www.youtube.com/watch?v=gEEvMkHPA4g",
+          "title": "NEWCASTLE vs NOTTINGHAM FOREST LIVE! 🚨 Premier League!",
+          "channelName": "NUFC Talk TV"
+        },
+        "telegram": null
+      },
+      "updatedAt": 1798659217575,
+      "pendingGoalEdits": []
+    },
+    "401879188": {
+      "hs": 1,
+      "as": 0,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "1:0",
+      "postedGoalKeys": [
+        "360:2"
+      ],
+      "pendingGoalEdits": [],
+      "updatedAt": 1798659217575
+    },
     "401879190": {
       "hs": 0,
       "as": 3,
@@ -1783,6 +1841,23 @@
       ],
       "pendingGoalEdits": [],
       "updatedAt": 1798578021206
+    },
+    "401879191": {
+      "hs": 0,
+      "as": 0,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "streamLinks": {
+        "youtube": {
+          "url": "https://www.youtube.com/watch?v=XsBPIbux6ac",
+          "title": "🔴 FULHAM X ARSENAL | AO VIVO | PREMIER LEAGUE | JOGO AO VIVO COM IMAGENS DO CRAVEN COTTAGE",
+          "channelName": "Na Rede Oficial"
+        },
+        "telegram": null
+      },
+      "updatedAt": 1798659215442,
+      "pendingGoalEdits": []
     },
     "401879192": {
       "hs": 0,
@@ -1799,6 +1874,15 @@
         "telegram": null
       },
       "updatedAt": 1798581989704,
+      "pendingGoalEdits": []
+    },
+    "401879193": {
+      "hs": 0,
+      "as": 0,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "updatedAt": 1798659217575,
       "pendingGoalEdits": []
     },
     "401879195": {
@@ -3220,57 +3304,95 @@
         "913:30",
         "6470:44"
       ],
-      "pendingGoalEdits": [
-        {
-          "messageId": 1679,
-          "isPhoto": true,
-          "hs": 2,
-          "as": 2,
-          "clock": "44'",
-          "teamId": "6470",
-          "createdAt": 1798656258043
-        }
-      ],
-      "updatedAt": 1798656258844
+      "pendingGoalEdits": [],
+      "updatedAt": 1798659217671
     },
     "365_4757882": {
       "hs": 0,
-      "as": 1,
+      "as": 2,
       "halftimePosted": true,
-      "lastAnnouncedScore": "0:1",
+      "lastAnnouncedScore": "0:2",
       "postedGoalKeys": [
-        "9805:24"
+        "9805:24",
+        "9805:54"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798656209672
+      "updatedAt": 1798659217575
     },
     "365_4820007": {
-      "hs": 9,
-      "as": 8,
+      "hs": 53,
+      "as": 40,
       "halftimePosted": false,
-      "lastAnnouncedScore": "9:8",
+      "lastAnnouncedScore": "53:40",
       "postedGoalKeys": [],
       "pendingGoalEdits": [
         {
-          "messageId": 1676,
-          "isPhoto": false,
-          "hs": 7,
-          "as": 8,
-          "clock": "04:40",
-          "teamId": "211",
-          "createdAt": 1798656173009
+          "messageId": 1685,
+          "isPhoto": true,
+          "hs": 47,
+          "as": 35,
+          "clock": "09:49",
+          "teamId": "",
+          "createdAt": 1798659042118
         },
         {
-          "messageId": 1678,
+          "messageId": 1710,
           "isPhoto": true,
-          "hs": 9,
-          "as": 8,
-          "clock": "03:54",
-          "teamId": "211",
-          "createdAt": 1798656241618
+          "hs": 53,
+          "as": 40,
+          "clock": "08:10",
+          "teamId": "",
+          "createdAt": 1798659178966
         }
       ],
-      "updatedAt": 1798656242419
+      "updatedAt": 1798659217671
+    },
+    "365_4741929": {
+      "hs": 0,
+      "as": 0,
+      "halftimePosted": true,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "pendingGoalEdits": [],
+      "updatedAt": 1798659217575
+    },
+    "365_4741930": {
+      "hs": 0,
+      "as": 0,
+      "halftimePosted": true,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "pendingGoalEdits": [],
+      "updatedAt": 1798659217575
+    },
+    "365_4741924": {
+      "hs": 1,
+      "as": 0,
+      "halftimePosted": true,
+      "lastAnnouncedScore": "1:0",
+      "postedGoalKeys": [
+        "105:2"
+      ],
+      "pendingGoalEdits": [],
+      "updatedAt": 1798659215442
+    },
+    "365_4741927": {
+      "hs": 0,
+      "as": 0,
+      "halftimePosted": true,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "pendingGoalEdits": [],
+      "updatedAt": 1798659215442
+    },
+    "365_4741923": {
+      "hs": 0,
+      "as": 0,
+      "halftimePosted": true,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "pendingGoalEdits": [],
+      "updatedAt": 1798659215442
     }
   }
 }
