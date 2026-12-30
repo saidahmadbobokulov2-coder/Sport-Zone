@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-30-v7",
   "lastHourlySyncKey": "2026-12-31-1",
-  "lastNewsBucketKey": "2026-12-31-1-1",
+  "lastNewsBucketKey": "2026-12-31-1-5",
   "postedNewsIds": [
-    "bbc_https://www.bbc.co.uk/sport/football/articles/cj200r4ev26po?at_medium=RSS&amp;at_campaign=rss",
-    "e9d205d3588d6",
     "06b1968096614",
     "sky_https://www.skysports.com/football/live-blog/11095/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more",
     "sky_https://www.skysports.com/football/news/11095/13626330/transfer-news-federico-chiesa-to-leave-liverpool-in-january-as-spurs-outcast-richarlison-nears-move-to-turkey-paper-talk",
@@ -502,13 +500,11 @@
     "bbc_https://www.bbc.co.uk/sport/football/articles/cv2dd4dz25ypo?at_medium=RSS&amp;at_campaign=rss",
     "sky_https://www.skysports.com/football/aston-villa-vs-liverpool/live/559614",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cm755dweyy73o?at_medium=RSS&amp;at_campaign=rss",
-    "sky_https://www.skysports.com/football/ipswich-town-vs-chelsea/live/559620"
+    "sky_https://www.skysports.com/football/ipswich-town-vs-chelsea/live/559620",
+    "3ade1b9111bcb",
+    "sky_https://www.skysports.com/football/live-blog/11095/13628098/scottish-premiership-live-rangers-and-celtic-in-action-as-part-of-full-midweek-card"
   ],
   "postedNewsTitles": [
-    "marseille docked one point in financial watchdog ruling",
-    "marsel moliyaviy kuzatuv qarorida bir nuqtani qo ydi",
-    "ollie watkins in bust up with crysencio summerville dragged away by manager",
-    "olli uotkins krisensio sammervil bilan janjallashdi uni menejer sudrab olib ketdi",
     "fifa confirms netflix u s broadcast rights for 2030 34 world cups",
     "fifa netflix ning 2030 yil 34 jahon chempionatlari uchun aqshda translyatsiya huquqini tasdiqladi",
     "fifa surprised by belgium weighing legal action over balogun case",
@@ -1004,7 +1000,11 @@
     "picked ahead of welbeck and estevao who is chelsea teenager ezenwata",
     "uelbek va estevaodan oldin tanlangan chelsi o smiri ezenvata kim",
     "teenage striker starts for chelsea at ipswich live",
-    "o smir hujumchi chelsi da ipswich liveda boshlanadi"
+    "o smir hujumchi chelsi da ipswich liveda boshlanadi",
+    "premier league live updates man united lead villa strike twice vs liverpool",
+    "premer liga jonli efirlari manchester yunayted oldinda villa esa liverpul ga qarshi ikkita gol urdi",
+    "dundee utd equalise vs celtic rangers two up vs 10 man dundee live",
+    "dandi yunayted seltik ga qarshi hisobni tenglashtirdi rangers 10 kishilik dandi ga qarshi ikkita g alabani qo lga kiritdi jonli efir"
   ],
   "postedMatchResults": [
     "401915620",
@@ -1671,18 +1671,8 @@
         "337:45",
         "337:5"
       ],
-      "pendingGoalEdits": [
-        {
-          "messageId": 1742,
-          "isPhoto": true,
-          "hs": 1,
-          "as": 2,
-          "clock": "45'+1'",
-          "teamId": "337",
-          "createdAt": 1798661802827
-        }
-      ],
-      "updatedAt": 1798661803627
+      "pendingGoalEdits": [],
+      "updatedAt": 1798664050877
     },
     "401878731": {
       "hs": 1,
@@ -1817,15 +1807,17 @@
     },
     "401879187": {
       "hs": 2,
-      "as": 0,
+      "as": 2,
       "halftimePosted": false,
-      "lastAnnouncedScore": "2:0",
+      "lastAnnouncedScore": "2:2",
       "postedGoalKeys": [
         "361:10",
-        "361:20"
+        "361:20",
+        "393:49",
+        "393:62"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798661787372
+      "updatedAt": 1798664050231
     },
     "401879188": {
       "hs": 1,
@@ -1836,24 +1828,16 @@
         "360:2"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798661787372
+      "updatedAt": 1798664050231
     },
     "401879189": {
       "hs": 0,
-      "as": 0,
+      "as": 1,
       "halftimePosted": false,
-      "lastAnnouncedScore": "",
+      "lastAnnouncedScore": "0:1",
       "postedGoalKeys": [],
-      "streamLinks": {
-        "youtube": {
-          "url": "https://www.youtube.com/watch?v=IZZuqV62uY0",
-          "title": "WATCH LIVE | Ipswich Town vs Chelsea LIVE | Premier League 2026/27 | Football Match Today",
-          "channelName": "ITV Blink"
-        },
-        "telegram": null
-      },
-      "updatedAt": 1798661787372,
-      "pendingGoalEdits": []
+      "pendingGoalEdits": [],
+      "updatedAt": 1798664050877
     },
     "401879190": {
       "hs": 0,
@@ -1879,7 +1863,7 @@
         "359:41"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798661787372
+      "updatedAt": 1798664050231
     },
     "401879192": {
       "hs": 0,
@@ -1904,8 +1888,20 @@
       "halftimePosted": false,
       "lastAnnouncedScore": "",
       "postedGoalKeys": [],
-      "updatedAt": 1798661803627,
+      "updatedAt": 1798664050877,
       "pendingGoalEdits": []
+    },
+    "401879194": {
+      "hs": 2,
+      "as": 0,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "2:0",
+      "postedGoalKeys": [
+        "362:21",
+        "362:26"
+      ],
+      "pendingGoalEdits": [],
+      "updatedAt": 1798664050231
     },
     "401879195": {
       "hs": 2,
@@ -2311,6 +2307,17 @@
       ],
       "pendingGoalEdits": [],
       "updatedAt": 1798488716525
+    },
+    "401885356": {
+      "hs": 1,
+      "as": 0,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "1:0",
+      "postedGoalKeys": [
+        "12216:3"
+      ],
+      "pendingGoalEdits": [],
+      "updatedAt": 1798664051088
     },
     "401885357": {
       "hs": 1,
@@ -3376,7 +3383,7 @@
       "lastAnnouncedScore": "",
       "postedGoalKeys": [],
       "pendingGoalEdits": [],
-      "updatedAt": 1798661787372
+      "updatedAt": 1798664050877
     },
     "365_4741930": {
       "hs": 1,
@@ -3389,7 +3396,7 @@
         "63:45"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798661787372
+      "updatedAt": 1798664050877
     },
     "365_4741924": {
       "hs": 1,
@@ -3400,7 +3407,7 @@
         "105:2"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798661784088
+      "updatedAt": 1798664050231
     },
     "365_4741927": {
       "hs": 1,
@@ -3413,19 +3420,21 @@
         "104:41"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798661784088
+      "updatedAt": 1798664050231
     },
     "365_4741923": {
       "hs": 2,
-      "as": 0,
+      "as": 2,
       "halftimePosted": true,
-      "lastAnnouncedScore": "2:0",
+      "lastAnnouncedScore": "2:2",
       "postedGoalKeys": [
         "116:10",
-        "116:20"
+        "116:20",
+        "29:49",
+        "29:62"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798661784088
+      "updatedAt": 1798664050231
     },
     "365_4757876": {
       "hs": 0,
@@ -3434,81 +3443,79 @@
       "lastAnnouncedScore": "",
       "postedGoalKeys": [],
       "pendingGoalEdits": [],
-      "updatedAt": 1798661838156
+      "updatedAt": 1798664051088
     },
     "365_4820727": {
-      "hs": 13,
-      "as": 18,
+      "hs": 40,
+      "as": 39,
       "halftimePosted": false,
-      "lastAnnouncedScore": "13:18",
+      "lastAnnouncedScore": "40:39",
       "postedGoalKeys": [],
       "pendingGoalEdits": [
         {
-          "messageId": 1737,
+          "messageId": 1754,
           "isPhoto": true,
-          "hs": 11,
-          "as": 16,
-          "clock": "01:57",
-          "teamId": "210",
-          "createdAt": 1798661728116
-        },
-        {
-          "messageId": 1744,
-          "isPhoto": true,
-          "hs": 13,
-          "as": 18,
-          "clock": "00:45",
+          "hs": 40,
+          "as": 39,
+          "clock": "10:00",
           "teamId": "",
-          "createdAt": 1798661835650
+          "createdAt": 1798663901434
         }
       ],
-      "updatedAt": 1798661836450
+      "updatedAt": 1798664051088
     },
     "365_4820006": {
-      "hs": 12,
-      "as": 17,
+      "hs": 41,
+      "as": 36,
       "halftimePosted": false,
-      "lastAnnouncedScore": "12:17",
+      "lastAnnouncedScore": "41:36",
       "postedGoalKeys": [],
       "pendingGoalEdits": [
         {
-          "messageId": 1736,
+          "messageId": 1753,
           "isPhoto": true,
-          "hs": 9,
-          "as": 11,
-          "clock": "04:04",
-          "teamId": "214",
-          "createdAt": 1798661711810
-        },
-        {
-          "messageId": 1743,
-          "isPhoto": true,
-          "hs": 12,
-          "as": 17,
-          "clock": "02:52",
+          "hs": 41,
+          "as": 36,
+          "clock": "10:00",
           "teamId": "",
-          "createdAt": 1798661819279
+          "createdAt": 1798663884769
         }
       ],
-      "updatedAt": 1798661820079
+      "updatedAt": 1798664050989
     },
     "365_4741931": {
-      "hs": 0,
+      "hs": 2,
       "as": 0,
       "halftimePosted": true,
-      "lastAnnouncedScore": "",
-      "postedGoalKeys": [],
+      "lastAnnouncedScore": "2:0",
+      "postedGoalKeys": [
+        "109:21",
+        "109:26"
+      ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798661787372
+      "updatedAt": 1798664050231
     },
     "365_4741925": {
       "hs": 0,
+      "as": 1,
+      "halftimePosted": true,
+      "lastAnnouncedScore": "0:1",
+      "postedGoalKeys": [
+        "106:37"
+      ],
+      "pendingGoalEdits": [],
+      "updatedAt": 1798664050231
+    },
+    "365_4757243": {
+      "hs": 1,
       "as": 0,
       "halftimePosted": true,
-      "lastAnnouncedScore": "",
-      "postedGoalKeys": [],
+      "lastAnnouncedScore": "1:0",
+      "postedGoalKeys": [
+        "909:3"
+      ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798661785905
+      "updatedAt": 1798664051088
     }
   }
 }
