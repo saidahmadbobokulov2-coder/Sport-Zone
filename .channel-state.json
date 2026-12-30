@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-30-v7",
-  "lastHourlySyncKey": "2026-12-30-15",
-  "lastNewsBucketKey": "2026-12-30-15-5",
+  "lastHourlySyncKey": "2026-12-30-16",
+  "lastNewsBucketKey": "2026-12-30-16-2",
   "postedNewsIds": [
-    "10475f5769ca4",
-    "sky_https://www.skysports.com/football/manchester-city-women-vs-everton-women/live/575843",
     "sky_https://www.skysports.com/football/aberdeen-vs-celtic/report/558441",
     "4048587984e9a",
     "sky_https://www.skysports.com/football/manchester-city-women-vs-everton-women/report/575843",
@@ -502,13 +500,11 @@
     "c907c21929a1e",
     "839157db4d435",
     "b4f83071a977a",
-    "sky_https://www.skysports.com/football/news/11095/13628032/premier-league-talking-points-as-alvaro-arbeloa-faces-arsenal-test-man-utd-chase-back-to-back-wins-aston-villa-and-liverpool-prepare-for-shoot-out"
+    "sky_https://www.skysports.com/football/news/11095/13628032/premier-league-talking-points-as-alvaro-arbeloa-faces-arsenal-test-man-utd-chase-back-to-back-wins-aston-villa-and-liverpool-prepare-for-shoot-out",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/c6kggzr7kxk9o?at_medium=RSS&amp;at_campaign=rss",
+    "sky_https://www.skysports.com/football/live-blog/11095/13176154/scottish-premiership-news-transfers-rumours-gossip-and-more"
   ],
   "postedNewsTitles": [
-    "nigeriya futboli tejashga muhtoj shuning uchun nff buni amalga oshirishning beshta usuli",
-    "espn s unofficial south african football awards for 2026",
-    "espnning 2026 yilgi norasmiy janubiy afrika futbol mukofotlari",
-    "the mls season is over now what inside the first days of the offseason",
     "mls mavsumi tugadi endi nima bo ladi mavsumdan keyingi dastlabki kunlarda",
     "cristiano ronaldo scores goal no 989 adds assist as al nassr go level at the top",
     "krishtianu ronaldu 989 golini urdi va golli uzatmani amalga oshirdi al nasr esa hisobni tenglashtirdi",
@@ -1004,7 +1000,11 @@
     "disney to show every laliga match in uk and ireland",
     "disney buyuk britaniya va irlandiyada laliganing har bir o yinini namoyish etadi",
     "pl talking points man utd set for six pointer as arbeloa faces arsenal test",
-    "pl haqida gapiradigan fikrlar myu olti ochkoga ega bo ldi chunki arbeloa arsenal imtihoniga duch keldi"
+    "pl haqida gapiradigan fikrlar myu olti ochkoga ega bo ldi chunki arbeloa arsenal imtihoniga duch keldi",
+    "cardiff s moylan living the dream amid transfer talk",
+    "kardiff futbolchisi mo ylan transfer bo yicha muzokaralar paytida orzusini amalga oshirmoqda",
+    "scot prem under fire mackay sacked as hibs reveal january transfer plans",
+    "scot prem xibs yanvar oyidagi transfer rejalarini oshkor qilgani uchun o ta himoyalangan makkay ishdan bo shatildi"
   ],
   "postedMatchResults": [
     "401915730",
@@ -1484,7 +1484,8 @@
     "pvoZZMLiUak",
     "Cr-CN-9Ah6Q",
     "_xJGTdb940Y",
-    "M3HptLUw808"
+    "M3HptLUw808",
+    "qsNqS1VPcgQ"
   ],
   "postedVideoTitles": [
     "maguire headbutts heaven episode 4 the mockumentary crystal palace 2 1 manchester united",
@@ -1522,7 +1523,8 @@
     "let s look back at who won the ballon d or and who missed out on it from 2007 to today",
     "harry kane ballon d or mbapp globe soccer lamine yamal",
     "what a ronaldo fan sees vs what a messi fan sees",
-    "barca will be forever grateful to you mr laporta"
+    "barca will be forever grateful to you mr laporta",
+    "442oons top 5 songs 2026"
   ],
   "liveMatchSnapshots": {
     "401874777": {
