@@ -1,9 +1,8 @@
 {
   "lastScheduleDate": "2026-12-30-v7",
   "lastHourlySyncKey": "2026-12-30-17",
-  "lastNewsBucketKey": "2026-12-30-17-0",
+  "lastNewsBucketKey": "2026-12-30-17-4",
   "postedNewsIds": [
-    "sky_https://www.skysports.com/football/manchester-city-women-vs-everton-women/report/575843",
     "2a4b439117fbc",
     "08f94a34ef380",
     "sky_https://www.skysports.com/football/arsenal-vs-manchester-united/live/559594",
@@ -502,11 +501,10 @@
     "bbc_https://www.bbc.co.uk/sport/football/articles/c6kggzr7kxk9o?at_medium=RSS&amp;at_campaign=rss",
     "sky_https://www.skysports.com/football/live-blog/11095/13176154/scottish-premiership-news-transfers-rumours-gossip-and-more",
     "3fc46e7e1a57b",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/cr1eenwx0y47o?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cr1eenwx0y47o?at_medium=RSS&amp;at_campaign=rss",
+    "sky_https://www.skysports.com/football/news/11095/13618362/dick-schreuder-interview-nec-nijmegen-tactics-explained-and-the-journey-from-barnet-to-mls-with-sporting-kansas-city"
   ],
   "postedNewsTitles": [
-    "krishtianu ronaldu 989 golini urdi va golli uzatmani amalga oshirdi al nasr esa hisobni tenglashtirdi",
-    "inter milan drop yann bisseck from squad after reported car crash",
     "inter yann bissekni avtohalokat tufayli tarkibdan chiqarib yubordi",
     "thomas m ller says some mls players wouldn t play here if they worked harder",
     "tomas myullerning aytishicha ba zi mls o yinchilari ko proq harakat qilishganda bu yerda o ynamas edilar",
@@ -1004,7 +1002,9 @@
     "scot prem under fire mackay sacked as hibs reveal january transfer plans",
     "scot prem xibs yanvar oyidagi transfer rejalarini oshkor qilgani uchun o ta himoyalangan makkay ishdan bo shatildi",
     "dougie freedman leaves role in saudi arabia amid links to man united job",
-    "dugi fridman myu bilan aloqalari tufayli saudiya arabistonidagi rolini tark etdi"
+    "dugi fridman myu bilan aloqalari tufayli saudiya arabistonidagi rolini tark etdi",
+    "meet the ex barnet coach now one of football s most exciting tacticians",
+    "futbolning eng hayajonli taktikalaridan biri bo lgan sobiq barnet murabbiyi bilan tanishing"
   ],
   "postedMatchResults": [
     "401915730",
