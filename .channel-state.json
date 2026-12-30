@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-30-v7",
-  "lastHourlySyncKey": "2026-12-30-16",
-  "lastNewsBucketKey": "2026-12-30-16-2",
+  "lastHourlySyncKey": "2026-12-30-17",
+  "lastNewsBucketKey": "2026-12-30-17-0",
   "postedNewsIds": [
-    "sky_https://www.skysports.com/football/aberdeen-vs-celtic/report/558441",
-    "4048587984e9a",
     "sky_https://www.skysports.com/football/manchester-city-women-vs-everton-women/report/575843",
     "2a4b439117fbc",
     "08f94a34ef380",
@@ -502,11 +500,11 @@
     "b4f83071a977a",
     "sky_https://www.skysports.com/football/news/11095/13628032/premier-league-talking-points-as-alvaro-arbeloa-faces-arsenal-test-man-utd-chase-back-to-back-wins-aston-villa-and-liverpool-prepare-for-shoot-out",
     "bbc_https://www.bbc.co.uk/sport/football/articles/c6kggzr7kxk9o?at_medium=RSS&amp;at_campaign=rss",
-    "sky_https://www.skysports.com/football/live-blog/11095/13176154/scottish-premiership-news-transfers-rumours-gossip-and-more"
+    "sky_https://www.skysports.com/football/live-blog/11095/13176154/scottish-premiership-news-transfers-rumours-gossip-and-more",
+    "3fc46e7e1a57b",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cr1eenwx0y47o?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
-    "mls mavsumi tugadi endi nima bo ladi mavsumdan keyingi dastlabki kunlarda",
-    "cristiano ronaldo scores goal no 989 adds assist as al nassr go level at the top",
     "krishtianu ronaldu 989 golini urdi va golli uzatmani amalga oshirdi al nasr esa hisobni tenglashtirdi",
     "inter milan drop yann bisseck from squad after reported car crash",
     "inter yann bissekni avtohalokat tufayli tarkibdan chiqarib yubordi",
@@ -1004,7 +1002,9 @@
     "cardiff s moylan living the dream amid transfer talk",
     "kardiff futbolchisi mo ylan transfer bo yicha muzokaralar paytida orzusini amalga oshirmoqda",
     "scot prem under fire mackay sacked as hibs reveal january transfer plans",
-    "scot prem xibs yanvar oyidagi transfer rejalarini oshkor qilgani uchun o ta himoyalangan makkay ishdan bo shatildi"
+    "scot prem xibs yanvar oyidagi transfer rejalarini oshkor qilgani uchun o ta himoyalangan makkay ishdan bo shatildi",
+    "dougie freedman leaves role in saudi arabia amid links to man united job",
+    "dugi fridman myu bilan aloqalari tufayli saudiya arabistonidagi rolini tark etdi"
   ],
   "postedMatchResults": [
     "401915730",
