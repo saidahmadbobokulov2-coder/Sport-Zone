@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-30-v7",
-  "lastHourlySyncKey": "2026-12-30-21",
-  "lastNewsBucketKey": "2026-12-30-21-3",
+  "lastHourlySyncKey": "2026-12-30-22",
+  "lastNewsBucketKey": "2026-12-30-22-2",
   "postedNewsIds": [
-    "sky_https://www.skysports.com/watch/video/13626210/goal-p-hincapie-32-arsenal-2-0-manchester-utd",
-    "sky_https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
     "b93d7b868c039",
     "9c9d794e71232",
     "sky_https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
@@ -502,11 +500,11 @@
     "sky_https://www.skysports.com/football/news/11095/13628638/santos-goalkeeper-diogenes-vinicius-da-silva-dies-following-boating-accident-in-brazil",
     "7f5138b8158b1",
     "09d59163934da",
-    "sky_https://www.skysports.com/football/story-telling/11095/13625469/womens-world-cup-british-irish-lions-womens-tour-and-the-womens-ashes-the-unmissable-womens-sporting-events-in-2027"
+    "sky_https://www.skysports.com/football/story-telling/11095/13625469/womens-world-cup-british-irish-lions-womens-tour-and-the-womens-ashes-the-unmissable-womens-sporting-events-in-2027",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cmx203le9gzqo?at_medium=RSS&amp;at_campaign=rss",
+    "sky_https://www.skysports.com/football/news/11095/13628262/aaron-ramsey-appointed-bristol-city-head-coach-former-cardiff-city-captain-joins-robins-from-oxford-united"
   ],
   "postedNewsTitles": [
-    "2026 yilda sportni belgilab bergan hikoyalar",
-    "espn fc s favorite home away and third kits from premier league clubs",
     "espn fcning premer liga klublarining uy safar va uchinchi formalarining sevimlisi",
     "roberto mart nez is a risky usmnt coach hire for these three reasons",
     "roberto martines quyidagi uchta sababga ko ra xavfli usmnt murabbiyi yollashidir",
@@ -1004,7 +1002,9 @@
     "cristiano ronaldo 9 goals away from 1 000 after scoring brace in al nassr win",
     "krishtianu ronaldu al nasr ga qarshi o yinda dubl qayd etib 1000 goldan 9 tasini kiritdi",
     "a huge year of women s sport awaits in 2027 the key storylines to follow",
-    "2027 yilda ayollar sportining ulkan yili kutmoqda kuzatiladigan asosiy voqealar"
+    "2027 yilda ayollar sportining ulkan yili kutmoqda kuzatiladigan asosiy voqealar",
+    "bristol city appoint oxford s ramsey as head coach",
+    "bristol siti oksfordlik remzini bosh murabbiy etib tayinladi"
   ],
   "postedMatchResults": [
     "401915730",
@@ -1309,7 +1309,9 @@
     "401879192",
     "365_4757247",
     "365_4741926",
-    "401885350"
+    "401885350",
+    "365_4757882",
+    "365_4757879"
   ],
   "postedSquads": [
     "365_4819993",
@@ -1320,7 +1322,9 @@
     "365_4819997",
     "365_4819998",
     "365_4820726",
-    "365_4819999"
+    "365_4819999",
+    "365_4820005",
+    "365_4820728"
   ],
   "postedKickoffs": [
     "401900846",
@@ -1439,7 +1443,9 @@
     "365_4741928",
     "401879192",
     "365_4757247",
-    "401885350"
+    "401885350",
+    "365_4820005",
+    "365_4820728"
   ],
   "postedGoalVideos": [],
   "postedVideoIds": [
@@ -3128,6 +3134,62 @@
       ],
       "pendingGoalEdits": [],
       "updatedAt": 1798583819386
+    },
+    "365_4820728": {
+      "hs": 18,
+      "as": 29,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "18:29",
+      "postedGoalKeys": [],
+      "pendingGoalEdits": [
+        {
+          "messageId": 1646,
+          "isPhoto": true,
+          "hs": 17,
+          "as": 25,
+          "clock": "00:36",
+          "teamId": "14052",
+          "createdAt": 1798651554115
+        },
+        {
+          "messageId": 1648,
+          "isPhoto": true,
+          "hs": 17,
+          "as": 29,
+          "clock": "00:04",
+          "teamId": "14052",
+          "createdAt": 1798651621675
+        },
+        {
+          "messageId": 1649,
+          "isPhoto": true,
+          "hs": 18,
+          "as": 29,
+          "clock": "00:04",
+          "teamId": "14935",
+          "createdAt": 1798651673634
+        }
+      ],
+      "updatedAt": 1798651674434
+    },
+    "365_4820005": {
+      "hs": 21,
+      "as": 28,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "21:28",
+      "postedGoalKeys": [],
+      "pendingGoalEdits": [
+        {
+          "messageId": 1647,
+          "isPhoto": true,
+          "hs": 21,
+          "as": 28,
+          "clock": "07:13",
+          "teamId": "14041",
+          "createdAt": 1798651606002
+        }
+      ],
+      "updatedAt": 1798651658428
     }
   }
 }
