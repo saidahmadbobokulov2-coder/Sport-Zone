@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-30-v7",
-  "lastHourlySyncKey": "2026-12-30-10",
-  "lastNewsBucketKey": "2026-12-30-10-5",
+  "lastHourlySyncKey": "2026-12-30-11",
+  "lastNewsBucketKey": "2026-12-30-11-4",
   "postedNewsIds": [
-    "6f948062c4fdf",
-    "8d99859aeb8a3",
     "sky_https://www.skysports.com/football/news/11095/13624047/should-mauricio-pochettino-wait-to-change-man-utd-style-of-play-until-after-arsenal-trip",
     "sky_https://www.skysports.com/football/news/11095/13624811/bruno-fernandes-sums-up-man-utds-shooting-problem-as-ben-whites-overlaps-unlock-arsenals-attack-the-radar",
     "262822f0af43f",
@@ -502,13 +500,11 @@
     "cce6ff2265259",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cx2441d42r52o?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cm3vvw70lek6o?at_medium=RSS&amp;at_campaign=rss",
-    "f984c9f692b39"
+    "f984c9f692b39",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cvwyypj4wzy6o?at_medium=RSS&amp;at_campaign=rss",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cqrkkn8jzlgpo?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
-    "sem ellardays jeymi karragerga javob qaytardi men myu ni saqlab qolgan bo lardim",
-    "right place for me winger gassama extends rangers stay",
-    "men uchun to g ri joy qanot himoyachisi gassama reynjers da qolishini uzaytirdi",
-    "southampton have done enough talking scienza",
     "sautgempton yetarlicha gapirdi scienza",
     "barry to remain with england as ipswich move off",
     "barri ipsvich ni tark etar ekan angliya terma jamoasida qoladi",
@@ -1004,7 +1000,11 @@
     "spurs on the up but de zerbi must fix obvious striker flaw",
     "tottenxem yuqoriga ko tarildi ammo de zerbi hujumchining aniq kamchiligini tuzatishi kerak",
     "hislop spurs should have been prepared for quick brighton free kick",
-    "hislop tottenxem braytonning tezkor jarima zarbasiga tayyor bo lishi kerak edi"
+    "hislop tottenxem braytonning tezkor jarima zarbasiga tayyor bo lishi kerak edi",
+    "who am i plus today s other quizzes",
+    "men kimman bundan tashqari bugungi boshqa viktorinalar",
+    "passports out for farke why leeds fans are dreaming of europe",
+    "farke uchun pasport nima uchun lids muxlislari evropani orzu qiladilar"
   ],
   "postedMatchResults": [
     "401915730",
