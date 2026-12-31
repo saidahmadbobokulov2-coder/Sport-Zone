@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-31-v7",
-  "lastHourlySyncKey": "2026-12-31-11",
-  "lastNewsBucketKey": "2026-12-31-10-5",
+  "lastHourlySyncKey": "2026-12-31-12",
+  "lastNewsBucketKey": "2026-12-31-12-5",
   "postedNewsIds": [
-    "bbc_https://www.bbc.co.uk/sport/football/articles/c6177gn1ppw9o?at_medium=RSS&amp;at_campaign=rss",
-    "d0d3de35ca5b5",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cmvggxz6ve3wo?at_medium=RSS&amp;at_campaign=rss",
     "sky_https://www.skysports.com/football/news/11095/13626463/man-utd-transfers",
     "27ef2ac133122",
@@ -502,13 +500,11 @@
     "bbc_https://www.bbc.co.uk/sport/football/articles/cr622x74pg6xo?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/videos/c6m224nj3n0jo?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cx4gg2mj93lvo?at_medium=RSS&amp;at_campaign=rss",
-    "e886f6a1337ee"
+    "e886f6a1337ee",
+    "344682c547597",
+    "06260f33ca0e8"
   ],
   "postedNewsTitles": [
-    "odil hamrobekov traktor dan ketishi uchun tovon pulini o zi to lamoqchi",
-    "alexander arnold linked with bayern move saturday s gossip",
-    "aleksandr arnold bavariya ga o tishi mumkin shanba kungi g iybat",
-    "alysson misses aston villa s clash against leeds due to personal issue",
     "alisson shaxsiy muammo tufayli aston villa ning lids ga qarshi o yinini o tkazib yuboradi",
     "bristol city hold talks with oxford boss ramsey",
     "bristol siti oksford bosh murabbiyi remsi bilan muzokara olib bormoqda",
@@ -1004,7 +1000,11 @@
     "he s a player i love arteta rules out lewis skelly move",
     "u men sevadigan o yinchi arteta lyuis skellining transferini rad etdi",
     "onuoha shocked by the penalty man united were awarded vs sunderland",
-    "onuoha manchester yunayted ning sanderlend ga qarshi o yinda belgilangan penaltidan hayratda qoldi"
+    "onuoha manchester yunayted ning sanderlend ga qarshi o yinda belgilangan penaltidan hayratda qoldi",
+    "mikel arteta after arsenal fan chants myles lewis skelly absence related to form",
+    "mikel arteta arsenal muxlislarining hayqiriqlaridan keyin myles lewis skellyning yo qligi forma bilan bog liq",
+    "transfer rumors news arsenal prepared to sign antonio nusa in club record deal",
+    "transfer mish mishlari va yangiliklar arsenal klub rekord darajadagi shartnoma imzolashga tayyorlanmoqda"
   ],
   "postedMatchResults": [
     "401938809",
