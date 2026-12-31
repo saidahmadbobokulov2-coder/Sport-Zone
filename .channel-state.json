@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-31-v7",
-  "lastHourlySyncKey": "2027-01-01-1",
-  "lastNewsBucketKey": "2027-01-01-1-4",
+  "lastHourlySyncKey": "2027-01-01-2",
+  "lastNewsBucketKey": "2027-01-01-2-1",
   "postedNewsIds": [
-    "cc082e9aa0945",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/ck0jjpj3d238o?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cx7vv5vzr7reo?at_medium=RSS&amp;at_campaign=rss",
     "sky_https://www.skysports.com/football/news/11095/13626649/chelsea-0-2-aston-villa-inconsistent-chelsea-once-again-pay-the-price-for-defensive-immaturity-in-home-defeat",
     "sky_https://www.skysports.com/watch/video/13626646/chelsea-0-2-aston-villa-premier-league-highlights",
@@ -502,13 +500,11 @@
     "bbc_https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/c9144x2p6jllo?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/c65yygw78387o?at_medium=RSS&amp;at_campaign=rss",
-    "bbc_https://www.bbc.co.uk/sport/football/videos/cxlyldde3g24o?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/football/videos/cxlyldde3g24o?at_medium=RSS&amp;at_campaign=rss",
+    "bbc_https://www.bbc.co.uk/sport/football/videos/cm0rkxx0l85no?at_medium=RSS&amp;at_campaign=rss",
+    "bbc_https://www.bbc.co.uk/sport/football/videos/c5gm3eeepypro?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
-    "fj rtoft it would be a risk for vin cius j nior to go to arsenal",
-    "fj rtoft vinicius juniorning arsenal ga o tishi xavfli bo lar edi",
-    "is the injury time out law flawed",
-    "jarohatlar bo yicha taym aut qonuni nuqsonlimi",
     "doku saves donnarumma with an excellent goal",
     "doku donnarummani ajoyib gol bilan qutqarib qoldi",
     "donnarumma needs to be taken out of man city team rooney",
@@ -1004,7 +1000,11 @@
     "arsenal to rival chelsea for scott friday s gossip",
     "arsenal skott uchun chelsi bilan raqobatlashadi juma kuni mish mishlar",
     "liverpool score five as they fight back to beat 10 man villa",
-    "liverpul 10 kishilik villa ni mag lub etish uchun kurashda beshta gol urdi"
+    "liverpul 10 kishilik villa ni mag lub etish uchun kurashda beshta gol urdi",
+    "rogers scores stunner as chelsea add to ipswich s woes",
+    "rojersning ajoyib goli chelsi ga ipsvich dagi qiyinchiliklarni yanada kuchaytirdi",
+    "arsenal extend lead at the top after fighting back to beat fulham",
+    "arsenal fulxem ni mag lub etish uchun kurash olib borganidan so ng peshqadamlikni mustahkamladi"
   ],
   "postedMatchResults": [
     "401884696",
