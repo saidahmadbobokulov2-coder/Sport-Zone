@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-31-v7",
-  "lastHourlySyncKey": "2026-12-31-17",
-  "lastNewsBucketKey": "2026-12-31-17-1",
+  "lastHourlySyncKey": "2026-12-31-18",
+  "lastNewsBucketKey": "2026-12-31-18-0",
   "postedNewsIds": [
-    "bbc_https://www.bbc.co.uk/sport/football/articles/c65yylgk5jn7o?at_medium=RSS&amp;at_campaign=rss",
-    "sky_https://www.skysports.com/football/news/11095/13626285/arsenal-3-2-man-utd-mauricio-pochettino-says-being-in-bottom-three-at-christmas-a-disaster-as-mikel-arteta-fumes-at-penalty",
     "bbc_https://www.bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/c9m22n6kzz5do?at_medium=RSS&amp;at_campaign=rss",
     "sky_https://www.skysports.com/football/live-blog/11095/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two",
@@ -502,13 +500,11 @@
     "sky_https://www.skysports.com/football/news/11095/13628842/liverpool-come-from-behind-to-win-at-aston-villa-but-jamie-carragher-still-concerned-about-andoni-iraolas-side",
     "sky_https://www.skysports.com/football/news/11095/13628846/myles-lewis-skelly-arsenal-boss-mikel-arteta-will-not-let-england-midfielder-go-in-january-despite-lack-of-action",
     "6d4ee31d7d6e9",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/crq55z5j50vjo?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/football/articles/crq55z5j50vjo?at_medium=RSS&amp;at_campaign=rss",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cwr77rxdmkd0o?at_medium=RSS&amp;at_campaign=rss",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cvlyyw1zk193o?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
-    "garnacho yanvar oyida villani tark etmoqchi emeri",
-    "everton s woes continue after 2 0 home defeat to sunderland",
-    "everton ning o z uyida sanderlend dan 2 0 hisobida mag lub bo lganidan keyin ham muammolari davom etmoqda",
-    "adnan oraxovats",
     "james maddison on target again as spurs get crucial win against bournemouth",
     "jeyms maddison yana bir bor gol urdi tottenxem bornmut ustidan muhim g alabaga erishdi",
     "everton need to find way out of run we re in moyes",
@@ -1004,7 +1000,11 @@
     "u mening rejalarimning bir qismi arteta lyuis skellining arsenal dan ketishiga yo l qo ymaydi",
     "arsenal wonderkid max dowman celebrates 17th birthday with first pro deal",
     "arsenal ning ajoyib o yinchisi maks douman o zining birinchi professional shartnomasini imzolab 17 yoshga to ldi",
-    "arsenal s dowman signs first professional contract"
+    "arsenal s dowman signs first professional contract",
+    "make or break championship transfer window preview",
+    "yaxshi yoki yomon chempionat transfer oynasi haqida qisqacha ma lumot",
+    "man utd have clicked under pochettino mainoo",
+    "manchester yunayted pochettino qo l ostida o ynadi mainoo"
   ],
   "postedMatchResults": [
     "401938809",
@@ -1171,7 +1171,6 @@
     "2026-12-30"
   ],
   "postedLineups": [
-    "401915615",
     "401915625",
     "401915730",
     "401915729",
@@ -1320,7 +1319,8 @@
     "365_4789391",
     "365_4789389",
     "365_4757876",
-    "365_4898852"
+    "365_4898852",
+    "401900844"
   ],
   "postedSquads": [
     "365_4819993",
@@ -1476,7 +1476,8 @@
     "365_4741925",
     "365_4741931",
     "401879189",
-    "365_4757876"
+    "365_4757876",
+    "401900844"
   ],
   "postedGoalVideos": [],
   "postedVideoIds": [
@@ -2447,6 +2448,22 @@
       "lastAnnouncedScore": "",
       "postedGoalKeys": [],
       "updatedAt": 1797710210512
+    },
+    "401900844": {
+      "hs": 0,
+      "as": 0,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "streamLinks": {
+        "youtube": {
+          "url": "https://www.youtube.com/watch?v=RKbAYITuins",
+          "title": "Al Ettifaq Vs Al Fayha | Round 17 | 2026-27 Saudi Pro League | Live Score Update",
+          "channelName": "Sports Updates By Anupam"
+        },
+        "telegram": null
+      },
+      "updatedAt": 1798722637899
     },
     "401900900": {
       "hs": 0,
@@ -3574,6 +3591,15 @@
       ],
       "pendingGoalEdits": [],
       "updatedAt": 1798719538390
+    },
+    "365_4789391": {
+      "hs": 0,
+      "as": 0,
+      "halftimePosted": true,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "pendingGoalEdits": [],
+      "updatedAt": 1798722640460
     }
   }
 }
