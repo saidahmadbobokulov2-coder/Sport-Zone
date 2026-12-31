@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-31-v7",
-  "lastHourlySyncKey": "2026-12-31-21",
-  "lastNewsBucketKey": "2026-12-31-21-5",
+  "lastHourlySyncKey": "2026-12-31-22",
+  "lastNewsBucketKey": "2026-12-31-22-3",
   "postedNewsIds": [
-    "sky_https://www.skysports.com/football/live-blog/11095/12507208/football-latest-news-gossip",
-    "03e85ace5bc0e",
     "bbc_https://www.bbc.co.uk/sport/football/videos/cxr5g11e830do?at_medium=RSS&amp;at_campaign=rss",
     "sky_https://www.skysports.com/football/chelsea-vs-aston-villa/report/559598",
     "bbc_https://www.bbc.co.uk/sounds/play/p0pvhhhd?at_medium=RSS&amp;at_campaign=rss",
@@ -502,13 +500,11 @@
     "bbc_https://www.bbc.co.uk/sport/football/articles/cq622g7znjrjo?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cjn55xl17nl4o?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro?at_medium=RSS&amp;at_campaign=rss",
-    "sky_https://www.skysports.com/football/news/11095/13628940/jj-gabriel-transfer-news-real-madrid-agree-deal-with-manchester-united-to-sign-16-year-old-starlet"
+    "sky_https://www.skysports.com/football/news/11095/13628940/jj-gabriel-transfer-news-real-madrid-agree-deal-with-manchester-united-to-sign-16-year-old-starlet",
+    "046954a0b68ae",
+    "3c5d97412c488"
   ],
   "postedNewsTitles": [
-    "the referee panicked iraola criticical over hull equaliser",
-    "hakam vahimaga tushdi iraola hullning tenglashtiruvchi goli uchun tanqid qildi",
-    "man utd and barcelona eye mateta sunday s gossip",
-    "manchester yunayted va barselona mateta bilan qiziqmoqda yakshanba kungi mish mishlar",
     "hull assistant head coach holden surprised ref blew whistle in gomez incident",
     "xall bosh murabbiyi yordamchisi xolden gomes bilan bog liq voqeada hakam hushtak chalib hayratda qoldi",
     "gomez unsure why he was asked to leave pitch",
@@ -1004,11 +1000,13 @@
     "efl preview new year new beginnings",
     "eflga oldindan ko rish yangi yil yangi boshlanishlarmi",
     "real madrid agree to sign gabriel on three year deal",
-    "real madrid gabriel bilan uch yillik shartnoma imzoladi"
+    "real madrid gabriel bilan uch yillik shartnoma imzoladi",
+    "why ogden can t rule out rashford leaving man utd in january",
+    "nima uchun ogden reshfordning yanvar oyida manchester yunayted dan ketishini inkor eta olmayapti",
+    "erling haaland i gave david beckham a man city shirt he wasn t too happy",
+    "erling xoland men devid bekxemga manchester siti futbolkasini sovg a qildim u unchalik xursand emas edi"
   ],
   "postedMatchResults": [
-    "401879203",
-    "401882758",
     "401874973",
     "401884698",
     "401884696",
@@ -1156,7 +1154,9 @@
     "365_4757876",
     "401885356",
     "401900844",
-    "365_4789391"
+    "365_4789391",
+    "401900842",
+    "365_4789389"
   ],
   "postedDailyResultsDates": [
     "2026-12-19",
@@ -2466,6 +2466,17 @@
       "pendingGoalEdits": [],
       "updatedAt": 1798736472890
     },
+    "401900843": {
+      "hs": 1,
+      "as": 0,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "1:0",
+      "postedGoalKeys": [
+        "2276:29"
+      ],
+      "pendingGoalEdits": [],
+      "updatedAt": 1798738764109
+    },
     "401900844": {
       "hs": 2,
       "as": 0,
@@ -3630,6 +3641,17 @@
       ],
       "pendingGoalEdits": [],
       "updatedAt": 1798736472890
+    },
+    "365_4789390": {
+      "hs": 1,
+      "as": 0,
+      "halftimePosted": true,
+      "lastAnnouncedScore": "1:0",
+      "postedGoalKeys": [
+        "8593:29"
+      ],
+      "pendingGoalEdits": [],
+      "updatedAt": 1798738764109
     }
   }
 }
