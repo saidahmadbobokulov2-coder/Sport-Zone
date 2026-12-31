@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-31-v7",
   "lastHourlySyncKey": "2026-12-31-21",
-  "lastNewsBucketKey": "2026-12-31-21-1",
+  "lastNewsBucketKey": "2026-12-31-21-5",
   "postedNewsIds": [
-    "bbc_https://www.bbc.co.uk/sport/football/articles/cm7885gnddp0o?at_medium=RSS&amp;at_campaign=rss",
-    "sky_https://www.skysports.com/football/news/11095/13626456/man-city-premier-league-charges-what-happens-now-appeal-hearing-has-come-to-an-end",
     "sky_https://www.skysports.com/football/live-blog/11095/12507208/football-latest-news-gossip",
     "03e85ace5bc0e",
     "bbc_https://www.bbc.co.uk/sport/football/videos/cxr5g11e830do?at_medium=RSS&amp;at_campaign=rss",
@@ -502,11 +500,11 @@
     "835b639ef5123",
     "1681e05d538e9",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cq622g7znjrjo?at_medium=RSS&amp;at_campaign=rss",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/cjn55xl17nl4o?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cjn55xl17nl4o?at_medium=RSS&amp;at_campaign=rss",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro?at_medium=RSS&amp;at_campaign=rss",
+    "sky_https://www.skysports.com/football/news/11095/13628940/jj-gabriel-transfer-news-real-madrid-agree-deal-with-manchester-united-to-sign-16-year-old-starlet"
   ],
   "postedNewsTitles": [
-    "rotherham apologise after music played as fan treated",
-    "rotherham muxlislarga nisbatan muomala qilingan musiqa ijro etilganidan keyin uzr so radi",
     "the referee panicked iraola criticical over hull equaliser",
     "hakam vahimaga tushdi iraola hullning tenglashtiruvchi goli uchun tanqid qildi",
     "man utd and barcelona eye mateta sunday s gossip",
@@ -1004,7 +1002,9 @@
     "new boss ramsey excited by quality in bristol city ranks",
     "yangi bosh murabbiy remsi bristol siti safidagi sifatdan mamnun",
     "efl preview new year new beginnings",
-    "eflga oldindan ko rish yangi yil yangi boshlanishlarmi"
+    "eflga oldindan ko rish yangi yil yangi boshlanishlarmi",
+    "real madrid agree to sign gabriel on three year deal",
+    "real madrid gabriel bilan uch yillik shartnoma imzoladi"
   ],
   "postedMatchResults": [
     "401879203",
@@ -2454,15 +2454,17 @@
       "updatedAt": 1797710210512
     },
     "401900842": {
-      "hs": 0,
-      "as": 1,
+      "hs": 1,
+      "as": 2,
       "halftimePosted": true,
-      "lastAnnouncedScore": "0:1",
+      "lastAnnouncedScore": "1:2",
       "postedGoalKeys": [
-        "21964:33"
+        "21964:33",
+        "21964:60",
+        "22028:70"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798733890329
+      "updatedAt": 1798736472890
     },
     "401900844": {
       "hs": 2,
@@ -3616,15 +3618,18 @@
       "updatedAt": 1798728487437
     },
     "365_4789389": {
-      "hs": 0,
-      "as": 1,
+      "hs": 1,
+      "as": 3,
       "halftimePosted": true,
-      "lastAnnouncedScore": "0:1",
+      "lastAnnouncedScore": "1:3",
       "postedGoalKeys": [
-        "14895:33"
+        "14895:33",
+        "14895:60",
+        "55800:70",
+        "14895:88"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798733890329
+      "updatedAt": 1798736472890
     }
   }
 }
