@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-31-v7",
   "lastHourlySyncKey": "2027-01-01-3",
-  "lastNewsBucketKey": "2027-01-01-3-2",
+  "lastNewsBucketKey": "2027-01-01-3-5",
   "postedNewsIds": [
-    "sky_https://www.skysports.com/football/live-blog/11095/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/ck988582qyngo?at_medium=RSS&amp;at_campaign=rss",
     "sky_https://www.skysports.com/football/live-blog/11095/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
     "8c8455e315a15",
     "431be67bb054b",
@@ -502,12 +500,11 @@
     "bbc_https://www.bbc.co.uk/sport/football/videos/crkgv00eq2z2o?at_medium=RSS&amp;at_campaign=rss",
     "b90f43788f0d5",
     "sky_https://www.skysports.com/football/live-blog/11095/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two",
-    "315b7b34f7e7f"
+    "315b7b34f7e7f",
+    "23a89208fa070",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cw244qg6n9d2o?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
-    "another huge mistake even maresca says donnarumma may need rest",
-    "yana bir katta xato hatto mareskaning aytishicha donnarumma dam olishga muhtoj bo lishi mumkin",
-    "enzo maresca says he will consider dropping gianluigi donnarumma after newcastle error",
     "enzo mareska nyukasl dagi xatosidan keyin janluiji donnarummani tark etish haqida o ylashini aytdi",
     "you have to think to change something maresca on donnarumma error",
     "biror narsani o zgartirish uchun o ylash kerak mareska donnarummaning xatosi haqida",
@@ -1004,7 +1001,10 @@
     "turki alalshikh dismisses fake confirmation of derby takeover",
     "turki alalshix derbini sotib olgani haqidagi soxta tasdiqni rad etdi",
     "lionel messi assists his inter miami manager in tevez farewell",
-    "lionel messi tevesning xayrlashuv marosimida inter mayami murabbiyiga yordam berdi"
+    "lionel messi tevesning xayrlashuv marosimida inter mayami murabbiyiga yordam berdi",
+    "carlos tevez lionel messi score hat tricks in farewell match",
+    "karlos teves va lionel messi xayrlashuv o yinida xet trik qayd etishdi",
+    "farke signs new leeds deal until 2029"
   ],
   "postedMatchResults": [
     "401884696",
