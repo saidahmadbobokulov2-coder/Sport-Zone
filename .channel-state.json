@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-31-v7",
   "lastHourlySyncKey": "2026-12-31-23",
-  "lastNewsBucketKey": "2026-12-31-23-1",
+  "lastNewsBucketKey": "2026-12-31-23-5",
   "postedNewsIds": [
-    "bbc_https://www.bbc.co.uk/sounds/play/p0pvhhhd?at_medium=RSS&amp;at_campaign=rss",
-    "bbc_https://www.bbc.co.uk/sport/football/videos/cmy00njgy3n5o?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/videos/cxj05vve9lr1o?at_medium=RSS&amp;at_campaign=rss",
     "sky_https://www.skysports.com/football/news/11095/13626639/man-utd-sir-jim-ratcliffes-advisers-urge-old-trafford-chief-to-sack-mauricio-pochettino-amid-relegation-fears-paper-talk",
     "bbc_https://www.bbc.co.uk/sport/football/videos/c8n55r5nv70zo?at_medium=RSS&amp;at_campaign=rss",
@@ -502,13 +500,11 @@
     "046954a0b68ae",
     "3c5d97412c488",
     "af100faa335ab",
-    "b08aa85cce625"
+    "b08aa85cce625",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/c6pwwzjvd2ddo?at_medium=RSS&amp;at_campaign=rss",
+    "sky_https://www.skysports.com/football/live-blog/11095/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights"
   ],
   "postedNewsTitles": [
-    "referee made lot of mistakes in a row liverpool angry at hull goal",
-    "hakam ketma ket ko p xatolarga yo l qo ydi liverpul xallning golidan g azablandi",
-    "wide open title race ramsey decision aaron mclean s efl takeaways",
-    "keng qamrovli chempionlik poygasi va remzi bo yicha qaror aaron maklinning efl xulosalari",
     "man city overcome newcastle united despite latest gianluigi donnarumma error",
     "man siti janluiji donnarumma xatosiga qaramay nyukasl ni mag lub etdi",
     "cool haaland hapless donnarumma newcastle v man city player ratings",
@@ -1004,7 +1000,11 @@
     "madrid say endrick set for surgery after breaking foot in training",
     "madridliklar endrick mashg ulotlarda oyog ini sindirib olganidan so ng operatsiya qilinishini ma lum qilishdi",
     "ollie watkins has no interest in going back to premier league in january",
-    "olli uotkins yanvar oyida premer ligaga qaytishga qiziqish bildirmayapti"
+    "olli uotkins yanvar oyida premer ligaga qaytishga qiziqish bildirmayapti",
+    "everton aiming to have new owners by summer 2027",
+    "everton 2027 yil yoziga qadar yangi egalariga ega bo lishni rejalashtirmoqda",
+    "everton latest takeover progressing with tfg to support moyes in january",
+    "everton ning so nggi yangiliklari yanvar oyida moyesni qo llab quvvatlash uchun tfg bilan shartnoma imzolash jarayoni davom etmoqda"
   ],
   "postedMatchResults": [
     "401874973",
@@ -2467,15 +2467,19 @@
       "updatedAt": 1798736472890
     },
     "401900843": {
-      "hs": 1,
-      "as": 0,
+      "hs": 3,
+      "as": 2,
       "halftimePosted": false,
-      "lastAnnouncedScore": "1:0",
+      "lastAnnouncedScore": "3:2",
       "postedGoalKeys": [
-        "2276:29"
+        "2276:29",
+        "2276:88",
+        "18459:90",
+        "18459:57",
+        "2276:90"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798741101779
+      "updatedAt": 1798743591758
     },
     "401900844": {
       "hs": 2,
@@ -3643,15 +3647,19 @@
       "updatedAt": 1798736472890
     },
     "365_4789390": {
-      "hs": 1,
-      "as": 0,
+      "hs": 2,
+      "as": 2,
       "halftimePosted": true,
-      "lastAnnouncedScore": "1:0",
+      "lastAnnouncedScore": "3:2",
       "postedGoalKeys": [
-        "8593:29"
+        "8593:29",
+        "8941:57",
+        "8593:88",
+        "8941:90",
+        "8593:90"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798741101779
+      "updatedAt": 1798743591758
     }
   }
 }
