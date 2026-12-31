@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-31-v7",
-  "lastHourlySyncKey": "2026-12-31-7",
-  "lastNewsBucketKey": "2026-12-31-7-3",
+  "lastHourlySyncKey": "2026-12-31-8",
+  "lastNewsBucketKey": "2026-12-31-8-2",
   "postedNewsIds": [
-    "sky_https://www.skysports.com/football/live-blog/11095/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-    "50b4b7bc59bb8",
     "sky_https://www.skysports.com/football/news/11095/13625649/raphinha-kylian-mbappe-and-jude-bellingham-in-the-goals-as-lazio-score-six-and-leverkusen-go-top-euro-debrief",
     "0906201a5b1bc",
     "bbc_https://www.bbc.co.uk/sport/football/articles/c62004qqv5z8o?at_medium=RSS&amp;at_campaign=rss",
@@ -502,13 +500,11 @@
     "759ee3a245b07",
     "a71bd8dd567e0",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cmp331yd7r5lo?at_medium=RSS&amp;at_campaign=rss",
-    "e2d419a45f798"
+    "e2d419a45f798",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/c65yy5xl4k5qo?at_medium=RSS&amp;at_campaign=rss",
+    "bbc_https://www.bbc.co.uk/sport/football/videos/cq999pnzr3r7o?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
-    "how to follow the premier league on the bbc this weekend",
-    "bu hafta oxiri bbcda premer ligani qanday kuzatib borish mumkin",
-    "premier league live updates spurs host bournemouth for boxing day bash",
-    "premer liganing jonli yangilanishlari spurs boxing day jangi uchun bornmut ni qabul qiladi",
     "now it looks a bit spicy hart on keepers tears and trophies",
     "endi biroz achchiq ko rinadi xart posbonlar ko z yoshlar va sovrinlar haqida",
     "ipswich fail to reach agreement with england s barry as new head coach",
@@ -1004,7 +1000,11 @@
     "a sliding doors moment so will the real liverpool now stand up",
     "sirpanmaydigan eshiklar lahzasi endi haqiqiy liverpul o rnidan turadimi",
     "xabi alonso praises massive impact of morgan rogers since arrival at chelsea",
-    "xabi alonso morgan rojersning chelsi ga kelganidan beri katta ta sir ko rsatganini yuqori baholadi"
+    "xabi alonso morgan rojersning chelsi ga kelganidan beri katta ta sir ko rsatganini yuqori baholadi",
+    "why man utd s january agenda hangs on rashford s future",
+    "nima uchun manchester yunayted ning yanvar oyidagi rejalari rashfordning kelajagiga bog liq",
+    "how alisson and nyoni inspired liverpool s comeback win over villa",
+    "alisson va nyoni liverpul ning villa ustidan qozonilgan g alabaga qaytishiga qanday ilhom berdilar"
   ],
   "postedMatchResults": [
     "401938809",
