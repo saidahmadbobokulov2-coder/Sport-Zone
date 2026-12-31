@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-31-v7",
-  "lastHourlySyncKey": "2026-12-31-18",
-  "lastNewsBucketKey": "2026-12-31-18-5",
+  "lastHourlySyncKey": "2026-12-31-19",
+  "lastNewsBucketKey": "2026-12-31-19-4",
   "postedNewsIds": [
-    "sky_https://www.skysports.com/football/live-blog/11095/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two",
-    "sky_https://www.skysports.com/football/chelsea-vs-aston-villa/live/559598",
     "eb2ca670b09d8",
     "sky_https://www.skysports.com/football/news/11095/13626611/man-city-charges-appeal-hearing-concludes-as-club-awaits-decision-over-premier-league-rule-breaches",
     "bbc_https://www.bbc.co.uk/sounds/play/p0pvh2t7?at_medium=RSS&amp;at_campaign=rss",
@@ -502,13 +500,11 @@
     "bbc_https://www.bbc.co.uk/sport/football/articles/cwr77rxdmkd0o?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cvlyyw1zk193o?at_medium=RSS&amp;at_campaign=rss",
     "sky_https://www.skysports.com/football/news/11095/13628859/how-mauricio-pochettino-has-reawakened-marcus-rashford-and-other-man-utd-difference-makers-to-ease-relegation-fears",
-    "8cb690601afc5"
+    "8cb690601afc5",
+    "c02002b1c8170",
+    "be36755fb7d0e"
   ],
   "postedNewsTitles": [
-    "ipswich secure first clean sheet in goalless draw with brentford",
-    "ipsvich brentford bilan durang o ynadi va o z darvozasini daxlsiz qo lga kiritdi",
-    "pochettino forest clash is a must win game",
-    "pochettino forest ga qarshi o yin g alaba qozonish shart",
     "roberto de zerbi on dropped omar marmoush what he is doing so far is not enough",
     "roberto de zerbi omar marmoushning iste foga chiqarilishi haqida uning hozircha qilayotgan ishlari yetarli emas",
     "hull maintain unbeaten home record hold liverpool to 1 1 draw",
@@ -1004,7 +1000,11 @@
     "how pochettino has reawakened man utd s difference makers",
     "pochettino manchester yunayted ning o zgarishlarni amalga oshiruvchilarini qanday uyg otdi",
     "xabi alonso promises chizaram ezenwata more chelsea chances after surprise debut",
-    "xabi alonso kutilmagan debyutdan so ng chizaram ezenvataga chelsi da ko proq imkoniyatlarni va da qildi"
+    "xabi alonso kutilmagan debyutdan so ng chizaram ezenvataga chelsi da ko proq imkoniyatlarni va da qildi",
+    "kobbie mainoo one of the best midfielders in the world mauricio pochettino",
+    "kobbi meynoo dunyoning eng yaxshi yarim himoyachilaridan biri maurisio pochettino",
+    "man united achieve premier league first with rapid climb out of relegation zone",
+    "manchester yunayted premer ligada birinchi bo lib tushib ketish zonasidan chiqib ketdi"
   ],
   "postedMatchResults": [
     "401938809",
@@ -1171,7 +1171,6 @@
     "2026-12-30"
   ],
   "postedLineups": [
-    "401915625",
     "401915730",
     "401915729",
     "401915624",
@@ -1320,7 +1319,8 @@
     "365_4789389",
     "365_4757876",
     "365_4898852",
-    "401900844"
+    "401900844",
+    "401900842"
   ],
   "postedSquads": [
     "365_4819993",
@@ -1524,7 +1524,8 @@
     "_xJGTdb940Y",
     "M3HptLUw808",
     "qsNqS1VPcgQ",
-    "wOOiBSx9Gw4"
+    "wOOiBSx9Gw4",
+    "q8FiBn-9fls"
   ],
   "postedVideoTitles": [
     "maguire headbutts heaven episode 4 the mockumentary crystal palace 2 1 manchester united",
@@ -1564,7 +1565,8 @@
     "what a ronaldo fan sees vs what a messi fan sees",
     "barca will be forever grateful to you mr laporta",
     "442oons top 5 songs 2026",
-    "rip di genes vinicius da silva"
+    "rip di genes vinicius da silva",
+    "the most disappointing team of 2026 best xi"
   ],
   "liveMatchSnapshots": {
     "401874777": {
@@ -2450,15 +2452,16 @@
       "updatedAt": 1797710210512
     },
     "401900844": {
-      "hs": 1,
+      "hs": 2,
       "as": 0,
       "halftimePosted": true,
-      "lastAnnouncedScore": "1:0",
+      "lastAnnouncedScore": "2:0",
       "postedGoalKeys": [
-        "8363:3"
+        "8363:3",
+        "8363:56"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798725791168
+      "updatedAt": 1798728487437
     },
     "401900900": {
       "hs": 0,
@@ -3588,15 +3591,16 @@
       "updatedAt": 1798719538390
     },
     "365_4789391": {
-      "hs": 1,
+      "hs": 2,
       "as": 0,
       "halftimePosted": true,
-      "lastAnnouncedScore": "1:0",
+      "lastAnnouncedScore": "2:0",
       "postedGoalKeys": [
-        "8943:3"
+        "8943:3",
+        "8943:56"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798725791168
+      "updatedAt": 1798728487437
     }
   }
 }
