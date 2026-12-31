@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-31-v7",
-  "lastHourlySyncKey": "2027-01-01-0",
-  "lastNewsBucketKey": "2027-01-01-0-3",
+  "lastHourlySyncKey": "2027-01-01-1",
+  "lastNewsBucketKey": "2027-01-01-1-0",
   "postedNewsIds": [
-    "bbc_https://www.bbc.co.uk/sport/football/videos/c8n55r5nv70zo?at_medium=RSS&amp;at_campaign=rss",
-    "sky_https://www.skysports.com/football/news/11095/13626639/man-utd-set-to-revive-interest-in-fulham-defender-antonee-robinson-in-january-transfer-window-paper-talk",
     "df85eeb5c573f",
     "b90f43788f0d5",
     "cc082e9aa0945",
@@ -502,13 +500,11 @@
     "bbc_https://www.bbc.co.uk/sport/football/articles/c6pwwzjvd2ddo?at_medium=RSS&amp;at_campaign=rss",
     "sky_https://www.skysports.com/football/live-blog/11095/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cmrllk63201no?at_medium=RSS&amp;at_campaign=rss",
-    "sky_https://www.skysports.com/football/news/11095/13628381/phil-parkinson-discusses-wrexhams-progression-as-welsh-club-try-again-to-pull-off-the-premier-league-dream"
+    "sky_https://www.skysports.com/football/news/11095/13628381/phil-parkinson-discusses-wrexhams-progression-as-welsh-club-try-again-to-pull-off-the-premier-league-dream",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o?at_medium=RSS&amp;at_campaign=rss",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/c9144x2p6jllo?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
-    "iraola i was very disappointed on liverpool s draw against hull",
-    "iraola liverpul ning hall ga qarshi durang o yinidan juda xafa bo ldim",
-    "liverpool s joe gomez on controversial hull goal don t know the rules at this point",
-    "liverpul futbolchisi jo gomes hall ga qarshi bahsli gol haqida hozircha qoidalarni bilmayman",
     "no beef with frank lampard over 05 ankle break in chelsea liverpool clash xabi alonso",
     "xabi alonso chelsi va liverpul o rtasidagi o yinda frenk lempardning to pig idan olgan jarohati muammo emas",
     "arsenal s mikel arteta wary of very dangerous crystal palace clash",
@@ -1004,7 +1000,11 @@
     "the men s footballers who could be on the move in january",
     "yanvar oyida harakatlanishi mumkin bo lgan erkaklar futbolchilari",
     "parkinson on setting standards that help wrexham s premier league bid",
-    "parkinson reksemning premer ligaga kirishiga yordam beradigan standartlarni belgilash haqida"
+    "parkinson reksemning premer ligaga kirishiga yordam beradigan standartlarni belgilash haqida",
+    "everton to open talks with espanyol striker fernandez",
+    "everton espanyol hujumchisi fernandes bilan muzokaralarni boshladi",
+    "black football pioneer stacey dies aged 82",
+    "qora tanli futbol kashshofi steysi 82 yoshida vafot etdi"
   ],
   "postedMatchResults": [
     "401884696",
