@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-31-v7",
-  "lastHourlySyncKey": "2026-12-31-16",
-  "lastNewsBucketKey": "2026-12-31-16-3",
+  "lastHourlySyncKey": "2026-12-31-17",
+  "lastNewsBucketKey": "2026-12-31-17-1",
   "postedNewsIds": [
-    "bbc_https://www.bbc.co.uk/sport/football/articles/cvp86877252eo?at_medium=RSS&amp;at_campaign=rss",
-    "2ba92f1c41f44",
     "bbc_https://www.bbc.co.uk/sport/football/articles/c65yylgk5jn7o?at_medium=RSS&amp;at_campaign=rss",
     "sky_https://www.skysports.com/football/news/11095/13626285/arsenal-3-2-man-utd-mauricio-pochettino-says-being-in-bottom-three-at-christmas-a-disaster-as-mikel-arteta-fumes-at-penalty",
     "bbc_https://www.bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o?at_medium=RSS&amp;at_campaign=rss",
@@ -502,12 +500,11 @@
     "bbc_https://www.bbc.co.uk/sport/football/articles/cjlyyzd6nl5lo?at_medium=RSS&amp;at_campaign=rss",
     "sky_https://www.skysports.com/football/news/11095/13626620/henrik-rydstrom-interview-hammarby-coach-talks-tactical-innovation-the-rise-of-relationism-and-his-columbus-crew-exit",
     "sky_https://www.skysports.com/football/news/11095/13628842/liverpool-come-from-behind-to-win-at-aston-villa-but-jamie-carragher-still-concerned-about-andoni-iraolas-side",
-    "sky_https://www.skysports.com/football/news/11095/13628846/myles-lewis-skelly-arsenal-boss-mikel-arteta-will-not-let-england-midfielder-go-in-january-despite-lack-of-action"
+    "sky_https://www.skysports.com/football/news/11095/13628846/myles-lewis-skelly-arsenal-boss-mikel-arteta-will-not-let-england-midfielder-go-in-january-despite-lack-of-action",
+    "6d4ee31d7d6e9",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/crq55z5j50vjo?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
-    "pochettino wants man utd players to ignore transfer rumours",
-    "pochettino manchester yunayted futbolchilaridan transfer mish mishlariga e tibor bermasliklarini so radi",
-    "garnacho wants to leave villa in january emery",
     "garnacho yanvar oyida villani tark etmoqchi emeri",
     "everton s woes continue after 2 0 home defeat to sunderland",
     "everton ning o z uyida sanderlend dan 2 0 hisobida mag lub bo lganidan keyin ham muammolari davom etmoqda",
@@ -1004,7 +1001,10 @@
     "not acceptable carra critical of liverpool despite comeback at villa",
     "qabul qilinishi mumkin emas karra villa ga qaytishiga qaramay liverpul ni tanqid qildi",
     "he s part of my plans arteta will not let lewis skelly leave arsenal",
-    "u mening rejalarimning bir qismi arteta lyuis skellining arsenal dan ketishiga yo l qo ymaydi"
+    "u mening rejalarimning bir qismi arteta lyuis skellining arsenal dan ketishiga yo l qo ymaydi",
+    "arsenal wonderkid max dowman celebrates 17th birthday with first pro deal",
+    "arsenal ning ajoyib o yinchisi maks douman o zining birinchi professional shartnomasini imzolab 17 yoshga to ldi",
+    "arsenal s dowman signs first professional contract"
   ],
   "postedMatchResults": [
     "401938809",
@@ -3572,18 +3572,8 @@
       "postedGoalKeys": [
         "67143:35"
       ],
-      "pendingGoalEdits": [
-        {
-          "messageId": 1853,
-          "isPhoto": true,
-          "hs": 0,
-          "as": 1,
-          "clock": "35'",
-          "teamId": "67143",
-          "createdAt": 1798716969184
-        }
-      ],
-      "updatedAt": 1798717113468
+      "pendingGoalEdits": [],
+      "updatedAt": 1798719538390
     }
   }
 }
