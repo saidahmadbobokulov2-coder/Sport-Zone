@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-31-v7",
   "lastHourlySyncKey": "2026-12-31-10",
-  "lastNewsBucketKey": "2026-12-31-9-1",
+  "lastNewsBucketKey": "2026-12-31-10-5",
   "postedNewsIds": [
-    "bbc_https://www.bbc.co.uk/sport/football/articles/c62004qqv5z8o?at_medium=RSS&amp;at_campaign=rss",
-    "d985ffae31001",
     "bbc_https://www.bbc.co.uk/sport/football/articles/c6177gn1ppw9o?at_medium=RSS&amp;at_campaign=rss",
     "d0d3de35ca5b5",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cmvggxz6ve3wo?at_medium=RSS&amp;at_campaign=rss",
@@ -502,13 +500,11 @@
     "bbc_https://www.bbc.co.uk/sport/football/articles/c65yy5xl4k5qo?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/videos/cq999pnzr3r7o?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cr622x74pg6xo?at_medium=RSS&amp;at_campaign=rss",
-    "bbc_https://www.bbc.co.uk/sport/football/videos/c6m224nj3n0jo?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/football/videos/c6m224nj3n0jo?at_medium=RSS&amp;at_campaign=rss",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cx4gg2mj93lvo?at_medium=RSS&amp;at_campaign=rss",
+    "e886f6a1337ee"
   ],
   "postedNewsTitles": [
-    "sheff utd vs middlesbrough team news live",
-    "sheff utd va midlsbro jamoalari haqida jonli efirda",
-    "from irish league to championship star the rise of jack moylan",
-    "irlandiya ligasidan chempionat yulduziga jek moylanning yuksalishi",
     "odil hamrobekov traktor dan ketishi uchun tovon pulini o zi to lamoqchi",
     "alexander arnold linked with bayern move saturday s gossip",
     "aleksandr arnold bavariya ga o tishi mumkin shanba kungi g iybat",
@@ -1004,7 +1000,11 @@
     "arsenal top spurs 15th again how a 2026 premier league table would look",
     "arsenal peshqadam shporlar yana 15 o rin 2026 yilgi premer liga jadvali qanday ko rinishda bo ladi",
     "man utd starting to play like a pochettino team hart",
-    "myu pochettino jamoasi kabi o ynashni boshladi xart"
+    "myu pochettino jamoasi kabi o ynashni boshladi xart",
+    "he s a player i love arteta rules out lewis skelly move",
+    "u men sevadigan o yinchi arteta lyuis skellining transferini rad etdi",
+    "onuoha shocked by the penalty man united were awarded vs sunderland",
+    "onuoha manchester yunayted ning sanderlend ga qarshi o yinda belgilangan penaltidan hayratda qoldi"
   ],
   "postedMatchResults": [
     "401938809",
