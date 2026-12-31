@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-31-v7",
-  "lastHourlySyncKey": "2026-12-31-20",
-  "lastNewsBucketKey": "2026-12-31-20-2",
+  "lastHourlySyncKey": "2026-12-31-21",
+  "lastNewsBucketKey": "2026-12-31-21-1",
   "postedNewsIds": [
-    "bbc_https://www.bbc.co.uk/sounds/play/p0pvh2t7?at_medium=RSS&amp;at_campaign=rss",
-    "b08aa85cce625",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cm7885gnddp0o?at_medium=RSS&amp;at_campaign=rss",
     "sky_https://www.skysports.com/football/news/11095/13626456/man-city-premier-league-charges-what-happens-now-appeal-hearing-has-come-to-an-end",
     "sky_https://www.skysports.com/football/live-blog/11095/12507208/football-latest-news-gossip",
@@ -502,13 +500,11 @@
     "c02002b1c8170",
     "be36755fb7d0e",
     "835b639ef5123",
-    "1681e05d538e9"
+    "1681e05d538e9",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cq622g7znjrjo?at_medium=RSS&amp;at_campaign=rss",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cjn55xl17nl4o?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
-    "ngumoha shines but isak poor player ratings for hull v liverpool",
-    "ngumoha porlaydi ammo isak yomon hull liverpul o rtasidagi o yinda o yinchilarning baholari",
-    "scott parker takes positives from norwich draw as west ham extend unbeaten run",
-    "skott parker norvich dagi durangdan so ng ijobiy natijalarga erishdi vest xem esa mag lubiyatsiz seriyasini davom ettirmoqda",
     "rotherham apologise after music played as fan treated",
     "rotherham muxlislarga nisbatan muomala qilingan musiqa ijro etilganidan keyin uzr so radi",
     "the referee panicked iraola criticical over hull equaliser",
@@ -1004,7 +1000,11 @@
     "espn s premier league midseason awards best players worst signings more",
     "espn premer ligasining mavsum o rtasidagi mukofotlari eng yaxshi o yinchilar eng yomon transferlar va boshqalar",
     "daniel farke signs new contract at high flying leeds united",
-    "daniel farke yuqori darajadagi lids yunayted bilan yangi shartnoma imzoladi"
+    "daniel farke yuqori darajadagi lids yunayted bilan yangi shartnoma imzoladi",
+    "new boss ramsey excited by quality in bristol city ranks",
+    "yangi bosh murabbiy remsi bristol siti safidagi sifatdan mamnun",
+    "efl preview new year new beginnings",
+    "eflga oldindan ko rish yangi yil yangi boshlanishlarmi"
   ],
   "postedMatchResults": [
     "401879203",
@@ -1171,7 +1171,6 @@
     "2026-12-30"
   ],
   "postedLineups": [
-    "401915730",
     "401915729",
     "401915624",
     "401915621",
@@ -1320,7 +1319,8 @@
     "365_4757876",
     "365_4898852",
     "401900844",
-    "401900842"
+    "401900842",
+    "401900843"
   ],
   "postedSquads": [
     "365_4819993",
@@ -2455,20 +2455,14 @@
     },
     "401900842": {
       "hs": 0,
-      "as": 0,
-      "halftimePosted": false,
-      "lastAnnouncedScore": "",
-      "postedGoalKeys": [],
-      "streamLinks": {
-        "youtube": {
-          "url": "https://www.youtube.com/watch?v=JNwT6C0TX1I",
-          "title": "WATCH LIVE | Al Kholood vs Al Hazem LIVE | Saudi Pro League 2026/27 | Football Match Today",
-          "channelName": "ITV Blink"
-        },
-        "telegram": null
-      },
-      "updatedAt": 1798731172092,
-      "pendingGoalEdits": []
+      "as": 1,
+      "halftimePosted": true,
+      "lastAnnouncedScore": "0:1",
+      "postedGoalKeys": [
+        "21964:33"
+      ],
+      "pendingGoalEdits": [],
+      "updatedAt": 1798733890329
     },
     "401900844": {
       "hs": 2,
@@ -3623,12 +3617,14 @@
     },
     "365_4789389": {
       "hs": 0,
-      "as": 0,
+      "as": 1,
       "halftimePosted": true,
-      "lastAnnouncedScore": "",
-      "postedGoalKeys": [],
+      "lastAnnouncedScore": "0:1",
+      "postedGoalKeys": [
+        "14895:33"
+      ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798731172092
+      "updatedAt": 1798733890329
     }
   }
 }
