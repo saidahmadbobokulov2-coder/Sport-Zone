@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-31-v7",
   "lastHourlySyncKey": "2026-12-31-18",
-  "lastNewsBucketKey": "2026-12-31-18-0",
+  "lastNewsBucketKey": "2026-12-31-18-5",
   "postedNewsIds": [
-    "bbc_https://www.bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o?at_medium=RSS&amp;at_campaign=rss",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/c9m22n6kzz5do?at_medium=RSS&amp;at_campaign=rss",
     "sky_https://www.skysports.com/football/live-blog/11095/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two",
     "sky_https://www.skysports.com/football/chelsea-vs-aston-villa/live/559598",
     "eb2ca670b09d8",
@@ -502,13 +500,11 @@
     "6d4ee31d7d6e9",
     "bbc_https://www.bbc.co.uk/sport/football/articles/crq55z5j50vjo?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cwr77rxdmkd0o?at_medium=RSS&amp;at_campaign=rss",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/cvlyyw1zk193o?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cvlyyw1zk193o?at_medium=RSS&amp;at_campaign=rss",
+    "sky_https://www.skysports.com/football/news/11095/13628859/how-mauricio-pochettino-has-reawakened-marcus-rashford-and-other-man-utd-difference-makers-to-ease-relegation-fears",
+    "8cb690601afc5"
   ],
   "postedNewsTitles": [
-    "james maddison on target again as spurs get crucial win against bournemouth",
-    "jeyms maddison yana bir bor gol urdi tottenxem bornmut ustidan muhim g alabaga erishdi",
-    "everton need to find way out of run we re in moyes",
-    "moyes everton biz duch kelgan vaziyatdan chiqish yo lini topishi kerak",
     "ipswich secure first clean sheet in goalless draw with brentford",
     "ipsvich brentford bilan durang o ynadi va o z darvozasini daxlsiz qo lga kiritdi",
     "pochettino forest clash is a must win game",
@@ -1004,7 +1000,11 @@
     "make or break championship transfer window preview",
     "yaxshi yoki yomon chempionat transfer oynasi haqida qisqacha ma lumot",
     "man utd have clicked under pochettino mainoo",
-    "manchester yunayted pochettino qo l ostida o ynadi mainoo"
+    "manchester yunayted pochettino qo l ostida o ynadi mainoo",
+    "how pochettino has reawakened man utd s difference makers",
+    "pochettino manchester yunayted ning o zgarishlarni amalga oshiruvchilarini qanday uyg otdi",
+    "xabi alonso promises chizaram ezenwata more chelsea chances after surprise debut",
+    "xabi alonso kutilmagan debyutdan so ng chizaram ezenvataga chelsi da ko proq imkoniyatlarni va da qildi"
   ],
   "postedMatchResults": [
     "401938809",
@@ -2450,20 +2450,15 @@
       "updatedAt": 1797710210512
     },
     "401900844": {
-      "hs": 0,
+      "hs": 1,
       "as": 0,
-      "halftimePosted": false,
-      "lastAnnouncedScore": "",
-      "postedGoalKeys": [],
-      "streamLinks": {
-        "youtube": {
-          "url": "https://www.youtube.com/watch?v=RKbAYITuins",
-          "title": "Al Ettifaq Vs Al Fayha | Round 17 | 2026-27 Saudi Pro League | Live Score Update",
-          "channelName": "Sports Updates By Anupam"
-        },
-        "telegram": null
-      },
-      "updatedAt": 1798722637899
+      "halftimePosted": true,
+      "lastAnnouncedScore": "1:0",
+      "postedGoalKeys": [
+        "8363:3"
+      ],
+      "pendingGoalEdits": [],
+      "updatedAt": 1798725791168
     },
     "401900900": {
       "hs": 0,
@@ -3593,13 +3588,15 @@
       "updatedAt": 1798719538390
     },
     "365_4789391": {
-      "hs": 0,
+      "hs": 1,
       "as": 0,
       "halftimePosted": true,
-      "lastAnnouncedScore": "",
-      "postedGoalKeys": [],
+      "lastAnnouncedScore": "1:0",
+      "postedGoalKeys": [
+        "8943:3"
+      ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798722640460
+      "updatedAt": 1798725791168
     }
   }
 }
