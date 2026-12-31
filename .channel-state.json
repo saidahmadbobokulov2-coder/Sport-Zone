@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-31-v7",
-  "lastHourlySyncKey": "2026-12-31-8",
-  "lastNewsBucketKey": "2026-12-31-8-2",
+  "lastHourlySyncKey": "2026-12-31-9",
+  "lastNewsBucketKey": "2026-12-31-9-1",
   "postedNewsIds": [
-    "sky_https://www.skysports.com/football/news/11095/13625649/raphinha-kylian-mbappe-and-jude-bellingham-in-the-goals-as-lazio-score-six-and-leverkusen-go-top-euro-debrief",
-    "0906201a5b1bc",
     "bbc_https://www.bbc.co.uk/sport/football/articles/c62004qqv5z8o?at_medium=RSS&amp;at_campaign=rss",
     "d985ffae31001",
     "bbc_https://www.bbc.co.uk/sport/football/articles/c6177gn1ppw9o?at_medium=RSS&amp;at_campaign=rss",
@@ -502,13 +500,11 @@
     "bbc_https://www.bbc.co.uk/sport/football/articles/cmp331yd7r5lo?at_medium=RSS&amp;at_campaign=rss",
     "e2d419a45f798",
     "bbc_https://www.bbc.co.uk/sport/football/articles/c65yy5xl4k5qo?at_medium=RSS&amp;at_campaign=rss",
-    "bbc_https://www.bbc.co.uk/sport/football/videos/cq999pnzr3r7o?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/football/videos/cq999pnzr3r7o?at_medium=RSS&amp;at_campaign=rss",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cr622x74pg6xo?at_medium=RSS&amp;at_campaign=rss",
+    "bbc_https://www.bbc.co.uk/sport/football/videos/c6m224nj3n0jo?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
-    "now it looks a bit spicy hart on keepers tears and trophies",
-    "endi biroz achchiq ko rinadi xart posbonlar ko z yoshlar va sovrinlar haqida",
-    "ipswich fail to reach agreement with england s barry as new head coach",
-    "ipsvich angliya terma jamoasi bosh murabbiyi barri bilan kelishuvga erisha olmadi",
     "sheff utd vs middlesbrough team news live",
     "sheff utd va midlsbro jamoalari haqida jonli efirda",
     "from irish league to championship star the rise of jack moylan",
@@ -1004,7 +1000,11 @@
     "why man utd s january agenda hangs on rashford s future",
     "nima uchun manchester yunayted ning yanvar oyidagi rejalari rashfordning kelajagiga bog liq",
     "how alisson and nyoni inspired liverpool s comeback win over villa",
-    "alisson va nyoni liverpul ning villa ustidan qozonilgan g alabaga qaytishiga qanday ilhom berdilar"
+    "alisson va nyoni liverpul ning villa ustidan qozonilgan g alabaga qaytishiga qanday ilhom berdilar",
+    "arsenal top spurs 15th again how a 2026 premier league table would look",
+    "arsenal peshqadam shporlar yana 15 o rin 2026 yilgi premer liga jadvali qanday ko rinishda bo ladi",
+    "man utd starting to play like a pochettino team hart",
+    "myu pochettino jamoasi kabi o ynashni boshladi xart"
   ],
   "postedMatchResults": [
     "401938809",
