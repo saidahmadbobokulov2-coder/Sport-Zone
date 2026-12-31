@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-31-v7",
-  "lastHourlySyncKey": "2027-01-01-2",
-  "lastNewsBucketKey": "2027-01-01-2-5",
+  "lastHourlySyncKey": "2027-01-01-3",
+  "lastNewsBucketKey": "2027-01-01-3-2",
   "postedNewsIds": [
-    "sky_https://www.skysports.com/watch/video/13626646/chelsea-0-2-aston-villa-premier-league-highlights",
-    "e98f77248fe1e",
     "sky_https://www.skysports.com/football/live-blog/11095/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
     "bbc_https://www.bbc.co.uk/sport/football/articles/ck988582qyngo?at_medium=RSS&amp;at_campaign=rss",
     "sky_https://www.skysports.com/football/live-blog/11095/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
@@ -502,13 +500,11 @@
     "bbc_https://www.bbc.co.uk/sport/football/videos/cm0rkxx0l85no?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/videos/c5gm3eeepypro?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/videos/crkgv00eq2z2o?at_medium=RSS&amp;at_campaign=rss",
-    "b90f43788f0d5"
+    "b90f43788f0d5",
+    "sky_https://www.skysports.com/football/live-blog/11095/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two",
+    "315b7b34f7e7f"
   ],
   "postedNewsTitles": [
-    "fj rtoft donnarumma is making unbelievable mistakes for man city",
-    "fyortoft donnarumma man siti uchun aql bovar qilmaydigan xatolarga yo l qo ymoqda",
-    "hislop the referee s whistle was blown too quickly in liverpool fixture",
-    "hislop liverpul bahsida hakamning hushtagi juda tez chalindi",
     "another huge mistake even maresca says donnarumma may need rest",
     "yana bir katta xato hatto mareskaning aytishicha donnarumma dam olishga muhtoj bo lishi mumkin",
     "enzo maresca says he will consider dropping gianluigi donnarumma after newcastle error",
@@ -1004,7 +1000,11 @@
     "man utd beat sunderland to earn consecutive wins",
     "manchester yunayted sanderlend ni mag lub etib ketma ket g alaba qozondi",
     "could endrick leave real madrid in january",
-    "endrick yanvar oyida real ni tark etishi mumkinmi"
+    "endrick yanvar oyida real ni tark etishi mumkinmi",
+    "turki alalshikh dismisses fake confirmation of derby takeover",
+    "turki alalshix derbini sotib olgani haqidagi soxta tasdiqni rad etdi",
+    "lionel messi assists his inter miami manager in tevez farewell",
+    "lionel messi tevesning xayrlashuv marosimida inter mayami murabbiyiga yordam berdi"
   ],
   "postedMatchResults": [
     "401884696",
