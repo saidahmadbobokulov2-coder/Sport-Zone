@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-31-v7",
-  "lastHourlySyncKey": "2026-12-31-6",
-  "lastNewsBucketKey": "2026-12-31-6-0",
+  "lastHourlySyncKey": "2026-12-31-7",
+  "lastNewsBucketKey": "2026-12-31-7-3",
   "postedNewsIds": [
-    "46aeb3bf2e9c8",
-    "sky_https://www.skysports.com/football/news/11095/13623817/chelseas-could-become-arsenals-closest-premier-league-title-challengers-says-paul-merson",
     "sky_https://www.skysports.com/football/live-blog/11095/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
     "50b4b7bc59bb8",
     "sky_https://www.skysports.com/football/news/11095/13625649/raphinha-kylian-mbappe-and-jude-bellingham-in-the-goals-as-lazio-score-six-and-leverkusen-go-top-euro-debrief",
@@ -502,13 +500,11 @@
     "c2c206ab62e4a",
     "sky_https://www.skysports.com/football/news/11095/13628797/arsenal-encouraged-by-rb-leipzig-to-wait-until-summer-transfer-window-for-antonio-nusa-paper-talk",
     "759ee3a245b07",
-    "a71bd8dd567e0"
+    "a71bd8dd567e0",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cmp331yd7r5lo?at_medium=RSS&amp;at_campaign=rss",
+    "e2d419a45f798"
   ],
   "postedNewsTitles": [
-    "espn scoutcenter who could liverpool sign to replace mo salah is pulisic the answer",
-    "espn scoutcenter liverpul mo salohning o rnini kim egallashi mumkin pulisich yechimmi",
-    "how usmnt s jack mcglynn bounced back after worst day of my life world cup snub",
-    "usmnt vakili jek makglinn hayotimdagi eng yomon kun bo lgan jahon chempionatidan chetlatilganidan keyin qanday qilib o zini tikladi",
     "how to follow the premier league on the bbc this weekend",
     "bu hafta oxiri bbcda premer ligani qanday kuzatib borish mumkin",
     "premier league live updates spurs host bournemouth for boxing day bash",
@@ -1004,7 +1000,11 @@
     "federico chiesa provides energy for liverpool s historic comeback win at villa",
     "federiko kyeza liverpul ning villa ustidan qozonilgan tarixiy g alabasi uchun energiya bag ishlaydi",
     "liverpool s forgotten man federico chiesa delivers when it matters most",
-    "liverpul ning unutilgan futbolchisi federiko kyeza eng muhim paytda o zini ko rsata oldi"
+    "liverpul ning unutilgan futbolchisi federiko kyeza eng muhim paytda o zini ko rsata oldi",
+    "a sliding doors moment so will the real liverpool now stand up",
+    "sirpanmaydigan eshiklar lahzasi endi haqiqiy liverpul o rnidan turadimi",
+    "xabi alonso praises massive impact of morgan rogers since arrival at chelsea",
+    "xabi alonso morgan rojersning chelsi ga kelganidan beri katta ta sir ko rsatganini yuqori baholadi"
   ],
   "postedMatchResults": [
     "401938809",
