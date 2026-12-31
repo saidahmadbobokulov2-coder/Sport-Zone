@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-31-v7",
-  "lastHourlySyncKey": "2026-12-31-5",
-  "lastNewsBucketKey": "2026-12-31-5-1",
+  "lastHourlySyncKey": "2026-12-31-6",
+  "lastNewsBucketKey": "2026-12-31-6-0",
   "postedNewsIds": [
-    "9a00bde2083e1",
-    "06260f33ca0e8",
     "46aeb3bf2e9c8",
     "sky_https://www.skysports.com/football/news/11095/13623817/chelseas-could-become-arsenals-closest-premier-league-title-challengers-says-paul-merson",
     "sky_https://www.skysports.com/football/live-blog/11095/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
@@ -502,13 +500,11 @@
     "bbc_https://www.bbc.co.uk/sport/football/videos/cmx2258p4dvwo?at_medium=RSS&amp;at_campaign=rss",
     "e814e4ef2b6eb",
     "c2c206ab62e4a",
-    "sky_https://www.skysports.com/football/news/11095/13628797/arsenal-encouraged-by-rb-leipzig-to-wait-until-summer-transfer-window-for-antonio-nusa-paper-talk"
+    "sky_https://www.skysports.com/football/news/11095/13628797/arsenal-encouraged-by-rb-leipzig-to-wait-until-summer-transfer-window-for-antonio-nusa-paper-talk",
+    "759ee3a245b07",
+    "a71bd8dd567e0"
   ],
   "postedNewsTitles": [
-    "how will promotion race unfold over christmas championship catch up",
-    "rojdestvoda reklama poygasi qanday bo ladi chempionatga tayyorgarlik",
-    "transfer rumors news liverpool make move for barcelona s alejandro balde",
-    "transfer mish mishlari va yangiliklar liverpul barselona futbolchisi alexandro baldeni sotib olmoqchi",
     "espn scoutcenter who could liverpool sign to replace mo salah is pulisic the answer",
     "espn scoutcenter liverpul mo salohning o rnini kim egallashi mumkin pulisich yechimmi",
     "how usmnt s jack mcglynn bounced back after worst day of my life world cup snub",
@@ -1004,7 +1000,11 @@
     "pochettino man united still need signings despite easing relegation fears",
     "pochettino myu quyi ligaga tushib qolish qo rquvini engillashtirganiga qaramay hali ham shartnoma imzolashga muhtoj",
     "papers arsenal encouraged by leipzig to wait until summer for nusa",
-    "maqolalar arsenal leyptsig tomonidan yozgacha nusa uchun kutishga undadi"
+    "maqolalar arsenal leyptsig tomonidan yozgacha nusa uchun kutishga undadi",
+    "federico chiesa provides energy for liverpool s historic comeback win at villa",
+    "federiko kyeza liverpul ning villa ustidan qozonilgan tarixiy g alabasi uchun energiya bag ishlaydi",
+    "liverpool s forgotten man federico chiesa delivers when it matters most",
+    "liverpul ning unutilgan futbolchisi federiko kyeza eng muhim paytda o zini ko rsata oldi"
   ],
   "postedMatchResults": [
     "401938809",
