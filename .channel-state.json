@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-31-v7",
-  "lastHourlySyncKey": "2026-12-31-19",
-  "lastNewsBucketKey": "2026-12-31-19-4",
+  "lastHourlySyncKey": "2026-12-31-20",
+  "lastNewsBucketKey": "2026-12-31-20-2",
   "postedNewsIds": [
-    "eb2ca670b09d8",
-    "sky_https://www.skysports.com/football/news/11095/13626611/man-city-charges-appeal-hearing-concludes-as-club-awaits-decision-over-premier-league-rule-breaches",
     "bbc_https://www.bbc.co.uk/sounds/play/p0pvh2t7?at_medium=RSS&amp;at_campaign=rss",
     "b08aa85cce625",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cm7885gnddp0o?at_medium=RSS&amp;at_campaign=rss",
@@ -502,13 +500,11 @@
     "sky_https://www.skysports.com/football/news/11095/13628859/how-mauricio-pochettino-has-reawakened-marcus-rashford-and-other-man-utd-difference-makers-to-ease-relegation-fears",
     "8cb690601afc5",
     "c02002b1c8170",
-    "be36755fb7d0e"
+    "be36755fb7d0e",
+    "835b639ef5123",
+    "1681e05d538e9"
   ],
   "postedNewsTitles": [
-    "roberto de zerbi on dropped omar marmoush what he is doing so far is not enough",
-    "roberto de zerbi omar marmoushning iste foga chiqarilishi haqida uning hozircha qilayotgan ishlari yetarli emas",
-    "hull maintain unbeaten home record hold liverpool to 1 1 draw",
-    "hall o z maydonida mag lubiyatsiz seriyasini davom ettirdi va liverpul ni 1 1 hisobida mag lub etdi",
     "ngumoha shines but isak poor player ratings for hull v liverpool",
     "ngumoha porlaydi ammo isak yomon hull liverpul o rtasidagi o yinda o yinchilarning baholari",
     "scott parker takes positives from norwich draw as west ham extend unbeaten run",
@@ -1004,11 +1000,13 @@
     "kobbie mainoo one of the best midfielders in the world mauricio pochettino",
     "kobbi meynoo dunyoning eng yaxshi yarim himoyachilaridan biri maurisio pochettino",
     "man united achieve premier league first with rapid climb out of relegation zone",
-    "manchester yunayted premer ligada birinchi bo lib tushib ketish zonasidan chiqib ketdi"
+    "manchester yunayted premer ligada birinchi bo lib tushib ketish zonasidan chiqib ketdi",
+    "espn s premier league midseason awards best players worst signings more",
+    "espn premer ligasining mavsum o rtasidagi mukofotlari eng yaxshi o yinchilar eng yomon transferlar va boshqalar",
+    "daniel farke signs new contract at high flying leeds united",
+    "daniel farke yuqori darajadagi lids yunayted bilan yangi shartnoma imzoladi"
   ],
   "postedMatchResults": [
-    "401938809",
-    "401937598",
     "401879203",
     "401882758",
     "401874973",
@@ -1156,7 +1154,9 @@
     "365_4820006",
     "365_4757243",
     "365_4757876",
-    "401885356"
+    "401885356",
+    "401900844",
+    "365_4789391"
   ],
   "postedDailyResultsDates": [
     "2026-12-19",
@@ -1477,7 +1477,9 @@
     "365_4741931",
     "401879189",
     "365_4757876",
-    "401900844"
+    "401900844",
+    "401900842",
+    "365_4789389"
   ],
   "postedGoalVideos": [],
   "postedVideoIds": [
@@ -2450,6 +2452,23 @@
       "lastAnnouncedScore": "",
       "postedGoalKeys": [],
       "updatedAt": 1797710210512
+    },
+    "401900842": {
+      "hs": 0,
+      "as": 0,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "streamLinks": {
+        "youtube": {
+          "url": "https://www.youtube.com/watch?v=JNwT6C0TX1I",
+          "title": "WATCH LIVE | Al Kholood vs Al Hazem LIVE | Saudi Pro League 2026/27 | Football Match Today",
+          "channelName": "ITV Blink"
+        },
+        "telegram": null
+      },
+      "updatedAt": 1798731172092,
+      "pendingGoalEdits": []
     },
     "401900844": {
       "hs": 2,
@@ -3601,6 +3620,15 @@
       ],
       "pendingGoalEdits": [],
       "updatedAt": 1798728487437
+    },
+    "365_4789389": {
+      "hs": 0,
+      "as": 0,
+      "halftimePosted": true,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "pendingGoalEdits": [],
+      "updatedAt": 1798731172092
     }
   }
 }
