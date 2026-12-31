@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-31-v7",
-  "lastHourlySyncKey": "2026-12-31-4",
-  "lastNewsBucketKey": "2026-12-31-4-1",
+  "lastHourlySyncKey": "2026-12-31-5",
+  "lastNewsBucketKey": "2026-12-31-5-1",
   "postedNewsIds": [
-    "23a89208fa070",
-    "315b7b34f7e7f",
     "9a00bde2083e1",
     "06260f33ca0e8",
     "46aeb3bf2e9c8",
@@ -502,13 +500,11 @@
     "17f644eb5f40b",
     "6251a2d935e39",
     "bbc_https://www.bbc.co.uk/sport/football/videos/cmx2258p4dvwo?at_medium=RSS&amp;at_campaign=rss",
-    "e814e4ef2b6eb"
+    "e814e4ef2b6eb",
+    "c2c206ab62e4a",
+    "sky_https://www.skysports.com/football/news/11095/13628797/arsenal-encouraged-by-rb-leipzig-to-wait-until-summer-transfer-window-for-antonio-nusa-paper-talk"
   ],
   "postedNewsTitles": [
-    "the reasons behind liverpool s curious running stats",
-    "liverpul ning qiziqarli statistikasi ortidagi sabablar",
-    "lampard offers alonso backing ahead of chelsea reunion",
-    "lempard chelsi bilan uchrashuvdan oldin alonsoga yordam taklif qildi",
     "how will promotion race unfold over christmas championship catch up",
     "rojdestvoda reklama poygasi qanday bo ladi chempionatga tayyorgarlik",
     "transfer rumors news liverpool make move for barcelona s alejandro balde",
@@ -1004,7 +1000,11 @@
     "i m so happy pochettino praises man utd after sunderland win",
     "pochettino sanderlend ustidan qozonilgan g alabadan so ng manchester yunayted ni maqtadi",
     "walcott explains how arteta is correcting an arsenal mistake from the wenger era",
-    "uolkott artetaning venger davridagi arsenal xatosini qanday tuzatayotganini tushuntirdi"
+    "uolkott artetaning venger davridagi arsenal xatosini qanday tuzatayotganini tushuntirdi",
+    "pochettino man united still need signings despite easing relegation fears",
+    "pochettino myu quyi ligaga tushib qolish qo rquvini engillashtirganiga qaramay hali ham shartnoma imzolashga muhtoj",
+    "papers arsenal encouraged by leipzig to wait until summer for nusa",
+    "maqolalar arsenal leyptsig tomonidan yozgacha nusa uchun kutishga undadi"
   ],
   "postedMatchResults": [
     "401938809",
