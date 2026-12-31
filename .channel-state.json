@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2026-12-31-v7",
   "lastHourlySyncKey": "2026-12-31-15",
-  "lastNewsBucketKey": "2026-12-31-15-1",
+  "lastNewsBucketKey": "2026-12-31-15-5",
   "postedNewsIds": [
-    "sky_https://www.skysports.com/football/live-blog/11095/13615719/premier-league-qa-sky-sports-news-kaveh-solhekol-answers-your-questions-on-man-utd-liverpool-arsenal-and-more",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/cqzrrgj3m4k1o?at_medium=RSS&amp;at_campaign=rss",
     "sky_https://www.skysports.com/football/news/11095/13626444/scottish-premiership-rangers-top-for-christmas-kilmarnock-bottom-but-does-that-mean-triumph-and-misery",
     "7c848f4377cb1",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cvp86877252eo?at_medium=RSS&amp;at_campaign=rss",
@@ -502,13 +500,11 @@
     "championatasia_championatasia/238586",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cm2l5d5kkywxo?at_medium=RSS&amp;at_campaign=rss",
     "1c757d2fda5b0",
-    "19c1893128206"
+    "19c1893128206",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cjlyyzd6nl5lo?at_medium=RSS&amp;at_campaign=rss",
+    "sky_https://www.skysports.com/football/news/11095/13626620/henrik-rydstrom-interview-hammarby-coach-talks-tactical-innovation-the-rise-of-relationism-and-his-columbus-crew-exit"
   ],
   "postedNewsTitles": [
-    "jonatan lukka",
-    "mauricio pochettino any man united arrivals in january must perform right away",
-    "maurisio pochettino myu ga yanvar oyida kelgan har qanday futbolchi darhol ko rsatishi kerak",
-    "aston villa beat leeds as ilia gruev own goal extends unbeaten run to 13 games",
     "aston villa lids ni mag lub etdi chunki ilia gruevning avtogoli mag lubiyatsiz seriyasini 13 o yinga yetkazdi",
     "why donnarumma is struggling and what man city should do",
     "donnarumma nima uchun qiynalmoqda va man siti nima qilishi kerak",
@@ -1004,7 +1000,11 @@
     "manchester united s january transfer window budget needs and potential exits",
     "manchester yunayted ning yanvar oyidagi transfer oynasi byudjet ehtiyojlar va potentsial transferlar",
     "transfer rumors news manchester united want besiktas striker dusan vlahovic",
-    "transfer mish mishlari va yangiliklar manchester yunayted beshiktosh hujumchisi dusan vlahovichni sotib olmoqchi"
+    "transfer mish mishlari va yangiliklar manchester yunayted beshiktosh hujumchisi dusan vlahovichni sotib olmoqchi",
+    "maguire penalty award at arsenal was incorrect panel",
+    "arsenal ga qarshi maguayrning penaltisi noto g ri berildi hay at",
+    "innovative coach rydstrom talks relationism tactics and why man city are boring",
+    "innovatsion murabbiy ridstrom munosabatlar taktikasi va nima uchun man siti zerikarli ekanligi haqida gapirdi"
   ],
   "postedMatchResults": [
     "401938809",
@@ -1171,7 +1171,6 @@
     "2026-12-30"
   ],
   "postedLineups": [
-    "401915614",
     "401915615",
     "401915625",
     "401915730",
@@ -1320,7 +1319,8 @@
     "365_4789390",
     "365_4789391",
     "365_4789389",
-    "365_4757876"
+    "365_4757876",
+    "365_4898852"
   ],
   "postedSquads": [
     "365_4819993",
