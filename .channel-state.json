@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2027-01-01-v7",
   "lastHourlySyncKey": "2027-01-01-22",
-  "lastNewsBucketKey": "2027-01-01-22-1",
+  "lastNewsBucketKey": "2027-01-01-22-4",
   "postedNewsIds": [
-    "bbc_https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&amp;at_campaign=rss",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/cvgllknrn6ewo?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cmkgg9l83w00o?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cq1md4r181pvo?at_medium=RSS&amp;at_campaign=rss",
     "9c600b23556f0",
@@ -502,13 +500,11 @@
     "sky_https://www.skysports.com/football/news/11095/13622048/january-transfer-window-2027-when-does-the-window-open-and-when-is-deadline-day-for-premier-league-efl-and-more",
     "6b4be03010c3d",
     "sky_https://www.skysports.com/football/bristol-city-vs-west-ham-united/report/560787",
-    "sky_https://www.skysports.com/football/southampton-vs-cardiff-city/report/560793"
+    "sky_https://www.skysports.com/football/southampton-vs-cardiff-city/report/560793",
+    "sky_https://www.skysports.com/watch/video/13629169/jordan-ayew-fires-sheffield-utd-into-early-lead-over-burnley",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
-    "reshfordning goli manchester yunayted ga forest ni mag lub etib quyi ligadan chiqib ketishga yordam berdi",
-    "pochettino says rashford man utd exit not on the table",
-    "pochettino reshfordning manchester yunayted dan ketishi masalasi muhokama qilinmayapti",
-    "rashford to the rescue as man utd win to move out of drop zone",
     "disasi header earns palace deserved draw against arsenal",
     "disasi boshi bilan urgan goli palas ga arsenal ga qarshi o yinda munosib durang o yinini taqdim etdi",
     "relegation fears remain but man united s big win bodes well for survival",
@@ -1004,7 +1000,11 @@
     "west ham battle to late win at bristol city",
     "vest xem so nggi daqiqalarda bristol siti ustidan g alaba qozondi",
     "manning double steers southampton past cardiff",
-    "manning sautgempton darvozasini ikki marta ishg ol qildi video"
+    "manning sautgempton darvozasini ikki marta ishg ol qildi video",
+    "fifty three seconds on the clock ayew fires blades into early lead",
+    "soatga ellik uch soniya qoldi ayyu bladesni dastlabki hisobda oldinga olib chiqdi",
+    "brazilian striker sales 24 dies after suffering head injury in training",
+    "braziliyalik 24 yoshli hujumchi sales mashg ulot paytida boshidan olgan jarohati tufayli vafot etdi"
   ],
   "postedMatchResults": [
     "401937595",
@@ -2484,7 +2484,7 @@
         "929:29"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798824149087
+      "updatedAt": 1798825980245
     },
     "401900842": {
       "hs": 1,
@@ -3740,7 +3740,7 @@
         "5457:29"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798824149087
+      "updatedAt": 1798825980245
     }
   }
 }
