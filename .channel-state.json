@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2027-01-01-v7",
-  "lastHourlySyncKey": "2027-01-01-13",
-  "lastNewsBucketKey": "2027-01-01-13-3",
+  "lastHourlySyncKey": "2027-01-01-14",
+  "lastNewsBucketKey": "2027-01-01-14-2",
   "postedNewsIds": [
-    "bbc_https://www.bbc.co.uk/news/articles/ck0jjwgley8do?at_medium=RSS&amp;at_campaign=rss",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/cmdxxr2yzkj9o?at_medium=RSS&amp;at_campaign=rss",
     "sky_https://www.skysports.com/football/news/11095/13616075/johan-manzambi-brings-more-than-assists-to-aston-villa-8211-he-is-one-of-the-most-fun-players-to-watch-in-the-premier-league",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/c9333v514ynyo?at_medium=RSS&amp;at_campaign=rss",
@@ -502,13 +500,11 @@
     "championatasia_championatasia/238629",
     "d9321a5778354",
     "5adb8b17172b0",
-    "sky_https://www.skysports.com/football/live-blog/11095/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more"
+    "sky_https://www.skysports.com/football/live-blog/11095/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more",
+    "d1bdb43118889",
+    "3957a6138930d"
   ],
   "postedNewsTitles": [
-    "brighton boss fabian hurzeler backs jack hinshelwood for england call up",
-    "brayton bosh murabbiyi fabian xyurtseler jek xinshelvudni angliya terma jamoasiga chaqiruvini qo llab quvvatladi",
-    "pulisic mctominay trade goals in ac milan draw with napoli",
-    "pulishich va maktominay milan da napoli bilan durang o ynadi",
     "espn scoutcenter who could bayern munich sign to replace the injured harry kane",
     "espn scoutcenter bavariya jarohat olgan garri keyn o rniga kim bilan shartnoma imzolashi mumkin",
     "harry kane i hit lionel messi and cristiano ronaldo s level thanks to jos mourinho",
@@ -1004,7 +1000,11 @@
     "premier league striker goes awol manager i haven t seen him",
     "premer liga hujumchisi o yindan chetlatildi murabbiy men uni ko rmaganman",
     "euro latest real s endrick suffers injury ending hopes of a january move",
-    "yevro bo yicha so nggi yangiliklar real futbolchisi endrick jarohat oldi va yanvar oyidagi transfer umidlarini puchga chiqardi"
+    "yevro bo yicha so nggi yangiliklar real futbolchisi endrick jarohat oldi va yanvar oyidagi transfer umidlarini puchga chiqardi",
+    "transfer needs for the premier league s big six ranked by urgency",
+    "premer liganing katta oltilik klublari uchun transfer ehtiyojlari shoshilinchlik darajasi bo yicha reyting",
+    "transfer rumors news barcelona man united eye benfica s vangelis pavlidis",
+    "transfer mish mishlari yangiliklar barselona myu benfika futbolchisi vangelis pavlidisga ko z tikmoqda"
   ],
   "postedMatchResults": [
     "401884696",
