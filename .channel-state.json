@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2027-01-01-v7",
-  "lastHourlySyncKey": "2027-01-01-12",
-  "lastNewsBucketKey": "2027-01-01-12-4",
+  "lastHourlySyncKey": "2027-01-01-13",
+  "lastNewsBucketKey": "2027-01-01-13-3",
   "postedNewsIds": [
-    "bbc_https://www.bbc.co.uk/news/articles/ckz6qq6je168o?at_medium=RSS&amp;at_campaign=rss",
-    "sky_https://www.skysports.com/football/news/11095/13616687/bobby-copping-interview-forced-to-quit-football-due-to-head-injury-but-now-reinventing-himself-at-lincoln-city",
     "bbc_https://www.bbc.co.uk/news/articles/ck0jjwgley8do?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cmdxxr2yzkj9o?at_medium=RSS&amp;at_campaign=rss",
     "sky_https://www.skysports.com/football/news/11095/13616075/johan-manzambi-brings-more-than-assists-to-aston-villa-8211-he-is-one-of-the-most-fun-players-to-watch-in-the-premier-league",
@@ -502,13 +500,11 @@
     "3aea29a595818",
     "ca_championatasia/238629",
     "championatasia_championatasia/238629",
-    "d9321a5778354"
+    "d9321a5778354",
+    "5adb8b17172b0",
+    "sky_https://www.skysports.com/football/live-blog/11095/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more"
   ],
   "postedNewsTitles": [
-    "ruben amorim ac milan must win games like napoli to be real serie a contender",
-    "ruben amorim milan a seriyada haqiqiy davogar bo lishi uchun napoli kabi o yinlarda g alaba qozonishi kerak",
-    "gruev howler condemns leeds to defeat at villa",
-    "gruev uiller lidsni villada mag lub bo lishini qoralaydi",
     "brighton boss fabian hurzeler backs jack hinshelwood for england call up",
     "brayton bosh murabbiyi fabian xyurtseler jek xinshelvudni angliya terma jamoasiga chaqiruvini qo llab quvvatladi",
     "pulisic mctominay trade goals in ac milan draw with napoli",
@@ -1004,7 +1000,11 @@
     "usmntning 2026 yilgi mavsum sharhi uyda bo lib o tadigan jahon chempionati pochettino ketadi yangi to lqin keladi",
     "esanovgacha serbiyada kimlar o ynagan o zbek legionerlarining bolqon safari",
     "man united don t deserve lowly league position brighton boss",
-    "manchester yunayted past liga o rinlariga loyiq emas brayton bosh murabbiyi"
+    "manchester yunayted past liga o rinlariga loyiq emas brayton bosh murabbiyi",
+    "premier league striker goes awol manager i haven t seen him",
+    "premer liga hujumchisi o yindan chetlatildi murabbiy men uni ko rmaganman",
+    "euro latest real s endrick suffers injury ending hopes of a january move",
+    "yevro bo yicha so nggi yangiliklar real futbolchisi endrick jarohat oldi va yanvar oyidagi transfer umidlarini puchga chiqardi"
   ],
   "postedMatchResults": [
     "401884696",
