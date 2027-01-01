@@ -1007,7 +1007,6 @@
     "lids uchta ochko bilan oldinga chiqib oldi va everton ga qarshi ko proq o yin ko rsatishga harakat qilmoqda jonli efirda"
   ],
   "postedMatchResults": [
-    "401937561",
     "401879199",
     "401878740",
     "401879201",
@@ -1156,7 +1155,8 @@
     "401900838",
     "365_4789384",
     "401900840",
-    "365_4789387"
+    "365_4789387",
+    "365_4741916"
   ],
   "postedDailyResultsDates": [
     "2026-12-19",
@@ -1812,16 +1812,17 @@
     },
     "401879182": {
       "hs": 3,
-      "as": 0,
+      "as": 1,
       "halftimePosted": true,
-      "lastAnnouncedScore": "3:0",
+      "lastAnnouncedScore": "3:1",
       "postedGoalKeys": [
         "357:24",
         "357:45",
-        "357:9"
+        "357:9",
+        "368:80"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798838800113
+      "updatedAt": 1798840494403
     },
     "401879186": {
       "hs": 1,
