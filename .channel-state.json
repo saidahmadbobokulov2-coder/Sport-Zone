@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2027-01-01-v7",
-  "lastHourlySyncKey": "2027-01-01-17",
-  "lastNewsBucketKey": "2027-01-01-17-5",
+  "lastHourlySyncKey": "2027-01-01-18",
+  "lastNewsBucketKey": "2027-01-01-18-4",
   "postedNewsIds": [
-    "ca_championatasia/238210",
-    "championatasia_championatasia/238210",
     "sky_https://www.skysports.com/football/news/11095/13626854/man-utd-transfer-news-ivan-toney-among-striker-targets-as-united-consider-january-move-for-al-ahli-forward",
     "7bd2996e21d00",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cw8ddj7810j0o?at_medium=RSS&amp;at_campaign=rss",
@@ -502,13 +500,11 @@
     "sky_https://www.skysports.com/football/millwall-vs-wolverhampton-wanderers/live/560791",
     "sky_https://www.skysports.com/football/live-blog/11095/13612918/premier-league-predictor-predict-the-fixtures-each-gameweek-generate-your-table-and-share-results",
     "83d5a491b20fa",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/cqgmm8ljjz2xo?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cqgmm8ljjz2xo?at_medium=RSS&amp;at_campaign=rss",
+    "78c7c1bb04d3a",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/c6r77zny7jd7o?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
-    "chelsi futbolchisi jo o pedro koventri ni mag lub etib ajoyib xet trik qayd etdi",
-    "crystal palace vs arsenal team news live",
-    "kristal pelas arsenal jamoalari o rtasidagi jonli efirdagi anonas",
-    "man united fans turn old trafford green and gold in latest protest against ownership",
     "manchester yunayted muxlislari old trafford ga egalik huquqiga qarshi so nggi norozilik namoyishida yashil va oltin rangdagi liboslarni kiyishdi",
     "lethal joao pedro returns in style did rogers predict it with fpl reveal",
     "o limga uchragan joau pedro o z uslubida qaytdi rojers buni fpl bilan bashorat qilganmi",
@@ -1004,7 +1000,11 @@
     "early 2027 fifa pusk s marta award contenders jude bellingham kylian mbapp lily yohannes",
     "2027 yil boshida fifa pushkash marta mukofotiga da vogarlarmi jude bellingham kilian mbappe lili yoxannes",
     "the key player who never gets wrexham headlines",
-    "reksemning hech qachon sarlavhalariga chiqmagan asosiy o yinchi"
+    "reksemning hech qachon sarlavhalariga chiqmagan asosiy o yinchi",
+    "wesley fofana apology important chelsea exit ruled out xabi alonso",
+    "xabi alonso uesli fofana uzr so rashi muhim chelsi ni tark etishi mumkin emas",
+    "we discussed following legends maresca on moyes chat",
+    "biz quyidagi afsonalarni muhokama qildik moyes suhbatida mareska"
   ],
   "postedMatchResults": [
     "401884696",
@@ -1172,7 +1172,6 @@
     "2026-12-31"
   ],
   "postedLineups": [
-    "401915620",
     "401915617",
     "401915616",
     "401915622",
@@ -1321,7 +1320,8 @@
     "365_4789384",
     "365_4789387",
     "365_4789392",
-    "401900845"
+    "401900845",
+    "401900838"
   ],
   "postedSquads": [
     "365_4819993",
@@ -1530,7 +1530,8 @@
     "M3HptLUw808",
     "qsNqS1VPcgQ",
     "wOOiBSx9Gw4",
-    "q8FiBn-9fls"
+    "q8FiBn-9fls",
+    "SHTH8_fT9SI"
   ],
   "postedVideoTitles": [
     "maguire headbutts heaven episode 4 the mockumentary crystal palace 2 1 manchester united",
@@ -1571,7 +1572,8 @@
     "barca will be forever grateful to you mr laporta",
     "442oons top 5 songs 2026",
     "rip di genes vinicius da silva",
-    "the most disappointing team of 2026 best xi"
+    "the most disappointing team of 2026 best xi",
+    "jj gabriel real madrid s latest signing from manchester united"
   ],
   "liveMatchSnapshots": {
     "401874777": {
@@ -2497,21 +2499,16 @@
       "updatedAt": 1798728487437
     },
     "401900845": {
-      "hs": 0,
+      "hs": 2,
       "as": 0,
-      "halftimePosted": false,
-      "lastAnnouncedScore": "",
-      "postedGoalKeys": [],
-      "streamLinks": {
-        "youtube": {
-          "url": "https://www.youtube.com/watch?v=WuDRYwRn91g",
-          "title": "✅ LIVE | ABHA VS AL FATEH FC | SAUDI PRO LEAGUE | LIVE SCORE TRACKER",
-          "channelName": "Fry Irish"
-        },
-        "telegram": null
-      },
-      "updatedAt": 1798808077865,
-      "pendingGoalEdits": []
+      "halftimePosted": true,
+      "lastAnnouncedScore": "2:0",
+      "postedGoalKeys": [
+        "21833:5",
+        "21833:12"
+      ],
+      "pendingGoalEdits": [],
+      "updatedAt": 1798811235411
     },
     "401900900": {
       "hs": 0,
@@ -3682,13 +3679,16 @@
       "updatedAt": 1798743591758
     },
     "365_4789392": {
-      "hs": 0,
+      "hs": 2,
       "as": 0,
       "halftimePosted": true,
-      "lastAnnouncedScore": "",
-      "postedGoalKeys": [],
+      "lastAnnouncedScore": "2:0",
+      "postedGoalKeys": [
+        "14898:5",
+        "14898:12"
+      ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798808077865
+      "updatedAt": 1798811235411
     }
   }
 }
