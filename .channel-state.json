@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2027-01-01-v7",
-  "lastHourlySyncKey": "2027-01-01-15",
-  "lastNewsBucketKey": "2027-01-01-15-5",
+  "lastHourlySyncKey": "2027-01-01-16",
+  "lastNewsBucketKey": "2027-01-01-16-2",
   "postedNewsIds": [
-    "championatasia_championatasia/238192",
-    "ca_championatasia/238195",
     "championatasia_championatasia/238195",
     "sky_https://www.skysports.com/football/news/11095/13626432/premier-league-fixtures-on-sky-sports-arsenal-vs-liverpool-and-man-utd-vs-arsenal-among-live-games",
     "bbc_https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo?at_medium=RSS&amp;at_campaign=rss",
@@ -502,13 +500,11 @@
     "championatasia_championatasia/238640",
     "e73e91ddaecf1",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cw200zp08yl3o?at_medium=RSS&amp;at_campaign=rss",
-    "71af885cac568"
+    "71af885cac568",
+    "b19051efc2261",
+    "c46dd39e1a7e7"
   ],
   "postedNewsTitles": [
-    "reynjers chempionlik poygasida boks kunidan keyin harakat qiladimi",
-    "rooney says moyes criticism is unfair but can he survive latest slump",
-    "runining aytishicha moyesni tanqid qilish adolatsiz ammo u so nggi tanazzuldan omon qola oladimi",
-    "absolute calamity where does gruev rank in list of shocking own goals",
     "mutlaq falokat gruev hayratlanarli avtogollar ro yxatida qayerda",
     "al hilal boss simone inzaghi undergoes emergency surgery ahead of al nassr clash",
     "al hilol bosh murabbiyi simone inzagi al nasr ga qarshi o yin oldidan shoshilinch jarrohlik amaliyotidan o tdi",
@@ -1004,7 +1000,11 @@
     "the surprise contenders in europe s top leagues",
     "yevropaning eng yaxshi ligalaridagi kutilmagan da vogarlar",
     "why real madrid wanted man united s 16 year old wonderkid jj gabriel",
-    "real madrid nima uchun manchester yunayted ning 16 yoshli ajoyib futbolchisi jj gabrielni sotib olishni xohladi"
+    "real madrid nima uchun manchester yunayted ning 16 yoshli ajoyib futbolchisi jj gabrielni sotib olishni xohladi",
+    "where will chelsea s chizaram ezenwata fall amongst nigeria s premier league wonderkids",
+    "chelsi futbolchisi chizaram ezenvata nigeriya premer ligasi mo jizakorlari orasida qayerda qoladi",
+    "does mikel arteta trust young arsenal players lewis skelly case offers clues",
+    "mikel arteta arsenal ning yosh futbolchilariga ishonadimi lyuis skelli ishi ishora beradi"
   ],
   "postedMatchResults": [
     "401884696",
