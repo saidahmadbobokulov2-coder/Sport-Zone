@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2027-01-01-v7",
-  "lastHourlySyncKey": "2027-01-01-18",
-  "lastNewsBucketKey": "2027-01-01-18-4",
+  "lastHourlySyncKey": "2027-01-01-19",
+  "lastNewsBucketKey": "2027-01-01-19-3",
   "postedNewsIds": [
-    "sky_https://www.skysports.com/football/news/11095/13626854/man-utd-transfer-news-ivan-toney-among-striker-targets-as-united-consider-january-move-for-al-ahli-forward",
-    "7bd2996e21d00",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cw8ddj7810j0o?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&amp;at_campaign=rss",
     "982ed826788a0",
@@ -502,13 +500,11 @@
     "83d5a491b20fa",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cqgmm8ljjz2xo?at_medium=RSS&amp;at_campaign=rss",
     "78c7c1bb04d3a",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/c6r77zny7jd7o?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/football/articles/c6r77zny7jd7o?at_medium=RSS&amp;at_campaign=rss",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/c6geenzn487zo?at_medium=RSS&amp;at_campaign=rss",
+    "sky_https://www.skysports.com/football/live-blog/11095/13375102/sunderland-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
   ],
   "postedNewsTitles": [
-    "manchester yunayted muxlislari old trafford ga egalik huquqiga qarshi so nggi norozilik namoyishida yashil va oltin rangdagi liboslarni kiyishdi",
-    "lethal joao pedro returns in style did rogers predict it with fpl reveal",
-    "o limga uchragan joau pedro o z uslubida qaytdi rojers buni fpl bilan bashorat qilganmi",
-    "rashford scores first pl goal in two years to put man utd two up",
     "reshford ikki yil ichida birinchi marta aplda gol urib manchester yunayted ni ikki ochkoga olib chiqdi",
     "man united move out of relegation zone with 2 0 win over nottingham forest",
     "manchester yunayted nottingem forest ustidan 2 0 hisobida g alaba qozonib quyi ligaga tushib ketish zonasidan chiqib ketdi",
@@ -1004,7 +1000,11 @@
     "wesley fofana apology important chelsea exit ruled out xabi alonso",
     "xabi alonso uesli fofana uzr so rashi muhim chelsi ni tark etishi mumkin emas",
     "we discussed following legends maresca on moyes chat",
-    "biz quyidagi afsonalarni muhokama qildik moyes suhbatida mareska"
+    "biz quyidagi afsonalarni muhokama qildik moyes suhbatida mareska",
+    "now not the time for shaw and maguire contract talks pochettino",
+    "pochettino hozir shou va maguayr shartnomalari bo yicha muzokaralar vaqti emas",
+    "sunderland latest le bris boosted by five fit again players",
+    "sanderlend dagi so nggi yangiliklar le brisni yana formaga kirgan besh nafar futbolchi kuchaytirdi"
   ],
   "postedMatchResults": [
     "401884696",
@@ -1482,7 +1482,9 @@
     "401900842",
     "365_4789389",
     "401900845",
-    "365_4789392"
+    "365_4789392",
+    "401900838",
+    "365_4789384"
   ],
   "postedGoalVideos": [],
   "postedVideoIds": [
@@ -2458,6 +2460,23 @@
       "postedGoalKeys": [],
       "updatedAt": 1797710210512
     },
+    "401900838": {
+      "hs": 0,
+      "as": 1,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "streamLinks": {
+        "youtube": {
+          "url": "https://www.youtube.com/watch?v=OBxKARQ6qQk",
+          "title": "✅ LIVE | NEOM SC VS AL AHLI | SAUDI PRO LEAGUE | LIVE SCORE TRACKER",
+          "channelName": "Fry Irish"
+        },
+        "telegram": null
+      },
+      "updatedAt": 1798814022800,
+      "pendingGoalEdits": []
+    },
     "401900842": {
       "hs": 1,
       "as": 2,
@@ -2508,7 +2527,7 @@
         "21833:12"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798811235411
+      "updatedAt": 1798814022800
     },
     "401900900": {
       "hs": 0,
@@ -3688,7 +3707,18 @@
         "14898:12"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798811235411
+      "updatedAt": 1798814022800
+    },
+    "365_4789384": {
+      "hs": 0,
+      "as": 1,
+      "halftimePosted": true,
+      "lastAnnouncedScore": "0:1",
+      "postedGoalKeys": [
+        "8946:9"
+      ],
+      "pendingGoalEdits": [],
+      "updatedAt": 1798814022800
     }
   }
 }
