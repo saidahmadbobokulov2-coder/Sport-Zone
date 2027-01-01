@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2027-01-01-v7",
-  "lastHourlySyncKey": "2027-01-01-10",
-  "lastNewsBucketKey": "2027-01-01-10-4",
+  "lastHourlySyncKey": "2027-01-01-11",
+  "lastNewsBucketKey": "2027-01-01-11-3",
   "postedNewsIds": [
-    "bbc_https://www.bbc.co.uk/sport/football/articles/cv622rew623do?at_medium=RSS&amp;at_campaign=rss",
-    "sky_https://www.skysports.com/football/news/11095/13626509/mauricio-pochettinos-switch-to-a-back-three-could-tactical-tweak-keep-man-utd-in-premier-league",
     "be4e277d80ab5",
     "bbc_https://www.bbc.co.uk/news/articles/ckz6qq6je168o?at_medium=RSS&amp;at_campaign=rss",
     "sky_https://www.skysports.com/football/news/11095/13616687/bobby-copping-interview-forced-to-quit-football-due-to-head-injury-but-now-reinventing-himself-at-lincoln-city",
@@ -502,10 +500,11 @@
     "sky_https://www.skysports.com/football/news/11095/13628835/max-dowman-arsenal-midfielder-signs-first-professional-contract-with-gunners-after-turning-17",
     "bbc_https://www.bbc.co.uk/sport/football/videos/ckreg111019po?at_medium=RSS&amp;at_campaign=rss",
     "a236ca6ea8a4c",
-    "3aea29a595818"
+    "3aea29a595818",
+    "ca_championatasia/238629",
+    "championatasia_championatasia/238629"
   ],
   "postedNewsTitles": [
-    "ko rish kerak yanvar transferlari foden va cherki man siti dan ketishi kerakmi balogun myu gami",
     "sunderland win at everton as pressure mounts on moyes",
     "sanderlend everton da g alaba qozonadi chunki moyesga bosim kuchayadi",
     "ruben amorim ac milan must win games like napoli to be real serie a contender",
@@ -1004,7 +1003,8 @@
     "amid relocation threat whitecaps win vancouver an emotional mls cup",
     "ko chib o tish xavfi mavjud bo lgan bir paytda whitecaps vankuverda ta sirli mls kubogini qo lga kiritdi",
     "usmnt s 2026 in review a world cup at home pochettino departs new wave arrives",
-    "usmntning 2026 yilgi mavsum sharhi uyda bo lib o tadigan jahon chempionati pochettino ketadi yangi to lqin keladi"
+    "usmntning 2026 yilgi mavsum sharhi uyda bo lib o tadigan jahon chempionati pochettino ketadi yangi to lqin keladi",
+    "esanovgacha serbiyada kimlar o ynagan o zbek legionerlarining bolqon safari"
   ],
   "postedMatchResults": [
     "401884696",
