@@ -1,11 +1,8 @@
 {
   "lastScheduleDate": "2027-01-01-v7",
-  "lastHourlySyncKey": "2027-01-01-14",
-  "lastNewsBucketKey": "2027-01-01-14-2",
+  "lastHourlySyncKey": "2027-01-01-15",
+  "lastNewsBucketKey": "2027-01-01-15-1",
   "postedNewsIds": [
-    "sky_https://www.skysports.com/football/news/11095/13616075/johan-manzambi-brings-more-than-assists-to-aston-villa-8211-he-is-one-of-the-most-fun-players-to-watch-in-the-premier-league",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo?at_medium=RSS&amp;at_campaign=rss",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/c9333v514ynyo?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cmx22lxg55ldo?at_medium=RSS&amp;at_campaign=rss",
     "ca_championatasia/238192",
     "championatasia_championatasia/238192",
@@ -502,12 +499,12 @@
     "5adb8b17172b0",
     "sky_https://www.skysports.com/football/live-blog/11095/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more",
     "d1bdb43118889",
-    "3957a6138930d"
+    "3957a6138930d",
+    "ca_championatasia/238640",
+    "championatasia_championatasia/238640",
+    "e73e91ddaecf1"
   ],
   "postedNewsTitles": [
-    "espn scoutcenter who could bayern munich sign to replace the injured harry kane",
-    "espn scoutcenter bavariya jarohat olgan garri keyn o rniga kim bilan shartnoma imzolashi mumkin",
-    "harry kane i hit lionel messi and cristiano ronaldo s level thanks to jos mourinho",
     "garri keyn joze mourino tufayli lionel messi va krishtianu ronaldu darajasiga erishdim",
     "liverpool boss andoni iraola blasts referee mistake leading to hull equaliser",
     "liverpul bosh murabbiyi andoni iraola xall ni tenglashtirgan hakamning xatosi haqida gapirdi",
@@ -1004,7 +1001,10 @@
     "transfer needs for the premier league s big six ranked by urgency",
     "premer liganing katta oltilik klublari uchun transfer ehtiyojlari shoshilinchlik darajasi bo yicha reyting",
     "transfer rumors news barcelona man united eye benfica s vangelis pavlidis",
-    "transfer mish mishlari yangiliklar barselona myu benfika futbolchisi vangelis pavlidisga ko z tikmoqda"
+    "transfer mish mishlari yangiliklar barselona myu benfika futbolchisi vangelis pavlidisga ko z tikmoqda",
+    "so nggi paytlarda keskin tanqidlarga uchrab kelayotgan usmon toshev ariza yozgan",
+    "as jj gabriel joins real madrid how have other teen stars fared at bernab u",
+    "jj gabriel real madrid ga qo shilgani sababli boshqa o smir yulduzlar bernabeu da qanday natijalarga erishdilar"
   ],
   "postedMatchResults": [
     "401884696",
