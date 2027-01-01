@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2027-01-01-v7",
-  "lastHourlySyncKey": "2027-01-01-22",
-  "lastNewsBucketKey": "2027-01-01-22-4",
+  "lastHourlySyncKey": "2027-01-01-23",
+  "lastNewsBucketKey": "2027-01-01-23-1",
   "postedNewsIds": [
-    "bbc_https://www.bbc.co.uk/sport/football/articles/cmkgg9l83w00o?at_medium=RSS&amp;at_campaign=rss",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/cq1md4r181pvo?at_medium=RSS&amp;at_campaign=rss",
     "9c600b23556f0",
     "53389023acc33",
     "sky_https://www.skysports.com/football/news/11095/13626922/man-utd-make-espanyol-striker-roberto-fernandez-a-leading-transfer-target-in-january-window-paper-talk",
@@ -502,13 +500,11 @@
     "sky_https://www.skysports.com/football/bristol-city-vs-west-ham-united/report/560787",
     "sky_https://www.skysports.com/football/southampton-vs-cardiff-city/report/560793",
     "sky_https://www.skysports.com/watch/video/13629169/jordan-ayew-fires-sheffield-utd-into-early-lead-over-burnley",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no?at_medium=RSS&amp;at_campaign=rss",
+    "sky_https://www.skysports.com/watch/video/13629173/romelle-donovan-doubles-sheffield-utds-lead-with-stunner-over-burnley",
+    "sky_https://www.skysports.com/football/west-bromwich-albion-vs-stoke-city/report/560796"
   ],
   "postedNewsTitles": [
-    "disasi header earns palace deserved draw against arsenal",
-    "disasi boshi bilan urgan goli palas ga arsenal ga qarshi o yinda munosib durang o yinini taqdim etdi",
-    "relegation fears remain but man united s big win bodes well for survival",
-    "manchester yunayted ning yirik g alabasi ligaga tushib ketish xavfi ostida qolmoqda ammo bu omon qolish uchun yaxshi imkoniyatdir",
     "arsenal goal was handball frank",
     "frank arsenal ning goli qo l bilan urildi",
     "arteta unhappy with messy arsenal performance",
@@ -1004,7 +1000,11 @@
     "fifty three seconds on the clock ayew fires blades into early lead",
     "soatga ellik uch soniya qoldi ayyu bladesni dastlabki hisobda oldinga olib chiqdi",
     "brazilian striker sales 24 dies after suffering head injury in training",
-    "braziliyalik 24 yoshli hujumchi sales mashg ulot paytida boshidan olgan jarohati tufayli vafot etdi"
+    "braziliyalik 24 yoshli hujumchi sales mashg ulot paytida boshidan olgan jarohati tufayli vafot etdi",
+    "donovan doubles sheffield utd s lead at burnley with cracker",
+    "donovan sheffield utd ning byornli ustidan qozongan goli evaziga ustunligini oshirdi",
+    "west brom edge stoke to climb into second",
+    "vest bromvich stok siti ni mag lub etib ikkinchi o ringa ko tarildi"
   ],
   "postedMatchResults": [
     "401937595",
@@ -2484,7 +2484,7 @@
         "929:29"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798825980245
+      "updatedAt": 1798827687829
     },
     "401900842": {
       "hs": 1,
@@ -3740,7 +3740,7 @@
         "5457:29"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798825980245
+      "updatedAt": 1798827687829
     }
   }
 }
