@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2027-01-01-v7",
   "lastHourlySyncKey": "2027-01-02-1",
-  "lastNewsBucketKey": "2027-01-02-0-4",
+  "lastNewsBucketKey": "2027-01-02-1-5",
   "postedNewsIds": [
-    "bbc_https://www.bbc.co.uk/sport/football/articles/cm0qqzp8yjvdo?at_medium=RSS&amp;at_campaign=rss",
-    "sky_https://www.skysports.com/football/live-blog/11095/13279317/ipswich-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
     "sky_https://www.skysports.com/football/news/11095/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window",
     "sky_https://www.skysports.com/football/news/11095/13626758/chelsea-and-tottenham-excel-with-arsenal-bottom-of-the-pile-in-sky-sports-wsl-mid-season-grades",
     "fd4568624608c",
@@ -502,13 +500,11 @@
     "sky_https://www.skysports.com/watch/video/13629202/burnley-equalise-in-style-against-sheff-utd-two-goals-in-two-minutes",
     "sky_https://www.skysports.com/football/live-blog/11095/13210475/west-ham-latest-news",
     "6f26593debe47",
-    "sky_https://www.skysports.com/watch/video/13629207/burnley-4-2-sheffield-united-championship-highlights"
+    "sky_https://www.skysports.com/watch/video/13629207/burnley-4-2-sheffield-united-championship-highlights",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cmy88dpn8g7po?at_medium=RSS&amp;at_campaign=rss",
+    "sky_https://www.skysports.com/watch/video/13629221/goal-s-longstaff-24-leeds-2-0-everton"
   ],
   "postedNewsTitles": [
-    "arsenal s draw with palace another sign that their defence is starting to falter",
-    "arsenal ning palas bilan durang o yini himoyasi zaiflasha boshlaganidan yana bir dalolat beradi",
-    "hislop arsenal are currently playing predictable football",
-    "hislop arsenal hozirda oldindan aytib bo ladigan futbol o ynayapti",
     "nicol chelsea won t win the premier league relying on jo o pedro",
     "nikol chelsi jo o pedroga tayanib premer ligada g alaba qozona olmaydi",
     "two wins and no clean sheets in nine arsenal keep giving other clubs hope",
@@ -1004,7 +1000,11 @@
     "cristiano ronaldo subbed off as al nassr s title hopes hit by al hilal defeat",
     "al hilol ning mag lubiyati al nasr ning chempionlik umidlariga putur yetkazdi krishtianu ronaldu esa maydondan chetlatildi",
     "defiant burnley come from two down to beat sheff utd",
-    "bernli ikki ochkolik farq bilan sheff yunayted ni mag lub etdi"
+    "bernli ikki ochkolik farq bilan sheff yunayted ni mag lub etdi",
+    "man utd s quansah interest dismissed saturday s gossip",
+    "manchester yunayted ning kvansaga bo lgan qiziqishi rad etildi shanba kungi mish mishlar",
+    "longstaff stunner doubles leeds lead over everton",
+    "longstaff stunner jamoasi lids ning everton ustidan qozongan ustunligini ikki barobar oshirdi"
   ],
   "postedMatchResults": [
     "401937561",
@@ -1811,21 +1811,17 @@
       "updatedAt": 1797698356031
     },
     "401879182": {
-      "hs": 1,
+      "hs": 3,
       "as": 0,
-      "halftimePosted": false,
-      "lastAnnouncedScore": "",
-      "postedGoalKeys": [],
-      "streamLinks": {
-        "youtube": {
-          "url": "https://www.youtube.com/watch?v=hBYlgVD_Dc8",
-          "title": "WATCH LIVE | Leeds United vs Everton LIVE | English Premier League 2026/27 | Football Match Today",
-          "channelName": "The Daily Guardian"
-        },
-        "telegram": null
-      },
-      "updatedAt": 1798834940057,
-      "pendingGoalEdits": []
+      "halftimePosted": true,
+      "lastAnnouncedScore": "3:0",
+      "postedGoalKeys": [
+        "357:24",
+        "357:45",
+        "357:9"
+      ],
+      "pendingGoalEdits": [],
+      "updatedAt": 1798837106853
     },
     "401879186": {
       "hs": 1,
@@ -3762,15 +3758,17 @@
       "updatedAt": 1798827687829
     },
     "365_4741916": {
-      "hs": 1,
+      "hs": 3,
       "as": 0,
       "halftimePosted": true,
-      "lastAnnouncedScore": "1:0",
+      "lastAnnouncedScore": "3:0",
       "postedGoalKeys": [
-        "36:9"
+        "36:9",
+        "36:24",
+        "36:45"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798834940057
+      "updatedAt": 1798837106853
     }
   }
 }
