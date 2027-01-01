@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2027-01-01-v7",
-  "lastHourlySyncKey": "2027-01-02-1",
-  "lastNewsBucketKey": "2027-01-02-1-5",
+  "lastHourlySyncKey": "2027-01-02-2",
+  "lastNewsBucketKey": "2027-01-02-2-2",
   "postedNewsIds": [
-    "sky_https://www.skysports.com/football/news/11095/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window",
-    "sky_https://www.skysports.com/football/news/11095/13626758/chelsea-and-tottenham-excel-with-arsenal-bottom-of-the-pile-in-sky-sports-wsl-mid-season-grades",
     "fd4568624608c",
     "sky_https://www.skysports.com/football/live-blog/11095/13279316/nottingham-forest-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cx30gggeg1p0o?at_medium=RSS&amp;at_campaign=rss",
@@ -502,13 +500,11 @@
     "6f26593debe47",
     "sky_https://www.skysports.com/watch/video/13629207/burnley-4-2-sheffield-united-championship-highlights",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cmy88dpn8g7po?at_medium=RSS&amp;at_campaign=rss",
-    "sky_https://www.skysports.com/watch/video/13629221/goal-s-longstaff-24-leeds-2-0-everton"
+    "sky_https://www.skysports.com/watch/video/13629221/goal-s-longstaff-24-leeds-2-0-everton",
+    "sky_https://www.skysports.com/football/burnley-vs-sheffield-united/report/560788",
+    "sky_https://www.skysports.com/football/leeds-united-vs-everton/live/559629"
   ],
   "postedNewsTitles": [
-    "nicol chelsea won t win the premier league relying on jo o pedro",
-    "nikol chelsi jo o pedroga tayanib premer ligada g alaba qozona olmaydi",
-    "two wins and no clean sheets in nine arsenal keep giving other clubs hope",
-    "to qqizta o yinda ikkita g alaba va quruq o yin ko rsatilmadi arsenal boshqa klublarga umid baxsh etishda davom etmoqda",
     "common sense is just not used in this scenario don on ref sidelining joe gomez espn fc",
     "bu stsenariyda sog lom fikrdan foydalanilmayapti don hakam jo gomesni chetga surib qo ygani haqida espn fc",
     "papers inter milan to offer donnarumma a man city exit",
@@ -1004,7 +1000,11 @@
     "man utd s quansah interest dismissed saturday s gossip",
     "manchester yunayted ning kvansaga bo lgan qiziqishi rad etildi shanba kungi mish mishlar",
     "longstaff stunner doubles leeds lead over everton",
-    "longstaff stunner jamoasi lids ning everton ustidan qozongan ustunligini ikki barobar oshirdi"
+    "longstaff stunner jamoasi lids ning everton ustidan qozongan ustunligini ikki barobar oshirdi",
+    "burnley match 2026 home win total with new year s day fightback",
+    "2026 yilgi burnley o yinida yangi yil kunidagi qarshi hujum bilan uyda g alaba qozonish bo yicha umumiy natijalar",
+    "leeds three up and looking for more against sorry everton live",
+    "lids uchta ochko bilan oldinga chiqib oldi va everton ga qarshi ko proq o yin ko rsatishga harakat qilmoqda jonli efirda"
   ],
   "postedMatchResults": [
     "401937561",
@@ -1821,7 +1821,7 @@
         "357:9"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798837106853
+      "updatedAt": 1798838800113
     },
     "401879186": {
       "hs": 1,
@@ -3768,7 +3768,7 @@
         "36:45"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798837106853
+      "updatedAt": 1798838800113
     }
   }
 }
