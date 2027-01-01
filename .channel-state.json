@@ -1,6 +1,6 @@
 {
   "lastScheduleDate": "2027-01-01-v7",
-  "lastHourlySyncKey": "2027-01-02-0",
+  "lastHourlySyncKey": "2027-01-02-1",
   "lastNewsBucketKey": "2027-01-02-0-4",
   "postedNewsIds": [
     "bbc_https://www.bbc.co.uk/sport/football/articles/cm0qqzp8yjvdo?at_medium=RSS&amp;at_campaign=rss",
@@ -1486,7 +1486,9 @@
     "401900838",
     "365_4789384",
     "401900840",
-    "365_4789387"
+    "365_4789387",
+    "365_4741916",
+    "401879182"
   ],
   "postedGoalVideos": [],
   "postedVideoIds": [
@@ -1807,6 +1809,23 @@
         "349:45"
       ],
       "updatedAt": 1797698356031
+    },
+    "401879182": {
+      "hs": 1,
+      "as": 0,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "streamLinks": {
+        "youtube": {
+          "url": "https://www.youtube.com/watch?v=hBYlgVD_Dc8",
+          "title": "WATCH LIVE | Leeds United vs Everton LIVE | English Premier League 2026/27 | Football Match Today",
+          "channelName": "The Daily Guardian"
+        },
+        "telegram": null
+      },
+      "updatedAt": 1798834940057,
+      "pendingGoalEdits": []
     },
     "401879186": {
       "hs": 1,
@@ -3741,6 +3760,17 @@
       ],
       "pendingGoalEdits": [],
       "updatedAt": 1798827687829
+    },
+    "365_4741916": {
+      "hs": 1,
+      "as": 0,
+      "halftimePosted": true,
+      "lastAnnouncedScore": "1:0",
+      "postedGoalKeys": [
+        "36:9"
+      ],
+      "pendingGoalEdits": [],
+      "updatedAt": 1798834940057
     }
   }
 }
