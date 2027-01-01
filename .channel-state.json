@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2027-01-01-v7",
-  "lastHourlySyncKey": "2027-01-01-20",
-  "lastNewsBucketKey": "2027-01-01-20-5",
+  "lastHourlySyncKey": "2027-01-01-21",
+  "lastNewsBucketKey": "2027-01-01-21-3",
   "postedNewsIds": [
-    "982ed826788a0",
-    "63cc54603577d",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cmwyyexr9q8vo?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&amp;at_campaign=rss",
@@ -502,13 +500,11 @@
     "bbc_https://www.bbc.co.uk/sport/football/articles/c6geenzn487zo?at_medium=RSS&amp;at_campaign=rss",
     "sky_https://www.skysports.com/football/live-blog/11095/13375102/sunderland-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
     "5542e8e948152",
-    "sky_https://www.skysports.com/football/live-blog/11095/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
+    "sky_https://www.skysports.com/football/live-blog/11095/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+    "sky_https://www.skysports.com/football/news/11095/13622048/january-transfer-window-2027-when-does-the-window-open-and-when-is-deadline-day-for-premier-league-efl-and-more",
+    "6b4be03010c3d"
   ],
   "postedNewsTitles": [
-    "pochettino forest ustidan qozonilgan g alabadan juda xursand",
-    "set up not good enough glasner takes blame for man utd defeat",
-    "etarli darajada yaxshi emas glasner myu ning mag lubiyatida aybdor",
-    "alonso fofana should apologise to chelsea fans for his mistakes",
     "alonso fofana xatolari uchun chelsi muxlislaridan kechirim so rashi kerak",
     "i hate myself today glasner upset at man utd goals",
     "bugun men o zimdan nafratlanaman glasner myu ning gollaridan xafa bo ldi",
@@ -1004,7 +1000,11 @@
     "iraola rules van dijk out of liverpool s clash with coventry",
     "iraola van deykni liverpul va koventri ga qarshi o yinda chetlatdi",
     "spurs latest richarlison arrives in turkey ahead of move to trabzonspor",
-    "spurs so nggi richarlison trabzonspor ga o tishdan oldin turkiyaga keldi"
+    "spurs so nggi richarlison trabzonspor ga o tishdan oldin turkiyaga keldi",
+    "january transfer window 2027 all you need to know",
+    "2027 yil yanvar oyidagi transfer oynasi bilishingiz kerak bo lgan barcha narsalar",
+    "milan boss ruben amorim warns players to end club s two year trophy drought",
+    "milan bosh murabbiyi ruben amorim futbolchilarni klubning ikki yillik sovrinlar qurg oqchiligiga chek qo yish haqida ogohlantirdi"
   ],
   "postedMatchResults": [
     "401937595",
@@ -1484,7 +1484,9 @@
     "401900845",
     "365_4789392",
     "401900838",
-    "365_4789384"
+    "365_4789384",
+    "401900840",
+    "365_4789387"
   ],
   "postedGoalVideos": [],
   "postedVideoIds": [
@@ -2472,6 +2474,23 @@
       ],
       "pendingGoalEdits": [],
       "updatedAt": 1798816891522
+    },
+    "401900840": {
+      "hs": 0,
+      "as": 0,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "streamLinks": {
+        "youtube": {
+          "url": "https://www.youtube.com/watch?v=FvsmRloKGNs",
+          "title": "Al Nassr FC vs Al Hilal Live Match",
+          "channelName": "The Football Terrace"
+        },
+        "telegram": null
+      },
+      "updatedAt": 1798821663989,
+      "pendingGoalEdits": []
     },
     "401900842": {
       "hs": 1,
@@ -3717,6 +3736,15 @@
       ],
       "pendingGoalEdits": [],
       "updatedAt": 1798816891522
+    },
+    "365_4789387": {
+      "hs": 0,
+      "as": 0,
+      "halftimePosted": true,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "pendingGoalEdits": [],
+      "updatedAt": 1798821663989
     }
   }
 }
