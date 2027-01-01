@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2027-01-01-v7",
   "lastHourlySyncKey": "2027-01-01-9",
-  "lastNewsBucketKey": "2027-01-01-9-0",
+  "lastNewsBucketKey": "2027-01-01-9-5",
   "postedNewsIds": [
-    "48225d1f4f32b",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/c64gnnegex0lo?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cmd9982k58nwo?at_medium=RSS&amp;at_campaign=rss",
     "a0bafaf57ee5d",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cv622rew623do?at_medium=RSS&amp;at_campaign=rss",
@@ -502,13 +500,11 @@
     "0009776caaaca",
     "bbc_https://www.bbc.co.uk/sport/football/articles/ckreejrzrrnzo?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/videos/cqdj1770xlyeo?at_medium=RSS&amp;at_campaign=rss",
-    "bbc_https://www.bbc.co.uk/sport/football/videos/cq8j4kkkkrpzo?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/football/videos/cq8j4kkkkrpzo?at_medium=RSS&amp;at_campaign=rss",
+    "sky_https://www.skysports.com/football/news/11095/13628835/max-dowman-arsenal-midfielder-signs-first-professional-contract-with-gunners-after-turning-17",
+    "bbc_https://www.bbc.co.uk/sport/football/videos/ckreg111019po?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
-    "transfer mish mishlari yangiliklar real madrid agar vinisius junior ketsa xoland va oliseni xohlaydi",
-    "premier league live updates chelsea visit lampard s coventry",
-    "premer liga jonli efiridagi yangiliklar chelsi lempard boshchiligidagi koventriga tashrif buyuradi",
-    "vincent kompany on bayern munich s shocking slump no excuse",
     "vinsent kompani bavariya ning hayratlanarli pasayishi haqida uzr yo q",
     "harry kane targets champions league nations league glory after incredible 12 months",
     "garri keyn ajoyib 12 oydan so ng chempionlar ligasi millatlar ligasi shon shuhratini nishonga oldi",
@@ -1004,7 +1000,11 @@
     "nottingham forest fight back to snatch draw against newcastle",
     "nottingem forest nyukasl ga qarshi durang o ynadi",
     "brooks helps bournemouth beat crystal palace to end winless run",
-    "bruks bornmut ga kristal pelas ni mag lub etib g alabasiz seriyasiga chek qo yishga yordam berdi"
+    "bruks bornmut ga kristal pelas ni mag lub etib g alabasiz seriyasiga chek qo yishga yordam berdi",
+    "dowman signs first professional arsenal contract after turning 17",
+    "dowman 17 yoshga to lganidan keyin birinchi professional arsenal shartnomasini imzoladi",
+    "brentford get back to winning ways after beating coventry",
+    "brentford koventrini mag lub etganidan keyin g alaba qozonish yo liga qaytdi"
   ],
   "postedMatchResults": [
     "401884696",
