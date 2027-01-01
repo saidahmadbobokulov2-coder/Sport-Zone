@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2027-01-01-v7",
-  "lastHourlySyncKey": "2027-01-01-8",
-  "lastNewsBucketKey": "2027-01-01-8-1",
+  "lastHourlySyncKey": "2027-01-01-9",
+  "lastNewsBucketKey": "2027-01-01-9-0",
   "postedNewsIds": [
-    "8dccf4f39d0e7",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/c3vggw4rvwz7o?at_medium=RSS&amp;at_campaign=rss",
     "48225d1f4f32b",
     "bbc_https://www.bbc.co.uk/sport/football/articles/c64gnnegex0lo?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cmd9982k58nwo?at_medium=RSS&amp;at_campaign=rss",
@@ -502,13 +500,11 @@
     "7b09db5d4c79b",
     "sky_https://www.skysports.com/football/live-blog/11095/13576553/ref-watch-premier-league-weekend-reaction-live-dermot-gallagher-assesses-the-big-refereeing-decisions",
     "0009776caaaca",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/ckreejrzrrnzo?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/football/articles/ckreejrzrrnzo?at_medium=RSS&amp;at_campaign=rss",
+    "bbc_https://www.bbc.co.uk/sport/football/videos/cqdj1770xlyeo?at_medium=RSS&amp;at_campaign=rss",
+    "bbc_https://www.bbc.co.uk/sport/football/videos/cq8j4kkkkrpzo?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
-    "mikel arteta yanvar oyidagi transferlar haqida o yinchilarning sog lig ini saqlashga tayanish xavfli",
-    "hinshelwood stars as brighton dominate struggling fulham",
-    "hinshelwood bosh rolni o ynaydi brayton esa qiyin ahvolda qolgan fulxemni mag lub etadi",
-    "transfer rumors news real madrid want haaland olise if vin cius j nior leaves",
     "transfer mish mishlari yangiliklar real madrid agar vinisius junior ketsa xoland va oliseni xohlaydi",
     "premier league live updates chelsea visit lampard s coventry",
     "premer liga jonli efiridagi yangiliklar chelsi lempard boshchiligidagi koventriga tashrif buyuradi",
@@ -1004,7 +1000,11 @@
     "var review why was newcastle s dan burn sent off with two balls on the pitch",
     "var sharhi nima uchun nyukaslning den bern maydonda ikkita to p bilan chetlatildi",
     "mexico madrid and macclesfield bbc sport s 2026 football highlights",
-    "meksika madrid va makklsfild bbc sportning 2026 yilgi futbol mavsumidagi eng yaxshi lavhalari"
+    "meksika madrid va makklsfild bbc sportning 2026 yilgi futbol mavsumidagi eng yaxshi lavhalari",
+    "nottingham forest fight back to snatch draw against newcastle",
+    "nottingem forest nyukasl ga qarshi durang o ynadi",
+    "brooks helps bournemouth beat crystal palace to end winless run",
+    "bruks bornmut ga kristal pelas ni mag lub etib g alabasiz seriyasiga chek qo yishga yordam berdi"
   ],
   "postedMatchResults": [
     "401884696",
