@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2027-01-01-v7",
   "lastHourlySyncKey": "2027-01-02-0",
-  "lastNewsBucketKey": "2027-01-02-0-0",
+  "lastNewsBucketKey": "2027-01-02-0-4",
   "postedNewsIds": [
-    "sky_https://www.skysports.com/football/news/11095/13626922/man-utd-make-espanyol-striker-roberto-fernandez-a-leading-transfer-target-in-january-window-paper-talk",
-    "230335883a9fa",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cm0qqzp8yjvdo?at_medium=RSS&amp;at_campaign=rss",
     "sky_https://www.skysports.com/football/live-blog/11095/13279317/ipswich-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
     "sky_https://www.skysports.com/football/news/11095/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window",
@@ -502,13 +500,11 @@
     "sky_https://www.skysports.com/watch/video/13629173/romelle-donovan-doubles-sheffield-utds-lead-with-stunner-over-burnley",
     "sky_https://www.skysports.com/football/west-bromwich-albion-vs-stoke-city/report/560796",
     "sky_https://www.skysports.com/watch/video/13629202/burnley-equalise-in-style-against-sheff-utd-two-goals-in-two-minutes",
-    "sky_https://www.skysports.com/football/live-blog/11095/13210475/west-ham-latest-news"
+    "sky_https://www.skysports.com/football/live-blog/11095/13210475/west-ham-latest-news",
+    "6f26593debe47",
+    "sky_https://www.skysports.com/watch/video/13629207/burnley-4-2-sheffield-united-championship-highlights"
   ],
   "postedNewsTitles": [
-    "hutchison pochettino should not amend his current starting xi before sunderland",
-    "xatchison pochettino sanderlend ga qarshi o yindan oldin hozirgi asosiy tarkibini o zgartirmasligi kerak",
-    "a rare win but who rated highest for man utd against nottm forest",
-    "kamdan kam uchraydigan g alaba lekin manchester yunayted uchun nottm forest ga qarshi o yinda kim eng yuqori baho berdi",
     "arsenal s draw with palace another sign that their defence is starting to falter",
     "arsenal ning palas bilan durang o yini himoyasi zaiflasha boshlaganidan yana bir dalolat beradi",
     "hislop arsenal are currently playing predictable football",
@@ -1004,7 +1000,11 @@
     "two goals in two minutes burnley equalise in style against sheff utd",
     "ikki daqiqada ikkita gol byornli shef yunayted ga qarshi o yinda hisobni tenglashtirdi",
     "west ham latest cardiff reject approach from hammers for moylan",
-    "vest xem so nggi kardiff hammersning moylan uchun taklifini rad etdi"
+    "vest xem so nggi kardiff hammersning moylan uchun taklifini rad etdi",
+    "cristiano ronaldo subbed off as al nassr s title hopes hit by al hilal defeat",
+    "al hilol ning mag lubiyati al nasr ning chempionlik umidlariga putur yetkazdi krishtianu ronaldu esa maydondan chetlatildi",
+    "defiant burnley come from two down to beat sheff utd",
+    "bernli ikki ochkolik farq bilan sheff yunayted ni mag lub etdi"
   ],
   "postedMatchResults": [
     "401937561",
