@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2027-01-01-v7",
   "lastHourlySyncKey": "2027-01-01-17",
-  "lastNewsBucketKey": "2027-01-01-17-0",
+  "lastNewsBucketKey": "2027-01-01-17-5",
   "postedNewsIds": [
-    "bbc_https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo?at_medium=RSS&amp;at_campaign=rss",
-    "sky_https://www.skysports.com/football/news/11095/13626862/sam-kerr-chelseas-joint-record-womens-goalscorer-rejoins-on-three-and-a-half-year-deal",
     "ca_championatasia/238210",
     "championatasia_championatasia/238210",
     "sky_https://www.skysports.com/football/news/11095/13626854/man-utd-transfer-news-ivan-toney-among-striker-targets-as-united-consider-january-move-for-al-ahli-forward",
@@ -502,13 +500,11 @@
     "b19051efc2261",
     "c46dd39e1a7e7",
     "sky_https://www.skysports.com/football/millwall-vs-wolverhampton-wanderers/live/560791",
-    "sky_https://www.skysports.com/football/live-blog/11095/13612918/premier-league-predictor-predict-the-fixtures-each-gameweek-generate-your-table-and-share-results"
+    "sky_https://www.skysports.com/football/live-blog/11095/13612918/premier-league-predictor-predict-the-fixtures-each-gameweek-generate-your-table-and-share-results",
+    "83d5a491b20fa",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cqgmm8ljjz2xo?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
-    "roma bosh murabbiyi gasperini latsio ga qarshi o yinda qizil kartochka olgani uchun 2 o yinga diskvalifikatsiya qilindi",
-    "ivan toney slams controversial offside as al ahli denied winner must be new rule",
-    "ivan toney bahsli ofsaydni tan oldi al ahli esa g olib golini rad etdi yangi qoida bo lishi kerak",
-    "chelsea s jo o pedro nets sublime hat trick on return to sink coventry",
     "chelsi futbolchisi jo o pedro koventri ni mag lub etib ajoyib xet trik qayd etdi",
     "crystal palace vs arsenal team news live",
     "kristal pelas arsenal jamoalari o rtasidagi jonli efirdagi anonas",
@@ -1004,7 +1000,11 @@
     "millwall vs wolves live",
     "millwall va wolves jonli efirda",
     "premier league predictor play and see how the table could look",
-    "premer liga bashoratchisi o ynang va jadval qanday ko rinishini ko ring"
+    "premer liga bashoratchisi o ynang va jadval qanday ko rinishini ko ring",
+    "early 2027 fifa pusk s marta award contenders jude bellingham kylian mbapp lily yohannes",
+    "2027 yil boshida fifa pushkash marta mukofotiga da vogarlarmi jude bellingham kilian mbappe lili yoxannes",
+    "the key player who never gets wrexham headlines",
+    "reksemning hech qachon sarlavhalariga chiqmagan asosiy o yinchi"
   ],
   "postedMatchResults": [
     "401884696",
@@ -1480,7 +1480,9 @@
     "365_4757876",
     "401900844",
     "401900842",
-    "365_4789389"
+    "365_4789389",
+    "401900845",
+    "365_4789392"
   ],
   "postedGoalVideos": [],
   "postedVideoIds": [
@@ -2493,6 +2495,23 @@
       ],
       "pendingGoalEdits": [],
       "updatedAt": 1798728487437
+    },
+    "401900845": {
+      "hs": 0,
+      "as": 0,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "streamLinks": {
+        "youtube": {
+          "url": "https://www.youtube.com/watch?v=WuDRYwRn91g",
+          "title": "✅ LIVE | ABHA VS AL FATEH FC | SAUDI PRO LEAGUE | LIVE SCORE TRACKER",
+          "channelName": "Fry Irish"
+        },
+        "telegram": null
+      },
+      "updatedAt": 1798808077865,
+      "pendingGoalEdits": []
     },
     "401900900": {
       "hs": 0,
@@ -3661,6 +3680,15 @@
       ],
       "pendingGoalEdits": [],
       "updatedAt": 1798743591758
+    },
+    "365_4789392": {
+      "hs": 0,
+      "as": 0,
+      "halftimePosted": true,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "pendingGoalEdits": [],
+      "updatedAt": 1798808077865
     }
   }
 }
