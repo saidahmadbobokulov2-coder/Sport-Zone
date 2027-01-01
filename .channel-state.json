@@ -1,10 +1,8 @@
 {
-  "lastScheduleDate": "2027-01-01-v7",
-  "lastHourlySyncKey": "2027-01-02-3",
-  "lastNewsBucketKey": "2027-01-02-2-2",
+  "lastScheduleDate": "2027-01-02-v7",
+  "lastHourlySyncKey": "2027-01-02-4",
+  "lastNewsBucketKey": "2027-01-02-4-1",
   "postedNewsIds": [
-    "fd4568624608c",
-    "sky_https://www.skysports.com/football/live-blog/11095/13279316/nottingham-forest-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cx30gggeg1p0o?at_medium=RSS&amp;at_campaign=rss",
     "3f3d5da9b13bf",
     "ca_championatasia/238222",
@@ -502,13 +500,11 @@
     "bbc_https://www.bbc.co.uk/sport/football/articles/cmy88dpn8g7po?at_medium=RSS&amp;at_campaign=rss",
     "sky_https://www.skysports.com/watch/video/13629221/goal-s-longstaff-24-leeds-2-0-everton",
     "sky_https://www.skysports.com/football/burnley-vs-sheffield-united/report/560788",
-    "sky_https://www.skysports.com/football/leeds-united-vs-everton/live/559629"
+    "sky_https://www.skysports.com/football/leeds-united-vs-everton/live/559629",
+    "sky_https://www.skysports.com/football/news/11095/13629206/man-utd-open-talks-with-paris-fc-to-sign-defender-mohamed-sylla-with-psg-also-interested-paper-talk",
+    "sky_https://www.skysports.com/football/live-blog/11095/13353569/leeds-united-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
   ],
   "postedNewsTitles": [
-    "common sense is just not used in this scenario don on ref sidelining joe gomez espn fc",
-    "bu stsenariyda sog lom fikrdan foydalanilmayapti don hakam jo gomesni chetga surib qo ygani haqida espn fc",
-    "papers inter milan to offer donnarumma a man city exit",
-    "hujjatlar inter donnarummaga manchester siti dan ketishni taklif qilmoqchimi",
     "how rashford gave man utd something different in number nine role",
     "rashford manchester yunayted ga to qqizinchi raqamli rolda qanday qilib boshqacha narsa berdi",
     "keane complacent arsenal slacking and giving teams hope",
@@ -1004,7 +1000,11 @@
     "burnley match 2026 home win total with new year s day fightback",
     "2026 yilgi burnley o yinida yangi yil kunidagi qarshi hujum bilan uyda g alaba qozonish bo yicha umumiy natijalar",
     "leeds three up and looking for more against sorry everton live",
-    "lids uchta ochko bilan oldinga chiqib oldi va everton ga qarshi ko proq o yin ko rsatishga harakat qilmoqda jonli efirda"
+    "lids uchta ochko bilan oldinga chiqib oldi va everton ga qarshi ko proq o yin ko rsatishga harakat qilmoqda jonli efirda",
+    "papers man utd open talks for defender amid psg interest",
+    "gazetalar manchester yunayted psj qiziqishi tufayli himoyachi bilan muzokaralarni boshladi",
+    "leeds latest champions league hopes a reality but where will leeds finish",
+    "lidsning so nggi yangiliklari chempionlar ligasidagi umidlar haqiqatga aylandi ammo lids qayerda yakunlaydi"
   ],
   "postedMatchResults": [
     "401878740",
