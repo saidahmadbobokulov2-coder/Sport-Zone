@@ -1,6 +1,6 @@
 {
   "lastScheduleDate": "2027-01-01-v7",
-  "lastHourlySyncKey": "2027-01-02-2",
+  "lastHourlySyncKey": "2027-01-02-3",
   "lastNewsBucketKey": "2027-01-02-2-2",
   "postedNewsIds": [
     "fd4568624608c",
@@ -1007,7 +1007,6 @@
     "lids uchta ochko bilan oldinga chiqib oldi va everton ga qarshi ko proq o yin ko rsatishga harakat qilmoqda jonli efirda"
   ],
   "postedMatchResults": [
-    "401879199",
     "401878740",
     "401879201",
     "401937567",
@@ -1156,7 +1155,8 @@
     "365_4789384",
     "401900840",
     "365_4789387",
-    "365_4741916"
+    "365_4741916",
+    "401879182"
   ],
   "postedDailyResultsDates": [
     "2026-12-19",
@@ -1169,7 +1169,8 @@
     "2026-12-28",
     "2026-12-29",
     "2026-12-30",
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-01"
   ],
   "postedLineups": [
     "401937562",
