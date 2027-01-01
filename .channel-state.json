@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2027-01-01-v7",
-  "lastHourlySyncKey": "2027-01-01-16",
-  "lastNewsBucketKey": "2027-01-01-16-2",
+  "lastHourlySyncKey": "2027-01-01-17",
+  "lastNewsBucketKey": "2027-01-01-17-0",
   "postedNewsIds": [
-    "championatasia_championatasia/238195",
-    "sky_https://www.skysports.com/football/news/11095/13626432/premier-league-fixtures-on-sky-sports-arsenal-vs-liverpool-and-man-utd-vs-arsenal-among-live-games",
     "bbc_https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo?at_medium=RSS&amp;at_campaign=rss",
     "sky_https://www.skysports.com/football/news/11095/13626862/sam-kerr-chelseas-joint-record-womens-goalscorer-rejoins-on-three-and-a-half-year-deal",
     "ca_championatasia/238210",
@@ -502,13 +500,11 @@
     "bbc_https://www.bbc.co.uk/sport/football/articles/cw200zp08yl3o?at_medium=RSS&amp;at_campaign=rss",
     "71af885cac568",
     "b19051efc2261",
-    "c46dd39e1a7e7"
+    "c46dd39e1a7e7",
+    "sky_https://www.skysports.com/football/millwall-vs-wolverhampton-wanderers/live/560791",
+    "sky_https://www.skysports.com/football/live-blog/11095/13612918/premier-league-predictor-predict-the-fixtures-each-gameweek-generate-your-table-and-share-results"
   ],
   "postedNewsTitles": [
-    "mutlaq falokat gruev hayratlanarli avtogollar ro yxatida qayerda",
-    "al hilal boss simone inzaghi undergoes emergency surgery ahead of al nassr clash",
-    "al hilol bosh murabbiyi simone inzagi al nasr ga qarshi o yin oldidan shoshilinch jarrohlik amaliyotidan o tdi",
-    "roma coach gasperini gets 2 match ban after red card in lazio loss",
     "roma bosh murabbiyi gasperini latsio ga qarshi o yinda qizil kartochka olgani uchun 2 o yinga diskvalifikatsiya qilindi",
     "ivan toney slams controversial offside as al ahli denied winner must be new rule",
     "ivan toney bahsli ofsaydni tan oldi al ahli esa g olib golini rad etdi yangi qoida bo lishi kerak",
@@ -1004,7 +1000,11 @@
     "where will chelsea s chizaram ezenwata fall amongst nigeria s premier league wonderkids",
     "chelsi futbolchisi chizaram ezenvata nigeriya premer ligasi mo jizakorlari orasida qayerda qoladi",
     "does mikel arteta trust young arsenal players lewis skelly case offers clues",
-    "mikel arteta arsenal ning yosh futbolchilariga ishonadimi lyuis skelli ishi ishora beradi"
+    "mikel arteta arsenal ning yosh futbolchilariga ishonadimi lyuis skelli ishi ishora beradi",
+    "millwall vs wolves live",
+    "millwall va wolves jonli efirda",
+    "premier league predictor play and see how the table could look",
+    "premer liga bashoratchisi o ynang va jadval qanday ko rinishini ko ring"
   ],
   "postedMatchResults": [
     "401884696",
@@ -1172,7 +1172,6 @@
     "2026-12-31"
   ],
   "postedLineups": [
-    "401915618",
     "401915620",
     "401915617",
     "401915616",
@@ -1321,7 +1320,8 @@
     "401900843",
     "365_4789384",
     "365_4789387",
-    "365_4789392"
+    "365_4789392",
+    "401900845"
   ],
   "postedSquads": [
     "365_4819993",
