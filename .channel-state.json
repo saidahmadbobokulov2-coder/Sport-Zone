@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2027-01-01-v7",
-  "lastHourlySyncKey": "2027-01-01-23",
-  "lastNewsBucketKey": "2027-01-01-23-1",
+  "lastHourlySyncKey": "2027-01-02-0",
+  "lastNewsBucketKey": "2027-01-02-0-0",
   "postedNewsIds": [
-    "9c600b23556f0",
-    "53389023acc33",
     "sky_https://www.skysports.com/football/news/11095/13626922/man-utd-make-espanyol-striker-roberto-fernandez-a-leading-transfer-target-in-january-window-paper-talk",
     "230335883a9fa",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cm0qqzp8yjvdo?at_medium=RSS&amp;at_campaign=rss",
@@ -502,13 +500,11 @@
     "sky_https://www.skysports.com/watch/video/13629169/jordan-ayew-fires-sheffield-utd-into-early-lead-over-burnley",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no?at_medium=RSS&amp;at_campaign=rss",
     "sky_https://www.skysports.com/watch/video/13629173/romelle-donovan-doubles-sheffield-utds-lead-with-stunner-over-burnley",
-    "sky_https://www.skysports.com/football/west-bromwich-albion-vs-stoke-city/report/560796"
+    "sky_https://www.skysports.com/football/west-bromwich-albion-vs-stoke-city/report/560796",
+    "sky_https://www.skysports.com/watch/video/13629202/burnley-equalise-in-style-against-sheff-utd-two-goals-in-two-minutes",
+    "sky_https://www.skysports.com/football/live-blog/11095/13210475/west-ham-latest-news"
   ],
   "postedNewsTitles": [
-    "arsenal goal was handball frank",
-    "frank arsenal ning goli qo l bilan urildi",
-    "arteta unhappy with messy arsenal performance",
-    "arteta arsenal ning notinch o yinidan norozi",
     "hutchison pochettino should not amend his current starting xi before sunderland",
     "xatchison pochettino sanderlend ga qarshi o yindan oldin hozirgi asosiy tarkibini o zgartirmasligi kerak",
     "a rare win but who rated highest for man utd against nottm forest",
@@ -1004,11 +1000,13 @@
     "donovan doubles sheffield utd s lead at burnley with cracker",
     "donovan sheffield utd ning byornli ustidan qozongan goli evaziga ustunligini oshirdi",
     "west brom edge stoke to climb into second",
-    "vest bromvich stok siti ni mag lub etib ikkinchi o ringa ko tarildi"
+    "vest bromvich stok siti ni mag lub etib ikkinchi o ringa ko tarildi",
+    "two goals in two minutes burnley equalise in style against sheff utd",
+    "ikki daqiqada ikkita gol byornli shef yunayted ga qarshi o yinda hisobni tenglashtirdi",
+    "west ham latest cardiff reject approach from hammers for moylan",
+    "vest xem so nggi kardiff hammersning moylan uchun taklifini rad etdi"
   ],
   "postedMatchResults": [
-    "401937595",
-    "401937575",
     "401937561",
     "401879199",
     "401878740",
@@ -1156,7 +1154,9 @@
     "401900845",
     "365_4789392",
     "401900838",
-    "365_4789384"
+    "365_4789384",
+    "401900840",
+    "365_4789387"
   ],
   "postedDailyResultsDates": [
     "2026-12-19",
@@ -1172,11 +1172,6 @@
     "2026-12-31"
   ],
   "postedLineups": [
-    "401915616",
-    "401915622",
-    "401915613",
-    "401900849",
-    "401900846",
     "401937562",
     "401937597",
     "401875016",
@@ -1321,7 +1316,12 @@
     "365_4789392",
     "401900845",
     "401900838",
-    "401900840"
+    "401900840",
+    "365_4741916",
+    "401879182",
+    "365_4750735",
+    "365_4741920",
+    "365_4741921"
   ],
   "postedSquads": [
     "365_4819993",
