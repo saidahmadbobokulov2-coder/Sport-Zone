@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2027-01-01-v7",
-  "lastHourlySyncKey": "2027-01-01-7",
-  "lastNewsBucketKey": "2027-01-01-6-3",
+  "lastHourlySyncKey": "2027-01-01-8",
+  "lastNewsBucketKey": "2027-01-01-8-1",
   "postedNewsIds": [
-    "99fdd766ee0a8",
-    "388c28e960a26",
     "8dccf4f39d0e7",
     "bbc_https://www.bbc.co.uk/sport/football/articles/c3vggw4rvwz7o?at_medium=RSS&amp;at_campaign=rss",
     "48225d1f4f32b",
@@ -502,13 +500,11 @@
     "sky_https://www.skysports.com/football/live-blog/11095/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
     "174f9c25c14ab",
     "7b09db5d4c79b",
-    "sky_https://www.skysports.com/football/live-blog/11095/13576553/ref-watch-premier-league-weekend-reaction-live-dermot-gallagher-assesses-the-big-refereeing-decisions"
+    "sky_https://www.skysports.com/football/live-blog/11095/13576553/ref-watch-premier-league-weekend-reaction-live-dermot-gallagher-assesses-the-big-refereeing-decisions",
+    "0009776caaaca",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/ckreejrzrrnzo?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
-    "2027 yil uchun barchamiz bilishimiz kerak bo lgan beshta wsl o yinchisi",
-    "ipswich end four match losing streak with goalless draw against brentford",
-    "ipswich brentfordga qarshi o yinda golsiz durang bilan to rt o yindan iborat mag lubiyatli seriyasini yakunladi",
-    "mikel arteta hints at january transfers risky to rely on players staying fit",
     "mikel arteta yanvar oyidagi transferlar haqida o yinchilarning sog lig ini saqlashga tayanish xavfli",
     "hinshelwood stars as brighton dominate struggling fulham",
     "hinshelwood bosh rolni o ynaydi brayton esa qiyin ahvolda qolgan fulxemni mag lub etadi",
@@ -1004,7 +1000,11 @@
     "man united harry maguire wrongly awarded penalty against arsenal pl panel",
     "manchester yunayted va garri maguayr arsenal ga qarshi o yinda noto g ri penalti belgilashdi pl paneli",
     "ref watch maguire incident a penalty he s pulled him around the neck",
-    "hakamlar kuzatuvi maguayr penalti belgiladi u uni bo ynidan tortdi"
+    "hakamlar kuzatuvi maguayr penalti belgiladi u uni bo ynidan tortdi",
+    "var review why was newcastle s dan burn sent off with two balls on the pitch",
+    "var sharhi nima uchun nyukaslning den bern maydonda ikkita to p bilan chetlatildi",
+    "mexico madrid and macclesfield bbc sport s 2026 football highlights",
+    "meksika madrid va makklsfild bbc sportning 2026 yilgi futbol mavsumidagi eng yaxshi lavhalari"
   ],
   "postedMatchResults": [
     "401884696",
