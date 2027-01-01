@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2027-01-01-v7",
-  "lastHourlySyncKey": "2027-01-01-4",
-  "lastNewsBucketKey": "2027-01-01-4-5",
+  "lastHourlySyncKey": "2027-01-01-5",
+  "lastNewsBucketKey": "2027-01-01-5-2",
   "postedNewsIds": [
-    "bbc_https://www.bbc.co.uk/sport/football/articles/cwp99rp8emgzo?at_medium=RSS&amp;at_campaign=rss",
-    "sky_https://www.skysports.com/football/live-blog/11095/13576553/ref-watch-premier-league-weekend-reaction-live-dermot-gallagher-assesses-the-big-refereeing-decisions",
     "sky_https://www.skysports.com/football/live-blog/11095/13197324/premier-league-team-news-injury-latest-suspensions-previews-and-fantasy-football-live-updates",
     "36d416305971d",
     "99fdd766ee0a8",
@@ -502,13 +500,11 @@
     "bbc_https://www.bbc.co.uk/sport/football/articles/cw244qg6n9d2o?at_medium=RSS&amp;at_campaign=rss",
     "sky_https://www.skysports.com/football/live-blog/11095/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
     "bbc_https://www.bbc.co.uk/sport/football/articles/c6gmm84yxd83o?at_medium=RSS&amp;at_campaign=rss",
-    "3c1ce89d1c9f1"
+    "3c1ce89d1c9f1",
+    "sky_https://www.skysports.com/football/live-blog/11095/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+    "174f9c25c14ab"
   ],
   "postedNewsTitles": [
-    "xall ning bahsli durang o yini liverpul bilan durang natijaga olib keldi",
-    "ellery balcombe keeps clean sheet on premier league debut 19 years after joining brentford",
-    "elleri balcombe brentfordga qo shilganidan 19 yil o tib premer ligadagi debyutida darvozasini daxlsiz ushlab turdi",
-    "transfer rumors news juventus want usmnt s folarin balogun on loan",
     "transfer mish mishlari va yangiliklar yuventus usmntdan folarin balogunni ijaraga olmoqchi",
     "early maddison strike gives spurs narrow win over bournemouth",
     "maddisonning dastlabki goli tottenxem ga bornmut ustidan kichik hisobda g alaba keltirdi",
@@ -1004,7 +1000,11 @@
     "mackay brought belief back to blackburn",
     "mackay blackburnga ishonchni qaytarib berdi",
     "innovations that could alter soccer s future a movement equation turning stats set piece focus",
-    "futbol kelajagini o zgartirishi mumkin bo lgan innovatsiyalar harakat tenglamasi burilish statistikasi standart vaziyatga e tibor"
+    "futbol kelajagini o zgartirishi mumkin bo lgan innovatsiyalar harakat tenglamasi burilish statistikasi standart vaziyatga e tibor",
+    "villa latest club appeal against mings red card in liverpool loss",
+    "villa so nggi yangiliklari liverpuldagi mag lubiyatda mingsning qizil kartochkasiga qarshi klub apellyatsiyasi",
+    "nottingham forest in talks to sign sporting s maxi ara jo sources",
+    "nottingem forest sporting futbolchisi maksi arauxo bilan shartnoma imzolash borasida muzokaralar olib bormoqda"
   ],
   "postedMatchResults": [
     "401884696",
