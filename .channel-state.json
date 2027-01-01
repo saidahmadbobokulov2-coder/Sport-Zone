@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2027-01-01-v7",
   "lastHourlySyncKey": "2027-01-01-20",
-  "lastNewsBucketKey": "2027-01-01-19-3",
+  "lastNewsBucketKey": "2027-01-01-20-5",
   "postedNewsIds": [
-    "bbc_https://www.bbc.co.uk/sport/football/articles/cw8ddj7810j0o?at_medium=RSS&amp;at_campaign=rss",
-    "bbc_https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&amp;at_campaign=rss",
     "982ed826788a0",
     "63cc54603577d",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cmwyyexr9q8vo?at_medium=RSS&amp;at_campaign=rss",
@@ -502,13 +500,11 @@
     "78c7c1bb04d3a",
     "bbc_https://www.bbc.co.uk/sport/football/articles/c6r77zny7jd7o?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/c6geenzn487zo?at_medium=RSS&amp;at_campaign=rss",
-    "sky_https://www.skysports.com/football/live-blog/11095/13375102/sunderland-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
+    "sky_https://www.skysports.com/football/live-blog/11095/13375102/sunderland-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+    "5542e8e948152",
+    "sky_https://www.skysports.com/football/live-blog/11095/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
   ],
   "postedNewsTitles": [
-    "reshford ikki yil ichida birinchi marta aplda gol urib manchester yunayted ni ikki ochkoga olib chiqdi",
-    "man united move out of relegation zone with 2 0 win over nottingham forest",
-    "manchester yunayted nottingem forest ustidan 2 0 hisobida g alaba qozonib quyi ligaga tushib ketish zonasidan chiqib ketdi",
-    "pochettino so happy with win over forest",
     "pochettino forest ustidan qozonilgan g alabadan juda xursand",
     "set up not good enough glasner takes blame for man utd defeat",
     "etarli darajada yaxshi emas glasner myu ning mag lubiyatida aybdor",
@@ -1004,11 +1000,13 @@
     "now not the time for shaw and maguire contract talks pochettino",
     "pochettino hozir shou va maguayr shartnomalari bo yicha muzokaralar vaqti emas",
     "sunderland latest le bris boosted by five fit again players",
-    "sanderlend dagi so nggi yangiliklar le brisni yana formaga kirgan besh nafar futbolchi kuchaytirdi"
+    "sanderlend dagi so nggi yangiliklar le brisni yana formaga kirgan besh nafar futbolchi kuchaytirdi",
+    "iraola rules van dijk out of liverpool s clash with coventry",
+    "iraola van deykni liverpul va koventri ga qarshi o yinda chetlatdi",
+    "spurs latest richarlison arrives in turkey ahead of move to trabzonspor",
+    "spurs so nggi richarlison trabzonspor ga o tishdan oldin turkiyaga keldi"
   ],
   "postedMatchResults": [
-    "401884692",
-    "401937594",
     "401937595",
     "401937575",
     "401937561",
@@ -1156,7 +1154,9 @@
     "401900843",
     "365_4789390",
     "401900845",
-    "365_4789392"
+    "365_4789392",
+    "401900838",
+    "365_4789384"
   ],
   "postedDailyResultsDates": [
     "2026-12-19",
@@ -1172,7 +1172,6 @@
     "2026-12-31"
   ],
   "postedLineups": [
-    "401915617",
     "401915616",
     "401915622",
     "401915613",
@@ -1321,7 +1320,8 @@
     "365_4789387",
     "365_4789392",
     "401900845",
-    "401900838"
+    "401900838",
+    "401900840"
   ],
   "postedSquads": [
     "365_4819993",
