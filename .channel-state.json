@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2027-01-02-v7",
-  "lastHourlySyncKey": "2027-01-02-13",
-  "lastNewsBucketKey": "2027-01-02-11-5",
+  "lastHourlySyncKey": "2027-01-02-14",
+  "lastNewsBucketKey": "2027-01-02-14-0",
   "postedNewsIds": [
-    "bbc_https://www.bbc.co.uk/sport/football/articles/cmg44q77zw4yo?at_medium=RSS&amp;at_campaign=rss",
-    "2c726cd0f3a40",
     "dfcaaf31c2726",
     "6e95aa375688f",
     "999d871ecfe70",
@@ -502,13 +500,11 @@
     "e1cbca8b0e5d6",
     "sky_https://www.skysports.com/watch/video/13629236/leeds-united-3-1-everton-premier-league-highlights",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cq9881xjl9l4o?at_medium=RSS&amp;at_campaign=rss",
-    "da9b595f2bc1b"
+    "da9b595f2bc1b",
+    "sky_https://www.skysports.com/football/leeds-united-vs-everton/report/559629",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cmwyy7wlzd25o?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
-    "janluidji donnarummani tashlab yuboring dedi ueyn runi man siti ga",
-    "arsenal s boring attack making for forgettable premier league title bid",
-    "arsenal ning zerikarli hujumi premer liga chempionligi uchun unutilmas da vogarga aylandi",
-    "fulham latest arbeloa under increasing pressure ahead of arsenal match",
     "fulxem dagi so nggi yangiliklar arbeloa arsenal ga qarshi o yin oldidan tobora ko proq bosim ostida",
     "marcus rashford has massive man united role youri tielemans",
     "yuri tilemans markus reshford manchester yunayted da katta rol o ynaydi",
@@ -1004,7 +1000,11 @@
     "i m a dreamer fabregas rise from arsenal teenager to exciting coach",
     "men orzu qiluvchi odamman fabregas arsenal ning o smirlik davridan ajoyib murabbiyga aylandi",
     "how real madrid look six months into jos mourinho s new reign at laliga giants",
-    "joze mourinoning la liga gigantlaridagi yangi boshqaruvining olti oyi real madrid ga qanday ta sir qiladi"
+    "joze mourinoning la liga gigantlaridagi yangi boshqaruvining olti oyi real madrid ga qanday ta sir qiladi",
+    "calvert lewin shines as leeds beat everton on poor night for pickford",
+    "kalvert levinning yorqin o yini lidsning pikford uchun omadsiz kechada evertonni mag lub etishiga sabab bo ldi",
+    "eyeing top six facing relegation at same time the premiership paradox",
+    "bir vaqtning o zida kuchli oltilikka ko z tikish va quyi ligaga tushib ketish xavfi premer liga paradoksi"
   ],
   "postedMatchResults": [
     "401879201",
