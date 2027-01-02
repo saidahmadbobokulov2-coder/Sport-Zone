@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2027-01-02-v7",
-  "lastHourlySyncKey": "2027-01-02-16",
-  "lastNewsBucketKey": "2027-01-02-16-3",
+  "lastHourlySyncKey": "2027-01-02-17",
+  "lastNewsBucketKey": "2027-01-02-17-0",
   "postedNewsIds": [
-    "5c9b48cec2145",
-    "cde21caa731e2",
     "064096a3703c3",
     "fe79a540c1861",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cwdrrdlv1z56o?at_medium=RSS&amp;at_campaign=rss",
@@ -502,13 +500,11 @@
     "bbc_https://www.bbc.co.uk/sport/football/articles/cxp88d34lpgqo?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/videos/c6rmm2jzv1j1o?at_medium=RSS&amp;at_campaign=rss",
     "sky_https://www.skysports.com/watch/video/13629329/rafael-benitez-jamie-ohara-left-stunned-at-ipswich-announcement-of-new-manager",
-    "sky_https://www.skysports.com/football/brighton-and-hove-albion-vs-manchester-united/live/559627"
+    "sky_https://www.skysports.com/football/brighton-and-hove-albion-vs-manchester-united/live/559627",
+    "3998c618d86fd",
+    "a23132c34b419"
   ],
   "postedNewsTitles": [
-    "geronimo is rulli good enough to replace donnarumma for man city",
-    "geronimo rulli donnarummaning o rnini man siti ga almashtirish uchun yetarlicha yaxshimi",
-    "tomasson will not throw away clement s norwich work",
-    "tomasson klementning norvichdagi ishini tashlab yubormaydi",
     "man utd transfer stance could open door to amad exit",
     "manchester yunayted ning transfer pozitsiyasi amadning ketishiga yo l ochishi mumkin",
     "hibs hit with double stand closure over pyrotechnics displays",
@@ -1004,7 +1000,11 @@
     "is this a joke o hara left stunned at benitez live ipswich announcement",
     "bu hazilmi o hara benitesning ipsvichdagi jonli e lonida hayratda qoldi",
     "martinez and dalot return to man utd xi at brighton live",
-    "martines va dalot brighton liveda myu xiga qaytishdi"
+    "martines va dalot brighton liveda myu xiga qaytishdi",
+    "transfer rumors news yildiz ready to snub arsenal for psg",
+    "transfer mish mishlari yangiliklar yildiz psj uchun arsenal ni rad etishga tayyor",
+    "premier league live updates man united take on brighton",
+    "premer liganing jonli yangiliklari myu brayton ni qabul qiladi"
   ],
   "postedMatchResults": [
     "401879201",
@@ -1173,7 +1173,6 @@
     "2027-01-01"
   ],
   "postedLineups": [
-    "401937565",
     "401884700",
     "401874996",
     "401937569",
@@ -1322,7 +1321,8 @@
     "365_4741921",
     "401875057",
     "365_4789388",
-    "401878728"
+    "401878728",
+    "401882750"
   ],
   "postedSquads": [
     "365_4819993",
@@ -1669,21 +1669,16 @@
       "updatedAt": 1797790435625
     },
     "401875057": {
-      "hs": 0,
-      "as": 0,
+      "hs": 1,
+      "as": 1,
       "halftimePosted": false,
-      "lastAnnouncedScore": "",
-      "postedGoalKeys": [],
-      "streamLinks": {
-        "youtube": {
-          "url": "https://www.youtube.com/watch?v=7uYovGZ9rB0",
-          "title": "WATCH | Cagliari vs Genoa LIVE | Serie A 2027 | Italian Football Live Match Today | Matchday 17",
-          "channelName": "The Daily Guardian"
-        },
-        "telegram": null
-      },
-      "updatedAt": 1798889866260,
-      "pendingGoalEdits": []
+      "lastAnnouncedScore": "1:1",
+      "postedGoalKeys": [
+        "3263:24",
+        "2925:28"
+      ],
+      "pendingGoalEdits": [],
+      "updatedAt": 1798891527661
     },
     "401875118": {
       "hs": 1,
