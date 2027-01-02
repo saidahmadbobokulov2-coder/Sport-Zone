@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2027-01-02-v7",
   "lastHourlySyncKey": "2027-01-02-20",
-  "lastNewsBucketKey": "2027-01-02-20-0",
+  "lastNewsBucketKey": "2027-01-02-20-3",
   "postedNewsIds": [
-    "bbc_https://www.bbc.co.uk/sport/football/articles/c6x22ywd0p9mo?at_medium=RSS&amp;at_campaign=rss",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/cwm22zzy3yj8o?at_medium=RSS&amp;at_campaign=rss",
     "edf1bc97558f2",
     "sky_https://www.skysports.com/football/news/11095/13627151/man-utd-among-clubs-eyeing-move-for-boca-juniors-youngster-likened-to-mick-jagger-paper-talk",
     "3882f5290dc0d",
@@ -502,13 +500,11 @@
     "bbc_https://www.bbc.co.uk/sport/football/articles/c84ggr56pq2do?at_medium=RSS&amp;at_campaign=rss",
     "6e7621aa27e13",
     "bbc_https://www.bbc.co.uk/sport/football/videos/cmrrr5g5v8qro?at_medium=RSS&amp;at_campaign=rss",
-    "d7caa1f839158"
+    "d7caa1f839158",
+    "bbc_https://www.bbc.co.uk/sport/football/videos/c64gg2kp5rwvo?at_medium=RSS&amp;at_campaign=rss",
+    "9566c1d519941"
   ],
   "postedNewsTitles": [
-    "ipswich in advance talks with carlos corberan over head coach role reports",
-    "ipsvich bosh murabbiy lavozimi bo yicha karlos korberan bilan oldindan muzokara olib bormoqda xabarlar",
-    "should arsenal s goal have been ruled out for handball",
-    "arsenal ning goli qo l bilan urgan goli uchun bekor qilinishi kerakmidi",
     "rashford scores stunner as man utd beat forest",
     "reshfordning ajoyib goli manchester yunayted ga forest ni mag lub etdi",
     "rating soccer s ugliest christmas sweaters arsenal liverpool man united more",
@@ -1004,12 +1000,13 @@
     "35 year old gross ageing like good wine hurzeler",
     "35 yoshli ayol yaxshi sharob kabi qarish hurzeler",
     "brighton up to second after hitting four to see off man united",
-    "brayton manchester yunayted ni mag lub etish uchun to rtta gol urib ikkinchi o ringa ko tarildi"
+    "brayton manchester yunayted ni mag lub etish uchun to rtta gol urib ikkinchi o ringa ko tarildi",
+    "pochettino sees a lot of positives despite brighton defeat",
+    "pochettino brighton dan mag lub bo lganiga qaramay ko plab ijobiy tomonlarni ko rmoqda",
+    "rayo vallecano vs atletico madrid game highlights",
+    "rayo valyekano atletiko madrid uchrashuvi"
   ],
   "postedMatchResults": [
-    "401937560",
-    "401879200",
-    "401884699",
     "401882760",
     "401937564",
     "401885366",
@@ -1156,7 +1153,10 @@
     "365_4789386",
     "401878728",
     "365_4750735",
-    "401882750"
+    "401882750",
+    "401900841",
+    "365_4789388",
+    "401900839"
   ],
   "postedDailyResultsDates": [
     "2026-12-19",
@@ -1341,7 +1341,6 @@
     "365_4820727"
   ],
   "postedKickoffs": [
-    "401938809",
     "401937598",
     "401879203",
     "401882758",
@@ -1490,7 +1489,8 @@
     "365_4741920",
     "401879184",
     "401879179",
-    "401879178"
+    "401879178",
+    "401882753"
   ],
   "postedGoalVideos": [],
   "postedVideoIds": [
@@ -1643,17 +1643,20 @@
       "updatedAt": 1797694765401
     },
     "401875014": {
-      "hs": 2,
+      "hs": 5,
       "as": 1,
       "halftimePosted": true,
-      "lastAnnouncedScore": "2:1",
+      "lastAnnouncedScore": "5:1",
       "postedGoalKeys": [
         "109:5",
         "109:12",
-        "112:24"
+        "112:24",
+        "109:49",
+        "109:53",
+        "109:64"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798902535707
+      "updatedAt": 1798904324219
     },
     "401875042": {
       "hs": 1,
@@ -1665,7 +1668,7 @@
         "17530:29"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798902539203
+      "updatedAt": 1798904324219
     },
     "401875044": {
       "hs": 1,
@@ -1879,7 +1882,7 @@
         },
         "telegram": null
       },
-      "updatedAt": 1798902539203,
+      "updatedAt": 1798904324219,
       "pendingGoalEdits": []
     },
     "401879179": {
@@ -1896,7 +1899,7 @@
         },
         "telegram": null
       },
-      "updatedAt": 1798902539203,
+      "updatedAt": 1798904324219,
       "pendingGoalEdits": []
     },
     "401879181": {
@@ -1913,7 +1916,7 @@
         },
         "telegram": null
       },
-      "updatedAt": 1798902535707,
+      "updatedAt": 1798904324219,
       "pendingGoalEdits": []
     },
     "401879182": {
@@ -1931,15 +1934,16 @@
       "updatedAt": 1798840494403
     },
     "401879184": {
-      "hs": 0,
+      "hs": 1,
       "as": 1,
       "halftimePosted": false,
-      "lastAnnouncedScore": "0:1",
+      "lastAnnouncedScore": "1:1",
       "postedGoalKeys": [
-        "384:7"
+        "384:7",
+        "337:31"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798902539203
+      "updatedAt": 1798904324219
     },
     "401879185": {
       "hs": 0,
@@ -1955,7 +1959,7 @@
         },
         "telegram": null
       },
-      "updatedAt": 1798902535707,
+      "updatedAt": 1798904324219,
       "pendingGoalEdits": []
     },
     "401879186": {
@@ -2216,6 +2220,23 @@
       ],
       "pendingGoalEdits": [],
       "updatedAt": 1798900622471
+    },
+    "401882753": {
+      "hs": 0,
+      "as": 0,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "streamLinks": {
+        "youtube": {
+          "url": "https://www.youtube.com/watch?v=sOG32MhWbFc",
+          "title": "✅ LIVE | LEVANTE VS VALENCIA | LALIGA | LIVE SCORE TRACKER",
+          "channelName": "Fry Irish"
+        },
+        "telegram": null
+      },
+      "updatedAt": 1798904324219,
+      "pendingGoalEdits": []
     },
     "401882757": {
       "hs": 0,
@@ -3966,7 +3987,7 @@
       "lastAnnouncedScore": "",
       "postedGoalKeys": [],
       "pendingGoalEdits": [],
-      "updatedAt": 1798902535707
+      "updatedAt": 1798904324219
     }
   }
 }
