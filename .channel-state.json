@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2027-01-02-v7",
-  "lastHourlySyncKey": "2027-01-02-22",
-  "lastNewsBucketKey": "2027-01-02-22-3",
+  "lastHourlySyncKey": "2027-01-02-23",
+  "lastNewsBucketKey": "2027-01-02-23-0",
   "postedNewsIds": [
-    "bbc_https://www.bbc.co.uk/news/articles/cmdxx93wrx37o?at_medium=RSS&amp;at_campaign=rss",
-    "bbc_https://www.bbc.co.uk/news/articles/cmn88je29wv5o?at_medium=RSS&amp;at_campaign=rss",
     "9729106bd48b4",
     "8bb1a48ee3ce7",
     "bbc_https://www.bbc.co.uk/sport/football/articles/ck987n03gqyvo?at_medium=RSS&amp;at_campaign=rss",
@@ -502,13 +500,11 @@
     "eb3713734bad2",
     "27a11f0f9d1ea",
     "015ee513c5786",
-    "9afa95de2e82c"
+    "9afa95de2e82c",
+    "2970be1a95b6c",
+    "703be53b700fc"
   ],
   "postedNewsTitles": [
-    "transfer centre live retire after 1 000 goals ronaldo gives update on future",
-    "transfer markazi jonli efirda 1000 ta goldan keyin nafaqaga chiqmoqchimisiz ronaldu kelajagi haqida ma lumot berdi",
-    "olley don t rule out rashford leaving man united in january",
-    "olley reshfordning yanvar oyida manchester yunayted ni tark etishini istisno qilmang",
     "tottenham s roberto de zerbi backs former club brighton as genuine title contenders",
     "tottenxem himoyachisi roberto de zerbi sobiq klubi brayton ni chempionlik uchun haqiqiy da vogar sifatida qo llab quvvatlamoqda",
     "d az helps bayern get back on track with win over bremen",
@@ -1004,11 +1000,13 @@
     "aleksis mak allister va trey nyoni alissonning xatosidan keyin liverpul ning koventri ga qarshi o yindagi mag lubiyatini qaytarib olishdi",
     "new ipswich boss rafa ben tez watches team s defeat to arsenal from the stands",
     "martin degaard nets double as arsenal grind past ipswich extend title lead",
-    "martin degaard dubl qayd etdi arsenal esa ipsvich ni mag lub etib chempionlik peshqadamligini mustahkamladi"
+    "martin degaard dubl qayd etdi arsenal esa ipsvich ni mag lub etib chempionlik peshqadamligini mustahkamladi",
+    "nicol can t believe liverpool haven t offered alexis mac allister a new deal",
+    "nikol liverpul aleksis mak allisterga yangi shartnoma taklif qilmaganiga ishonmayapti",
+    "nicol saka s return huge to aid arsenal s struggling attack",
+    "nikol sakaning qaytishi arsenal ning qiyinchiliklarga uchragan hujumiga yordam beradi"
   ],
   "postedMatchResults": [
-    "401937599",
-    "401878739",
     "401878738",
     "401874785",
     "401875118",
@@ -1156,7 +1154,9 @@
     "401879184",
     "401879179",
     "401879178",
-    "401882753"
+    "401882753",
+    "401876367",
+    "365_4735172"
   ],
   "postedDailyResultsDates": [
     "2026-12-19",
@@ -1715,13 +1715,13 @@
     "401875076": {
       "hs": 0,
       "as": 1,
-      "halftimePosted": false,
+      "halftimePosted": true,
       "lastAnnouncedScore": "0:1",
       "postedGoalKeys": [
         "4057:23"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798911555024
+      "updatedAt": 1798913115097
     },
     "401875118": {
       "hs": 1,
@@ -1764,21 +1764,15 @@
       "updatedAt": 1798898819596
     },
     "401878729": {
-      "hs": 0,
+      "hs": 1,
       "as": 0,
       "halftimePosted": false,
-      "lastAnnouncedScore": "",
-      "postedGoalKeys": [],
-      "streamLinks": {
-        "youtube": {
-          "url": "https://www.youtube.com/watch?v=1qrWNdHNxzM",
-          "title": "AFC Bournemouth vs Aston Villa LIVE | Premier League | Live Score, Match Commentary & Updates",
-          "channelName": "The Daily Guardian"
-        },
-        "telegram": null
-      },
-      "updatedAt": 1798911555024,
-      "pendingGoalEdits": []
+      "lastAnnouncedScore": "1:0",
+      "postedGoalKeys": [
+        "349:17"
+      ],
+      "pendingGoalEdits": [],
+      "updatedAt": 1798913115097
     },
     "401878730": {
       "hs": 1,
@@ -2235,20 +2229,14 @@
     },
     "401882748": {
       "hs": 0,
-      "as": 0,
+      "as": 1,
       "halftimePosted": false,
-      "lastAnnouncedScore": "",
-      "postedGoalKeys": [],
-      "streamLinks": {
-        "youtube": {
-          "url": "https://www.youtube.com/watch?v=oI_ATDijSP8",
-          "title": "✅ LIVE | REAL SOCIEDAD VS OSASUNA | LALIGA | LIVE SCORE TRACKER",
-          "channelName": "Fry Irish"
-        },
-        "telegram": null
-      },
-      "updatedAt": 1798911555024,
-      "pendingGoalEdits": []
+      "lastAnnouncedScore": "0:1",
+      "postedGoalKeys": [
+        "97:11"
+      ],
+      "pendingGoalEdits": [],
+      "updatedAt": 1798913115097
     },
     "401882750": {
       "hs": 1,
@@ -4039,32 +4027,34 @@
       "updatedAt": 1798911555024
     },
     "365_4820729": {
-      "hs": 39,
-      "as": 41,
+      "hs": 45,
+      "as": 48,
       "halftimePosted": false,
-      "lastAnnouncedScore": "39:41",
+      "lastAnnouncedScore": "45:48",
       "postedGoalKeys": [],
       "pendingGoalEdits": [
         {
-          "messageId": 2188,
+          "messageId": 2197,
           "isPhoto": true,
-          "hs": 39,
-          "as": 41,
-          "clock": "04:30",
+          "hs": 45,
+          "as": 48,
+          "clock": "10:00",
           "teamId": "",
-          "createdAt": 1798911396508
+          "createdAt": 1798912956625
         }
       ],
-      "updatedAt": 1798911555042
+      "updatedAt": 1798913115122
     },
     "365_4741921": {
-      "hs": 0,
+      "hs": 1,
       "as": 0,
       "halftimePosted": true,
-      "lastAnnouncedScore": "",
-      "postedGoalKeys": [],
+      "lastAnnouncedScore": "1:0",
+      "postedGoalKeys": [
+        "50:17"
+      ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798911555024
+      "updatedAt": 1798913115097
     }
   }
 }
