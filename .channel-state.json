@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2027-01-02-v7",
-  "lastHourlySyncKey": "2027-01-02-18",
-  "lastNewsBucketKey": "2027-01-02-18-2",
+  "lastHourlySyncKey": "2027-01-02-19",
+  "lastNewsBucketKey": "2027-01-02-19-0",
   "postedNewsIds": [
-    "bbc_https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o?at_medium=RSS&amp;at_campaign=rss",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/cqm22yl2gp78o?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cmx2240r5p43o?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/c6x2w93xw0lro?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cv5yy3ye4z0wo?at_medium=RSS&amp;at_campaign=rss",
@@ -502,13 +500,11 @@
     "2ebfb48ae3188",
     "bbc_https://www.bbc.co.uk/sport/football/articles/c9m22yp3gm28o?at_medium=RSS&amp;at_campaign=rss",
     "sky_https://www.skysports.com/football/liverpool-vs-coventry-city/live/559630",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/cq988prwx7p4o?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cq988prwx7p4o?at_medium=RSS&amp;at_campaign=rss",
+    "sky_https://www.skysports.com/football/news/11095/13629344/rafael-benitez-ipswichs-appointment-of-spaniard-leaves-paul-merson-flabbergasted-in-real-shock",
+    "sky_https://www.skysports.com/football/brentford-vs-crystal-palace/live/559626"
   ],
   "postedNewsTitles": [
-    "should players be sent off for feigning injury",
-    "o yinchilar jarohat olganliklari uchun maydondan chetlatilishi kerakmi",
-    "man united move out of relegation zone with win over forest",
-    "manchester yunayted forest ustidan g alaba qozonib quyi ligaga tushib ketish zonasidan chiqib ketdi",
     "monday night club",
     "dushanba tungi klubi",
     "everton owners at heart of crisis but moyes must also take blame",
@@ -1004,12 +1000,13 @@
     "liverpool vs coventry team news live",
     "liverpul koventri jamoalari haqida jonli efirda",
     "fleetwood fired neal for discriminatory behaviour",
-    "fleetwood nilni kamsituvchi xatti harakatlar uchun ishdan bo shatdi"
+    "fleetwood nilni kamsituvchi xatti harakatlar uchun ishdan bo shatdi",
+    "it s a real shock merse flabbergasted by benitez s ipswich appointment",
+    "bu haqiqiy zarba merse benitesning ipsvichga tayinlanishidan hayratda qoldi",
+    "outtara comes in for brentford as palace change four live",
+    "outtara brentford uchun maydonga tushdi chunki saroy to rtta live o zgaradi"
   ],
   "postedMatchResults": [
-    "401937567",
-    "401882757",
-    "401875044",
     "401937572",
     "401937576",
     "401937582",
@@ -1156,7 +1153,10 @@
     "365_4741916",
     "401879182",
     "401931515",
-    "401875057"
+    "401875057",
+    "401900438",
+    "365_4789385",
+    "365_4789386"
   ],
   "postedDailyResultsDates": [
     "2026-12-19",
@@ -1173,11 +1173,6 @@
     "2027-01-01"
   ],
   "postedLineups": [
-    "401882758",
-    "401874973",
-    "401884698",
-    "401884696",
-    "401884695",
     "401884692",
     "401879199",
     "401878740",
@@ -1322,7 +1317,12 @@
     "365_4789385",
     "365_4735172",
     "401875014",
-    "401875042"
+    "401875042",
+    "401879185",
+    "401879181",
+    "401879184",
+    "401879179",
+    "401879178"
   ],
   "postedSquads": [
     "365_4819993",
@@ -1341,9 +1341,6 @@
     "365_4820727"
   ],
   "postedKickoffs": [
-    "401875016",
-    "401884700",
-    "401874996",
     "401937569",
     "401937571",
     "401937581",
@@ -1490,7 +1487,10 @@
     "401878728",
     "365_4750735",
     "401882750",
-    "365_4789388"
+    "365_4789388",
+    "401875014",
+    "401875042",
+    "401900841"
   ],
   "postedGoalVideos": [],
   "postedVideoIds": [
@@ -1642,6 +1642,40 @@
       ],
       "updatedAt": 1797694765401
     },
+    "401875014": {
+      "hs": 0,
+      "as": 0,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "streamLinks": {
+        "youtube": {
+          "url": "https://www.youtube.com/watch?v=rn5THVL9qD4",
+          "title": "🔴Live FIORENTINA-LAZIO - SERIE A🔴",
+          "channelName": "Il bar del calcio"
+        },
+        "telegram": null
+      },
+      "updatedAt": 1798898819596,
+      "pendingGoalEdits": []
+    },
+    "401875042": {
+      "hs": 0,
+      "as": 0,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "streamLinks": {
+        "youtube": {
+          "url": "https://www.youtube.com/watch?v=yTMfBGXGbEc",
+          "title": "DIRETTA Torino Venezia Serie A | Live Score, Cronaca e Gol in Tempo Reale 🔴",
+          "channelName": "PallaCampanile"
+        },
+        "telegram": null
+      },
+      "updatedAt": 1798898819596,
+      "pendingGoalEdits": []
+    },
     "401875044": {
       "hs": 1,
       "as": 0,
@@ -1694,15 +1728,19 @@
       "updatedAt": 1797780375707
     },
     "401878728": {
-      "hs": 1,
-      "as": 0,
+      "hs": 3,
+      "as": 2,
       "halftimePosted": true,
-      "lastAnnouncedScore": "1:0",
+      "lastAnnouncedScore": "3:2",
       "postedGoalKeys": [
-        "331:9"
+        "331:9",
+        "331:49",
+        "360:51",
+        "331:69",
+        "360:47"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798896616394
+      "updatedAt": 1798898819596
     },
     "401878730": {
       "hs": 1,
@@ -2097,21 +2135,16 @@
       "updatedAt": 1797790432391
     },
     "401882750": {
-      "hs": 0,
+      "hs": 1,
       "as": 1,
-      "halftimePosted": false,
-      "lastAnnouncedScore": "",
-      "postedGoalKeys": [],
-      "streamLinks": {
-        "youtube": {
-          "url": "https://www.youtube.com/watch?v=pxiYYNyoLPg",
-          "title": "WATCH | Rayo Vallecano vs Atletico Madrid LIVE | La Liga 2027 | Spanish Football LIVE",
-          "channelName": "The Daily Guardian"
-        },
-        "telegram": null
-      },
-      "updatedAt": 1798896616394,
-      "pendingGoalEdits": []
+      "halftimePosted": true,
+      "lastAnnouncedScore": "1:1",
+      "postedGoalKeys": [
+        "101:45",
+        "1068:21"
+      ],
+      "pendingGoalEdits": [],
+      "updatedAt": 1798898819596
     },
     "401882757": {
       "hs": 0,
@@ -2544,6 +2577,23 @@
       ],
       "pendingGoalEdits": [],
       "updatedAt": 1798827687829
+    },
+    "401900841": {
+      "hs": 1,
+      "as": 0,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "streamLinks": {
+        "youtube": {
+          "url": "https://www.youtube.com/watch?v=6OdmkHPilyc",
+          "title": "✅ LIVE | AL-FAISALY VS AL RIYADH | SAUDI PRO LEAGUE | LIVE SCORE TRACKER",
+          "channelName": "Fry Irish"
+        },
+        "telegram": null
+      },
+      "updatedAt": 1798898819596,
+      "pendingGoalEdits": []
     },
     "401900842": {
       "hs": 1,
@@ -3815,24 +3865,27 @@
       "updatedAt": 1798838800113
     },
     "365_4789388": {
-      "hs": 0,
+      "hs": 1,
       "as": 0,
       "halftimePosted": true,
-      "lastAnnouncedScore": "",
-      "postedGoalKeys": [],
-      "pendingGoalEdits": [],
-      "updatedAt": 1798896618510
-    },
-    "365_4750735": {
-      "hs": 0,
-      "as": 1,
-      "halftimePosted": true,
-      "lastAnnouncedScore": "0:1",
+      "lastAnnouncedScore": "1:0",
       "postedGoalKeys": [
-        "134:21"
+        "8949:10"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798896616394
+      "updatedAt": 1798898819596
+    },
+    "365_4750735": {
+      "hs": 1,
+      "as": 1,
+      "halftimePosted": true,
+      "lastAnnouncedScore": "1:1",
+      "postedGoalKeys": [
+        "134:21",
+        "174:45"
+      ],
+      "pendingGoalEdits": [],
+      "updatedAt": 1798898819596
     }
   }
 }
