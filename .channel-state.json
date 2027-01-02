@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2027-01-02-v7",
   "lastHourlySyncKey": "2027-01-02-19",
-  "lastNewsBucketKey": "2027-01-02-19-0",
+  "lastNewsBucketKey": "2027-01-02-19-3",
   "postedNewsIds": [
-    "bbc_https://www.bbc.co.uk/sport/football/articles/cmx2240r5p43o?at_medium=RSS&amp;at_campaign=rss",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/c6x2w93xw0lro?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cv5yy3ye4z0wo?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/c6j99jmnlx8vo?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/c6x22ywd0p9mo?at_medium=RSS&amp;at_campaign=rss",
@@ -502,13 +500,11 @@
     "sky_https://www.skysports.com/football/liverpool-vs-coventry-city/live/559630",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cq988prwx7p4o?at_medium=RSS&amp;at_campaign=rss",
     "sky_https://www.skysports.com/football/news/11095/13629344/rafael-benitez-ipswichs-appointment-of-spaniard-leaves-paul-merson-flabbergasted-in-real-shock",
-    "sky_https://www.skysports.com/football/brentford-vs-crystal-palace/live/559626"
+    "sky_https://www.skysports.com/football/brentford-vs-crystal-palace/live/559626",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/c84ggr56pq2do?at_medium=RSS&amp;at_campaign=rss",
+    "6e7621aa27e13"
   ],
   "postedNewsTitles": [
-    "monday night club",
-    "dushanba tungi klubi",
-    "everton owners at heart of crisis but moyes must also take blame",
-    "everton egalari inqiroz markazida ammo moyes ham aybni o z zimmasiga olishi kerak",
     "liverpool chelsea eye carreras tuesday s gossip",
     "liverpul va chelsi karrerasga qarashadi seshanba kungi g iybat",
     "efl preview goodbye or good riddance to 2026",
@@ -1004,10 +1000,13 @@
     "it s a real shock merse flabbergasted by benitez s ipswich appointment",
     "bu haqiqiy zarba merse benitesning ipsvichga tayinlanishidan hayratda qoldi",
     "outtara comes in for brentford as palace change four live",
-    "outtara brentford uchun maydonga tushdi chunki saroy to rtta live o zgaradi"
+    "outtara brentford uchun maydonga tushdi chunki saroy to rtta live o zgaradi",
+    "who shone on 100th appearance and who was rusty brighton v man utd player ratings",
+    "100 uchrashuvda kim yorqin o ynadi va kim rustga qarshi o ynadi brayton manchester yunayted o yinchilarining reytinglari",
+    "man united s winning run comes to chaotic end as title chasing brighton hit 4",
+    "manchester yunayted ning g alaba seriyasi tartibsiz yakunlandi chempionlik uchun kurashayotgan brayton 4 ta gol urdi"
   ],
   "postedMatchResults": [
-    "401937572",
     "401937576",
     "401937582",
     "401937560",
@@ -1156,7 +1155,8 @@
     "401875057",
     "401900438",
     "365_4789385",
-    "365_4789386"
+    "365_4789386",
+    "401878728"
   ],
   "postedDailyResultsDates": [
     "2026-12-19",
@@ -1173,7 +1173,6 @@
     "2027-01-01"
   ],
   "postedLineups": [
-    "401884692",
     "401879199",
     "401878740",
     "401879201",
@@ -1322,7 +1321,8 @@
     "401879181",
     "401879184",
     "401879179",
-    "401879178"
+    "401879178",
+    "401882753"
   ],
   "postedSquads": [
     "365_4819993",
@@ -1643,38 +1643,29 @@
       "updatedAt": 1797694765401
     },
     "401875014": {
-      "hs": 0,
-      "as": 0,
+      "hs": 2,
+      "as": 1,
       "halftimePosted": false,
-      "lastAnnouncedScore": "",
-      "postedGoalKeys": [],
-      "streamLinks": {
-        "youtube": {
-          "url": "https://www.youtube.com/watch?v=rn5THVL9qD4",
-          "title": "🔴Live FIORENTINA-LAZIO - SERIE A🔴",
-          "channelName": "Il bar del calcio"
-        },
-        "telegram": null
-      },
-      "updatedAt": 1798898819596,
-      "pendingGoalEdits": []
+      "lastAnnouncedScore": "2:1",
+      "postedGoalKeys": [
+        "109:5",
+        "109:12",
+        "112:24"
+      ],
+      "pendingGoalEdits": [],
+      "updatedAt": 1798900622471
     },
     "401875042": {
-      "hs": 0,
-      "as": 0,
+      "hs": 1,
+      "as": 1,
       "halftimePosted": false,
-      "lastAnnouncedScore": "",
-      "postedGoalKeys": [],
-      "streamLinks": {
-        "youtube": {
-          "url": "https://www.youtube.com/watch?v=yTMfBGXGbEc",
-          "title": "DIRETTA Torino Venezia Serie A | Live Score, Cronaca e Gol in Tempo Reale 🔴",
-          "channelName": "PallaCampanile"
-        },
-        "telegram": null
-      },
-      "updatedAt": 1798898819596,
-      "pendingGoalEdits": []
+      "lastAnnouncedScore": "1:1",
+      "postedGoalKeys": [
+        "239:7",
+        "17530:29"
+      ],
+      "pendingGoalEdits": [],
+      "updatedAt": 1798900622471
     },
     "401875044": {
       "hs": 1,
@@ -2136,15 +2127,16 @@
     },
     "401882750": {
       "hs": 1,
-      "as": 1,
+      "as": 2,
       "halftimePosted": true,
-      "lastAnnouncedScore": "1:1",
+      "lastAnnouncedScore": "1:2",
       "postedGoalKeys": [
         "101:45",
-        "1068:21"
+        "1068:21",
+        "1068:68"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798898819596
+      "updatedAt": 1798900622471
     },
     "401882757": {
       "hs": 0,
@@ -2581,19 +2573,11 @@
     "401900841": {
       "hs": 1,
       "as": 0,
-      "halftimePosted": false,
+      "halftimePosted": true,
       "lastAnnouncedScore": "",
       "postedGoalKeys": [],
-      "streamLinks": {
-        "youtube": {
-          "url": "https://www.youtube.com/watch?v=6OdmkHPilyc",
-          "title": "✅ LIVE | AL-FAISALY VS AL RIYADH | SAUDI PRO LEAGUE | LIVE SCORE TRACKER",
-          "channelName": "Fry Irish"
-        },
-        "telegram": null
-      },
-      "updatedAt": 1798898819596,
-      "pendingGoalEdits": []
+      "pendingGoalEdits": [],
+      "updatedAt": 1798900622471
     },
     "401900842": {
       "hs": 1,
@@ -3873,19 +3857,20 @@
         "8949:10"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798898819596
+      "updatedAt": 1798900622471
     },
     "365_4750735": {
       "hs": 1,
-      "as": 1,
+      "as": 2,
       "halftimePosted": true,
-      "lastAnnouncedScore": "1:1",
+      "lastAnnouncedScore": "1:2",
       "postedGoalKeys": [
         "134:21",
-        "174:45"
+        "174:45",
+        "134:68"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798898819596
+      "updatedAt": 1798900622471
     }
   }
 }
