@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2027-01-02-v7",
-  "lastHourlySyncKey": "2027-01-02-9",
-  "lastNewsBucketKey": "2027-01-02-9-5",
+  "lastHourlySyncKey": "2027-01-02-10",
+  "lastNewsBucketKey": "2027-01-02-10-3",
   "postedNewsIds": [
-    "a88a27c99b527",
-    "bbc_https://www.bbc.co.uk/news/articles/cq4gg04z20xyo?at_medium=RSS&amp;at_campaign=rss",
     "e4fbfac04312c",
     "da9b595f2bc1b",
     "5442aa21c5440",
@@ -502,13 +500,11 @@
     "bbc_https://www.bbc.co.uk/sport/football/articles/crgqq3ny2q4no?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/videos/c63rrle3dwq8o?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/videos/cm9wwk4nnle5o?at_medium=RSS&amp;at_campaign=rss",
-    "bbc_https://www.bbc.co.uk/sport/football/videos/cwkggnxm5n25o?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/football/videos/cwkggnxm5n25o?at_medium=RSS&amp;at_campaign=rss",
+    "c3cc84bc63a8d",
+    "sky_https://www.skysports.com/football/news/11095/13629242/dominic-calvert-lewin-leeds-striker-says-goal-against-everton-was-about-more-than-football-after-death-threats"
   ],
   "postedNewsTitles": [
-    "inter weigh up donnarumma move monday s gossip",
-    "inter donnarummaning harakatini tortishdi dushanba kungi g iybat",
-    "transfer rumors news real madrid believe barcelona more likely to sign haaland",
-    "transfer mish mishlari va yangiliklar real madrid barselona ning holand bilan shartnoma imzolash ehtimoli ko proq deb hisoblamoqda",
     "mauricio pochettino man united must stay calm after win over nottingham forest",
     "arsenal need january attacking signings ian wright",
     "ian rayt arsenal yanvar oyida hujumkor transferlarga muhtoj",
@@ -1004,7 +1000,11 @@
     "i m happy to have calvert lewin farke",
     "men kalvert levin farkega ega bo lganimdan xursandman",
     "leeds beat struggling everton to jump into top four",
-    "lids qiyin ahvolda qolgan everton ni mag lub etib kuchli to rtlikka kirdi"
+    "lids qiyin ahvolda qolgan everton ni mag lub etib kuchli to rtlikka kirdi",
+    "man united should sign robert lewandowski to avoid relegation paul scholes",
+    "pol skoulz manchester yunayted quyi ligaga tushib ketmaslik uchun robert levandovski bilan shartnoma imzolashi kerak",
+    "calvert lewin scoring against everton was about more than football",
+    "kalvert levin everton ga qarshi gol urish shunchaki futboldan ko proq narsani anglatardi"
   ],
   "postedMatchResults": [
     "401878740",
