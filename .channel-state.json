@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2027-01-02-v7",
-  "lastHourlySyncKey": "2027-01-02-21",
-  "lastNewsBucketKey": "2027-01-02-21-0",
+  "lastHourlySyncKey": "2027-01-02-22",
+  "lastNewsBucketKey": "2027-01-02-22-0",
   "postedNewsIds": [
-    "3882f5290dc0d",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/cqdrrj76y1n1o?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/news/articles/cx988e1vrjreo?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cwj335gmke2xo?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/news/articles/cmdxx93wrx37o?at_medium=RSS&amp;at_campaign=rss",
@@ -502,13 +500,11 @@
     "bbc_https://www.bbc.co.uk/sport/football/videos/c64gg2kp5rwvo?at_medium=RSS&amp;at_campaign=rss",
     "9566c1d519941",
     "sky_https://www.skysports.com/football/live-blog/11095/13279317/ipswich-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-    "sky_https://www.skysports.com/football/brighton-and-hove-albion-vs-manchester-united/report/559627"
+    "sky_https://www.skysports.com/football/brighton-and-hove-albion-vs-manchester-united/report/559627",
+    "eb3713734bad2",
+    "27a11f0f9d1ea"
   ],
   "postedNewsTitles": [
-    "futbolning eng xunuk rojdestvo sviterlari reytingi arsenal liverpul manchester yunayted va boshqalar",
-    "papers cherki considering his man city future",
-    "hujjatlar cherki man siti dagi kelajagini o ylamoqda",
-    "transfer rumors news arsenal man united eye ollie watkins after teammate row",
     "transfer mish mishlari va yangiliklar arsenal va manchester yunayted jamoadoshlari o rtasidagi janjaldan keyin olli uotkinsga qiziqish bildirmoqda",
     "could arsenal return to sign vin cius j nior in january",
     "arsenal yanvarda vinisius juniorni sotib olish uchun qaytishi mumkinmi",
@@ -1004,16 +1000,13 @@
     "rayo valyekano atletiko madrid uchrashuvi",
     "ipswich latest benitez in stands at arsenal to watch his new side",
     "ipsvichdagi so nggi yangiliklar benites yangi jamoasini kuzatish uchun arsenal ga qaytdi",
-    "brighton win thriller with man utd to go second"
+    "brighton win thriller with man utd to go second",
+    "man united need signings who won t feel the pressure mauricio pochettino",
+    "maurisio pochettino manchester yunayted ga zarbani bermaydigan futbolchilar kerak",
+    "alexis mac allister trey nyoni spare liverpool blushes vs coventry after alisson error",
+    "aleksis mak allister va trey nyoni alissonning xatosidan keyin liverpul ning koventri ga qarshi o yindagi mag lubiyatini qaytarib olishdi"
   ],
   "postedMatchResults": [
-    "401885366",
-    "401874813",
-    "401882762",
-    "401937577",
-    "401885364",
-    "401874836",
-    "401882759",
     "401937599",
     "401878739",
     "401878738",
@@ -1156,7 +1149,14 @@
     "365_4789388",
     "401900839",
     "401875014",
-    "401875042"
+    "401875042",
+    "401879185",
+    "401879181",
+    "365_4741920",
+    "401879184",
+    "401879179",
+    "401879178",
+    "401882753"
   ],
   "postedDailyResultsDates": [
     "2026-12-19",
@@ -1338,11 +1338,10 @@
     "365_4820728",
     "365_4820007",
     "365_4820006",
-    "365_4820727"
+    "365_4820727",
+    "365_4820729"
   ],
   "postedKickoffs": [
-    "401882758",
-    "401875044",
     "401937572",
     "401937576",
     "401937582",
@@ -1490,9 +1489,13 @@
     "401879178",
     "401882753",
     "401876367",
-    "365_4735172"
+    "365_4735172",
+    "401875076",
+    "365_4820729"
   ],
-  "postedGoalVideos": [],
+  "postedGoalVideos": [
+    "50945268"
+  ],
   "postedVideoIds": [
     "zVzHa2FpJAs",
     "KuvoFFouNRA",
@@ -1709,6 +1712,23 @@
       "pendingGoalEdits": [],
       "updatedAt": 1798893744266
     },
+    "401875076": {
+      "hs": 0,
+      "as": 0,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "streamLinks": {
+        "youtube": {
+          "url": "https://www.youtube.com/watch?v=i4P4N9Hr2D0",
+          "title": "AS Roma vs Frosinone LIVE | Serie A | Live Score, Match Commentary & Updates",
+          "channelName": "The Daily Guardian"
+        },
+        "telegram": null
+      },
+      "updatedAt": 1798909852828,
+      "pendingGoalEdits": []
+    },
     "401875118": {
       "hs": 1,
       "as": 2,
@@ -1735,7 +1755,7 @@
         },
         "telegram": null
       },
-      "updatedAt": 1798907929989,
+      "updatedAt": 1798909852828,
       "pendingGoalEdits": []
     },
     "401878728": {
@@ -3988,7 +4008,35 @@
       "lastAnnouncedScore": "",
       "postedGoalKeys": [],
       "pendingGoalEdits": [],
-      "updatedAt": 1798907929989
+      "updatedAt": 1798909852828
+    },
+    "365_4820729": {
+      "hs": 20,
+      "as": 15,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "20:15",
+      "postedGoalKeys": [],
+      "pendingGoalEdits": [
+        {
+          "messageId": 2177,
+          "isPhoto": true,
+          "hs": 20,
+          "as": 11,
+          "clock": "05:10",
+          "teamId": "",
+          "createdAt": 1798909773090
+        },
+        {
+          "messageId": 2180,
+          "isPhoto": true,
+          "hs": 20,
+          "as": 15,
+          "clock": "04:00",
+          "teamId": "208",
+          "createdAt": 1798909868234
+        }
+      ],
+      "updatedAt": 1798909869035
     }
   }
 }
