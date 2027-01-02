@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2027-01-02-v7",
-  "lastHourlySyncKey": "2027-01-02-4",
-  "lastNewsBucketKey": "2027-01-02-4-1",
+  "lastHourlySyncKey": "2027-01-02-5",
+  "lastNewsBucketKey": "2027-01-02-5-1",
   "postedNewsIds": [
-    "bbc_https://www.bbc.co.uk/sport/football/articles/cx30gggeg1p0o?at_medium=RSS&amp;at_campaign=rss",
-    "3f3d5da9b13bf",
     "ca_championatasia/238222",
     "championatasia_championatasia/238222",
     "fdae1b8478aad",
@@ -502,13 +500,11 @@
     "sky_https://www.skysports.com/football/burnley-vs-sheffield-united/report/560788",
     "sky_https://www.skysports.com/football/leeds-united-vs-everton/live/559629",
     "sky_https://www.skysports.com/football/news/11095/13629206/man-utd-open-talks-with-paris-fc-to-sign-defender-mohamed-sylla-with-psg-also-interested-paper-talk",
-    "sky_https://www.skysports.com/football/live-blog/11095/13353569/leeds-united-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
+    "sky_https://www.skysports.com/football/live-blog/11095/13353569/leeds-united-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+    "35faec3bca025",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cm200xdy25yzo?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
-    "how rashford gave man utd something different in number nine role",
-    "rashford manchester yunayted ga to qqizinchi raqamli rolda qanday qilib boshqacha narsa berdi",
-    "keane complacent arsenal slacking and giving teams hope",
-    "kin xotirjam arsenal sustlashmoqda va jamoalarga umid baxsh etmoqda",
     "arsenal drop points as late palace goal leaves gap to man city at 4",
     "rashford ends two year wait for man utd goal but no corner turned yet",
     "reshford manchester yunayted ga gol urish uchun ikki yillik kutishga chek qo ydi ammo hali burchak zarbasi yo q",
@@ -1004,7 +1000,11 @@
     "papers man utd open talks for defender amid psg interest",
     "gazetalar manchester yunayted psj qiziqishi tufayli himoyachi bilan muzokaralarni boshladi",
     "leeds latest champions league hopes a reality but where will leeds finish",
-    "lidsning so nggi yangiliklari chempionlar ligasidagi umidlar haqiqatga aylandi ammo lids qayerda yakunlaydi"
+    "lidsning so nggi yangiliklari chempionlar ligasidagi umidlar haqiqatga aylandi ammo lids qayerda yakunlaydi",
+    "onuoha man city vs tottenham is must win for maresca s side",
+    "onuoha manchester siti va tottenxem o rtasidagi o yinda mareska jamoasi g alaba qozonishi shart",
+    "key man rice is arsenal s thermostat says arteta",
+    "artetaning so zlariga ko ra rays arsenal ning asosiy o yinchisi"
   ],
   "postedMatchResults": [
     "401878740",
