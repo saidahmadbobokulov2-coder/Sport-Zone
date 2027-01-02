@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2027-01-02-v7",
-  "lastHourlySyncKey": "2027-01-02-14",
-  "lastNewsBucketKey": "2027-01-02-14-3",
+  "lastHourlySyncKey": "2027-01-02-15",
+  "lastNewsBucketKey": "2027-01-02-15-0",
   "postedNewsIds": [
-    "999d871ecfe70",
-    "0af930aeec547",
     "sky_https://www.skysports.com/football/news/11095/13627103/arsenal-transfer-news-mikel-arteta-gives-updates-on-futures-of-kai-havertz-cristhian-mosquera-and-ethan-nwaneri-as-january-window-beckons",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cwzdd19mz66vo?at_medium=RSS&amp;at_campaign=rss",
     "4a8e8445364a1",
@@ -502,13 +500,11 @@
     "sky_https://www.skysports.com/football/leeds-united-vs-everton/report/559629",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cmwyy7wlzd25o?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cvlyy45gxr77o?at_medium=RSS&amp;at_campaign=rss",
-    "sky_https://www.skysports.com/football/live-blog/11095/13279316/nottingham-forest-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights"
+    "sky_https://www.skysports.com/football/live-blog/11095/13279316/nottingham-forest-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+    "bbc_https://www.bbc.co.uk/sounds/play/p0pvfhf4?at_medium=RSS&amp;at_campaign=rss",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cxp88d34lpgqo?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
-    "will nusa end up at arsenal or psg",
-    "nusa arsenal yoki psjda qoladimi",
-    "hull latest luck not behind bright start insists holden",
-    "xallning so nggi yangiliklari xoldenning ta kidlashicha yorqin start ortida omad yo q",
     "joao pedro scores hat trick as chelsea win at coventry",
     "joao pedro xet trik qayd etib chelsi ga koventri ustidan g alaba keltirdi",
     "real madrid s vin cius j nior to join barcelona why story isn t all it seems",
@@ -1004,7 +1000,11 @@
     "he is encouraged to ask to leave the disruption when clubs target your star player",
     "u ketishni so rashga undaladi klublar sizning yulduz o yinchingizni nishonga olganda yuzaga keladigan buzilish",
     "forest latest offer rejected for premier league defender",
-    "forestning so nggi yangiliklari premer liga himoyachisi uchun taklif rad etildi"
+    "forestning so nggi yangiliklari premer liga himoyachisi uchun taklif rad etildi",
+    "cesc fabregas arsenal chelsea his managerial ambitions",
+    "sesk fabregas arsenal chelsi va uning boshqaruv ambitsiyalari",
+    "charlton sign former brighton winger march",
+    "charlton braytonning sobiq qanot himoyachisi march bilan shartnoma imzoladi"
   ],
   "postedMatchResults": [
     "401879201",
