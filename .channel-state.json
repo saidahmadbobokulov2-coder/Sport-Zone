@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2027-01-02-v7",
-  "lastHourlySyncKey": "2027-01-02-6",
-  "lastNewsBucketKey": "2027-01-02-6-2",
+  "lastHourlySyncKey": "2027-01-02-7",
+  "lastNewsBucketKey": "2027-01-02-7-0",
   "postedNewsIds": [
-    "fdae1b8478aad",
-    "7b23e173e4285",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cmvggd7dd0w6o?at_medium=RSS&amp;at_campaign=rss",
     "34a66473420f7",
     "42c89543aad0a",
@@ -502,13 +500,11 @@
     "35faec3bca025",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cm200xdy25yzo?at_medium=RSS&amp;at_campaign=rss",
     "d22a596d85d99",
-    "sky_https://www.skysports.com/football/news/11095/13628882/bukayo-saka-arsenal-boss-mikel-arteta-reveals-england-forward-could-return-from-injury-against-ipswich-on-saturday"
+    "sky_https://www.skysports.com/football/news/11095/13628882/bukayo-saka-arsenal-boss-mikel-arteta-reveals-england-forward-could-return-from-injury-against-ipswich-on-saturday",
+    "sky_https://www.skysports.com/football/news/11095/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
-    "mareska man siti ning murojaati yanvar oyidagi xaridlarga ta sir qilmasligiga ishonadi",
-    "disasi defiant tzolis struggles palace v arsenal ratings",
-    "disasi qarshilik ko rsatdi tzolis qiynaldi palas arsenal reytinglari",
-    "totally obsessed fabregas tipped for top as coach",
     "fabregas bosh murabbiy bo lishni taklif qildi",
     "disasi punishes wasteful arsenal as palace fightback for late draw",
     "disasi isrofgar arsenal ni kech qur a uchun saroy kurashi sifatida jazoladi",
@@ -1004,7 +1000,11 @@
     "man united recall chido obi from willem ii loan after 7 games boss criticism",
     "manchester yunayted chido obini 7 o yindan so ng ijaraga qaytarib oldi murabbiy tanqid qildi",
     "arteta saka closing in on arsenal return against ipswich",
-    "arteta saka arsenal ning ipsvich ga qarshi o yinda maydonga tushishiga yaqinlashmoqda"
+    "arteta saka arsenal ning ipsvich ga qarshi o yinda maydonga tushishiga yaqinlashmoqda",
+    "every premier league club s january transfer plans revealed",
+    "premer liga klublarining yanvar oyidagi transfer rejalari ma lum bo ldi",
+    "moyes knows everton dna but can he stop their slump",
+    "moyes everton dnksini biladi lekin u ularning pasayishini to xtata oladimi"
   ],
   "postedMatchResults": [
     "401878740",
