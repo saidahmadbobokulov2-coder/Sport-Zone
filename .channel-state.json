@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2027-01-02-v7",
   "lastHourlySyncKey": "2027-01-02-17",
-  "lastNewsBucketKey": "2027-01-02-17-0",
+  "lastNewsBucketKey": "2027-01-02-17-3",
   "postedNewsIds": [
-    "064096a3703c3",
-    "fe79a540c1861",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cwdrrdlv1z56o?at_medium=RSS&amp;at_campaign=rss",
     "08d607d00bb8d",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o?at_medium=RSS&amp;at_campaign=rss",
@@ -502,13 +500,11 @@
     "sky_https://www.skysports.com/watch/video/13629329/rafael-benitez-jamie-ohara-left-stunned-at-ipswich-announcement-of-new-manager",
     "sky_https://www.skysports.com/football/brighton-and-hove-albion-vs-manchester-united/live/559627",
     "3998c618d86fd",
-    "a23132c34b419"
+    "a23132c34b419",
+    "2ebfb48ae3188",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/c9m22yp3gm28o?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
-    "man utd transfer stance could open door to amad exit",
-    "manchester yunayted ning transfer pozitsiyasi amadning ketishiga yo l ochishi mumkin",
-    "hibs hit with double stand closure over pyrotechnics displays",
-    "pirotexnika displeylari ustida ikki tomonlama stend bilan yopiladigan hibslar urildi",
     "scoring 1 000 goals would top winning ballon d or ronaldo",
     "ronaldu oltin to p ni yutishda 1000 ta gol urish eng yuqori ko rsatkich bo lardi",
     "pl talking points spurs attack face tough test as pressure ramps up on moyes",
@@ -1004,7 +1000,11 @@
     "transfer rumors news yildiz ready to snub arsenal for psg",
     "transfer mish mishlari yangiliklar yildiz psj uchun arsenal ni rad etishga tayyor",
     "premier league live updates man united take on brighton",
-    "premer liganing jonli yangiliklari myu brayton ni qabul qiladi"
+    "premer liganing jonli yangiliklari myu brayton ni qabul qiladi",
+    "ipswich appoint ex liverpool and real madrid boss rafa ben tez in surprise move",
+    "ipsvich liverpul va real ning sobiq bosh murabbiyi rafa benitesni kutilmaganda tayinladi",
+    "benitez appointed as ipswich boss",
+    "benites ipsvich bosh murabbiyi etib tayinlandi"
   ],
   "postedMatchResults": [
     "401879201",
@@ -1173,9 +1173,6 @@
     "2027-01-01"
   ],
   "postedLineups": [
-    "401884700",
-    "401874996",
-    "401937569",
     "401879203",
     "401937598",
     "401882758",
@@ -1322,7 +1319,10 @@
     "401875057",
     "365_4789388",
     "401878728",
-    "401882750"
+    "401882750",
+    "401900841",
+    "365_4789385",
+    "365_4735172"
   ],
   "postedSquads": [
     "365_4819993",
@@ -1341,7 +1341,6 @@
     "365_4820727"
   ],
   "postedKickoffs": [
-    "401900846",
     "401937565",
     "401937562",
     "401937597",
@@ -1490,7 +1489,8 @@
     "365_4789387",
     "365_4741916",
     "401879182",
-    "401875057"
+    "401875057",
+    "401878728"
   ],
   "postedGoalVideos": [],
   "postedVideoIds": [
@@ -1669,16 +1669,17 @@
       "updatedAt": 1797790435625
     },
     "401875057": {
-      "hs": 1,
+      "hs": 2,
       "as": 1,
       "halftimePosted": false,
-      "lastAnnouncedScore": "1:1",
+      "lastAnnouncedScore": "2:1",
       "postedGoalKeys": [
         "3263:24",
-        "2925:28"
+        "2925:28",
+        "2925:47"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798891527661
+      "updatedAt": 1798893744266
     },
     "401875118": {
       "hs": 1,
@@ -1691,6 +1692,17 @@
         "4007:63"
       ],
       "updatedAt": 1797780375707
+    },
+    "401878728": {
+      "hs": 1,
+      "as": 0,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "1:0",
+      "postedGoalKeys": [
+        "331:9"
+      ],
+      "pendingGoalEdits": [],
+      "updatedAt": 1798893744266
     },
     "401878730": {
       "hs": 1,
