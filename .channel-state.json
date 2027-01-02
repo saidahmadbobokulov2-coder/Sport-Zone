@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2027-01-02-v7",
   "lastHourlySyncKey": "2027-01-02-22",
-  "lastNewsBucketKey": "2027-01-02-22-0",
+  "lastNewsBucketKey": "2027-01-02-22-3",
   "postedNewsIds": [
-    "bbc_https://www.bbc.co.uk/news/articles/cx988e1vrjreo?at_medium=RSS&amp;at_campaign=rss",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/cwj335gmke2xo?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/news/articles/cmdxx93wrx37o?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/news/articles/cmn88je29wv5o?at_medium=RSS&amp;at_campaign=rss",
     "9729106bd48b4",
@@ -502,12 +500,11 @@
     "sky_https://www.skysports.com/football/live-blog/11095/13279317/ipswich-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
     "sky_https://www.skysports.com/football/brighton-and-hove-albion-vs-manchester-united/report/559627",
     "eb3713734bad2",
-    "27a11f0f9d1ea"
+    "27a11f0f9d1ea",
+    "015ee513c5786",
+    "9afa95de2e82c"
   ],
   "postedNewsTitles": [
-    "transfer mish mishlari va yangiliklar arsenal va manchester yunayted jamoadoshlari o rtasidagi janjaldan keyin olli uotkinsga qiziqish bildirmoqda",
-    "could arsenal return to sign vin cius j nior in january",
-    "arsenal yanvarda vinisius juniorni sotib olish uchun qaytishi mumkinmi",
     "transfer centre live retire after 1 000 goals ronaldo gives update on future",
     "transfer markazi jonli efirda 1000 ta goldan keyin nafaqaga chiqmoqchimisiz ronaldu kelajagi haqida ma lumot berdi",
     "olley don t rule out rashford leaving man united in january",
@@ -1004,7 +1001,10 @@
     "man united need signings who won t feel the pressure mauricio pochettino",
     "maurisio pochettino manchester yunayted ga zarbani bermaydigan futbolchilar kerak",
     "alexis mac allister trey nyoni spare liverpool blushes vs coventry after alisson error",
-    "aleksis mak allister va trey nyoni alissonning xatosidan keyin liverpul ning koventri ga qarshi o yindagi mag lubiyatini qaytarib olishdi"
+    "aleksis mak allister va trey nyoni alissonning xatosidan keyin liverpul ning koventri ga qarshi o yindagi mag lubiyatini qaytarib olishdi",
+    "new ipswich boss rafa ben tez watches team s defeat to arsenal from the stands",
+    "martin degaard nets double as arsenal grind past ipswich extend title lead",
+    "martin degaard dubl qayd etdi arsenal esa ipsvich ni mag lub etib chempionlik peshqadamligini mustahkamladi"
   ],
   "postedMatchResults": [
     "401937599",
@@ -1342,9 +1342,6 @@
     "365_4820729"
   ],
   "postedKickoffs": [
-    "401937572",
-    "401937576",
-    "401937582",
     "401937560",
     "401937564",
     "401879200",
@@ -1491,7 +1488,10 @@
     "401876367",
     "365_4735172",
     "401875076",
-    "365_4820729"
+    "365_4820729",
+    "401878729",
+    "365_4741921",
+    "401882748"
   ],
   "postedGoalVideos": [
     "50945268"
@@ -1714,20 +1714,14 @@
     },
     "401875076": {
       "hs": 0,
-      "as": 0,
+      "as": 1,
       "halftimePosted": false,
-      "lastAnnouncedScore": "",
-      "postedGoalKeys": [],
-      "streamLinks": {
-        "youtube": {
-          "url": "https://www.youtube.com/watch?v=i4P4N9Hr2D0",
-          "title": "AS Roma vs Frosinone LIVE | Serie A | Live Score, Match Commentary & Updates",
-          "channelName": "The Daily Guardian"
-        },
-        "telegram": null
-      },
-      "updatedAt": 1798909852828,
-      "pendingGoalEdits": []
+      "lastAnnouncedScore": "0:1",
+      "postedGoalKeys": [
+        "4057:23"
+      ],
+      "pendingGoalEdits": [],
+      "updatedAt": 1798911555024
     },
     "401875118": {
       "hs": 1,
@@ -1742,21 +1736,17 @@
       "updatedAt": 1797780375707
     },
     "401876367": {
-      "hs": 0,
-      "as": 0,
+      "hs": 2,
+      "as": 1,
       "halftimePosted": false,
-      "lastAnnouncedScore": "",
-      "postedGoalKeys": [],
-      "streamLinks": {
-        "youtube": {
-          "url": "https://www.youtube.com/watch?v=KFPNiDaMdv8",
-          "title": "🔵⚪ BREST - MARSEILLE LIVE /🔥ALLEZ L'OM /💙REPRISE ET VAINCRE POUR RESTER 2EME /🚨Ligue 1 / Commentary",
-          "channelName": "RAPH FOOTBALL"
-        },
-        "telegram": null
-      },
-      "updatedAt": 1798909852828,
-      "pendingGoalEdits": []
+      "lastAnnouncedScore": "2:1",
+      "postedGoalKeys": [
+        "6997:65",
+        "6997:77",
+        "176:79"
+      ],
+      "pendingGoalEdits": [],
+      "updatedAt": 1798911555024
     },
     "401878728": {
       "hs": 3,
@@ -1772,6 +1762,23 @@
       ],
       "pendingGoalEdits": [],
       "updatedAt": 1798898819596
+    },
+    "401878729": {
+      "hs": 0,
+      "as": 0,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "streamLinks": {
+        "youtube": {
+          "url": "https://www.youtube.com/watch?v=1qrWNdHNxzM",
+          "title": "AFC Bournemouth vs Aston Villa LIVE | Premier League | Live Score, Match Commentary & Updates",
+          "channelName": "The Daily Guardian"
+        },
+        "telegram": null
+      },
+      "updatedAt": 1798911555024,
+      "pendingGoalEdits": []
     },
     "401878730": {
       "hs": 1,
@@ -2225,6 +2232,23 @@
         "360:52"
       ],
       "updatedAt": 1797790432391
+    },
+    "401882748": {
+      "hs": 0,
+      "as": 0,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "streamLinks": {
+        "youtube": {
+          "url": "https://www.youtube.com/watch?v=oI_ATDijSP8",
+          "title": "✅ LIVE | REAL SOCIEDAD VS OSASUNA | LALIGA | LIVE SCORE TRACKER",
+          "channelName": "Fry Irish"
+        },
+        "telegram": null
+      },
+      "updatedAt": 1798911555024,
+      "pendingGoalEdits": []
     },
     "401882750": {
       "hs": 1,
@@ -4002,41 +4026,45 @@
       "updatedAt": 1798907929989
     },
     "365_4735172": {
+      "hs": 2,
+      "as": 1,
+      "halftimePosted": true,
+      "lastAnnouncedScore": "2:1",
+      "postedGoalKeys": [
+        "534:65",
+        "534:77",
+        "469:79"
+      ],
+      "pendingGoalEdits": [],
+      "updatedAt": 1798911555024
+    },
+    "365_4820729": {
+      "hs": 39,
+      "as": 41,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "39:41",
+      "postedGoalKeys": [],
+      "pendingGoalEdits": [
+        {
+          "messageId": 2188,
+          "isPhoto": true,
+          "hs": 39,
+          "as": 41,
+          "clock": "04:30",
+          "teamId": "",
+          "createdAt": 1798911396508
+        }
+      ],
+      "updatedAt": 1798911555042
+    },
+    "365_4741921": {
       "hs": 0,
       "as": 0,
       "halftimePosted": true,
       "lastAnnouncedScore": "",
       "postedGoalKeys": [],
       "pendingGoalEdits": [],
-      "updatedAt": 1798909852828
-    },
-    "365_4820729": {
-      "hs": 20,
-      "as": 15,
-      "halftimePosted": false,
-      "lastAnnouncedScore": "20:15",
-      "postedGoalKeys": [],
-      "pendingGoalEdits": [
-        {
-          "messageId": 2177,
-          "isPhoto": true,
-          "hs": 20,
-          "as": 11,
-          "clock": "05:10",
-          "teamId": "",
-          "createdAt": 1798909773090
-        },
-        {
-          "messageId": 2180,
-          "isPhoto": true,
-          "hs": 20,
-          "as": 15,
-          "clock": "04:00",
-          "teamId": "208",
-          "createdAt": 1798909868234
-        }
-      ],
-      "updatedAt": 1798909869035
+      "updatedAt": 1798911555024
     }
   }
 }
