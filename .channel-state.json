@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2027-01-02-v7",
-  "lastHourlySyncKey": "2027-01-02-19",
-  "lastNewsBucketKey": "2027-01-02-19-3",
+  "lastHourlySyncKey": "2027-01-02-20",
+  "lastNewsBucketKey": "2027-01-02-20-0",
   "postedNewsIds": [
-    "bbc_https://www.bbc.co.uk/sport/football/articles/cv5yy3ye4z0wo?at_medium=RSS&amp;at_campaign=rss",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/c6j99jmnlx8vo?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/c6x22ywd0p9mo?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cwm22zzy3yj8o?at_medium=RSS&amp;at_campaign=rss",
     "edf1bc97558f2",
@@ -502,13 +500,11 @@
     "sky_https://www.skysports.com/football/news/11095/13629344/rafael-benitez-ipswichs-appointment-of-spaniard-leaves-paul-merson-flabbergasted-in-real-shock",
     "sky_https://www.skysports.com/football/brentford-vs-crystal-palace/live/559626",
     "bbc_https://www.bbc.co.uk/sport/football/articles/c84ggr56pq2do?at_medium=RSS&amp;at_campaign=rss",
-    "6e7621aa27e13"
+    "6e7621aa27e13",
+    "bbc_https://www.bbc.co.uk/sport/football/videos/cmrrr5g5v8qro?at_medium=RSS&amp;at_campaign=rss",
+    "d7caa1f839158"
   ],
   "postedNewsTitles": [
-    "liverpool chelsea eye carreras tuesday s gossip",
-    "liverpul va chelsi karrerasga qarashadi seshanba kungi g iybat",
-    "efl preview goodbye or good riddance to 2026",
-    "efl ko rinishi 2026 yilga xayr yoki qutulish kerakmi",
     "ipswich in advance talks with carlos corberan over head coach role reports",
     "ipsvich bosh murabbiy lavozimi bo yicha karlos korberan bilan oldindan muzokara olib bormoqda xabarlar",
     "should arsenal s goal have been ruled out for handball",
@@ -1004,11 +1000,13 @@
     "who shone on 100th appearance and who was rusty brighton v man utd player ratings",
     "100 uchrashuvda kim yorqin o ynadi va kim rustga qarshi o ynadi brayton manchester yunayted o yinchilarining reytinglari",
     "man united s winning run comes to chaotic end as title chasing brighton hit 4",
-    "manchester yunayted ning g alaba seriyasi tartibsiz yakunlandi chempionlik uchun kurashayotgan brayton 4 ta gol urdi"
+    "manchester yunayted ning g alaba seriyasi tartibsiz yakunlandi chempionlik uchun kurashayotgan brayton 4 ta gol urdi",
+    "35 year old gross ageing like good wine hurzeler",
+    "35 yoshli ayol yaxshi sharob kabi qarish hurzeler",
+    "brighton up to second after hitting four to see off man united",
+    "brayton manchester yunayted ni mag lub etish uchun to rtta gol urib ikkinchi o ringa ko tarildi"
   ],
   "postedMatchResults": [
-    "401937576",
-    "401937582",
     "401937560",
     "401879200",
     "401884699",
@@ -1156,7 +1154,9 @@
     "401900438",
     "365_4789385",
     "365_4789386",
-    "401878728"
+    "401878728",
+    "365_4750735",
+    "401882750"
   ],
   "postedDailyResultsDates": [
     "2026-12-19",
@@ -1173,7 +1173,6 @@
     "2027-01-01"
   ],
   "postedLineups": [
-    "401879199",
     "401878740",
     "401879201",
     "401882757",
@@ -1322,7 +1321,8 @@
     "401879184",
     "401879179",
     "401879178",
-    "401882753"
+    "401882753",
+    "401876367"
   ],
   "postedSquads": [
     "365_4819993",
@@ -1341,12 +1341,6 @@
     "365_4820727"
   ],
   "postedKickoffs": [
-    "401937569",
-    "401937571",
-    "401937581",
-    "401937579",
-    "401937593",
-    "401937563",
     "401938809",
     "401937598",
     "401879203",
@@ -1490,7 +1484,13 @@
     "365_4789388",
     "401875014",
     "401875042",
-    "401900841"
+    "401900841",
+    "401879185",
+    "401879181",
+    "365_4741920",
+    "401879184",
+    "401879179",
+    "401879178"
   ],
   "postedGoalVideos": [],
   "postedVideoIds": [
@@ -1645,7 +1645,7 @@
     "401875014": {
       "hs": 2,
       "as": 1,
-      "halftimePosted": false,
+      "halftimePosted": true,
       "lastAnnouncedScore": "2:1",
       "postedGoalKeys": [
         "109:5",
@@ -1653,19 +1653,19 @@
         "112:24"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798900622471
+      "updatedAt": 1798902535707
     },
     "401875042": {
       "hs": 1,
       "as": 1,
-      "halftimePosted": false,
+      "halftimePosted": true,
       "lastAnnouncedScore": "1:1",
       "postedGoalKeys": [
         "239:7",
         "17530:29"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798900622471
+      "updatedAt": 1798902539203
     },
     "401875044": {
       "hs": 1,
@@ -1865,6 +1865,57 @@
       ],
       "updatedAt": 1797698356031
     },
+    "401879178": {
+      "hs": 0,
+      "as": 0,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "streamLinks": {
+        "youtube": {
+          "url": "https://www.youtube.com/watch?v=NbRP1rfys4E",
+          "title": "🇬🇧 Sunderland - Hull City: LIVE score and stats of Premier League",
+          "channelName": "tab BRasileirão"
+        },
+        "telegram": null
+      },
+      "updatedAt": 1798902539203,
+      "pendingGoalEdits": []
+    },
+    "401879179": {
+      "hs": 0,
+      "as": 0,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "streamLinks": {
+        "youtube": {
+          "url": "https://www.youtube.com/watch?v=t6pG9CM-DjU",
+          "title": "✅ LIVE | NOTTINGHAM FOREST VS FULHAM | PREMIER LEAGUE | LIVE SCORE TRACKER",
+          "channelName": "Fry Irish"
+        },
+        "telegram": null
+      },
+      "updatedAt": 1798902539203,
+      "pendingGoalEdits": []
+    },
+    "401879181": {
+      "hs": 0,
+      "as": 0,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "streamLinks": {
+        "youtube": {
+          "url": "https://www.youtube.com/watch?v=4yk0wGCe0y8",
+          "title": "Liverpool vs Coventry City | Premier League Live Commentary",
+          "channelName": "SportsFlare"
+        },
+        "telegram": null
+      },
+      "updatedAt": 1798902535707,
+      "pendingGoalEdits": []
+    },
     "401879182": {
       "hs": 3,
       "as": 1,
@@ -1878,6 +1929,34 @@
       ],
       "pendingGoalEdits": [],
       "updatedAt": 1798840494403
+    },
+    "401879184": {
+      "hs": 0,
+      "as": 1,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "0:1",
+      "postedGoalKeys": [
+        "384:7"
+      ],
+      "pendingGoalEdits": [],
+      "updatedAt": 1798902539203
+    },
+    "401879185": {
+      "hs": 0,
+      "as": 0,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "streamLinks": {
+        "youtube": {
+          "url": "https://www.youtube.com/watch?v=jGnaODGo0ZQ",
+          "title": "Arsenal vs Ipswich Town Live Stream BBC Commentary Premier League EPL Football Match Today Gunners",
+          "channelName": "Match Live Sports TV"
+        },
+        "telegram": null
+      },
+      "updatedAt": 1798902535707,
+      "pendingGoalEdits": []
     },
     "401879186": {
       "hs": 1,
@@ -2571,13 +2650,18 @@
       "updatedAt": 1798827687829
     },
     "401900841": {
-      "hs": 1,
-      "as": 0,
+      "hs": 3,
+      "as": 1,
       "halftimePosted": true,
-      "lastAnnouncedScore": "",
-      "postedGoalKeys": [],
+      "lastAnnouncedScore": "3:1",
+      "postedGoalKeys": [
+        "21446:55",
+        "21965:58",
+        "21446:71",
+        "21446:10"
+      ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798900622471
+      "updatedAt": 1798902539203
     },
     "401900842": {
       "hs": 1,
@@ -3849,15 +3933,18 @@
       "updatedAt": 1798838800113
     },
     "365_4789388": {
-      "hs": 1,
-      "as": 0,
+      "hs": 3,
+      "as": 1,
       "halftimePosted": true,
-      "lastAnnouncedScore": "1:0",
+      "lastAnnouncedScore": "4:1",
       "postedGoalKeys": [
-        "8949:10"
+        "8949:10",
+        "8949:55",
+        "12135:58",
+        "8949:71"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798900622471
+      "updatedAt": 1798902539203
     },
     "365_4750735": {
       "hs": 1,
@@ -3871,6 +3958,15 @@
       ],
       "pendingGoalEdits": [],
       "updatedAt": 1798900622471
+    },
+    "365_4741920": {
+      "hs": 0,
+      "as": 0,
+      "halftimePosted": true,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "pendingGoalEdits": [],
+      "updatedAt": 1798902535707
     }
   }
 }
