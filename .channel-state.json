@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2027-01-02-v7",
   "lastHourlySyncKey": "2027-01-02-23",
-  "lastNewsBucketKey": "2027-01-02-23-0",
+  "lastNewsBucketKey": "2027-01-02-23-3",
   "postedNewsIds": [
-    "9729106bd48b4",
-    "8bb1a48ee3ce7",
     "bbc_https://www.bbc.co.uk/sport/football/articles/ck987n03gqyvo?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/c5n4eez0xprpo?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cj622gp11xqzo?at_medium=RSS&amp;at_campaign=rss",
@@ -502,13 +500,11 @@
     "015ee513c5786",
     "9afa95de2e82c",
     "2970be1a95b6c",
-    "703be53b700fc"
+    "703be53b700fc",
+    "c13b3e64d8241",
+    "8047cd81806d1"
   ],
   "postedNewsTitles": [
-    "tottenham s roberto de zerbi backs former club brighton as genuine title contenders",
-    "tottenxem himoyachisi roberto de zerbi sobiq klubi brayton ni chempionlik uchun haqiqiy da vogar sifatida qo llab quvvatlamoqda",
-    "d az helps bayern get back on track with win over bremen",
-    "dias bavariya ga bremen ustidan qozonilgan g alaba bilan o z o rniga qaytishga yordam berdi",
     "football daily",
     "futbol kundaligi",
     "bayern overcome difficult times to end outstanding year with latest record",
@@ -1004,7 +1000,11 @@
     "nicol can t believe liverpool haven t offered alexis mac allister a new deal",
     "nikol liverpul aleksis mak allisterga yangi shartnoma taklif qilmaganiga ishonmayapti",
     "nicol saka s return huge to aid arsenal s struggling attack",
-    "nikol sakaning qaytishi arsenal ning qiyinchiliklarga uchragan hujumiga yordam beradi"
+    "nikol sakaning qaytishi arsenal ning qiyinchiliklarga uchragan hujumiga yordam beradi",
+    "liverpool boss iraola not surprised by nyoni s talent after star showing vs coventry",
+    "liverpul bosh murabbiyi iraola koventri ga qarshi o yindan so ng nyonining iste dodidan ajablanmadi",
+    "mikel arteta backs arsenal fans who booed during 2 0 win over ipswich",
+    "mikel arteta ipsvich ustidan 2 0 hisobida g alaba qozongan arsenal muxlislarini qo llab quvvatladi"
   ],
   "postedMatchResults": [
     "401878738",
@@ -1339,10 +1339,10 @@
     "365_4820007",
     "365_4820006",
     "365_4820727",
-    "365_4820729"
+    "365_4820729",
+    "365_4820008"
   ],
   "postedKickoffs": [
-    "401937560",
     "401937564",
     "401879200",
     "401884699",
@@ -1491,7 +1491,8 @@
     "365_4820729",
     "401878729",
     "365_4741921",
-    "401882748"
+    "401882748",
+    "365_4820008"
   ],
   "postedGoalVideos": [
     "50945268"
@@ -1713,15 +1714,17 @@
       "updatedAt": 1798893744266
     },
     "401875076": {
-      "hs": 0,
+      "hs": 2,
       "as": 1,
       "halftimePosted": true,
-      "lastAnnouncedScore": "0:1",
+      "lastAnnouncedScore": "2:1",
       "postedGoalKeys": [
-        "4057:23"
+        "4057:23",
+        "104:48",
+        "104:52"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798913115097
+      "updatedAt": 1798915198913
     },
     "401875118": {
       "hs": 1,
@@ -1772,7 +1775,7 @@
         "349:17"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798913115097
+      "updatedAt": 1798915198913
     },
     "401878730": {
       "hs": 1,
@@ -2236,7 +2239,7 @@
         "97:11"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798913115097
+      "updatedAt": 1798915198913
     },
     "401882750": {
       "hs": 1,
@@ -4027,23 +4030,41 @@
       "updatedAt": 1798911555024
     },
     "365_4820729": {
-      "hs": 45,
-      "as": 48,
+      "hs": 82,
+      "as": 77,
       "halftimePosted": false,
-      "lastAnnouncedScore": "45:48",
+      "lastAnnouncedScore": "82:77",
       "postedGoalKeys": [],
       "pendingGoalEdits": [
         {
-          "messageId": 2197,
+          "messageId": 2205,
           "isPhoto": true,
-          "hs": 45,
-          "as": 48,
-          "clock": "10:00",
+          "hs": 82,
+          "as": 73,
+          "clock": "08:31",
           "teamId": "",
-          "createdAt": 1798912956625
+          "createdAt": 1798915013265
+        },
+        {
+          "messageId": 2209,
+          "isPhoto": true,
+          "hs": 82,
+          "as": 75,
+          "clock": "07:46",
+          "teamId": "208",
+          "createdAt": 1798915078431
+        },
+        {
+          "messageId": 2211,
+          "isPhoto": true,
+          "hs": 82,
+          "as": 77,
+          "clock": "07:31",
+          "teamId": "208",
+          "createdAt": 1798915146407
         }
       ],
-      "updatedAt": 1798913115122
+      "updatedAt": 1798915198938
     },
     "365_4741921": {
       "hs": 1,
@@ -4054,7 +4075,44 @@
         "50:17"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798913115097
+      "updatedAt": 1798915198913
+    },
+    "365_4820008": {
+      "hs": 9,
+      "as": 11,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "9:11",
+      "postedGoalKeys": [],
+      "pendingGoalEdits": [
+        {
+          "messageId": 2210,
+          "isPhoto": true,
+          "hs": 6,
+          "as": 8,
+          "clock": "06:00",
+          "teamId": "209",
+          "createdAt": 1798915094285
+        },
+        {
+          "messageId": 2212,
+          "isPhoto": true,
+          "hs": 7,
+          "as": 8,
+          "clock": "05:49",
+          "teamId": "210",
+          "createdAt": 1798915162253
+        },
+        {
+          "messageId": 2213,
+          "isPhoto": true,
+          "hs": 9,
+          "as": 11,
+          "clock": "05:30",
+          "teamId": "",
+          "createdAt": 1798915213986
+        }
+      ],
+      "updatedAt": 1798915214786
     }
   }
 }
