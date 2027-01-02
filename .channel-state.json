@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2027-01-02-v7",
-  "lastHourlySyncKey": "2027-01-02-7",
-  "lastNewsBucketKey": "2027-01-02-7-0",
+  "lastHourlySyncKey": "2027-01-02-8",
+  "lastNewsBucketKey": "2027-01-02-8-2",
   "postedNewsIds": [
-    "bbc_https://www.bbc.co.uk/sport/football/articles/cmvggd7dd0w6o?at_medium=RSS&amp;at_campaign=rss",
-    "34a66473420f7",
     "42c89543aad0a",
     "c3cc84bc63a8d",
     "a88a27c99b527",
@@ -502,13 +500,11 @@
     "d22a596d85d99",
     "sky_https://www.skysports.com/football/news/11095/13628882/bukayo-saka-arsenal-boss-mikel-arteta-reveals-england-forward-could-return-from-injury-against-ipswich-on-saturday",
     "sky_https://www.skysports.com/football/news/11095/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o?at_medium=RSS&amp;at_campaign=rss",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/crgqq3ny2q4no?at_medium=RSS&amp;at_campaign=rss",
+    "bbc_https://www.bbc.co.uk/sport/football/videos/c63rrle3dwq8o?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
-    "fabregas bosh murabbiy bo lishni taklif qildi",
-    "disasi punishes wasteful arsenal as palace fightback for late draw",
-    "disasi isrofgar arsenal ni kech qur a uchun saroy kurashi sifatida jazoladi",
-    "crystal palace fight back to frustrate arsenal in draw",
     "kristal pelas arsenal ni durang o yinda mag lub etish uchun javob qaytardi",
     "pochettino i want rashford to stay at manchester united",
     "player farming and loyalty bonuses inside football s loan market",
@@ -1004,7 +1000,11 @@
     "every premier league club s january transfer plans revealed",
     "premer liga klublarining yanvar oyidagi transfer rejalari ma lum bo ldi",
     "moyes knows everton dna but can he stop their slump",
-    "moyes everton dnksini biladi lekin u ularning pasayishini to xtata oladimi"
+    "moyes everton dnksini biladi lekin u ularning pasayishini to xtata oladimi",
+    "my family received death threats calvert lewin",
+    "mening oilam o lim bilan tahdid qilishdi kalvert lyuin",
+    "everton have been in more difficult positions before moyes",
+    "everton avvalroq qiyinroq pozitsiyalarda bo lgan moyes"
   ],
   "postedMatchResults": [
     "401878740",
