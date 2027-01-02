@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2027-01-02-v7",
-  "lastHourlySyncKey": "2027-01-02-20",
-  "lastNewsBucketKey": "2027-01-02-20-3",
+  "lastHourlySyncKey": "2027-01-02-21",
+  "lastNewsBucketKey": "2027-01-02-21-0",
   "postedNewsIds": [
-    "edf1bc97558f2",
-    "sky_https://www.skysports.com/football/news/11095/13627151/man-utd-among-clubs-eyeing-move-for-boca-juniors-youngster-likened-to-mick-jagger-paper-talk",
     "3882f5290dc0d",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cqdrrj76y1n1o?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/news/articles/cx988e1vrjreo?at_medium=RSS&amp;at_campaign=rss",
@@ -502,12 +500,11 @@
     "bbc_https://www.bbc.co.uk/sport/football/videos/cmrrr5g5v8qro?at_medium=RSS&amp;at_campaign=rss",
     "d7caa1f839158",
     "bbc_https://www.bbc.co.uk/sport/football/videos/c64gg2kp5rwvo?at_medium=RSS&amp;at_campaign=rss",
-    "9566c1d519941"
+    "9566c1d519941",
+    "sky_https://www.skysports.com/football/live-blog/11095/13279317/ipswich-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+    "sky_https://www.skysports.com/football/brighton-and-hove-albion-vs-manchester-united/report/559627"
   ],
   "postedNewsTitles": [
-    "rashford scores stunner as man utd beat forest",
-    "reshfordning ajoyib goli manchester yunayted ga forest ni mag lub etdi",
-    "rating soccer s ugliest christmas sweaters arsenal liverpool man united more",
     "futbolning eng xunuk rojdestvo sviterlari reytingi arsenal liverpul manchester yunayted va boshqalar",
     "papers cherki considering his man city future",
     "hujjatlar cherki man siti dagi kelajagini o ylamoqda",
@@ -1004,11 +1001,12 @@
     "pochettino sees a lot of positives despite brighton defeat",
     "pochettino brighton dan mag lub bo lganiga qaramay ko plab ijobiy tomonlarni ko rmoqda",
     "rayo vallecano vs atletico madrid game highlights",
-    "rayo valyekano atletiko madrid uchrashuvi"
+    "rayo valyekano atletiko madrid uchrashuvi",
+    "ipswich latest benitez in stands at arsenal to watch his new side",
+    "ipsvichdagi so nggi yangiliklar benites yangi jamoasini kuzatish uchun arsenal ga qaytdi",
+    "brighton win thriller with man utd to go second"
   ],
   "postedMatchResults": [
-    "401882760",
-    "401937564",
     "401885366",
     "401874813",
     "401882762",
@@ -1156,7 +1154,9 @@
     "401882750",
     "401900841",
     "365_4789388",
-    "401900839"
+    "401900839",
+    "401875014",
+    "401875042"
   ],
   "postedDailyResultsDates": [
     "2026-12-19",
@@ -1341,8 +1341,6 @@
     "365_4820727"
   ],
   "postedKickoffs": [
-    "401937598",
-    "401879203",
     "401882758",
     "401875044",
     "401937572",
@@ -1490,7 +1488,9 @@
     "401879184",
     "401879179",
     "401879178",
-    "401882753"
+    "401882753",
+    "401876367",
+    "365_4735172"
   ],
   "postedGoalVideos": [],
   "postedVideoIds": [
@@ -1721,6 +1721,23 @@
       ],
       "updatedAt": 1797780375707
     },
+    "401876367": {
+      "hs": 0,
+      "as": 0,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "streamLinks": {
+        "youtube": {
+          "url": "https://www.youtube.com/watch?v=KFPNiDaMdv8",
+          "title": "🔵⚪ BREST - MARSEILLE LIVE /🔥ALLEZ L'OM /💙REPRISE ET VAINCRE POUR RESTER 2EME /🚨Ligue 1 / Commentary",
+          "channelName": "RAPH FOOTBALL"
+        },
+        "telegram": null
+      },
+      "updatedAt": 1798906028770,
+      "pendingGoalEdits": []
+    },
     "401878728": {
       "hs": 3,
       "as": 2,
@@ -1871,53 +1888,31 @@
     "401879178": {
       "hs": 0,
       "as": 0,
-      "halftimePosted": false,
+      "halftimePosted": true,
       "lastAnnouncedScore": "",
       "postedGoalKeys": [],
-      "streamLinks": {
-        "youtube": {
-          "url": "https://www.youtube.com/watch?v=NbRP1rfys4E",
-          "title": "🇬🇧 Sunderland - Hull City: LIVE score and stats of Premier League",
-          "channelName": "tab BRasileirão"
-        },
-        "telegram": null
-      },
-      "updatedAt": 1798904324219,
-      "pendingGoalEdits": []
+      "pendingGoalEdits": [],
+      "updatedAt": 1798906028770
     },
     "401879179": {
       "hs": 0,
       "as": 0,
-      "halftimePosted": false,
+      "halftimePosted": true,
       "lastAnnouncedScore": "",
       "postedGoalKeys": [],
-      "streamLinks": {
-        "youtube": {
-          "url": "https://www.youtube.com/watch?v=t6pG9CM-DjU",
-          "title": "✅ LIVE | NOTTINGHAM FOREST VS FULHAM | PREMIER LEAGUE | LIVE SCORE TRACKER",
-          "channelName": "Fry Irish"
-        },
-        "telegram": null
-      },
-      "updatedAt": 1798904324219,
-      "pendingGoalEdits": []
+      "pendingGoalEdits": [],
+      "updatedAt": 1798906028770
     },
     "401879181": {
       "hs": 0,
-      "as": 0,
+      "as": 1,
       "halftimePosted": false,
-      "lastAnnouncedScore": "",
-      "postedGoalKeys": [],
-      "streamLinks": {
-        "youtube": {
-          "url": "https://www.youtube.com/watch?v=4yk0wGCe0y8",
-          "title": "Liverpool vs Coventry City | Premier League Live Commentary",
-          "channelName": "SportsFlare"
-        },
-        "telegram": null
-      },
-      "updatedAt": 1798904324219,
-      "pendingGoalEdits": []
+      "lastAnnouncedScore": "0:1",
+      "postedGoalKeys": [
+        "388:42"
+      ],
+      "pendingGoalEdits": [],
+      "updatedAt": 1798906028770
     },
     "401879182": {
       "hs": 3,
@@ -1935,15 +1930,16 @@
     },
     "401879184": {
       "hs": 1,
-      "as": 1,
+      "as": 2,
       "halftimePosted": false,
-      "lastAnnouncedScore": "1:1",
+      "lastAnnouncedScore": "1:2",
       "postedGoalKeys": [
         "384:7",
-        "337:31"
+        "337:31",
+        "384:38"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798904324219
+      "updatedAt": 1798906028770
     },
     "401879185": {
       "hs": 0,
@@ -1959,7 +1955,7 @@
         },
         "telegram": null
       },
-      "updatedAt": 1798904324219,
+      "updatedAt": 1798906028770,
       "pendingGoalEdits": []
     },
     "401879186": {
@@ -2224,19 +2220,11 @@
     "401882753": {
       "hs": 0,
       "as": 0,
-      "halftimePosted": false,
+      "halftimePosted": true,
       "lastAnnouncedScore": "",
       "postedGoalKeys": [],
-      "streamLinks": {
-        "youtube": {
-          "url": "https://www.youtube.com/watch?v=sOG32MhWbFc",
-          "title": "✅ LIVE | LEVANTE VS VALENCIA | LALIGA | LIVE SCORE TRACKER",
-          "channelName": "Fry Irish"
-        },
-        "telegram": null
-      },
-      "updatedAt": 1798904324219,
-      "pendingGoalEdits": []
+      "pendingGoalEdits": [],
+      "updatedAt": 1798906028770
     },
     "401882757": {
       "hs": 0,
@@ -3987,7 +3975,16 @@
       "lastAnnouncedScore": "",
       "postedGoalKeys": [],
       "pendingGoalEdits": [],
-      "updatedAt": 1798904324219
+      "updatedAt": 1798906028770
+    },
+    "365_4735172": {
+      "hs": 0,
+      "as": 0,
+      "halftimePosted": true,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "pendingGoalEdits": [],
+      "updatedAt": 1798906028770
     }
   }
 }
