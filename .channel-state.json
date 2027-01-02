@@ -1173,9 +1173,6 @@
     "2027-01-01"
   ],
   "postedLineups": [
-    "401878740",
-    "401879201",
-    "401882757",
     "401937594",
     "401937595",
     "401937575",
@@ -1322,7 +1319,10 @@
     "401879179",
     "401879178",
     "401882753",
-    "401876367"
+    "401876367",
+    "401878729",
+    "401875076",
+    "401882748"
   ],
   "postedSquads": [
     "365_4819993",
@@ -1735,7 +1735,7 @@
         },
         "telegram": null
       },
-      "updatedAt": 1798906028770,
+      "updatedAt": 1798907929989,
       "pendingGoalEdits": []
     },
     "401878728": {
@@ -1887,32 +1887,37 @@
     },
     "401879178": {
       "hs": 0,
-      "as": 0,
-      "halftimePosted": true,
-      "lastAnnouncedScore": "",
-      "postedGoalKeys": [],
-      "pendingGoalEdits": [],
-      "updatedAt": 1798906028770
-    },
-    "401879179": {
-      "hs": 0,
-      "as": 0,
-      "halftimePosted": true,
-      "lastAnnouncedScore": "",
-      "postedGoalKeys": [],
-      "pendingGoalEdits": [],
-      "updatedAt": 1798906028770
-    },
-    "401879181": {
-      "hs": 0,
       "as": 1,
-      "halftimePosted": false,
+      "halftimePosted": true,
       "lastAnnouncedScore": "0:1",
       "postedGoalKeys": [
-        "388:42"
+        "306:50"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798906028770
+      "updatedAt": 1798907929989
+    },
+    "401879179": {
+      "hs": 1,
+      "as": 0,
+      "halftimePosted": true,
+      "lastAnnouncedScore": "1:0",
+      "postedGoalKeys": [
+        "393:73"
+      ],
+      "pendingGoalEdits": [],
+      "updatedAt": 1798907929989
+    },
+    "401879181": {
+      "hs": 1,
+      "as": 1,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "1:1",
+      "postedGoalKeys": [
+        "388:42",
+        "364:69"
+      ],
+      "pendingGoalEdits": [],
+      "updatedAt": 1798907929989
     },
     "401879182": {
       "hs": 3,
@@ -1929,34 +1934,31 @@
       "updatedAt": 1798840494403
     },
     "401879184": {
-      "hs": 1,
+      "hs": 4,
       "as": 2,
       "halftimePosted": false,
-      "lastAnnouncedScore": "1:2",
+      "lastAnnouncedScore": "4:2",
       "postedGoalKeys": [
         "384:7",
         "337:31",
-        "384:38"
+        "384:38",
+        "337:58",
+        "337:67",
+        "337:78"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798906028770
+      "updatedAt": 1798907929989
     },
     "401879185": {
-      "hs": 0,
+      "hs": 1,
       "as": 0,
       "halftimePosted": false,
-      "lastAnnouncedScore": "",
-      "postedGoalKeys": [],
-      "streamLinks": {
-        "youtube": {
-          "url": "https://www.youtube.com/watch?v=jGnaODGo0ZQ",
-          "title": "Arsenal vs Ipswich Town Live Stream BBC Commentary Premier League EPL Football Match Today Gunners",
-          "channelName": "Match Live Sports TV"
-        },
-        "telegram": null
-      },
-      "updatedAt": 1798906028770,
-      "pendingGoalEdits": []
+      "lastAnnouncedScore": "1:0",
+      "postedGoalKeys": [
+        "359:54"
+      ],
+      "pendingGoalEdits": [],
+      "updatedAt": 1798907929989
     },
     "401879186": {
       "hs": 1,
@@ -2224,7 +2226,7 @@
       "lastAnnouncedScore": "",
       "postedGoalKeys": [],
       "pendingGoalEdits": [],
-      "updatedAt": 1798906028770
+      "updatedAt": 1798907929989
     },
     "401882757": {
       "hs": 0,
@@ -3969,13 +3971,15 @@
       "updatedAt": 1798900622471
     },
     "365_4741920": {
-      "hs": 0,
+      "hs": 1,
       "as": 0,
       "halftimePosted": true,
-      "lastAnnouncedScore": "",
-      "postedGoalKeys": [],
+      "lastAnnouncedScore": "1:0",
+      "postedGoalKeys": [
+        "104:54"
+      ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798906028770
+      "updatedAt": 1798907929989
     },
     "365_4735172": {
       "hs": 0,
@@ -3984,7 +3988,7 @@
       "lastAnnouncedScore": "",
       "postedGoalKeys": [],
       "pendingGoalEdits": [],
-      "updatedAt": 1798906028770
+      "updatedAt": 1798907929989
     }
   }
 }
