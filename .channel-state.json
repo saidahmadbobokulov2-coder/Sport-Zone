@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2027-01-02-v7",
-  "lastHourlySyncKey": "2027-01-02-17",
-  "lastNewsBucketKey": "2027-01-02-17-3",
+  "lastHourlySyncKey": "2027-01-02-18",
+  "lastNewsBucketKey": "2027-01-02-18-2",
   "postedNewsIds": [
-    "bbc_https://www.bbc.co.uk/sport/football/articles/cwdrrdlv1z56o?at_medium=RSS&amp;at_campaign=rss",
-    "08d607d00bb8d",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cqm22yl2gp78o?at_medium=RSS&amp;at_campaign=rss",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cmx2240r5p43o?at_medium=RSS&amp;at_campaign=rss",
@@ -502,13 +500,11 @@
     "3998c618d86fd",
     "a23132c34b419",
     "2ebfb48ae3188",
-    "bbc_https://www.bbc.co.uk/sport/football/articles/c9m22yp3gm28o?at_medium=RSS&amp;at_campaign=rss"
+    "bbc_https://www.bbc.co.uk/sport/football/articles/c9m22yp3gm28o?at_medium=RSS&amp;at_campaign=rss",
+    "sky_https://www.skysports.com/football/liverpool-vs-coventry-city/live/559630",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cq988prwx7p4o?at_medium=RSS&amp;at_campaign=rss"
   ],
   "postedNewsTitles": [
-    "scoring 1 000 goals would top winning ballon d or ronaldo",
-    "ronaldu oltin to p ni yutishda 1000 ta gol urish eng yuqori ko rsatkich bo lardi",
-    "pl talking points spurs attack face tough test as pressure ramps up on moyes",
-    "pl haqida gap ketganda moyesga bosim kuchaygan sari tottenxem hujumi qiyin sinovga duch kelmoqda",
     "should players be sent off for feigning injury",
     "o yinchilar jarohat olganliklari uchun maydondan chetlatilishi kerakmi",
     "man united move out of relegation zone with win over forest",
@@ -1004,10 +1000,13 @@
     "ipswich appoint ex liverpool and real madrid boss rafa ben tez in surprise move",
     "ipsvich liverpul va real ning sobiq bosh murabbiyi rafa benitesni kutilmaganda tayinladi",
     "benitez appointed as ipswich boss",
-    "benites ipsvich bosh murabbiyi etib tayinlandi"
+    "benites ipsvich bosh murabbiyi etib tayinlandi",
+    "liverpool vs coventry team news live",
+    "liverpul koventri jamoalari haqida jonli efirda",
+    "fleetwood fired neal for discriminatory behaviour",
+    "fleetwood nilni kamsituvchi xatti harakatlar uchun ishdan bo shatdi"
   ],
   "postedMatchResults": [
-    "401879201",
     "401937567",
     "401882757",
     "401875044",
@@ -1156,7 +1155,8 @@
     "365_4789387",
     "365_4741916",
     "401879182",
-    "401931515"
+    "401931515",
+    "401875057"
   ],
   "postedDailyResultsDates": [
     "2026-12-19",
@@ -1173,8 +1173,6 @@
     "2027-01-01"
   ],
   "postedLineups": [
-    "401879203",
-    "401937598",
     "401882758",
     "401874973",
     "401884698",
@@ -1322,7 +1320,9 @@
     "401882750",
     "401900841",
     "365_4789385",
-    "365_4735172"
+    "365_4735172",
+    "401875014",
+    "401875042"
   ],
   "postedSquads": [
     "365_4819993",
@@ -1341,9 +1341,6 @@
     "365_4820727"
   ],
   "postedKickoffs": [
-    "401937565",
-    "401937562",
-    "401937597",
     "401875016",
     "401884700",
     "401874996",
@@ -1490,7 +1487,10 @@
     "365_4741916",
     "401879182",
     "401875057",
-    "401878728"
+    "401878728",
+    "365_4750735",
+    "401882750",
+    "365_4789388"
   ],
   "postedGoalVideos": [],
   "postedVideoIds": [
@@ -1696,13 +1696,13 @@
     "401878728": {
       "hs": 1,
       "as": 0,
-      "halftimePosted": false,
+      "halftimePosted": true,
       "lastAnnouncedScore": "1:0",
       "postedGoalKeys": [
         "331:9"
       ],
       "pendingGoalEdits": [],
-      "updatedAt": 1798893744266
+      "updatedAt": 1798896616394
     },
     "401878730": {
       "hs": 1,
@@ -2095,6 +2095,23 @@
         "360:52"
       ],
       "updatedAt": 1797790432391
+    },
+    "401882750": {
+      "hs": 0,
+      "as": 1,
+      "halftimePosted": false,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "streamLinks": {
+        "youtube": {
+          "url": "https://www.youtube.com/watch?v=pxiYYNyoLPg",
+          "title": "WATCH | Rayo Vallecano vs Atletico Madrid LIVE | La Liga 2027 | Spanish Football LIVE",
+          "channelName": "The Daily Guardian"
+        },
+        "telegram": null
+      },
+      "updatedAt": 1798896616394,
+      "pendingGoalEdits": []
     },
     "401882757": {
       "hs": 0,
@@ -3796,6 +3813,26 @@
       ],
       "pendingGoalEdits": [],
       "updatedAt": 1798838800113
+    },
+    "365_4789388": {
+      "hs": 0,
+      "as": 0,
+      "halftimePosted": true,
+      "lastAnnouncedScore": "",
+      "postedGoalKeys": [],
+      "pendingGoalEdits": [],
+      "updatedAt": 1798896618510
+    },
+    "365_4750735": {
+      "hs": 0,
+      "as": 1,
+      "halftimePosted": true,
+      "lastAnnouncedScore": "0:1",
+      "postedGoalKeys": [
+        "134:21"
+      ],
+      "pendingGoalEdits": [],
+      "updatedAt": 1798896616394
     }
   }
 }
