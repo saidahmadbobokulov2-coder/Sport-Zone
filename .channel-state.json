@@ -1,10 +1,8 @@
 {
   "lastScheduleDate": "2027-01-02-v7",
   "lastHourlySyncKey": "2027-01-02-11",
-  "lastNewsBucketKey": "2027-01-02-11-0",
+  "lastNewsBucketKey": "2027-01-02-11-5",
   "postedNewsIds": [
-    "5442aa21c5440",
-    "sky_https://www.skysports.com/football/news/11095/13627042/man-citys-nico-oreilly-agrees-contract-extension-as-appeal-verdict-looms-in-case-against-premier-league",
     "bbc_https://www.bbc.co.uk/sport/football/articles/cmg44q77zw4yo?at_medium=RSS&amp;at_campaign=rss",
     "2c726cd0f3a40",
     "dfcaaf31c2726",
@@ -502,13 +500,11 @@
     "c3cc84bc63a8d",
     "sky_https://www.skysports.com/football/news/11095/13629242/dominic-calvert-lewin-leeds-striker-says-goal-against-everton-was-about-more-than-football-after-death-threats",
     "e1cbca8b0e5d6",
-    "sky_https://www.skysports.com/watch/video/13629236/leeds-united-3-1-everton-premier-league-highlights"
+    "sky_https://www.skysports.com/watch/video/13629236/leeds-united-3-1-everton-premier-league-highlights",
+    "bbc_https://www.bbc.co.uk/sport/football/articles/cq9881xjl9l4o?at_medium=RSS&amp;at_campaign=rss",
+    "da9b595f2bc1b"
   ],
   "postedNewsTitles": [
-    "ian rayt arsenal yanvar oyida hujumkor transferlarga muhtoj",
-    "mikel merino arsenal need to move on from crystal palace disappointment quickly",
-    "mikel merino arsenal kristal pelas dagi umidsizlikdan tezda o tishi kerak",
-    "drop gianluigi donnarumma wayne rooney tells man city",
     "janluidji donnarummani tashlab yuboring dedi ueyn runi man siti ga",
     "arsenal s boring attack making for forgettable premier league title bid",
     "arsenal ning zerikarli hujumi premer liga chempionligi uchun unutilmas da vogarga aylandi",
@@ -1004,10 +1000,13 @@
     "calvert lewin scoring against everton was about more than football",
     "kalvert levin everton ga qarshi gol urish shunchaki futboldan ko proq narsani anglatardi",
     "calvert lewin scores against former club as leeds brush past everton go 4th",
-    "kalvert lyuin sobiq jamoasiga gol urdi lids everton ni mag lub etdi va 4 o ringa ko tarildi"
+    "kalvert lyuin sobiq jamoasiga gol urdi lids everton ni mag lub etdi va 4 o ringa ko tarildi",
+    "i m a dreamer fabregas rise from arsenal teenager to exciting coach",
+    "men orzu qiluvchi odamman fabregas arsenal ning o smirlik davridan ajoyib murabbiyga aylandi",
+    "how real madrid look six months into jos mourinho s new reign at laliga giants",
+    "joze mourinoning la liga gigantlaridagi yangi boshqaruvining olti oyi real madrid ga qanday ta sir qiladi"
   ],
   "postedMatchResults": [
-    "401878740",
     "401879201",
     "401937567",
     "401882757",
@@ -1156,7 +1155,8 @@
     "401900840",
     "365_4789387",
     "365_4741916",
-    "401879182"
+    "401879182",
+    "401931515"
   ],
   "postedDailyResultsDates": [
     "2026-12-19",
